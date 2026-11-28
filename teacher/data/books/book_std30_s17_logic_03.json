@@ -7,15 +7,15 @@
       "series": "📘 논리바둑시리즈 (복제본)",
       "book": "논리바둑 3",
       "bookCode": "std30_s17_logic_03",
-      "chapter": "1. 연결-들여다 본 곳을 연결",
+      "chapter": "1. 연결-들여다 본 곳을 연결 (28제)",
       "chapterCode": "s17_logic_03_01",
       "problems": [
         {
           "code": "7052",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";W[qq];W[qp];W[qo];W[po];W[np];B[oq];B[pp];B[oo];T[oq];T[pp];C[oo]",
+          "data": ";B[pm];B[on];B[oo];W[po];W[qo];W[np];B[pp];W[qp];W[jq];W[mq];B[oq];W[qq];B[or];T[oq];T[pp];C[oo];T[or];C[on];C[pm]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -43,14 +43,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7053",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[pp];B[oo];B[qo];W[pn];W[qq];W[pq];W[op];W[np];T[pp];T[qo];C[oo]",
+          "data": ";W[pl];B[nm];B[ln];W[pn];W[qn];B[no];B[oo];B[qo];W[mp];W[np];W[op];B[pp];B[qp];W[pq];W[qq];T[pp];T[qo];C[oo];C[no];C[nm];C[ln];T[qp]",
           "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
@@ -78,14 +79,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7054",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";W[qp];W[oq];W[nq];W[np];W[no];B[po];B[op];B[pq];T[po];T[op];C[pq]",
+          "data": ";B[pm];B[qn];W[no];B[po];W[qo];W[jp];W[np];B[op];W[qp];W[nq];W[oq];B[pq];B[pr];W[rr];T[po];T[op];C[pq];T[pm];T[qn];C[pr]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -113,14 +115,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7055",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[pp];B[oo];B[oq];W[pr];W[pq];W[qp];W[qo];W[np];T[oo];T[pp];C[oq]",
+          "data": ";B[pm];B[no];B[oo];W[qo];W[kp];W[mp];W[np];B[pp];W[qp];B[oq];W[pq];W[pr];T[oo];T[pp];C[oq];T[no];T[pm]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -148,14 +151,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7056",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[qp];B[po];B[op];W[pq];W[qo];W[qn];W[pn];W[on];T[op];T[po];C[qp]",
+          "data": ";W[pj];W[on];W[pn];W[qn];B[po];W[qo];B[mp];B[op];B[qp];B[rp];W[pq];W[qr];T[op];T[po];C[qp];T[mp];C[rp]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -183,14 +187,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7057",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[oq];B[pp];B[oo];B[nn];W[np];W[po];W[qo];W[qp];C[nn];C[oo];T[oq];T[pp]",
+          "data": ";B[nl];B[nn];B[pn];B[oo];W[po];W[qo];W[lp];W[np];B[pp];W[qp];B[oq];W[qr];C[nn];C[oo];T[oq];T[pp];C[nl];C[pn]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -218,14 +223,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7058",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[pp];B[oq];B[oo];B[on];W[np];W[pq];W[qq];W[qp];W[qn];T[pp];T[oo];T[on];C[oq]",
+          "data": ";W[ql];B[mn];B[on];W[qn];B[oo];W[jp];W[lp];W[np];B[pp];W[qp];B[oq];W[pq];W[qq];B[or];T[pp];T[oo];T[on];C[oq];T[mn];C[or]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -253,14 +259,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7059",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[pp];B[qp];B[oo];B[np];W[oq];W[po];W[pn];W[on];W[ro];W[rp];T[qp];T[pp];C[np];C[oo]",
+          "data": ";B[nm];B[nn];W[on];W[pn];B[oo];W[po];W[ro];B[np];B[pp];B[qp];W[rp];W[oq];W[pr];T[qp];T[pp];C[np];C[oo];C[nm];C[nn]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -288,14 +295,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7060",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[pq];B[oq];B[nr];B[np];B[no];W[op];W[pp];W[qp];W[qq];W[pr];W[mq];T[nr];T[oq];T[pq];C[np];C[no]",
+          "data": ";B[on];B[qn];B[no];W[jp];B[np];W[op];W[pp];W[qp];W[kq];W[mq];B[oq];B[pq];W[qq];B[nr];W[pr];T[nr];T[oq];T[pq];C[np];C[no];C[on];C[qn]",
           "answer1": ";B[nq]",
           "answer2": "",
           "answer3": "",
@@ -323,24 +331,21 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7061",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[op];B[oo];B[nq];B[or];B[mq];W[np];W[mp];W[lp];W[lq];W[pq];W[qp];T[mq];T[nq];T[or];C[op];C[oo]",
-          "answer1": ";B[oq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[qn];B[no];B[oo];W[lp];W[mp];B[np];W[pp];W[qp];W[lq];B[mq];W[oq];B[nr];T[mq];C[oo];T[nr];C[no];C[np]",
+          "answer1": ";B[nq]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
-          "start": "BA",
+          "start": "B",
           "reference": "논리바둑 3 | 1. 연결-들여다 본 곳을 연결 | #7061",
           "_orig": {
             "code": "7061",
@@ -358,14 +363,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "7062",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[qp];B[pq];B[pr];B[op];B[np];W[or];W[oq];W[nq];W[mq];W[mp];W[po];T[qp];T[pq];T[pr];C[op];C[np]",
+          "data": ";W[pl];W[qn];W[po];W[mp];B[np];B[op];B[qp];B[rp];W[lq];W[nq];W[oq];B[pq];W[or];B[pr];T[qp];T[pq];T[pr];C[op];C[np];T[rp]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -393,14 +400,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7063",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[rq];B[qr];B[ps];B[pq];B[op];W[pr];W[or];W[nq];W[qp];W[po];T[rq];T[qr];T[ps];C[pq];C[op]",
+          "data": ";W[qk];W[pn];B[oo];W[po];B[op];W[qp];W[kq];W[nq];B[pq];B[rq];W[or];W[pr];B[qr];B[ps];T[rq];T[qr];T[ps];C[pq];C[op];C[oo]",
           "answer1": ";B[qq]",
           "answer2": "",
           "answer3": "",
@@ -428,14 +436,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7064",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[pp];B[qp];B[oq];B[np];B[mp];W[qq];W[rp];W[ro];W[oo];W[lq];W[mq];W[nq];T[oq];T[pp];T[qp];C[np];C[mp]",
+          "data": ";B[mn];W[pn];W[oo];W[ro];W[jp];B[mp];B[np];B[pp];B[qp];W[rp];W[lq];W[mq];W[nq];B[oq];W[qq];B[or];W[qr];T[oq];T[pp];T[qp];C[np];C[mp];T[or];C[mn]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -463,14 +472,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7065",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[ps];B[pr];B[pq];B[op];B[po];W[or];W[oq];W[qr];W[qq];W[qp];T[ps];T[pr];T[pq];C[op];C[po]",
+          "data": ";W[pm];W[qn];B[po];W[ro];B[np];B[op];W[qp];W[kq];W[mq];W[oq];B[pq];W[or];B[pr];B[ps];T[ps];T[pr];T[pq];C[op];C[po];C[np]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -498,14 +508,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7066",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";W[qr];W[qq];W[qp];W[pr];W[oo];B[pq];B[pp];B[qo];B[pn];T[pn];T[qo];C[pp];C[pq]",
+          "data": ";B[pl];B[pn];B[rn];W[oo];B[qo];W[ro];B[pp];W[qp];W[rp];W[nq];B[pq];W[qq];W[pr];W[rr];T[pn];T[qo];C[pp];C[pq];T[pl];T[rn]",
           "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
@@ -533,14 +544,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7067",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";W[pp];W[op];W[qo];W[mo];W[ko];W[lq];B[nq];B[np];B[oo];B[nn];B[pn];T[nn];T[oo];T[pn];C[np];C[nq]",
+          "data": ";B[nn];B[pn];B[qn];W[ko];W[mo];B[oo];W[qo];B[np];W[op];W[pp];W[lq];B[nq];B[oq];W[pq];T[nn];T[oo];T[pn];C[np];C[nq];T[qn];C[oq]",
           "answer1": ";B[no]",
           "answer2": "",
           "answer3": "",
@@ -568,14 +580,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7068",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[qs];B[rr];B[qq];B[pp];B[op];W[oq];W[pr];W[mq];W[rq];W[rp];W[qo];T[op];T[pp];T[qq];C[rr];C[qs]",
+          "data": ";W[ql];B[on];W[qo];B[op];B[pp];W[rp];W[kq];W[mq];W[oq];B[qq];W[rq];W[pr];B[rr];B[qs];T[op];T[pp];T[qq];C[rr];C[qs];T[on]",
           "answer1": ";B[qr]",
           "answer2": "",
           "answer3": "",
@@ -603,14 +616,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7069",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑△와 흑◎를 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";W[qq];W[pr];W[oq];W[nq];W[np];W[lq];W[on];B[mo];B[no];B[op];B[pp];B[pq];B[po];T[op];T[po];T[pp];T[pq];C[no];C[mo];W[pm]",
+          "data": ";W[pm];W[qm];W[on];B[qn];B[ko];B[mo];B[no];B[po];W[np];B[op];W[lq];W[nq];W[oq];W[qq];T[op];T[po];C[no];C[mo];T[qn];C[ko]",
           "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",
@@ -638,24 +652,21 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7070",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑을 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[qp];B[po];B[op];W[pq];W[oo];W[on];W[pn];W[rn];T[qp];T[po];C[op]",
-          "answer1": ";B[pp]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";B[nm];B[nn];W[on];W[pn];B[oo];W[po];B[np];B[pp];B[qp];W[lq];W[oq];W[nr];T[qp];T[pp];C[oo];C[nn];C[np];C[nm]",
+          "answer1": ";B[op]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
-          "start": "BA",
+          "start": "B",
           "reference": "논리바둑 3 | 1. 연결-들여다 본 곳을 연결 | #7070",
           "_orig": {
             "code": "7070",
@@ -673,14 +684,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "7071",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑을 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[qp];B[op];B[pq];B[pr];W[oq];W[nq];W[mp];W[qn];W[po];C[op];T[qp];T[pq];T[pr]",
+          "data": ";W[qk];W[qn];B[no];W[po];W[mp];B[op];B[qp];W[jq];W[nq];W[oq];B[pq];B[pr];C[op];T[qp];T[pq];T[pr];C[no]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -708,24 +721,21 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7072",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑을 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[qq];B[pq];B[op];B[nq];W[pp];W[qp];W[rp];W[rq];W[qr];W[or]",
-          "answer1": ";B[oq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[no];B[mp];B[op];W[qp];B[nq];W[oq];W[pq];T[mp];T[nq];C[op]",
+          "answer1": ";B[np]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
-          "start": "BA",
+          "start": "B",
           "reference": "논리바둑 3 | 1. 연결-들여다 본 곳을 연결 | #7072",
           "_orig": {
             "code": "7072",
@@ -743,14 +753,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "7073",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑을 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";W[pr];W[qr];W[rq];W[rp];W[qo];W[op];B[qp];B[qq];B[pq];B[or];B[nq]",
+          "data": ";W[qo];W[op];W[rp];B[kq];B[nq];B[pq];B[qq];W[rq];B[or];W[pr];W[qr];T[nq];T[or];C[pq];C[qq]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -778,14 +790,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7074",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑을 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[qp];B[pq];B[op];W[oq];W[nq];W[po];W[qn];T[qp];T[pq];C[op]",
+          "data": ";W[qk];W[qn];W[po];B[np];B[op];B[qp];W[mq];W[nq];W[oq];B[pq];W[pr];B[qr];W[os];T[qp];T[pq];C[op];T[qr];C[np]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -813,14 +826,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7075",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑을 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[qq];B[rp];B[qo];B[pn];B[oo];W[qn];W[qm];W[oq];W[pp];W[mq];T[oo];T[pn];C[qo];C[rp];C[qq]",
+          "data": ";W[pk];W[qm];B[pn];W[qn];B[oo];B[qo];B[ro];B[np];W[pp];W[mq];W[nq];W[oq];T[oo];T[pn];C[qo];T[np];C[ro]",
           "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
@@ -848,14 +862,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7076",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑을 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[pr];B[pq];B[qp];B[po];W[qo];W[qn];W[op];W[oq];W[mq]",
+          "data": ";W[qm];B[pn];W[qn];B[po];W[qo];W[so];W[op];B[qp];W[rp];W[mq];W[oq];B[pq];B[rq];B[pr];T[pq];T[qp];T[rq];T[pr];C[pn];C[po]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -883,14 +898,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7077",
           "type": "3",
-          "question": "1. 연결-들여다 본 곳을 연결\r\n흑이 둘 차례입니다. 흑을 연결해보세요.\r\n\r\n",
+          "question": "흑△와 흑○를 연결해보세요.",
           "hint": "상대방이 들여다 본 곳을 연결해야 합니다.",
-          "data": ";B[rp];B[qq];B[pp];B[op];B[np];B[oq];W[pq];W[pr];W[or];W[nq];W[mq];W[qo];W[pn]",
+          "data": ";W[pk];B[nn];W[pn];B[mo];W[qo];W[mp];B[np];B[op];B[pp];B[rp];W[mq];W[nq];W[pq];B[qq];W[pr];T[nn];T[mo];T[np];T[op];T[pp];C[qq];C[rp]",
           "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
@@ -918,12 +934,52 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
+        },
+        {
+          "code": "teacher_mx0qrnn0_ctzx5pd0_0",
+          "type": "3",
+          "question": "흑△와 흑○를 연결해보세요.",
+          "hint": "",
+          "data": ";W[qk];W[pn];B[no];W[kp];W[mp];W[pp];B[nq];W[qq];B[kr];B[pr];T[nq];T[kr];T[pr];C[no]",
+          "answer1": ";B[np]",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "B",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 27,
+          "no": 27,
+          "name": "27번 문제",
+          "answerMode": "unordered"
+        },
+        {
+          "code": "teacher_mx0qrnn0_jt971luw_1",
+          "type": "3",
+          "question": "흑△와 흑○를 연결해보세요.",
+          "hint": "",
+          "data": ";B[nm];B[pm];W[mn];W[nn];B[on];W[qn];W[oo];B[po];W[op];W[pq];T[pm];T[on];C[po];T[nm]",
+          "answer1": ";B[pn]",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "B",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 28,
+          "no": 28,
+          "name": "28번 문제",
+          "answerMode": "unordered"
         }
       ],
       "code": "s17_logic_03_01",
-      "title": "1. 연결-들여다 본 곳을 연결",
-      "problemCount": 26
+      "title": "1. 연결-들여다 본 곳을 연결 (28제)",
+      "problemCount": 28,
+      "problemsCount": 28
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -1845,7 +1901,8 @@
       ],
       "code": "s17_logic_03_02",
       "title": "2. 끊음-들여다 본 곳을 끊음",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -2697,7 +2754,8 @@
       ],
       "code": "s17_logic_03_03",
       "title": "3. 연결과 끊음 종합문제",
-      "problemCount": 24
+      "problemCount": 24,
+      "problemsCount": 24
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -3619,7 +3677,8 @@
       ],
       "code": "s17_logic_03_04",
       "title": "4. 장문-활로가 두 개일 때",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -4541,7 +4600,8 @@
       ],
       "code": "s17_logic_03_05",
       "title": "5. 장문-활로가 세 개일 때",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -5463,7 +5523,8 @@
       ],
       "code": "s17_logic_03_06",
       "title": "6. 환격-1선에서 환격",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -6385,7 +6446,8 @@
       ],
       "code": "s17_logic_03_07",
       "title": "7. 환격-중앙에서 환격",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -7307,7 +7369,8 @@
       ],
       "code": "s17_logic_03_08",
       "title": "8. 수상전-2궁, 3궁 수 줄이기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -8229,7 +8292,8 @@
       ],
       "code": "s17_logic_03_09",
       "title": "9. 수상전-안쪽에서 수 줄이기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -9081,7 +9145,8 @@
       ],
       "code": "s17_logic_03_10",
       "title": "10. 수상전 종합문제",
-      "problemCount": 24
+      "problemCount": 24,
+      "problemsCount": 24
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -10003,7 +10068,8 @@
       ],
       "code": "s17_logic_03_11",
       "title": "11. 사는 수-따내면서 두 집 내기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -10925,7 +10991,8 @@
       ],
       "code": "s17_logic_03_12",
       "title": "12. 사는 수-살리면서 두 집 내기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -11847,7 +11914,8 @@
       ],
       "code": "s17_logic_03_13",
       "title": "13. 잡는 수-따내면서 두 집 없애기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -12769,7 +12837,8 @@
       ],
       "code": "s17_logic_03_14",
       "title": "14. 잡는 수-살리면서 두 집 없애기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -13691,7 +13760,8 @@
       ],
       "code": "s17_logic_03_15",
       "title": "15. 끝내기-완전한 집 만들기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -13878,12 +13948,13 @@
       ],
       "code": "s17_logic_03_16",
       "title": "16. 포석-3선과 4선에 먼저 두기",
-      "problemCount": 5
+      "problemCount": 5,
+      "problemsCount": 5
     }
   ],
   "code": "std30_s17_logic_03",
-  "_buildVer": "s17-logic-v2-b01c01-hwallo",
+  "_buildVer": "s17-logic-b03-v2-ch01-edited",
   "chapterCount": 16,
-  "totalProblems": 391,
-  "problemCount": 391
+  "totalProblems": 393,
+  "problemCount": 393
 }
