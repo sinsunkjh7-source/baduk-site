@@ -26009,8 +26009,8 @@
           {
             "code": "s17_logic_01_01",
             "chapterCode": "s17_logic_01_01",
-            "title": "1. 활로와 단수",
-            "chapter": "1. 활로와 단수",
+            "title": "1. 활로",
+            "chapter": "1. 활로",
             "problemCount": 26,
             "count": 26
           },
@@ -26137,7 +26137,7 @@
         ],
         "bookCode": "std30_s17_logic_01",
         "file": "book_std30_s17_logic_01.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 412
       },
       {
@@ -26277,7 +26277,7 @@
         ],
         "bookCode": "std30_s17_logic_02",
         "file": "book_std30_s17_logic_02.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 393
       },
       {
@@ -26417,7 +26417,7 @@
         ],
         "bookCode": "std30_s17_logic_03",
         "file": "book_std30_s17_logic_03.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 391
       },
       {
@@ -26557,7 +26557,7 @@
         ],
         "bookCode": "std30_s17_logic_04",
         "file": "book_std30_s17_logic_04.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 391
       },
       {
@@ -26697,7 +26697,7 @@
         ],
         "bookCode": "std30_s17_logic_05",
         "file": "book_std30_s17_logic_05.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 392
       },
       {
@@ -26837,7 +26837,7 @@
         ],
         "bookCode": "std30_s17_logic_06",
         "file": "book_std30_s17_logic_06.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 371
       },
       {
@@ -26977,7 +26977,7 @@
         ],
         "bookCode": "std30_s17_logic_07",
         "file": "book_std30_s17_logic_07.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 385
       },
       {
@@ -27117,7 +27117,7 @@
         ],
         "bookCode": "std30_s17_logic_08",
         "file": "book_std30_s17_logic_08.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 371
       },
       {
@@ -27257,7 +27257,7 @@
         ],
         "bookCode": "std30_s17_logic_09",
         "file": "book_std30_s17_logic_09.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 371
       },
       {
@@ -27397,7 +27397,7 @@
         ],
         "bookCode": "std30_s17_logic_10",
         "file": "book_std30_s17_logic_10.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 370
       },
       {
@@ -27537,7 +27537,7 @@
         ],
         "bookCode": "std30_s17_logic_11",
         "file": "book_std30_s17_logic_11.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 370
       },
       {
@@ -27677,7 +27677,7 @@
         ],
         "bookCode": "std30_s17_logic_12",
         "file": "book_std30_s17_logic_12.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 371
       },
       {
@@ -27817,7 +27817,7 @@
         ],
         "bookCode": "std30_s17_logic_13",
         "file": "book_std30_s17_logic_13.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 374
       },
       {
@@ -27957,7 +27957,7 @@
         ],
         "bookCode": "std30_s17_logic_14",
         "file": "book_std30_s17_logic_14.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 373
       },
       {
@@ -28097,7 +28097,7 @@
         ],
         "bookCode": "std30_s17_logic_15",
         "file": "book_std30_s17_logic_15.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 372
       },
       {
@@ -28237,7 +28237,7 @@
         ],
         "bookCode": "std30_s17_logic_16",
         "file": "book_std30_s17_logic_16.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 373
       },
       {
@@ -28377,7 +28377,7 @@
         ],
         "bookCode": "std30_s17_logic_17",
         "file": "book_std30_s17_logic_17.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 373
       },
       {
@@ -28517,7 +28517,7 @@
         ],
         "bookCode": "std30_s17_logic_18",
         "file": "book_std30_s17_logic_18.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 373
       },
       {
@@ -28657,7 +28657,7 @@
         ],
         "bookCode": "std30_s17_logic_19",
         "file": "book_std30_s17_logic_19.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 373
       },
       {
@@ -28797,7 +28797,7 @@
         ],
         "bookCode": "std30_s17_logic_20",
         "file": "book_std30_s17_logic_20.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 376
       },
       {
@@ -28937,7 +28937,7 @@
         ],
         "bookCode": "std30_s17_logic_21",
         "file": "book_std30_s17_logic_21.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 381
       },
       {
@@ -29077,7 +29077,7 @@
         ],
         "bookCode": "std30_s17_logic_22",
         "file": "book_std30_s17_logic_22.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 379
       },
       {
@@ -29217,7 +29217,7 @@
         ],
         "bookCode": "std30_s17_logic_23",
         "file": "book_std30_s17_logic_23.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 374
       },
       {
@@ -29357,7 +29357,7 @@
         ],
         "bookCode": "std30_s17_logic_24",
         "file": "book_std30_s17_logic_24.json",
-        "_buildVer": "s17-logic-v1-exact-clone",
+        "_buildVer": "s17-logic-v2-b01c01-hwallo",
         "problemCount": 371
       }
     ]
