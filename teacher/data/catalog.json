@@ -25998,21 +25998,21 @@
   {
     "title": "📘 논리바둑시리즈 (복제본)",
     "bookCount": 24,
-    "totalProblems": 9080,
+    "totalProblems": 9086,
     "books": [
       {
         "code": "std30_s17_logic_01",
         "title": "논리바둑 1",
         "chapterCount": 16,
-        "totalProblems": 412,
+        "totalProblems": 418,
         "chapters": [
           {
             "code": "s17_logic_01_01",
             "chapterCode": "s17_logic_01_01",
-            "title": "1. 활로",
-            "chapter": "1. 활로",
-            "problemCount": 26,
-            "count": 26
+            "title": "1. 활로 (32제)",
+            "chapter": "1. 활로 (32제)",
+            "problemCount": 32,
+            "count": 32
           },
           {
             "code": "s17_logic_01_02",
@@ -26137,8 +26137,8 @@
         ],
         "bookCode": "std30_s17_logic_01",
         "file": "book_std30_s17_logic_01.json",
-        "_buildVer": "s17-logic-v2-b01c01-hwallo",
-        "problemCount": 412
+        "_buildVer": "s17-logic-v3-user-32p-hwallo",
+        "problemCount": 418
       },
       {
         "code": "std30_s17_logic_02",
