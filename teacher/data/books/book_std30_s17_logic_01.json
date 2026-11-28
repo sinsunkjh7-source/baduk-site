@@ -1245,7 +1245,7 @@
           "source_chapter": "단수의 원리",
           "question": "백△가 단수(활로가 1개)면 ⭕,\n아니면 ❌",
           "hint": "",
-          "data": ";B[cd];B[de];B[ee];B[dc];W[dd];W[ed];W[ec];T[dd];T[ed];T[ec]",
+          "data": ";B[dc];W[ec];B[cd];W[dd];W[ed];B[fd];B[de];B[ee];T[dd];T[ed];T[ec]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -1489,7 +1489,7 @@
           "source_chapter": "단수의 원리",
           "question": "백△가 단수(활로가 1개)면 ⭕,\n아니면 ❌",
           "hint": "",
-          "data": ";B[bp];B[cq];B[dr];B[co];B[do];B[ep];W[cp];W[dp];W[dq];W[eq];W[er];T[cp];T[dp];T[dq];T[eq];T[er]",
+          "data": ";B[co];B[do];B[bp];W[cp];W[dp];B[ep];B[cq];W[dq];W[eq];B[fq];B[dr];W[er];T[cp];T[dp];T[dq];T[eq];T[er]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -1798,7 +1798,7 @@
           "source_chapter": "단수의 원리",
           "question": "백△가 단수(활로가 1개)면 ⭕,\n아니면 ❌",
           "hint": "",
-          "data": ";B[qe];B[re];W[pd];B[qd];W[rd];B[oc];B[pc];W[qc];W[sc];W[qb];T[pd]",
+          "data": ";W[qb];B[oc];B[pc];W[qc];W[sc];B[nd];W[pd];B[qd];W[rd];B[qe];B[re];T[pd]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -2080,7 +2080,7 @@
           "type": "3",
           "question": "백△가 단수(활로가 1개)면 ⭕,\n아니면 ❌",
           "hint": "",
-          "data": ";B[ne];B[oe];B[pe];B[nd];W[od];W[pd];W[qd];B[rd];W[nc];B[oc];B[pc];B[qc];W[rc];W[nb];W[qb];T[od];T[pd];T[qd]",
+          "data": ";W[nb];W[qb];W[nc];B[oc];B[pc];B[qc];W[rc];B[nd];W[od];W[pd];W[qd];B[rd];B[ne];B[oe];B[pe];B[rf];T[od];T[pd];T[qd]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -3095,7 +3095,8 @@
       ],
       "code": "s17_logic_01_03",
       "title": "3. 따내기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -4017,7 +4018,8 @@
       ],
       "code": "s17_logic_01_04",
       "title": "4. 살리기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -4939,7 +4941,8 @@
       ],
       "code": "s17_logic_01_05",
       "title": "5. 서로단수",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -5861,7 +5864,8 @@
       ],
       "code": "s17_logic_01_06",
       "title": "6. 돌의 연결",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -6783,7 +6787,8 @@
       ],
       "code": "s17_logic_01_07",
       "title": "7. 돌의 끊음",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -7705,7 +7710,8 @@
       ],
       "code": "s17_logic_01_08",
       "title": "8. 강한 돌과 약한 돌",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -8557,7 +8563,8 @@
       ],
       "code": "s17_logic_01_09",
       "title": "9. 연결과 끊음 종합문제",
-      "problemCount": 24
+      "problemCount": 24,
+      "problemsCount": 24
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -9479,7 +9486,8 @@
       ],
       "code": "s17_logic_01_10",
       "title": "10. 1선 방향으로 단수치기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -10401,7 +10409,8 @@
       ],
       "code": "s17_logic_01_11",
       "title": "11. 끊으면서 단수치기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -11323,7 +11332,8 @@
       ],
       "code": "s17_logic_01_12",
       "title": "12. 우리 편 방향으로 단수치기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -12245,7 +12255,8 @@
       ],
       "code": "s17_logic_01_13",
       "title": "13. 양단수",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -13097,7 +13108,8 @@
       ],
       "code": "s17_logic_01_14",
       "title": "14. 단수치기 종합문제",
-      "problemCount": 24
+      "problemCount": 24,
+      "problemsCount": 24
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -14019,7 +14031,8 @@
       ],
       "code": "s17_logic_01_15",
       "title": "15. 착수금지1",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -14941,7 +14954,8 @@
       ],
       "code": "s17_logic_01_16",
       "title": "16. 착수금지2",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -15863,11 +15877,12 @@
       ],
       "code": "s17_logic_01_17",
       "title": "17. 수상전-활로의 개수 세기",
-      "problemCount": 26
+      "problemCount": 26,
+      "problemsCount": 26
     }
   ],
   "code": "std30_s17_logic_01",
-  "_buildVer": "s17-logic-v4-insert-ch02-20p",
+  "_buildVer": "s17-logic-v5-ch02-edited",
   "chapterCount": 17,
   "totalProblems": 438,
   "problemCount": 438
