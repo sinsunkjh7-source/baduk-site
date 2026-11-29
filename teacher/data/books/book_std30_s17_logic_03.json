@@ -3607,7 +3607,7 @@
           "type": "3",
           "question": "장문으로 백을 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";W[nm];W[pm];W[mn];W[rn];W[lo];B[po];W[op];B[pp];W[qp];B[nq];W[oq];B[pq];W[qq];B[mr];B[or];W[pr];W[qr];B[ps];T[oq];T[op]",
+          "data": ";W[nm];W[pm];W[mn];W[rn];W[lo];B[po];W[op];B[pp];W[qp];B[nq];W[oq];B[pq];W[qq];B[mr];B[or];W[pr];W[qr];B[ps]",
           "answer1": ";B[no];W[oo];B[on]",
           "answer2": "",
           "answer3": "",
@@ -3643,7 +3643,7 @@
           "type": "3",
           "question": "장문으로 백을 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";W[qm];W[on];W[pn];W[mo];W[no];B[oo];B[po];B[qo];W[mp];B[np];W[op];W[pp];W[mq];B[nq];B[oq];W[rq];W[lr];B[mr];B[ms];T[op];T[pp]",
+          "data": ";W[qm];W[on];W[pn];W[mo];W[no];B[oo];B[po];B[qo];W[mp];B[np];W[op];W[pp];W[mq];B[nq];B[oq];W[rq];W[lr];B[mr];B[ms]",
           "answer1": ";B[qq];W[pq];B[pr]",
           "answer2": "",
           "answer3": "",
@@ -14049,7 +14049,7 @@
     }
   ],
   "code": "std30_s17_logic_03",
-  "_buildVer": "s17-logic-b03-v6-ch05-edited",
+  "_buildVer": "s17-logic-b03-v7-ch04-re-edited",
   "chapterCount": 16,
   "totalProblems": 399,
   "problemCount": 399
