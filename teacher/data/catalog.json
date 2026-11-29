@@ -25998,7 +25998,7 @@
   {
     "title": "📘 논리바둑시리즈 (복제본)",
     "bookCount": 24,
-    "totalProblems": 9114,
+    "totalProblems": 9116,
     "books": [
       {
         "code": "std30_s17_logic_01",
@@ -26292,7 +26292,7 @@
         "code": "std30_s17_logic_03",
         "title": "논리바둑 3",
         "chapterCount": 16,
-        "totalProblems": 399,
+        "totalProblems": 401,
         "chapters": [
           {
             "code": "s17_logic_03_01",
@@ -26337,10 +26337,10 @@
           {
             "code": "s17_logic_03_06",
             "chapterCode": "s17_logic_03_06",
-            "title": "6. 환격-1선에서 환격",
-            "chapter": "6. 환격-1선에서 환격",
-            "problemCount": 26,
-            "count": 26
+            "title": "6. 환격-1선에서 환격 (28제)",
+            "chapter": "6. 환격-1선에서 환격 (28제)",
+            "problemCount": 28,
+            "count": 28
           },
           {
             "code": "s17_logic_03_07",
@@ -26425,8 +26425,8 @@
         ],
         "bookCode": "std30_s17_logic_03",
         "file": "book_std30_s17_logic_03.json",
-        "_buildVer": "s17-logic-b03-v7-ch04-re-edited",
-        "problemCount": 399
+        "_buildVer": "s17-logic-b03-v8-ch06-edited",
+        "problemCount": 401
       },
       {
         "code": "std30_s17_logic_04",
