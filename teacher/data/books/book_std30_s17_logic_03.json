@@ -8906,16 +8906,16 @@
       "series": "📘 논리바둑시리즈 (복제본)",
       "book": "논리바둑 3",
       "bookCode": "std30_s17_logic_03",
-      "chapter": "10. 사는 수-살리면서 두 집 내기",
+      "chapter": "10. 사는 수-살리면서 두 집 내기 (25제)",
       "chapterCode": "s17_logic_03_10",
       "problems": [
         {
           "code": "7334",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[rs];B[rr];B[sr];B[qq];B[pr];B[ps];W[os];W[or];W[pq];W[pp];W[qp];W[rp];W[rq]",
-          "answer1": ";B[qr]",
+          "data": ";W[qn];W[oo];W[po];W[op];B[pp];W[qp];W[oq];B[pq];W[qq];W[rq];W[nr];B[or];B[qr];B[rr];B[sr];W[ns];B[os];B[qs]",
+          "answer1": ";B[pr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8943,14 +8943,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "7335",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[ar];B[bs];B[br];B[bq];B[bp];B[ao];W[an];W[bn];W[bo];W[cp];W[cq];W[cr];W[cs]",
+          "data": ";W[am];W[bm];B[an];W[bn];B[ao];W[bo];B[bp];W[cp];B[bq];W[cq];W[eq];B[ar];B[br];B[cr];W[dr];B[bs];W[cs];W[ds]",
           "answer1": ";B[ap]",
           "answer2": "",
           "answer3": "",
@@ -8979,14 +8980,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         },
         {
           "code": "7336",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[ac];B[ab];B[bd];B[cc];B[cb];B[ba];B[ca];B[da];W[fb];W[ea];W[db];W[dc];W[cd];W[ce];W[be];W[ae];W[ad]",
+          "data": ";B[ba];W[ea];B[ab];B[cb];W[db];W[fb];B[ac];B[cc];W[dc];W[ad];B[bd];W[cd];W[ae];B[be];W[ce];W[af];W[bf];W[cf]",
           "answer1": ";B[bc]",
           "answer2": "",
           "answer3": "",
@@ -9015,14 +9017,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TL"
+          "quadrant": "TL",
+          "is_modified": true
         },
         {
           "code": "7337",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[ra];B[qb];B[qc];B[rd];B[sc];B[sb];W[sd];W[se];W[re];W[qe];W[qd];W[pc];W[pb];W[pa];W[qa]",
+          "data": ";W[pa];W[qa];B[ra];W[pb];B[qb];B[sb];W[pc];B[qc];B[sc];W[qd];B[rd];W[sd];W[qe];B[re];W[se];W[pf];W[rf];W[sf]",
           "answer1": ";B[rc]",
           "answer2": "",
           "answer3": "",
@@ -9051,14 +9054,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TR"
+          "quadrant": "TR",
+          "is_modified": true
         },
         {
           "code": "7338",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[sr];B[ps];B[qs];B[rs];B[rr];B[rq];B[qq];B[pq];B[or];W[os];W[ns];W[nr];W[nq];W[oq];W[pp];W[qp];W[rp];W[sp];W[sq]",
+          "data": ";W[rn];W[po];W[qo];W[pp];B[qp];W[rp];W[sp];W[nq];W[oq];B[pq];B[qq];B[rq];W[sq];W[nr];B[or];W[qr];B[sr];W[ns];W[os];B[ps];B[qs];B[rs]",
           "answer1": ";B[pr]",
           "answer2": "",
           "answer3": "",
@@ -9087,15 +9091,16 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "7339",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[aq];B[bq];B[bp];B[co];B[cn];B[bm];B[ao];B[an];W[am];W[al];W[bl];W[cm];W[dm];W[dn];W[do];W[cp];W[cq];W[cr];W[br];W[ar]",
-          "answer1": ";B[bn]",
+          "data": ";W[am];W[bm];W[an];B[bn];W[cn];W[dn];B[ao];B[co];W[do];B[ap];B[cp];W[dp];B[bq];B[cq];W[eq];B[ar];B[br];W[cr];W[dr];B[as];W[bs];W[cs]",
+          "answer1": ";B[bo]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -9123,14 +9128,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         },
         {
           "code": "7340",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[aa];B[ba];B[bb];B[bc];B[ad];B[cb];B[db];B[da];W[ea];W[eb];W[ec];W[dc];W[cc];W[bd];W[be];W[ae]",
+          "data": ";B[aa];B[da];W[ea];B[bb];B[cb];B[db];W[eb];B[bc];B[cc];W[dc];W[ec];B[ad];W[bd];W[cd];W[ae];W[be];W[de]",
           "answer1": ";B[ac]",
           "answer2": "",
           "answer3": "",
@@ -9159,14 +9165,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TL"
+          "quadrant": "TL",
+          "is_modified": true
         },
         {
           "code": "7341",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[sa];B[ra];B[qb];B[sc];B[rc];B[rd];B[re];B[se];W[sf];W[rf];W[qf];W[qe];W[qd];W[qc];W[pb];W[pa];W[qa]",
+          "data": ";W[pa];W[qa];B[ra];B[sa];W[pb];B[qb];W[nc];W[pc];W[qc];B[rc];B[sc];W[od];B[pd];B[qd];W[pe];B[qe];B[re];B[se];W[of];W[qf];W[rf];W[sf]",
           "answer1": ";B[rb]",
           "answer2": "",
           "answer3": "",
@@ -9195,14 +9202,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TR"
+          "quadrant": "TR",
+          "is_modified": true
         },
         {
           "code": "7342",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[rs];B[ss];B[sr];B[sq];B[rq];B[qq];B[qr];B[pr];B[os];W[mr];W[ns];W[or];W[oq];W[pq];W[qp];W[rp];W[sp]",
+          "data": ";W[qo];W[ro];W[so];W[qp];B[rp];W[sp];W[lq];W[nq];W[oq];W[pq];B[qq];B[rq];B[sq];W[mr];B[nr];W[or];B[pr];B[qr];B[sr];W[ls];B[ms];B[ns];B[os];B[rs];B[ss]",
           "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
@@ -9231,14 +9239,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "7343",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[br];B[cq];B[cp];B[co];B[bo];B[ao];B[ap];B[aq];B[bn];B[bm];B[am];W[al];W[bl];W[cl];W[cm];W[cn];W[do];W[dp];W[dq];W[er];W[cr];W[cs];W[bs];W[as];W[ar]",
+          "data": ";W[ak];W[bk];B[al];B[bl];W[cl];B[bm];W[cm];B[bn];W[cn];B[ao];B[bo];W[do];B[ap];B[cp];W[dp];B[aq];W[dq];W[ar];B[br];W[cr];W[er];W[as];W[bs];W[cs]",
           "answer1": ";B[bq]",
           "answer2": "",
           "answer3": "",
@@ -9267,14 +9276,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         },
         {
           "code": "7344",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[ca];B[cb];B[cc];B[cd];B[dd];B[ed];B[fc];B[eb];B[db];B[ea];W[fb];W[gb];W[gc];W[gd];W[fd];W[ee];W[de];W[ce];W[be];W[bd];W[bc];W[bb];W[ba]",
+          "data": ";W[ba];B[ca];B[ea];B[fa];W[bb];B[cb];B[db];B[eb];W[fb];W[gb];W[bc];B[cc];B[fc];W[gc];W[bd];B[cd];B[dd];B[ed];W[fd];W[gd];W[be];W[ce];B[de];W[ee];W[df];W[ff]",
           "answer1": ";B[ec]",
           "answer2": "",
           "answer3": "",
@@ -9303,14 +9313,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TL"
+          "quadrant": "TL",
+          "is_modified": true
         },
         {
           "code": "7345",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[qb];B[rb];B[sb];B[sc];B[sd];B[rd];B[qd];B[pc];B[re];B[rf];B[sf];W[sg];W[rg];W[qg];W[qf];W[qe];W[pd];W[od];W[oc];W[nb];W[pb];W[pa];W[qa];W[ra];W[sa]",
+          "data": ";W[pa];W[qa];W[ra];W[sa];W[nb];W[pb];B[qb];B[rb];B[sb];W[oc];B[pc];B[sc];W[od];W[pd];B[rd];B[sd];W[pe];B[qe];B[re];W[qf];B[rf];B[sf];W[qg];W[rg];W[sg]",
           "answer1": ";B[qc]",
           "answer2": "",
           "answer3": "",
@@ -9339,14 +9350,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TR"
+          "quadrant": "TR",
+          "is_modified": true
         },
         {
           "code": "7346",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[qs];B[sr];B[rr];B[qr];B[pr];B[or];B[ns];W[ms];W[mr];W[nr];W[oq];W[pq];W[qq];W[rq];W[sq]",
+          "data": ";W[qo];W[rp];W[sp];W[oq];W[pq];W[qq];B[rq];B[sq];W[mr];W[nr];B[or];B[pr];B[qr];B[sr];W[ms];B[ns];B[qs];B[ss]",
           "answer1": ";B[os]",
           "answer2": "",
           "answer3": "",
@@ -9375,14 +9387,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "7347",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[as];B[bs];B[cs];B[cr];B[cq];B[bq];B[aq];B[bp];B[bo];B[an];W[bl];W[am];W[bn];W[cn];W[co];W[cp];W[dq];W[dr];W[ds]",
+          "data": ";W[bl];W[am];B[an];W[bn];B[bo];W[co];B[bp];W[cp];W[ep];B[aq];B[bq];B[cq];W[dq];B[br];W[cr];W[dr];B[as];B[bs];B[cs];W[ds]",
           "answer1": ";B[ao]",
           "answer2": "",
           "answer3": "",
@@ -9411,14 +9424,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         },
         {
           "code": "7348",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[ca];B[cb];B[dc];B[ea];B[eb];B[fc];B[gc];B[gb];B[ga];W[ha];W[hb];W[hc];W[hd];W[gd];W[fd];W[ed];W[dd];W[ec];W[cc];W[bc];W[bb];W[ba]",
+          "data": ";W[ba];B[ca];B[fa];B[ga];W[ha];W[bb];B[cb];B[eb];B[gb];W[hb];W[bc];W[cc];B[dc];W[ec];B[fc];B[gc];W[hc];W[cd];B[dd];W[ed];W[fd];B[gd];W[hd];W[de];W[ee];W[ge];W[he]",
           "answer1": ";B[db]",
           "answer2": "",
           "answer3": "",
@@ -9447,14 +9461,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TL"
+          "quadrant": "TL",
+          "is_modified": true
         },
         {
           "code": "7349",
-          "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "type": "1",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[sa];B[sb];B[rc];B[rd];B[re];B[rf];B[rg];B[sg];B[se];W[sh];W[rh];W[qh];W[qg];W[qf];W[qe];W[qd];W[qc];W[pb];W[rb];W[ra]",
+          "data": ";W[ra];B[sa];W[pb];W[rb];B[sb];W[qc];B[rc];W[qd];B[rd];W[qe];B[re];B[se];W[qf];B[rf];W[qg];B[rg];B[sg];W[qh];B[rh];W[sh];W[qi];W[ri];W[si]",
           "answer1": ";B[sc]",
           "answer2": "",
           "answer3": "",
@@ -9483,14 +9498,16 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TR"
+          "quadrant": "TR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7350",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[qs];B[rr];B[qr];B[rq];B[sq];B[pr];B[or];B[ns];W[ss];W[ms];W[mr];W[nr];W[oq];W[pq];W[qq];W[qo];W[rp];W[sp]",
+          "data": ";W[qo];W[rp];W[sp];W[oq];W[pq];W[qq];B[rq];B[sq];W[lr];W[mr];W[nr];B[or];B[pr];B[qr];B[sr];W[ls];B[ms];B[ns];B[qs];W[rs]",
           "answer1": ";B[os]",
           "answer2": "",
           "answer3": "",
@@ -9519,14 +9536,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "7351",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[as];B[ar];B[aq];B[ap];B[ao];B[an];B[bq];B[cs];B[cr];B[cq];B[cp];B[co];B[cn];B[bm];W[bo];W[am];W[al];W[bl];W[cl];W[cm];W[dn];W[do];W[dp];W[dq];W[dr];W[ds]",
+          "data": ";W[ak];W[bk];W[ck];W[al];B[bl];W[cl];W[am];B[bm];W[cm];B[an];B[cn];W[dn];B[ao];W[bo];B[co];W[do];B[ap];B[cp];W[dp];B[aq];B[bq];B[cq];W[dq];W[br];B[cr];W[dr];B[as];B[cs];W[ds]",
           "answer1": ";B[bn]",
           "answer2": "",
           "answer3": "",
@@ -9555,14 +9573,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         },
         {
           "code": "7352",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[ab];B[ac];B[bc];B[cc];B[db];B[ca];B[ba];W[da];W[ea];W[eb];W[ec];W[dc];W[cd];W[bd];W[ad]",
+          "data": ";B[ba];B[ca];W[da];W[ea];B[ab];B[db];W[eb];B[ac];B[cc];W[dc];W[ec];W[ad];B[bd];B[cd];W[ae];W[be];W[ce];W[de]",
           "answer1": ";B[cb]",
           "answer2": "",
           "answer3": "",
@@ -9591,15 +9610,16 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TL"
+          "quadrant": "TL",
+          "is_modified": true
         },
         {
           "code": "7353",
-          "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "type": "1",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[sb];B[ra];B[rb];B[rc];B[rd];B[re];B[sf];W[sd];W[sg];W[rg];W[rf];W[qe];W[qd];W[qc];W[qb];W[qa]",
-          "answer1": ";B[se]",
+          "data": ";W[qa];B[ra];W[qb];B[rb];W[qc];B[rc];B[sc];W[qd];B[rd];W[qe];B[re];W[se];W[qf];B[rf];W[rg];B[sg];W[rh];B[sh];W[ri];W[si]",
+          "answer1": ";B[sf]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -9627,14 +9647,16 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TR"
+          "quadrant": "TR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7354",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[ss];B[sr];B[sq];B[rq];B[qq];B[rs];B[qs];B[pr];B[or];B[ns];W[ms];W[lr];W[nr];W[nq];W[oq];W[pq];W[qp];W[rp];W[sp]",
+          "data": ";W[qp];W[rp];W[sp];W[nq];W[oq];W[pq];B[qq];B[rq];B[sq];W[lr];W[mr];W[nr];B[or];B[pr];B[qr];B[sr];W[ls];B[ms];B[ns];B[qs];B[ss]",
           "answer1": ";B[os]",
           "answer2": "",
           "answer3": "",
@@ -9663,14 +9685,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "7355",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[bs];B[cs];B[cr];B[cq];B[bq];B[aq];B[ap];B[ao];B[bn];B[co];B[cp];W[an];W[am];W[bm];W[cm];W[cn];W[do];W[dp];W[dq];W[dr];W[ds];W[ar]",
+          "data": ";W[ck];W[al];W[bl];W[am];B[bm];W[cm];W[an];B[bn];W[cn];B[ao];B[co];W[do];B[ap];B[cp];W[dp];B[aq];B[bq];B[cq];W[dq];W[fq];W[ar];B[cr];B[dr];W[er];B[bs];B[cs];W[ds];W[es]",
           "answer1": ";B[bo]",
           "answer2": "",
           "answer3": "",
@@ -9699,14 +9722,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         },
         {
           "code": "7356",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[ab];B[bb];B[ba];B[bc];B[bd];B[ae];W[af];W[bg];W[be];W[ce];W[cd];W[cc];W[cb];W[ca]",
+          "data": ";B[ba];W[ca];W[da];B[ab];B[bb];B[cb];W[db];B[bc];W[cc];W[ec];B[bd];W[cd];B[ae];W[be];B[ce];W[de];W[af];W[bf];W[bg]",
           "answer1": ";B[ad]",
           "answer2": "",
           "answer3": "",
@@ -9735,14 +9759,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TL"
+          "quadrant": "TL",
+          "is_modified": true
         },
         {
           "code": "7357",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[sd];B[rd];B[qe];B[rf];B[sf];B[rg];B[rh];B[sh];W[si];W[ri];W[qi];W[qh];W[qg];W[qf];W[pe];W[qd];W[qc];W[rc];W[sc]",
+          "data": ";W[rb];W[sb];W[qc];B[rc];B[sc];W[qd];B[rd];W[pe];B[qe];W[qf];B[rf];B[sf];W[qg];B[rg];W[qh];B[rh];B[sh];W[qi];W[ri];W[si]",
           "answer1": ";B[re]",
           "answer2": "",
           "answer3": "",
@@ -9771,50 +9796,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TR"
-        },
-        {
-          "code": "7358",
-          "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
-          "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";W[qs];W[qr];W[qq];W[qp];W[po];W[oo];W[np];W[mp];W[mq];W[mr];W[ls];W[kr];B[ms];B[nq];B[nr];B[or];B[pr];B[ps];B[pq];B[pp];B[op]",
-          "answer1": ";B[ns]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "4",
-          "start": "BA",
-          "reference": "논리바둑 3 | 12. 사는 수-살리면서 두 집 내기 | #7358",
-          "_orig": {
-            "code": "7358",
-            "type": "3",
-            "question": "12. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
-            "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-            "data": ";W[qs];W[qr];W[qq];W[qp];W[po];W[oo];W[np];W[mp];W[mq];W[mr];W[ls];W[kr];B[ms];B[nq];B[nr];B[or];B[pr];B[ps];B[pq];B[pp];B[op]",
-            "answer1": ";B[ns]",
-            "answer2": "",
-            "answer3": "",
-            "answer4": "",
-            "answer5": "",
-            "sample": "",
-            "answer": "",
-            "auto": "false",
-            "size": "4",
-            "start": "BA"
-          },
-          "quadrant": "BR"
+          "quadrant": "TR",
+          "is_modified": true
         },
         {
           "code": "7359",
           "type": "3",
-          "question": "10. 사는 수-살리면서 두 집 내기\r\n흑이 둘 차례입니다. 흑을 살려보세요.\r\n\r\n",
+          "question": "흑을 살려보세요.",
           "hint": "자신의 돌을 살리면서 독립된 두 집을 만듭니다.",
-          "data": ";B[aq];B[bq];B[cq];B[dq];B[ep];B[do];B[co];B[bo];B[ao];B[bp];W[an];W[bn];W[cn];W[dn];W[en];W[eo];W[fp];W[fq];W[eq];W[dr];W[cr];W[br];W[ar]",
+          "data": ";W[an];W[bn];W[cn];W[dn];W[en];B[ao];B[bo];B[co];B[do];W[eo];W[fo];B[bp];B[ep];B[fp];W[gp];B[aq];B[bq];B[cq];B[dq];W[eq];W[fq];W[ar];W[br];W[cr];W[dr]",
           "answer1": ";B[dp]",
           "answer2": "",
           "answer3": "",
@@ -9843,13 +9833,14 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         }
       ],
       "code": "s17_logic_03_10",
-      "title": "10. 사는 수-살리면서 두 집 내기",
-      "problemCount": 26,
-      "problemsCount": 26
+      "title": "10. 사는 수-살리면서 두 집 내기 (25제)",
+      "problemCount": 25,
+      "problemsCount": 25
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -12888,8 +12879,8 @@
     }
   ],
   "code": "std30_s17_logic_03",
-  "_buildVer": "s17-logic-b03-v15-ch09-edited",
+  "_buildVer": "s17-logic-b03-v16-ch10-edited",
   "chapterCount": 14,
-  "totalProblems": 359,
-  "problemCount": 359
+  "totalProblems": 358,
+  "problemCount": 358
 }
