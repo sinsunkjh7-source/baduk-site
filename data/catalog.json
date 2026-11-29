@@ -25999,7 +25999,7 @@
   {
     "title": "📘 논리바둑시리즈 (복제본)",
     "bookCount": 24,
-    "totalProblems": 9112,
+    "totalProblems": 9114,
     "books": [
       {
         "code": "std30_s17_logic_01",
@@ -26293,7 +26293,7 @@
         "code": "std30_s17_logic_03",
         "title": "논리바둑 3",
         "chapterCount": 16,
-        "totalProblems": 397,
+        "totalProblems": 399,
         "chapters": [
           {
             "code": "s17_logic_03_01",
@@ -26330,10 +26330,10 @@
           {
             "code": "s17_logic_03_05",
             "chapterCode": "s17_logic_03_05",
-            "title": "5. 장문-활로가 세 개일 때",
-            "chapter": "5. 장문-활로가 세 개일 때",
-            "problemCount": 26,
-            "count": 26
+            "title": "5. 장문-활로가 세 개일 때 (28제)",
+            "chapter": "5. 장문-활로가 세 개일 때 (28제)",
+            "problemCount": 28,
+            "count": 28
           },
           {
             "code": "s17_logic_03_06",
@@ -26426,8 +26426,8 @@
         ],
         "bookCode": "std30_s17_logic_03",
         "file": "book_std30_s17_logic_03.json",
-        "_buildVer": "s17-logic-b03-v5-ch04-edited",
-        "problemCount": 397
+        "_buildVer": "s17-logic-b03-v6-ch05-edited",
+        "problemCount": 399
       },
       {
         "code": "std30_s17_logic_04",
