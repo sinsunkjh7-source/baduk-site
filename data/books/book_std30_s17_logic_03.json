@@ -1782,7 +1782,7 @@
           "type": "3",
           "question": "백을 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[pm];W[on];B[pn];B[lo];W[po];B[qo];W[pp];B[qp];B[lq];B[oq];W[qq];W[pr];C[pp];T[pr];T[qq];C[on];C[po]",
+          "data": ";B[pm];W[on];B[pn];B[lo];W[po];B[qo];W[pp];B[qp];B[lq];B[oq];W[qq];W[pr]",
           "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
@@ -14014,7 +14014,7 @@
     }
   ],
   "code": "std30_s17_logic_03",
-  "_buildVer": "s17-logic-b03-v3-ch02-edited",
+  "_buildVer": "s17-logic-b03-v4-ch02p23-edited",
   "chapterCount": 16,
   "totalProblems": 395,
   "problemCount": 395
