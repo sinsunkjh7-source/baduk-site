@@ -5624,20 +5624,16 @@
       "series": "📘 논리바둑시리즈 (복제본)",
       "book": "논리바둑 3",
       "bookCode": "std30_s17_logic_03",
-      "chapter": "7. 환격-중앙에서 환격",
+      "chapter": "7. 환격-중앙에서 환격 (28제)",
       "chapterCode": "s17_logic_03_07",
       "problems": [
         {
           "code": "7206",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[pq];B[oq];B[nq];B[np];B[qp];B[qo];B[pn];W[pp];W[op];W[on];W[no];W[mo];T[op];T[pp]",
-          "answer1": ";B[oo]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[pl];W[pm];B[qm];W[on];B[pn];W[mo];W[no];B[qo];W[mp];B[np];W[op];W[pp];B[qp];W[mq];B[nq];B[oq];B[pq];W[qq];W[qr];T[op];T[pp]",
+          "answer1": ";B[oo];W[po];B[oo]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -5660,19 +5656,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7207",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[qp];B[pq];B[oq];B[np];B[no];B[on];W[op];W[pp];W[qo];W[pn];W[pm];T[op];T[pp]",
-          "answer1": ";B[po]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[nm];W[om];B[nn];W[on];B[mo];W[po];B[mp];W[np];W[op];B[pp];W[qp];B[nq];B[oq];B[pq];W[qq];B[qr];W[rr];B[ps];T[np];T[op]",
+          "answer1": ";B[oo];W[no];B[oo]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -5695,19 +5689,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7208",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[qq];B[qp];B[po];B[pr];B[or];B[nq];W[pq];W[pp];W[oo];W[np];W[mp];T[pp];T[pq]",
-          "answer1": ";B[op]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[pn];W[qn];W[rn];W[oo];B[po];B[qo];W[ro];W[mp];W[np];W[pp];B[qp];B[rp];B[sp];W[mq];B[nq];W[pq];B[qq];W[sq];B[or];B[pr];W[qr];W[rr];T[pp];T[pq]",
+          "answer1": ";B[op];W[oq];B[op]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -5730,19 +5722,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7209",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[rq];B[qq];B[pr];B[or];B[nq];B[np];B[oo];W[oq];W[pq];W[qp];W[rp];W[po];W[pn];T[pq];T[oq]",
-          "answer1": ";B[pp]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[om];W[pm];B[on];W[pn];B[no];W[qo];W[ro];B[mp];W[np];W[op];W[pp];B[qp];B[rp];B[nq];B[oq];B[pq];W[qq];B[rq];B[pr];W[qr];W[rr];T[pp];T[op];T[np]",
+          "answer1": ";B[po];W[oo];B[po]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -5765,19 +5755,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7210",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[pr];B[qq];B[qp];B[po];B[oo];B[np];W[op];W[pp];W[or];W[nq];W[mq];T[op];T[pp]",
-          "answer1": ";B[oq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[qm];B[oo];B[po];W[qo];W[ro];B[np];W[op];W[pp];B[qp];W[rp];W[mq];W[nq];B[qq];B[rq];W[or];B[pr];T[op];T[pp]",
+          "answer1": ";B[oq];W[pq];B[oq]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -5800,19 +5788,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7211",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[qr];B[pr];B[qq];B[qp];B[po];B[oo];B[np];W[pp];W[pq];W[or];W[nq];W[mp];W[lq];T[pq];T[pp]",
-          "answer1": ";B[oq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";B[on];B[pn];W[mo];B[no];W[po];B[qo];W[lp];W[mp];W[np];W[pp];B[qp];W[mq];B[nq];W[oq];W[pq];B[qq];W[mr];B[nr];B[or];B[pr];W[qr];W[rr];T[pp];T[po];T[oq];T[pq]",
+          "answer1": ";B[op];W[oo];B[op]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -5835,19 +5821,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7212",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";W[pq];W[qq];W[qp];W[qo];W[or];W[op];W[np];B[pp];B[po];B[oo];B[no];B[mp];B[mq];B[nr];T[np];T[op]",
-          "answer1": ";B[oq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[nn];W[pn];W[rn];W[no];B[oo];B[po];B[qo];W[ro];W[lp];B[np];W[op];W[pp];B[qp];W[rp];B[nq];W[qq];W[rq];B[or];W[pr];T[op];T[pp]",
+          "answer1": ";B[pq];W[oq];B[pq]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -5870,19 +5854,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7213",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";W[qq];W[pq];W[or];W[nq];W[np];B[pp];B[oo];B[no];B[mp];B[mq];B[mr];B[nr];T[nq];T[np]",
-          "answer1": ";B[oq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[lo];W[mo];B[no];B[oo];B[qo];B[ro];B[mp];W[np];B[pp];W[qp];W[kq];B[mq];W[nq];W[pq];W[qq];W[lr];W[mr];B[nr];W[or];B[ns];T[nq];T[np]",
+          "answer1": ";B[oq];W[op];B[oq]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -5905,19 +5887,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7214",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[qq];B[qp];B[po];B[pr];B[or];B[nq];W[pq];W[oq];W[np];W[oo];W[pn];W[qn];T[oq];T[pq]",
-          "answer1": ";B[op]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[on];W[pn];W[no];B[oo];W[qo];W[mp];B[pp];W[qp];B[lq];B[mq];W[nq];W[oq];W[pq];B[qq];B[rq];W[lr];W[mr];B[nr];B[or];B[pr];W[qr];W[rr];T[nq];T[oq];T[pq]",
+          "answer1": ";B[np];W[op];B[np]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -5940,19 +5920,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7215",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";W[rp];W[qp];W[po];W[oo];W[pq];W[or];W[nr];B[oq];B[np];B[no];B[on];B[pn];B[qo];T[oo];T[po]",
-          "answer1": ";B[pp]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[mn];W[nn];B[on];B[pn];W[lo];B[no];W[oo];W[po];B[qo];B[ro];B[np];W[qp];W[rp];W[lq];B[oq];W[pq];W[nr];W[or];T[oo];T[po]",
+          "answer1": ";B[pp];W[op];B[pp]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -5975,19 +5953,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7216",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";W[rr];W[rq];W[rp];W[qq];W[pr];W[qs];W[oq];W[op];B[or];B[nr];B[nq];B[np];B[oo];B[po];B[qp];B[ro];T[oq];T[op]",
-          "answer1": ";B[pq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[lo];W[mo];B[no];B[oo];B[qo];B[ro];W[lp];B[mp];W[np];B[pp];W[qp];B[mq];W[nq];W[pq];W[qq];W[kr];B[mr];B[nr];W[or];W[qr];W[ps];T[nq];T[np]",
+          "answer1": ";B[oq];W[op];B[oq]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -6010,19 +5986,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7217",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[pr];B[qr];B[qq];B[qp];B[po];B[oo];B[np];W[pp];W[pq];W[or];W[nq];W[mq];W[mp];T[pp];T[pq]",
-          "answer1": ";B[oq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";B[om];W[qm];B[oo];B[po];W[qo];W[ro];W[mp];B[np];W[pp];B[qp];W[mq];W[nq];W[pq];B[qq];W[or];B[pr];B[qr];W[sr];T[pp];T[pq]",
+          "answer1": ";B[oq];W[op];B[oq]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -6045,19 +6019,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7218",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[qp];B[pq];B[or];B[po];B[oo];B[no];B[mp];W[pp];W[op];W[np];W[nr];W[mq];W[lq];T[np];T[op];T[pp]",
-          "answer1": ";B[nq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";B[mo];B[no];B[oo];B[po];B[qo];B[lp];W[mp];W[np];W[op];W[pp];B[qp];W[rp];W[kq];W[lq];B[oq];B[pq];W[qq];W[mr];B[nr];W[qr];T[mp];T[np];T[op];T[pp]",
+          "answer1": ";B[mq];W[nq];B[mq]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -6080,19 +6052,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7219",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";W[rr];W[rp];W[qq];W[pr];W[pp];W[op];W[np];B[or];B[nq];B[mp];B[no];B[oo];B[po];B[qo];B[qp];T[np];T[op];T[pp]",
-          "answer1": ";B[pq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";B[mo];B[no];B[oo];B[po];B[qo];B[lp];W[mp];W[np];W[op];B[pp];W[qp];W[rp];B[lq];W[mq];W[pq];W[kr];W[lr];B[mr];B[nr];W[or];W[qr];T[mp];T[np];T[op];T[mq]",
+          "answer1": ";B[oq];W[nq];B[oq]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -6115,19 +6085,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7220",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";W[qq];W[rq];W[rp];W[pr];W[oq];W[op];B[or];B[nr];B[nq];B[np];W[oo];B[no];B[on];B[po];B[qp];T[oq];T[op];T[oo]",
-          "answer1": ";B[pq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";B[nm];W[om];W[pm];B[mn];W[nn];B[on];B[mo];W[no];B[oo];B[mp];W[np];B[pp];W[qp];W[kq];B[mq];W[nq];W[pq];W[qq];W[lr];W[mr];B[nr];W[or];B[ns];T[nq];T[np];T[no];T[nn]",
+          "answer1": ";B[oq];W[op];B[oq]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -6150,19 +6118,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7221",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[qq];B[qp];B[pq];B[oq];B[nq];B[mp];B[mo];B[no];B[on];W[np];W[op];W[pp];W[pn];W[qo];W[pm];W[rp];W[rq];T[np];T[op];T[pp]",
-          "answer1": ";B[po]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[om];B[mn];B[nn];W[on];B[lo];W[mo];W[po];B[lp];W[mp];W[np];W[op];B[pp];W[qp];B[kq];W[lq];B[mq];B[nq];B[oq];B[pq];W[qq];B[kr];W[lr];W[mr];W[pr];T[mp];T[np];T[op];T[mo]",
+          "answer1": ";B[oo];W[no];B[oo]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -6185,19 +6151,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7222",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[qp];B[pq];B[oq];B[nq];B[mp];B[po];B[pn];B[on];W[pp];W[op];W[oo];W[nn];W[mo];W[lo];W[lp];W[lq];T[pp];T[op];T[oo]",
-          "answer1": ";B[no]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[nn];B[on];B[pn];W[lo];W[mo];W[oo];B[po];B[qo];W[lp];B[mp];W[op];W[pp];W[qp];B[rp];W[lq];B[nq];B[oq];B[pq];W[qq];B[rq];W[nr];W[or];W[pr];B[qr];T[pp];T[op];T[oo];T[qp];T[qq]",
+          "answer1": ";B[no];W[np];B[no]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -6220,19 +6184,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7223",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 환격을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[qq];B[pr];B[or];B[nr];B[mq];B[np];B[no];B[oo];W[nq];W[oq];W[op];W[po];W[qp];W[pn];W[on];W[nn];W[mn];T[nq];T[oq];T[op]",
-          "answer1": ";B[pp]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[mm];W[nm];W[om];W[pm];B[nn];B[on];W[pn];B[no];W[oo];W[qo];B[mp];W[np];W[op];B[qp];B[mq];B[nq];W[oq];B[pq];W[mr];W[nr];B[or];W[pr];W[qr];B[os];T[np];T[op];T[oo];T[oq]",
+          "answer1": ";B[po];W[pp];B[po]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -6255,14 +6217,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7224",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[qq];B[qp];B[po];B[pr];B[or];B[nr];B[nq];W[pq];W[oq];W[oo];W[np];W[mp];W[mq];W[mr];T[oq];T[pq]",
+          "data": ";W[pm];W[pn];B[qn];W[oo];B[po];W[mp];W[np];B[qp];W[mq];B[nq];W[oq];W[pq];B[qq];W[mr];B[nr];B[or];B[pr];W[qr];W[rr];W[ps];T[oq];T[pq]",
           "answer1": ";B[op];W[pp];B[op]",
           "answer2": "",
           "answer3": "",
@@ -6290,15 +6254,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7225",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "환격을 이용하여 백△를 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";W[qq];W[rq];W[rp];W[ro];W[pp];W[op];W[np];W[nq];W[pr];B[qp];B[qo];B[po];B[oo];B[no];B[mp];B[mq];B[nr];B[or];T[nq];T[np];T[op];T[pp]",
-          "answer1": ";B[pq];W[oq];B[pq]",
+          "data": ";B[pm];B[qn];B[lo];B[mo];B[no];B[oo];B[po];W[qo];B[kp];W[lp];W[mp];W[np];W[op];B[pp];W[qp];B[lq];W[mq];W[pq];W[qq];B[kr];B[mr];B[nr];W[or];T[mq];T[mp];T[np];T[op];T[lp]",
+          "answer1": ";B[oq];W[nq];B[oq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -6325,14 +6290,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7226",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "환격을 이용하여 백돌을 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[rr];B[qq];B[pr];B[os];B[nr];B[mr];B[mq];B[np];B[no];B[oo];W[nq];W[or];W[oq];W[op];W[po];W[qp];W[rp];W[rq]",
+          "data": ";B[pl];B[pm];W[qm];B[pn];W[qn];B[no];B[oo];W[po];B[np];W[op];W[qp];W[rp];B[mq];W[nq];W[oq];B[qq];W[rq];B[lr];B[nr];W[or];B[pr];B[rr];B[os]",
           "answer1": ";B[pp];W[pq];B[pp]",
           "answer2": "",
           "answer3": "",
@@ -6360,15 +6326,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7227",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "환격을 이용하여 백돌을 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[rq];B[rp];B[qo];B[po];B[qr];B[pr];B[or];B[nq];B[mq];W[qq];W[qp];W[pq];W[oq];W[np];W[oo];W[on];W[pn]",
-          "answer1": ";B[op];W[pp];B[op]",
+          "data": ";W[om];W[pm];W[qm];W[on];B[pn];B[qn];B[rn];W[no];W[qo];W[ro];B[so];B[mp];B[np];W[op];W[pp];W[qp];B[rp];B[sp];B[oq];B[pq];B[qq];W[rq];B[or];W[pr];W[qr];W[rr]",
+          "answer1": ";B[oo];W[po];B[oo]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -6395,19 +6362,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7228",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "환격을 이용하여 백돌을 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";W[rq];W[rp];W[qp];W[po];W[op];W[oq];B[qq];B[pr];B[or];B[nq];B[np];B[no];B[oo];T[op];T[oq]",
-          "answer1": ";B[pp];W[pq];B[pp]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[pm];B[nn];B[on];W[pn];W[rn];B[no];W[oo];W[qo];B[np];W[op];B[qp];W[rp];B[mq];W[nq];W[oq];W[pq];B[qq];W[rq];B[nr];B[or];B[pr];B[rr]",
+          "answer1": ";B[po];W[pp];B[po]",
           "sample": "",
           "answer": "",
           "auto": "false",
@@ -6430,15 +6394,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7229",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "환격을 이용하여 백돌을 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";W[qq];W[rq];W[rp];W[pr];W[oq];W[op];W[np];B[or];B[nr];B[nq];B[mp];B[no];B[oo];B[po];B[qp];T[np];T[op];T[oq]",
-          "answer1": ";B[pq];W[pp];B[pq]",
+          "data": ";B[nn];B[mo];W[no];B[oo];B[lp];W[mp];W[np];B[pp];W[qp];W[kq];W[lq];B[mq];W[nq];W[pq];W[qq];B[mr];B[nr];W[or]",
+          "answer1": ";B[oq];W[op];B[oq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -6465,15 +6431,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7230",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "환격을 이용하여 백돌을 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[rq];B[qr];B[pr];B[oq];B[nq];B[mp];B[mo];B[no];B[oo];B[po];W[np];W[op];W[pp];W[pq];W[rp];W[qo];W[qn]",
-          "answer1": ";B[qp];W[qq];B[qp]",
+          "data": ";W[pn];B[lo];B[mo];B[no];B[oo];W[po];W[kp];B[lp];W[mp];W[np];W[op];W[qp];W[rp];W[jq];W[lq];B[mq];B[nq];W[oq];B[qq];W[rq];W[lr];B[or];B[pr];B[rr];W[sr]",
+          "answer1": ";B[pp];W[pq];B[pp]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -6500,15 +6467,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7231",
           "type": "3",
-          "question": "7. 환격-중앙에서 환격\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "환격을 이용하여 백돌을 잡아보세요.",
           "hint": "환격은 자기 돌을 호구 속에 넣어 잡혀주고 바로 다시 상대방의 돌을 잡는 방법입니다.",
-          "data": ";B[rq];B[rp];B[ro];B[qo];B[qr];B[pr];B[or];B[nq];B[np];B[no];B[oo];W[oq];W[op];W[qq];W[qp];W[po];W[pn];W[qn];W[rn]",
-          "answer1": ";B[pp];W[pq];B[pp]",
+          "data": ";W[om];W[pm];W[qm];B[mn];B[nn];W[on];B[pn];B[qn];B[mo];W[no];W[po];B[qo];B[mp];W[np];W[pp];B[qp];W[lq];W[mq];B[nq];B[oq];B[pq];W[qq];W[rq]",
+          "answer1": ";B[oo];W[op];B[oo]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -6535,13 +6503,52 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
+        },
+        {
+          "code": "teacher_mx1h4l4r_0ao5l1eq_0",
+          "type": "3",
+          "question": "환격을 이용하여 백돌을 잡아보세요.",
+          "hint": "",
+          "data": ";W[ol];B[pl];W[nm];W[pm];B[qm];W[mn];B[nn];W[pn];B[qn];W[mo];B[no];B[oo];W[po];B[qo];W[mp];W[np];B[pp];B[qp];W[oq];B[pq]",
+          "answer1": ";B[om];W[on];B[om]",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "BA",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 27,
+          "no": 27,
+          "name": "27번 문제",
+          "answerMode": "sequence"
+        },
+        {
+          "code": "teacher_mx1h4l4r_djrb86v4_1",
+          "type": "3",
+          "question": "환격을 이용하여 백돌을 잡아보세요.",
+          "hint": "",
+          "data": ";W[pj];W[pl];W[om];W[pm];W[rm];B[mn];B[nn];W[on];B[pn];B[qn];B[mo];W[no];W[po];B[qo];W[ro];B[mp];W[np];W[pp];B[qp];W[rp];B[mq];B[nq];W[oq];B[pq];W[qq];W[rq];B[nr];W[or];B[pr];B[ns];W[os];B[ps]",
+          "answer1": ";B[oo];W[op];B[oo]",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "BA",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 28,
+          "no": 28,
+          "name": "28번 문제",
+          "answerMode": "sequence"
         }
       ],
       "code": "s17_logic_03_07",
-      "title": "7. 환격-중앙에서 환격",
-      "problemCount": 26,
-      "problemsCount": 26
+      "title": "7. 환격-중앙에서 환격 (28제)",
+      "problemCount": 28,
+      "problemsCount": 28
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -14047,8 +14054,8 @@
     }
   ],
   "code": "std30_s17_logic_03",
-  "_buildVer": "s17-logic-b03-v8-ch06-edited",
+  "_buildVer": "s17-logic-b03-v9-ch07-edited",
   "chapterCount": 16,
-  "totalProblems": 401,
-  "problemCount": 401
+  "totalProblems": 403,
+  "problemCount": 403
 }
