@@ -29354,5 +29354,1956 @@
         "problemCount": 371
       }
     ]
+  },
+  {
+    "title": "📗 씽크탱크시리즈 (복제본)",
+    "bookCount": 18,
+    "totalProblems": 4588,
+    "books": [
+      {
+        "code": "std30_s18_think_01",
+        "title": "씽크탱크 1",
+        "chapterCount": 12,
+        "totalProblems": 280,
+        "chapters": [
+          {
+            "code": "s18_think_01_01",
+            "chapterCode": "s18_think_01_01",
+            "title": "1. 돌의 활로",
+            "chapter": "1. 돌의 활로",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_01_02",
+            "chapterCode": "s18_think_01_02",
+            "title": "2. 돌 따내기1",
+            "chapter": "2. 돌 따내기1",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_01_03",
+            "chapterCode": "s18_think_01_03",
+            "title": "3. 돌 살리기1",
+            "chapter": "3. 돌 살리기1",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_01_04",
+            "chapterCode": "s18_think_01_04",
+            "title": "4. 돌 따내기2, 돌 살리기2",
+            "chapter": "4. 돌 따내기2, 돌 살리기2",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_01_05",
+            "chapterCode": "s18_think_01_05",
+            "title": "5. 서로 단수",
+            "chapter": "5. 서로 단수",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_01_06",
+            "chapterCode": "s18_think_01_06",
+            "title": "6. 연결",
+            "chapter": "6. 연결",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_01_07",
+            "chapterCode": "s18_think_01_07",
+            "title": "7. 끊음",
+            "chapter": "7. 끊음",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_01_08",
+            "chapterCode": "s18_think_01_08",
+            "title": " 8. 1선 방향으로 단수치기",
+            "chapter": " 8. 1선 방향으로 단수치기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_01_09",
+            "chapterCode": "s18_think_01_09",
+            "title": "9. 우리 편 쪽으로 단수치기",
+            "chapter": "9. 우리 편 쪽으로 단수치기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_01_10",
+            "chapterCode": "s18_think_01_10",
+            "title": "10. 끊으면서 단수치기",
+            "chapter": "10. 끊으면서 단수치기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_01_11",
+            "chapterCode": "s18_think_01_11",
+            "title": "11. 양단수",
+            "chapter": "11. 양단수",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_01_12",
+            "chapterCode": "s18_think_01_12",
+            "title": "12. 집",
+            "chapter": "12. 집",
+            "problemCount": 20,
+            "count": 20
+          }
+        ],
+        "bookCode": "std30_s18_think_01",
+        "file": "book_std30_s18_think_01.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 280
+      },
+      {
+        "code": "std30_s18_think_02",
+        "title": "씽크탱크 2",
+        "chapterCount": 12,
+        "totalProblems": 243,
+        "chapters": [
+          {
+            "code": "s18_think_02_01",
+            "chapterCode": "s18_think_02_01",
+            "title": "1. 따내면서 연결",
+            "chapter": "1. 따내면서 연결",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_02_02",
+            "chapterCode": "s18_think_02_02",
+            "title": "2. 착수금지",
+            "chapter": "2. 착수금지",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_02_03",
+            "chapterCode": "s18_think_02_03",
+            "title": "3. 촉촉수-1선에 이어도 단수",
+            "chapter": "3. 촉촉수-1선에 이어도 단수",
+            "problemCount": 38,
+            "count": 38
+          },
+          {
+            "code": "s18_think_02_04",
+            "chapterCode": "s18_think_02_04",
+            "title": "4. 축",
+            "chapter": "4. 축",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_02_05",
+            "chapterCode": "s18_think_02_05",
+            "title": "5. 장문",
+            "chapter": "5. 장문",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_02_06",
+            "chapterCode": "s18_think_02_06",
+            "title": "6. 환격",
+            "chapter": "6. 환격",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_02_07",
+            "chapterCode": "s18_think_02_07",
+            "title": "7. 수상전",
+            "chapter": "7. 수상전",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_02_08",
+            "chapterCode": "s18_think_02_08",
+            "title": "8. 살리기-한 집 더 만들기",
+            "chapter": "8. 살리기-한 집 더 만들기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_02_09",
+            "chapterCode": "s18_think_02_09",
+            "title": "9. 잡기-한 집 없애기",
+            "chapter": "9. 잡기-한 집 없애기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_02_10",
+            "chapterCode": "s18_think_02_10",
+            "title": "10. 효과적으로 집 짓는 곳",
+            "chapter": "10. 효과적으로 집 짓는 곳",
+            "problemCount": 5,
+            "count": 5
+          },
+          {
+            "code": "s18_think_02_11",
+            "chapterCode": "s18_think_02_11",
+            "title": "11. 몇 선에 두어야 할까?",
+            "chapter": "11. 몇 선에 두어야 할까?",
+            "problemCount": 10,
+            "count": 10
+          },
+          {
+            "code": "s18_think_02_12",
+            "chapterCode": "s18_think_02_12",
+            "title": "12. 줄바둑과 띄어두기",
+            "chapter": "12. 줄바둑과 띄어두기",
+            "problemCount": 6,
+            "count": 6
+          }
+        ],
+        "bookCode": "std30_s18_think_02",
+        "file": "book_std30_s18_think_02.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 243
+      },
+      {
+        "code": "std30_s18_think_03",
+        "title": "씽크탱크 3",
+        "chapterCount": 12,
+        "totalProblems": 308,
+        "chapters": [
+          {
+            "code": "s18_think_03_01",
+            "chapterCode": "s18_think_03_01",
+            "title": "1. 단수치는 방향-자충 조심",
+            "chapter": "1. 단수치는 방향-자충 조심",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_03_02",
+            "chapterCode": "s18_think_03_02",
+            "title": "2. 입구자(마늘모) 연결, 호구 연결",
+            "chapter": "2. 입구자(마늘모) 연결, 호구 연결",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_03_03",
+            "chapterCode": "s18_think_03_03",
+            "title": "3. 뚫어서 끊음",
+            "chapter": "3. 뚫어서 끊음",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_03_04",
+            "chapterCode": "s18_think_03_04",
+            "title": "4. 양단수 피하기",
+            "chapter": "4. 양단수 피하기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_03_05",
+            "chapterCode": "s18_think_03_05",
+            "title": "5. 1선의 촉촉수",
+            "chapter": "5. 1선의 촉촉수",
+            "problemCount": 36,
+            "count": 36
+          },
+          {
+            "code": "s18_think_03_06",
+            "chapterCode": "s18_think_03_06",
+            "title": "6. 축-어느 쪽으로 몰까?",
+            "chapter": "6. 축-어느 쪽으로 몰까?",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_03_07",
+            "chapterCode": "s18_think_03_07",
+            "title": "7. 장문",
+            "chapter": "7. 장문",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_03_08",
+            "chapterCode": "s18_think_03_08",
+            "title": "8. 1선의 환격",
+            "chapter": "8. 1선의 환격",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_03_09",
+            "chapterCode": "s18_think_03_09",
+            "title": "9. 수상전-바깥부터 수 줄이기",
+            "chapter": "9. 수상전-바깥부터 수 줄이기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_03_10",
+            "chapterCode": "s18_think_03_10",
+            "title": "10. 수상전-단수쳐서 수 줄이기",
+            "chapter": "10. 수상전-단수쳐서 수 줄이기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_03_11",
+            "chapterCode": "s18_think_03_11",
+            "title": "11. 살리기-3궁 집 나누기",
+            "chapter": "11. 살리기-3궁 집 나누기",
+            "problemCount": 32,
+            "count": 32
+          },
+          {
+            "code": "s18_think_03_12",
+            "chapterCode": "s18_think_03_12",
+            "title": "12. 잡기-3궁 급소에 두기",
+            "chapter": "12. 잡기-3궁 급소에 두기",
+            "problemCount": 32,
+            "count": 32
+          }
+        ],
+        "bookCode": "std30_s18_think_03",
+        "file": "book_std30_s18_think_03.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 308
+      },
+      {
+        "code": "std30_s18_think_04",
+        "title": "씽크탱크 4",
+        "chapterCount": 12,
+        "totalProblems": 292,
+        "chapters": [
+          {
+            "code": "s18_think_04_01",
+            "chapterCode": "s18_think_04_01",
+            "title": "1. 1선, 2선 연결",
+            "chapter": "1. 1선, 2선 연결",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_04_02",
+            "chapterCode": "s18_think_04_02",
+            "title": "2. 1선, 2선 끊음",
+            "chapter": "2. 1선, 2선 끊음",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_04_03",
+            "chapterCode": "s18_think_04_03",
+            "title": "3. 촉촉수-단수치고 단수",
+            "chapter": "3. 촉촉수-단수치고 단수",
+            "problemCount": 36,
+            "count": 36
+          },
+          {
+            "code": "s18_think_04_04",
+            "chapterCode": "s18_think_04_04",
+            "title": "4. 수상전-촉촉수로 수 줄이기",
+            "chapter": "4. 수상전-촉촉수로 수 줄이기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_04_05",
+            "chapterCode": "s18_think_04_05",
+            "title": "5. 한 집 모양-옥집 만들기",
+            "chapter": "5. 한 집 모양-옥집 만들기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_04_06",
+            "chapterCode": "s18_think_04_06",
+            "title": "6. 상대의 집-옥집 만들기",
+            "chapter": "6. 상대의 집-옥집 만들기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_04_07",
+            "chapterCode": "s18_think_04_07",
+            "title": "7. 1선의 집-옥집 만들기",
+            "chapter": "7. 1선의 집-옥집 만들기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_04_08",
+            "chapterCode": "s18_think_04_08",
+            "title": "8. 옥집 만들어서 잡기",
+            "chapter": "8. 옥집 만들어서 잡기",
+            "problemCount": 32,
+            "count": 32
+          },
+          {
+            "code": "s18_think_04_09",
+            "chapterCode": "s18_think_04_09",
+            "title": "9. 옥집 조심해서 살리기",
+            "chapter": "9. 옥집 조심해서 살리기",
+            "problemCount": 32,
+            "count": 32
+          },
+          {
+            "code": "s18_think_04_10",
+            "chapterCode": "s18_think_04_10",
+            "title": "10. 공배",
+            "chapter": "10. 공배",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_04_11",
+            "chapterCode": "s18_think_04_11",
+            "title": "11. 끝내기-집 완성하기",
+            "chapter": "11. 끝내기-집 완성하기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_04_12",
+            "chapterCode": "s18_think_04_12",
+            "title": "12. 집 계산",
+            "chapter": "12. 집 계산",
+            "problemCount": 16,
+            "count": 16
+          }
+        ],
+        "bookCode": "std30_s18_think_04",
+        "file": "book_std30_s18_think_04.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 292
+      },
+      {
+        "code": "std30_s18_think_05",
+        "title": "씽크탱크 5",
+        "chapterCount": 12,
+        "totalProblems": 309,
+        "chapters": [
+          {
+            "code": "s18_think_05_01",
+            "chapterCode": "s18_think_05_01",
+            "title": "1. 촉촉수-단수치고 끊기",
+            "chapter": "1. 촉촉수-단수치고 끊기",
+            "problemCount": 41,
+            "count": 41
+          },
+          {
+            "code": "s18_think_05_02",
+            "chapterCode": "s18_think_05_02",
+            "title": "2. 환격",
+            "chapter": "2. 환격",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_05_03",
+            "chapterCode": "s18_think_05_03",
+            "title": "3. 한 칸 응용 장문",
+            "chapter": "3. 한 칸 응용 장문",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_05_04",
+            "chapterCode": "s18_think_05_04",
+            "title": "4. 뒤부터 잇고 수 줄이기",
+            "chapter": "4. 뒤부터 잇고 수 줄이기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_05_05",
+            "chapterCode": "s18_think_05_05",
+            "title": "5. 호구에 먹여치기",
+            "chapter": "5. 호구에 먹여치기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_05_06",
+            "chapterCode": "s18_think_05_06",
+            "title": "6. 1선에 먹여치기",
+            "chapter": "6. 1선에 먹여치기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_05_07",
+            "chapterCode": "s18_think_05_07",
+            "title": "7. 좋은 모양, 나쁜 모양",
+            "chapter": "7. 좋은 모양, 나쁜 모양",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_05_08",
+            "chapterCode": "s18_think_05_08",
+            "title": "8. 옥집 만들기",
+            "chapter": "8. 옥집 만들기",
+            "problemCount": 32,
+            "count": 32
+          },
+          {
+            "code": "s18_think_05_09",
+            "chapterCode": "s18_think_05_09",
+            "title": "9. 잡기-옥집 만들어서",
+            "chapter": "9. 잡기-옥집 만들어서",
+            "problemCount": 32,
+            "count": 32
+          },
+          {
+            "code": "s18_think_05_10",
+            "chapterCode": "s18_think_05_10",
+            "title": "10. 살리기-옥집 조심",
+            "chapter": "10. 살리기-옥집 조심",
+            "problemCount": 32,
+            "count": 32
+          },
+          {
+            "code": "s18_think_05_11",
+            "chapterCode": "s18_think_05_11",
+            "title": "11. 빅",
+            "chapter": "11. 빅",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_05_12",
+            "chapterCode": "s18_think_05_12",
+            "title": "12. 패",
+            "chapter": "12. 패",
+            "problemCount": 24,
+            "count": 24
+          }
+        ],
+        "bookCode": "std30_s18_think_05",
+        "file": "book_std30_s18_think_05.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 309
+      },
+      {
+        "code": "std30_s18_think_06",
+        "title": "씽크탱크 6",
+        "chapterCount": 12,
+        "totalProblems": 280,
+        "chapters": [
+          {
+            "code": "s18_think_06_01",
+            "chapterCode": "s18_think_06_01",
+            "title": "1. 젖혀서 연결",
+            "chapter": "1. 젖혀서 연결",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_06_02",
+            "chapterCode": "s18_think_06_02",
+            "title": "2. 맞보기 끊음",
+            "chapter": "2. 맞보기 끊음",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_06_03",
+            "chapterCode": "s18_think_06_03",
+            "title": "3. 축머리 피해서 몰기",
+            "chapter": "3. 축머리 피해서 몰기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_06_04",
+            "chapterCode": "s18_think_06_04",
+            "title": "4. 젖혀서 장문",
+            "chapter": "4. 젖혀서 장문",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_06_05",
+            "chapterCode": "s18_think_06_05",
+            "title": "5. 수상전-1선 내림",
+            "chapter": "5. 수상전-1선 내림",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_06_06",
+            "chapterCode": "s18_think_06_06",
+            "title": "6. 사활-따내도 옥집",
+            "chapter": "6. 사활-따내도 옥집",
+            "problemCount": 36,
+            "count": 36
+          },
+          {
+            "code": "s18_think_06_07",
+            "chapterCode": "s18_think_06_07",
+            "title": "7. 4궁, 5궁 사활-잡기",
+            "chapter": "7. 4궁, 5궁 사활-잡기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_06_08",
+            "chapterCode": "s18_think_06_08",
+            "title": "8. 4궁, 5궁 사활-살리기",
+            "chapter": "8. 4궁, 5궁 사활-살리기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_06_09",
+            "chapterCode": "s18_think_06_09",
+            "title": "9. 급소에 두어 살리기",
+            "chapter": "9. 급소에 두어 살리기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_06_10",
+            "chapterCode": "s18_think_06_10",
+            "title": "10. 급소에 치중해서 잡기",
+            "chapter": "10. 급소에 치중해서 잡기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_06_11",
+            "chapterCode": "s18_think_06_11",
+            "title": "11. 옥집과 공배",
+            "chapter": "11. 옥집과 공배",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_06_12",
+            "chapterCode": "s18_think_06_12",
+            "title": "12. 끝내기",
+            "chapter": "12. 끝내기",
+            "problemCount": 20,
+            "count": 20
+          }
+        ],
+        "bookCode": "std30_s18_think_06",
+        "file": "book_std30_s18_think_06.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 280
+      },
+      {
+        "code": "std30_s18_think_07",
+        "title": "씽크탱크 7",
+        "chapterCount": 12,
+        "totalProblems": 286,
+        "chapters": [
+          {
+            "code": "s18_think_07_01",
+            "chapterCode": "s18_think_07_01",
+            "title": "1. 촉촉수",
+            "chapter": "1. 촉촉수",
+            "problemCount": 30,
+            "count": 30
+          },
+          {
+            "code": "s18_think_07_02",
+            "chapterCode": "s18_think_07_02",
+            "title": "2. 입구자(마늘모) 장문",
+            "chapter": "2. 입구자(마늘모) 장문",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_07_03",
+            "chapterCode": "s18_think_07_03",
+            "title": "3. 환격",
+            "chapter": "3. 환격",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_07_04",
+            "chapterCode": "s18_think_07_04",
+            "title": "4. 먹여치기",
+            "chapter": "4. 먹여치기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_07_05",
+            "chapterCode": "s18_think_07_05",
+            "title": "5. 중요한 돌부터 수 줄이기",
+            "chapter": "5. 중요한 돌부터 수 줄이기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_07_06",
+            "chapterCode": "s18_think_07_06",
+            "title": "6. 잡기-먹여처서 옥집 만들기",
+            "chapter": "6. 잡기-먹여처서 옥집 만들기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_07_07",
+            "chapterCode": "s18_think_07_07",
+            "title": "7. 살리기-한 집 더 만들기",
+            "chapter": "7. 살리기-한 집 더 만들기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_07_08",
+            "chapterCode": "s18_think_07_08",
+            "title": "8. 빅",
+            "chapter": "8. 빅",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_07_09",
+            "chapterCode": "s18_think_07_09",
+            "title": "9. 단점-찾기",
+            "chapter": "9. 단점-찾기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_07_10",
+            "chapterCode": "s18_think_07_10",
+            "title": "10. 단점-지키기",
+            "chapter": "10. 단점-지키기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_07_11",
+            "chapterCode": "s18_think_07_11",
+            "title": "11. 단수친 후 잡기",
+            "chapter": "11. 단수친 후 잡기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_07_12",
+            "chapterCode": "s18_think_07_12",
+            "title": "12. 단수친 후 살리기",
+            "chapter": "12. 단수친 후 살리기",
+            "problemCount": 24,
+            "count": 24
+          }
+        ],
+        "bookCode": "std30_s18_think_07",
+        "file": "book_std30_s18_think_07.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 286
+      },
+      {
+        "code": "std30_s18_think_08",
+        "title": "씽크탱크 8",
+        "chapterCount": 12,
+        "totalProblems": 232,
+        "chapters": [
+          {
+            "code": "s18_think_08_01",
+            "chapterCode": "s18_think_08_01",
+            "title": "1. 1선, 양호구 연결",
+            "chapter": "1. 1선, 양호구 연결",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_08_02",
+            "chapterCode": "s18_think_08_02",
+            "title": "2. 끊음",
+            "chapter": "2. 끊음",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_08_03",
+            "chapterCode": "s18_think_08_03",
+            "title": "3. 단수친 후 축",
+            "chapter": "3. 단수친 후 축",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_08_04",
+            "chapterCode": "s18_think_08_04",
+            "title": "4. 단수친 후 장문",
+            "chapter": "4. 단수친 후 장문",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_08_05",
+            "chapterCode": "s18_think_08_05",
+            "title": "5. 수상전-자충 이용",
+            "chapter": "5. 수상전-자충 이용",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_08_06",
+            "chapterCode": "s18_think_08_06",
+            "title": "6. 먹여쳐서 수 줄이기",
+            "chapter": "6. 먹여쳐서 수 줄이기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_08_07",
+            "chapterCode": "s18_think_08_07",
+            "title": "7. 궁도사활-살리기",
+            "chapter": "7. 궁도사활-살리기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_08_08",
+            "chapterCode": "s18_think_08_08",
+            "title": "8. 궁도사활-잡기",
+            "chapter": "8. 궁도사활-잡기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_08_09",
+            "chapterCode": "s18_think_08_09",
+            "title": "9. 끝내기",
+            "chapter": "9. 끝내기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_08_10",
+            "chapterCode": "s18_think_08_10",
+            "title": "10. 기본행마",
+            "chapter": "10. 기본행마",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_08_11",
+            "chapterCode": "s18_think_08_11",
+            "title": "11. 포석-굳힘, 걸침",
+            "chapter": "11. 포석-굳힘, 걸침",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_08_12",
+            "chapterCode": "s18_think_08_12",
+            "title": "12. 화점 정석",
+            "chapter": "12. 화점 정석",
+            "problemCount": 8,
+            "count": 8
+          }
+        ],
+        "bookCode": "std30_s18_think_08",
+        "file": "book_std30_s18_think_08.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 232
+      },
+      {
+        "code": "std30_s18_think_09",
+        "title": "씽크탱크 9",
+        "chapterCount": 12,
+        "totalProblems": 211,
+        "chapters": [
+          {
+            "code": "s18_think_09_01",
+            "chapterCode": "s18_think_09_01",
+            "title": "1. 쌍립 연결",
+            "chapter": "1. 쌍립 연결",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_09_02",
+            "chapterCode": "s18_think_09_02",
+            "title": "2. 축, 장문 어느 것으로 잡을까?",
+            "chapter": "2. 축, 장문 어느 것으로 잡을까?",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_09_03",
+            "chapterCode": "s18_think_09_03",
+            "title": "3. 포석-잘된 굳힘과 잘못된 굳힘",
+            "chapter": "3. 포석-잘된 굳힘과 잘못된 굳힘",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_09_04",
+            "chapterCode": "s18_think_09_04",
+            "title": "4. 포석-잘된 걸침과 잘못된 걸침",
+            "chapter": "4. 포석-잘된 걸침과 잘못된 걸침",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_09_05",
+            "chapterCode": "s18_think_09_05",
+            "title": "5. 수상전-1선 입구자(마늘모)",
+            "chapter": "5. 수상전-1선 입구자(마늘모)",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_09_06",
+            "chapterCode": "s18_think_09_06",
+            "title": "6. 착수금지를 이용해 살리기",
+            "chapter": "6. 착수금지를 이용해 살리기",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_09_07",
+            "chapterCode": "s18_think_09_07",
+            "title": "7. 사활-자충 이용",
+            "chapter": "7. 사활-자충 이용",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_09_08",
+            "chapterCode": "s18_think_09_08",
+            "title": "8. 끝내기-1선 막은 후 잇기",
+            "chapter": "8. 끝내기-1선 막은 후 잇기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_09_09",
+            "chapterCode": "s18_think_09_09",
+            "title": "9. 맥-붙임",
+            "chapter": "9. 맥-붙임",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_09_10",
+            "chapterCode": "s18_think_09_10",
+            "title": "10. 행마의 격언",
+            "chapter": "10. 행마의 격언",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_09_11",
+            "chapterCode": "s18_think_09_11",
+            "title": "11. 포석-일립이전, 이립삼전",
+            "chapter": "11. 포석-일립이전, 이립삼전",
+            "problemCount": 10,
+            "count": 10
+          },
+          {
+            "code": "s18_think_09_12",
+            "chapterCode": "s18_think_09_12",
+            "title": "12. 화점 정석",
+            "chapter": "12. 화점 정석",
+            "problemCount": 13,
+            "count": 13
+          }
+        ],
+        "bookCode": "std30_s18_think_09",
+        "file": "book_std30_s18_think_09.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 211
+      },
+      {
+        "code": "std30_s18_think_10",
+        "title": "씽크탱크 10",
+        "chapterCount": 12,
+        "totalProblems": 242,
+        "chapters": [
+          {
+            "code": "s18_think_10_01",
+            "chapterCode": "s18_think_10_01",
+            "title": "1. 연결-자충 이용",
+            "chapter": "1. 연결-자충 이용",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_10_02",
+            "chapterCode": "s18_think_10_02",
+            "title": "2. 끊음-1선, 2선 빠짐",
+            "chapter": "2. 끊음-1선, 2선 빠짐",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_10_03",
+            "chapterCode": "s18_think_10_03",
+            "title": "3. 중요한 돌-잡기",
+            "chapter": "3. 중요한 돌-잡기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_10_04",
+            "chapterCode": "s18_think_10_04",
+            "title": "4. 중요한 돌-살리기 ",
+            "chapter": "4. 중요한 돌-살리기 ",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_10_05",
+            "chapterCode": "s18_think_10_05",
+            "title": "5. 수상전-수를 줄이는 방향",
+            "chapter": "5. 수상전-수를 줄이는 방향",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_10_06",
+            "chapterCode": "s18_think_10_06",
+            "title": "6. 살리기-한 집 만드는 급소",
+            "chapter": "6. 살리기-한 집 만드는 급소",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_10_07",
+            "chapterCode": "s18_think_10_07",
+            "title": "7. 잡기-두 점으로 키워서 옥집 만들기",
+            "chapter": "7. 잡기-두 점으로 키워서 옥집 만들기",
+            "problemCount": 36,
+            "count": 36
+          },
+          {
+            "code": "s18_think_10_08",
+            "chapterCode": "s18_think_10_08",
+            "title": "8. 회돌이",
+            "chapter": "8. 회돌이",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_10_09",
+            "chapterCode": "s18_think_10_09",
+            "title": "9. 장문의 맥",
+            "chapter": "9. 장문의 맥",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_10_10",
+            "chapterCode": "s18_think_10_10",
+            "title": "10. 끝내기",
+            "chapter": "10. 끝내기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_10_11",
+            "chapterCode": "s18_think_10_11",
+            "title": "11. 행마의 격언",
+            "chapter": "11. 행마의 격언",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_10_12",
+            "chapterCode": "s18_think_10_12",
+            "title": "12. 포석-변으로 넓게 벌리기",
+            "chapter": "12. 포석-변으로 넓게 벌리기",
+            "problemCount": 10,
+            "count": 10
+          }
+        ],
+        "bookCode": "std30_s18_think_10",
+        "file": "book_std30_s18_think_10.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 242
+      },
+      {
+        "code": "std30_s18_think_11",
+        "title": "씽크탱크 11",
+        "chapterCount": 12,
+        "totalProblems": 220,
+        "chapters": [
+          {
+            "code": "s18_think_11_01",
+            "chapterCode": "s18_think_11_01",
+            "title": " 1. 맞보기를 이용한 연결",
+            "chapter": " 1. 맞보기를 이용한 연결",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_11_02",
+            "chapterCode": "s18_think_11_02",
+            "title": "2. 끊음-쌍립의 급소",
+            "chapter": "2. 끊음-쌍립의 급소",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_11_03",
+            "chapterCode": "s18_think_11_03",
+            "title": "3. 수상전-치중",
+            "chapter": "3. 수상전-치중",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_11_04",
+            "chapterCode": "s18_think_11_04",
+            "title": "4. 수상전-유가무가",
+            "chapter": "4. 수상전-유가무가",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_11_05",
+            "chapterCode": "s18_think_11_05",
+            "title": "5. 직4궁, 곡4궁",
+            "chapter": "5. 직4궁, 곡4궁",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_11_06",
+            "chapterCode": "s18_think_11_06",
+            "title": "6. 패 사활",
+            "chapter": "6. 패 사활",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_11_07",
+            "chapterCode": "s18_think_11_07",
+            "title": "7. 잘못 둔 수 혼내주기",
+            "chapter": "7. 잘못 둔 수 혼내주기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_11_08",
+            "chapterCode": "s18_think_11_08",
+            "title": "8. 맥-쌍립의 급소",
+            "chapter": "8. 맥-쌍립의 급소",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_11_09",
+            "chapterCode": "s18_think_11_09",
+            "title": "9. 행마의 격언",
+            "chapter": "9. 행마의 격언",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_11_10",
+            "chapterCode": "s18_think_11_10",
+            "title": " 10. 포석 1",
+            "chapter": " 10. 포석 1",
+            "problemCount": 14,
+            "count": 14
+          },
+          {
+            "code": "s18_think_11_11",
+            "chapterCode": "s18_think_11_11",
+            "title": "11. 포석 2",
+            "chapter": "11. 포석 2",
+            "problemCount": 10,
+            "count": 10
+          },
+          {
+            "code": "s18_think_11_12",
+            "chapterCode": "s18_think_11_12",
+            "title": "12. 화점 정석",
+            "chapter": "12. 화점 정석",
+            "problemCount": 12,
+            "count": 12
+          }
+        ],
+        "bookCode": "std30_s18_think_11",
+        "file": "book_std30_s18_think_11.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 220
+      },
+      {
+        "code": "std30_s18_think_12",
+        "title": "씽크탱크 12",
+        "chapterCount": 12,
+        "totalProblems": 254,
+        "chapters": [
+          {
+            "code": "s18_think_12_01",
+            "chapterCode": "s18_think_12_01",
+            "title": "1. 연결-사석 이용, 1선 입구자(마늘모)",
+            "chapter": "1. 연결-사석 이용, 1선 입구자(마늘모)",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_12_02",
+            "chapterCode": "s18_think_12_02",
+            "title": "2. 끊음-건너 붙임, 자충 이용",
+            "chapter": "2. 끊음-건너 붙임, 자충 이용",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_12_03",
+            "chapterCode": "s18_think_12_03",
+            "title": "3. 회돌이를 이용해 수 줄이기",
+            "chapter": "3. 회돌이를 이용해 수 줄이기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_12_04",
+            "chapterCode": "s18_think_12_04",
+            "title": "4. 환격을 이용해 잡기",
+            "chapter": "4. 환격을 이용해 잡기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_12_05",
+            "chapterCode": "s18_think_12_05",
+            "title": "5. 촉촉수를 이용해 살리기",
+            "chapter": "5. 촉촉수를 이용해 살리기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_12_06",
+            "chapterCode": "s18_think_12_06",
+            "title": "6. 선수하고 잡기",
+            "chapter": "6. 선수하고 잡기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_12_07",
+            "chapterCode": "s18_think_12_07",
+            "title": "7. 맞보기로 살리기",
+            "chapter": "7. 맞보기로 살리기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_12_08",
+            "chapterCode": "s18_think_12_08",
+            "title": "8. 끼우는 맥",
+            "chapter": "8. 끼우는 맥",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_12_09",
+            "chapterCode": "s18_think_12_09",
+            "title": "9. 빈축",
+            "chapter": "9. 빈축",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_12_10",
+            "chapterCode": "s18_think_12_10",
+            "title": "10. 집 안의 빅",
+            "chapter": "10. 집 안의 빅",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_12_11",
+            "chapterCode": "s18_think_12_11",
+            "title": "11. 행마의 격언-종합",
+            "chapter": "11. 행마의 격언-종합",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_12_12",
+            "chapterCode": "s18_think_12_12",
+            "title": "12. 포석",
+            "chapter": "12. 포석",
+            "problemCount": 14,
+            "count": 14
+          }
+        ],
+        "bookCode": "std30_s18_think_12",
+        "file": "book_std30_s18_think_12.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 254
+      },
+      {
+        "code": "std30_s18_think_13",
+        "title": "씽크탱크 13",
+        "chapterCount": 12,
+        "totalProblems": 275,
+        "chapters": [
+          {
+            "code": "s18_think_13_01",
+            "chapterCode": "s18_think_13_01",
+            "title": "1. 6궁 사활-잡기, 살리기",
+            "chapter": "1. 6궁 사활-잡기, 살리기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_13_02",
+            "chapterCode": "s18_think_13_02",
+            "title": "2. 4사6활 (四死六活)",
+            "chapter": "2. 4사6활 (四死六活)",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_13_03",
+            "chapterCode": "s18_think_13_03",
+            "title": "3. 6사8활 (六死八活)",
+            "chapter": "3. 6사8활 (六死八活)",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_13_04",
+            "chapterCode": "s18_think_13_04",
+            "title": "4. 수상전-수 줄임",
+            "chapter": "4. 수상전-수 줄임",
+            "problemCount": 36,
+            "count": 36
+          },
+          {
+            "code": "s18_think_13_05",
+            "chapterCode": "s18_think_13_05",
+            "title": "5. 귀곡사",
+            "chapter": "5. 귀곡사",
+            "problemCount": 23,
+            "count": 23
+          },
+          {
+            "code": "s18_think_13_06",
+            "chapterCode": "s18_think_13_06",
+            "title": "6. 후절수",
+            "chapter": "6. 후절수",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_13_07",
+            "chapterCode": "s18_think_13_07",
+            "title": "7. 붙임의 맥",
+            "chapter": "7. 붙임의 맥",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_13_08",
+            "chapterCode": "s18_think_13_08",
+            "title": "8. 젖힘의 맥",
+            "chapter": "8. 젖힘의 맥",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_13_09",
+            "chapterCode": "s18_think_13_09",
+            "title": "9. 끼움의 맥",
+            "chapter": "9. 끼움의 맥",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_13_10",
+            "chapterCode": "s18_think_13_10",
+            "title": "10. 찝음의 맥",
+            "chapter": "10. 찝음의 맥",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_13_11",
+            "chapterCode": "s18_think_13_11",
+            "title": "11. 끝내기-2선의 입구자(마늘모)",
+            "chapter": "11. 끝내기-2선의 입구자(마늘모)",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_13_12",
+            "chapterCode": "s18_think_13_12",
+            "title": "12. 화점정석",
+            "chapter": "12. 화점정석",
+            "problemCount": 8,
+            "count": 8
+          }
+        ],
+        "bookCode": "std30_s18_think_13",
+        "file": "book_std30_s18_think_13.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 275
+      },
+      {
+        "code": "std30_s18_think_14",
+        "title": "씽크탱크 14",
+        "chapterCount": 12,
+        "totalProblems": 242,
+        "chapters": [
+          {
+            "code": "s18_think_14_01",
+            "chapterCode": "s18_think_14_01",
+            "title": "1. 패의 선택",
+            "chapter": "1. 패의 선택",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_14_02",
+            "chapterCode": "s18_think_14_02",
+            "title": "2. 수상전-키움",
+            "chapter": "2. 수상전-키움",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_14_03",
+            "chapterCode": "s18_think_14_03",
+            "title": "3. 수상전-치중",
+            "chapter": "3. 수상전-치중",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_14_04",
+            "chapterCode": "s18_think_14_04",
+            "title": "4. 3선의 사활-4사6활(四死六活)",
+            "chapter": "4. 3선의 사활-4사6활(四死六活)",
+            "problemCount": 8,
+            "count": 8
+          },
+          {
+            "code": "s18_think_14_05",
+            "chapterCode": "s18_think_14_05",
+            "title": "5. 6궁 사활-잡기",
+            "chapter": "5. 6궁 사활-잡기",
+            "problemCount": 36,
+            "count": 36
+          },
+          {
+            "code": "s18_think_14_06",
+            "chapterCode": "s18_think_14_06",
+            "title": "6. 6궁 사활-살리기",
+            "chapter": "6. 6궁 사활-살리기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_14_07",
+            "chapterCode": "s18_think_14_07",
+            "title": "7. 2선의 끝내기-끊어잡기, 젖힌 후 잇기",
+            "chapter": "7. 2선의 끝내기-끊어잡기, 젖힌 후 잇기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_14_08",
+            "chapterCode": "s18_think_14_08",
+            "title": "8. 끝내기-2선으로 한 칸 뛰어 들어가기",
+            "chapter": "8. 끝내기-2선으로 한 칸 뛰어 들어가기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_14_09",
+            "chapterCode": "s18_think_14_09",
+            "title": "9. 끝내기-끊기",
+            "chapter": "9. 끝내기-끊기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_14_10",
+            "chapterCode": "s18_think_14_10",
+            "title": "10. 끝내기-눈목자 달리기",
+            "chapter": "10. 끝내기-눈목자 달리기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_14_11",
+            "chapterCode": "s18_think_14_11",
+            "title": "11. 2선-패망선",
+            "chapter": "11. 2선-패망선",
+            "problemCount": 2,
+            "count": 2
+          },
+          {
+            "code": "s18_think_14_12",
+            "chapterCode": "s18_think_14_12",
+            "title": "12. 화점정석",
+            "chapter": "12. 화점정석",
+            "problemCount": 12,
+            "count": 12
+          }
+        ],
+        "bookCode": "std30_s18_think_14",
+        "file": "book_std30_s18_think_14.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 242
+      },
+      {
+        "code": "std30_s18_think_15",
+        "title": "씽크탱크 15",
+        "chapterCount": 12,
+        "totalProblems": 247,
+        "chapters": [
+          {
+            "code": "s18_think_15_01",
+            "chapterCode": "s18_think_15_01",
+            "title": "1. 수상전-연결의 맥",
+            "chapter": "1. 수상전-연결의 맥",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_15_02",
+            "chapterCode": "s18_think_15_02",
+            "title": "2. 수상전-1선의 수",
+            "chapter": "2. 수상전-1선의 수",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_15_03",
+            "chapterCode": "s18_think_15_03",
+            "title": "3. 자충의 수",
+            "chapter": "3. 자충의 수",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_15_04",
+            "chapterCode": "s18_think_15_04",
+            "title": "4. 수상전-유가무가",
+            "chapter": "4. 수상전-유가무가",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_15_05",
+            "chapterCode": "s18_think_15_05",
+            "title": "5. 먹여쳐서 옥집 만들기-잡기",
+            "chapter": "5. 먹여쳐서 옥집 만들기-잡기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_15_06",
+            "chapterCode": "s18_think_15_06",
+            "title": "6. 두 점으로 키워서 옥집 만들기",
+            "chapter": "6. 두 점으로 키워서 옥집 만들기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_15_07",
+            "chapterCode": "s18_think_15_07",
+            "title": "7. 사활-패",
+            "chapter": "7. 사활-패",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_15_08",
+            "chapterCode": "s18_think_15_08",
+            "title": "8. 끝내기-단점을 이용한 끝내기",
+            "chapter": "8. 끝내기-단점을 이용한 끝내기",
+            "problemCount": 30,
+            "count": 30
+          },
+          {
+            "code": "s18_think_15_09",
+            "chapterCode": "s18_think_15_09",
+            "title": "9. 끝내기-1선으로 한 칸 뛰어 들어가기",
+            "chapter": "9. 끝내기-1선으로 한 칸 뛰어 들어가기",
+            "problemCount": 13,
+            "count": 13
+          },
+          {
+            "code": "s18_think_15_10",
+            "chapterCode": "s18_think_15_10",
+            "title": "10. 끝내기-빅",
+            "chapter": "10. 끝내기-빅",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_15_11",
+            "chapterCode": "s18_think_15_11",
+            "title": "11.  끝내기-늦춰 받기",
+            "chapter": "11.  끝내기-늦춰 받기",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_15_12",
+            "chapterCode": "s18_think_15_12",
+            "title": "12. 소목정석",
+            "chapter": "12. 소목정석",
+            "problemCount": 12,
+            "count": 12
+          }
+        ],
+        "bookCode": "std30_s18_think_15",
+        "file": "book_std30_s18_think_15.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 247
+      },
+      {
+        "code": "std30_s18_think_16",
+        "title": "씽크탱크 16",
+        "chapterCount": 12,
+        "totalProblems": 264,
+        "chapters": [
+          {
+            "code": "s18_think_16_01",
+            "chapterCode": "s18_think_16_01",
+            "title": "1. 수상전-수 계산1",
+            "chapter": "1. 수상전-수 계산1",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_16_02",
+            "chapterCode": "s18_think_16_02",
+            "title": "2. 수상전-수 계산2",
+            "chapter": "2. 수상전-수 계산2",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_16_03",
+            "chapterCode": "s18_think_16_03",
+            "title": "3. 수상전과 손빼기",
+            "chapter": "3. 수상전과 손빼기",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_16_04",
+            "chapterCode": "s18_think_16_04",
+            "title": "4. 옥집의 맥-젖혀 옥집, 자충 옥집",
+            "chapter": "4. 옥집의 맥-젖혀 옥집, 자충 옥집",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_16_05",
+            "chapterCode": "s18_think_16_05",
+            "title": "5. 옥집의 맥-먹여쳐서 옥집, 찝어서 옥집",
+            "chapter": "5. 옥집의 맥-먹여쳐서 옥집, 찝어서 옥집",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_16_06",
+            "chapterCode": "s18_think_16_06",
+            "title": "6. 끝내기-1선으로 한 칸 뛰어 붙이기",
+            "chapter": "6. 끝내기-1선으로 한 칸 뛰어 붙이기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_16_07",
+            "chapterCode": "s18_think_16_07",
+            "title": "7. 끝내기-껴붙이기",
+            "chapter": "7. 끝내기-껴붙이기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_16_08",
+            "chapterCode": "s18_think_16_08",
+            "title": "8. 끝내기-자충 이용",
+            "chapter": "8. 끝내기-자충 이용",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_16_09",
+            "chapterCode": "s18_think_16_09",
+            "title": "9. 끝내기-치중",
+            "chapter": "9. 끝내기-치중",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_16_10",
+            "chapterCode": "s18_think_16_10",
+            "title": "10. 단점 찾기",
+            "chapter": "10. 단점 찾기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_16_11",
+            "chapterCode": "s18_think_16_11",
+            "title": "11. 단점 지키기",
+            "chapter": "11. 단점 지키기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_16_12",
+            "chapterCode": "s18_think_16_12",
+            "title": "12. 소목정석",
+            "chapter": "12. 소목정석",
+            "problemCount": 12,
+            "count": 12
+          }
+        ],
+        "bookCode": "std30_s18_think_16",
+        "file": "book_std30_s18_think_16.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 264
+      },
+      {
+        "code": "std30_s18_think_17",
+        "title": "씽크탱크 17",
+        "chapterCount": 12,
+        "totalProblems": 220,
+        "chapters": [
+          {
+            "code": "s18_think_17_01",
+            "chapterCode": "s18_think_17_01",
+            "title": "1. 수상전-수 계산",
+            "chapter": "1. 수상전-수 계산",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_17_02",
+            "chapterCode": "s18_think_17_02",
+            "title": "2. 궁도(집)수상전-궁도 수 계산법",
+            "chapter": "2. 궁도(집)수상전-궁도 수 계산법",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_17_03",
+            "chapterCode": "s18_think_17_03",
+            "title": "3. 수읽기1",
+            "chapter": "3. 수읽기1",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_17_04",
+            "chapterCode": "s18_think_17_04",
+            "title": "4. 수읽기2",
+            "chapter": "4. 수읽기2",
+            "problemCount": 32,
+            "count": 32
+          },
+          {
+            "code": "s18_think_17_05",
+            "chapterCode": "s18_think_17_05",
+            "title": "5. 수읽기3",
+            "chapter": "5. 수읽기3",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
+            "code": "s18_think_17_06",
+            "chapterCode": "s18_think_17_06",
+            "title": " 6. 끝내기-역끝내기",
+            "chapter": " 6. 끝내기-역끝내기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_17_07",
+            "chapterCode": "s18_think_17_07",
+            "title": "7. 끝내기-1선의 입구자(마늘모)",
+            "chapter": "7. 끝내기-1선의 입구자(마늘모)",
+            "problemCount": 8,
+            "count": 8
+          },
+          {
+            "code": "s18_think_17_08",
+            "chapterCode": "s18_think_17_08",
+            "title": "8. 끝내기-되따내기",
+            "chapter": "8. 끝내기-되따내기",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_17_09",
+            "chapterCode": "s18_think_17_09",
+            "title": "9. 끝내기-양쪽의 단점 지키기",
+            "chapter": "9. 끝내기-양쪽의 단점 지키기",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_17_10",
+            "chapterCode": "s18_think_17_10",
+            "title": "10. 끝내기-사석활용",
+            "chapter": "10. 끝내기-사석활용",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_17_11",
+            "chapterCode": "s18_think_17_11",
+            "title": "11. 삼삼정석",
+            "chapter": "11. 삼삼정석",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_17_12",
+            "chapterCode": "s18_think_17_12",
+            "title": "12. 고목정석",
+            "chapter": "12. 고목정석",
+            "problemCount": 12,
+            "count": 12
+          }
+        ],
+        "bookCode": "std30_s18_think_17",
+        "file": "book_std30_s18_think_17.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 220
+      },
+      {
+        "code": "std30_s18_think_18",
+        "title": "씽크탱크 18",
+        "chapterCount": 12,
+        "totalProblems": 183,
+        "chapters": [
+          {
+            "code": "s18_think_18_01",
+            "chapterCode": "s18_think_18_01",
+            "title": "1. 5수 읽기",
+            "chapter": "1. 5수 읽기",
+            "problemCount": 8,
+            "count": 8
+          },
+          {
+            "code": "s18_think_18_02",
+            "chapterCode": "s18_think_18_02",
+            "title": "2. 알아두면 좋은 사활-잡기",
+            "chapter": "2. 알아두면 좋은 사활-잡기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_18_03",
+            "chapterCode": "s18_think_18_03",
+            "title": "3. 알아두면 좋은 사활-살리기",
+            "chapter": "3. 알아두면 좋은 사활-살리기",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_18_04",
+            "chapterCode": "s18_think_18_04",
+            "title": "4. 알아두면 좋은 패사활",
+            "chapter": "4. 알아두면 좋은 패사활",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_18_05",
+            "chapterCode": "s18_think_18_05",
+            "title": "5. 알아두면 좋은 사활-빅",
+            "chapter": "5. 알아두면 좋은 사활-빅",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_18_06",
+            "chapterCode": "s18_think_18_06",
+            "title": "6. 끝내기-젖히는 수의 크기 계산",
+            "chapter": "6. 끝내기-젖히는 수의 크기 계산",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_18_07",
+            "chapterCode": "s18_think_18_07",
+            "title": "7. 끝내기-따내는 수의 크기 계산",
+            "chapter": "7. 끝내기-따내는 수의 크기 계산",
+            "problemCount": 16,
+            "count": 16
+          },
+          {
+            "code": "s18_think_18_08",
+            "chapterCode": "s18_think_18_08",
+            "title": " 8. 끝내기-잇는 수의 크기 계산",
+            "chapter": " 8. 끝내기-잇는 수의 크기 계산",
+            "problemCount": 8,
+            "count": 8
+          },
+          {
+            "code": "s18_think_18_09",
+            "chapterCode": "s18_think_18_09",
+            "title": "9. 행마의 격언1",
+            "chapter": "9. 행마의 격언1",
+            "problemCount": 20,
+            "count": 20
+          },
+          {
+            "code": "s18_think_18_10",
+            "chapterCode": "s18_think_18_10",
+            "title": "10. 행마의 격언2 ",
+            "chapter": "10. 행마의 격언2 ",
+            "problemCount": 12,
+            "count": 12
+          },
+          {
+            "code": "s18_think_18_11",
+            "chapterCode": "s18_think_18_11",
+            "title": "11. 포석-날개와 양날개",
+            "chapter": "11. 포석-날개와 양날개",
+            "problemCount": 7,
+            "count": 7
+          },
+          {
+            "code": "s18_think_18_12",
+            "chapterCode": "s18_think_18_12",
+            "title": "12. 고목정석",
+            "chapter": "12. 고목정석",
+            "problemCount": 12,
+            "count": 12
+          }
+        ],
+        "bookCode": "std30_s18_think_18",
+        "file": "book_std30_s18_think_18.json",
+        "_buildVer": "s18-think-v1-exact-clone",
+        "problemCount": 183
+      }
+    ]
   }
 ]
