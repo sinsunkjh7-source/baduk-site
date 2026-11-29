@@ -2822,15 +2822,15 @@
       "series": "📘 논리바둑시리즈 (복제본)",
       "book": "논리바둑 3",
       "bookCode": "std30_s17_logic_03",
-      "chapter": "4. 장문-활로가 두 개일 때",
+      "chapter": "4. 장문-활로가 두 개일 때 (28제)",
       "chapterCode": "s17_logic_03_04",
       "problems": [
         {
           "code": "7128",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[pq];B[oq];B[np];B[no];W[op];W[nq];W[mq];W[qn];T[op]",
+          "data": ";W[qj];W[pm];B[mn];W[qn];B[no];W[ro];W[kp];B[np];W[op];W[mq];W[nq];B[oq];B[pq];T[op]",
           "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
@@ -2858,14 +2858,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7129",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[qp];B[qo];B[pq];B[oq];W[pp];W[no];T[pp]",
+          "data": ";W[pl];W[no];B[qo];B[ro];W[pp];B[qp];W[rp];W[mq];B[oq];B[pq];W[qq];W[sq];W[qr];T[pp]",
           "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",
@@ -2893,14 +2894,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7130",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[qq];B[qp];B[po];B[oo];W[qo];W[qn];W[pp];W[nq];T[pp]",
+          "data": ";W[nm];W[pm];W[qn];W[rn];B[oo];B[po];W[qo];B[ro];W[lp];W[pp];B[qp];B[sp];W[nq];B[qq];W[nr];T[pp]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -2928,14 +2930,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7131",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[qp];B[qo];B[pq];B[oq];W[pp];W[nn];W[om];W[mo];T[pp]",
+          "data": ";W[om];W[qm];W[nn];W[mo];B[qo];B[ro];W[pp];B[qp];W[rp];W[mq];B[oq];B[pq];W[qq];W[rq];B[qr];W[rr];B[ps];W[rs];T[pp]",
           "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",
@@ -2963,14 +2966,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7132",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[pp];B[po];B[oq];B[nq];W[pq];W[qq];W[qp];W[qn];W[op];W[lq];W[lo];T[op]",
+          "data": ";W[qm];W[mn];W[qn];W[lo];B[po];W[op];B[pp];W[qp];W[lq];B[nq];B[oq];W[pq];W[qq];B[pr];W[qr];B[os];T[op]",
           "answer1": ";B[no]",
           "answer2": "",
           "answer3": "",
@@ -2998,14 +3002,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7133",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[po];B[oo];B[np];B[nq];W[qq];W[op];W[no];W[mo];W[mp];T[op]",
+          "data": ";B[ok];B[om];W[qm];W[mo];W[no];B[oo];B[po];W[ro];W[mp];B[np];W[op];W[lq];B[nq];W[qq];W[rq];T[op]",
           "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
@@ -3033,14 +3038,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7134",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[pr];B[pq];B[pp];B[oo];B[no];W[qr];W[qq];W[qp];W[po];W[pn];W[op];W[mq];T[op]",
+          "data": ";B[om];B[pn];B[qn];B[no];B[oo];W[po];W[qo];W[op];B[pp];W[qp];W[kq];W[mq];B[pq];W[qq];B[pr];W[qr];T[op]",
           "answer1": ";B[nq]",
           "answer2": "",
           "answer3": "",
@@ -3068,14 +3074,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7135",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[qp];B[qo];B[pq];B[oq];B[nq];W[qq];W[rq];W[pr];W[or];W[pp];W[no];T[pp]",
+          "data": ";W[ql];W[lo];W[no];B[qo];W[pp];B[qp];W[kq];B[nq];B[oq];B[pq];W[qq];W[rq];B[lr];B[nr];W[or];W[pr];T[pp]",
           "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",
@@ -3103,14 +3110,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7136",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[rr];B[qq];B[pq];B[oq];B[np];B[no];W[qr];W[pr];W[or];W[nq];W[mq];W[op];W[qn];T[op]",
+          "data": ";W[qk];W[qn];B[no];W[kp];B[np];W[op];W[rp];W[mq];W[nq];B[oq];B[pq];B[qq];B[rq];W[or];W[pr];W[qr];B[rr];T[op]",
           "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
@@ -3138,14 +3146,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7137",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[rr];B[rq];B[qq];B[pq];B[op];B[oo];B[no];W[pp];W[ro];W[qm];W[rs];W[qr];W[pr];W[oq];W[nr];W[np];W[mp];T[pp]",
+          "data": ";W[qk];B[nm];W[qm];B[mn];W[mo];B[no];B[oo];W[ro];W[mp];W[np];B[op];W[pp];W[oq];B[pq];B[qq];W[nr];W[pr];B[qr];T[pp]",
           "answer1": ";B[qo]",
           "answer2": "",
           "answer3": "",
@@ -3173,14 +3182,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7138",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[qp];B[qo];B[po];B[pq];B[oq];B[nq];W[or];W[pr];W[qq];W[rq];W[pp];W[op];W[mo];T[pp];T[op]",
+          "data": ";W[ol];W[ql];W[mo];B[po];B[qo];W[kp];W[op];W[pp];B[qp];B[rp];B[nq];B[oq];B[pq];W[qq];W[rq];B[nr];W[or];W[pr];W[rr];T[pp];T[op]",
           "answer1": ";B[no]",
           "answer2": "",
           "answer3": "",
@@ -3208,24 +3218,21 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7139",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[pp];B[pq];B[oq];B[oo];B[no];B[mo];W[op];W[np];W[lq];W[po];W[pn];W[qp];W[qq];T[op];T[np]",
-          "answer1": ";B[mq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[pn];B[lo];B[mo];B[no];B[oo];W[po];W[mp];W[np];W[op];B[pp];W[qp];W[kq];B[nq];B[oq];B[pq];W[qq];B[or];W[pr];W[qr];T[op];T[np];T[mp]",
+          "answer1": ";B[lq]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
-          "start": "BA",
+          "start": "B",
           "reference": "논리바둑 3 | 4. 장문-활로가 두 개일 때 | #7139",
           "_orig": {
             "code": "7139",
@@ -3243,24 +3250,22 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "7140",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[rp];B[qp];B[pp];B[oo];B[oq];B[nq];B[mq];B[mr];W[nr];W[or];W[pq];W[qq];W[rq];W[op];W[np];W[mn];T[op];T[np]",
-          "answer1": ";B[mo]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[ll];W[pl];W[ln];W[pn];W[jo];B[no];B[oo];W[mp];W[np];W[op];B[pp];B[qp];B[rp];B[jq];B[lq];B[mq];B[nq];B[oq];W[pq];W[qq];W[rq];B[mr];W[nr];W[or];W[qr];T[op];T[np];T[mp]",
+          "answer1": ";B[lo]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
-          "start": "BA",
+          "start": "B",
           "reference": "논리바둑 3 | 4. 장문-활로가 두 개일 때 | #7140",
           "_orig": {
             "code": "7140",
@@ -3278,24 +3283,22 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "7141",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[po];B[oo];B[no];B[mp];B[mq];B[nq];W[np];W[op];W[qq];W[mo];W[lo];W[lp];W[lq];T[op];T[np]",
+          "data": ";W[om];W[qm];W[mn];W[mo];B[no];B[oo];B[po];W[lp];B[mp];W[np];W[op];W[lq];B[mq];B[nq];W[qq];W[kr];B[lr];T[op];T[np]",
           "answer1": ";B[pq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
-          "start": "BA",
+          "start": "B",
           "reference": "논리바둑 3 | 4. 장문-활로가 두 개일 때 | #7141",
           "_orig": {
             "code": "7141",
@@ -3313,24 +3316,22 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "7142",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";W[pq];W[qq];W[qp];W[ro];W[sp];W[op];W[np];W[ln];W[ko];B[mq];B[nq];B[oq];B[pp];B[po];B[oo];B[qo];B[rn];B[qm];T[op];T[np]",
-          "answer1": ";B[mo]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[lm];B[qm];W[kn];B[rn];W[jo];B[no];B[oo];B[po];B[qo];W[ro];W[mp];W[np];W[op];B[pp];W[qp];W[sp];W[jq];B[lq];B[mq];B[nq];B[oq];W[pq];W[qq];W[kr];B[nr];W[or];W[pr];T[op];T[np];T[mp]",
+          "answer1": ";B[lo]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
-          "start": "BA",
+          "start": "B",
           "reference": "논리바둑 3 | 4. 장문-활로가 두 개일 때 | #7142",
           "_orig": {
             "code": "7142",
@@ -3348,14 +3349,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "7143",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";W[rr];W[rq];W[qq];W[pr];W[qs];W[pp];W[op];W[np];W[lq];B[or];B[oq];B[pq];B[qp];B[rp];B[po];B[oo];B[no];B[mo];T[np];T[op];T[pp]",
+          "data": ";W[ql];W[km];W[qn];W[ko];B[mo];B[no];B[oo];B[po];B[ro];W[np];W[op];W[pp];B[qp];B[rp];W[lq];B[oq];B[pq];W[qq];W[rq];W[kr];B[or];W[pr];W[rr];W[qs];T[np];T[op];T[pp]",
           "answer1": ";B[mq]",
           "answer2": "",
           "answer3": "",
@@ -3383,14 +3386,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7144",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[rs];B[qr];B[pr];B[rq];B[qp];W[qs];W[ps];W[os];W[lr];W[mq];W[np];T[os];T[ps];T[qs]",
+          "data": ";W[qo];W[ro];W[np];W[pp];B[rp];W[kq];W[mq];W[lr];B[pr];B[qr];B[rr];W[os];W[ps];W[qs];B[rs];T[os];T[ps];T[qs]",
           "answer1": ";B[nr]",
           "answer2": "",
           "answer3": "",
@@ -3418,24 +3422,21 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7145",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 장문을 이용하여 백△를 잡아보세요.\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[pq];B[qp];B[qo];B[pn];B[oo];B[no];W[op];W[pp];W[po];W[qn];W[qm];W[lq];W[mr];T[op];T[pp];T[po]",
-          "answer1": ";B[nq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[qm];B[pn];W[qn];W[ko];B[mo];B[no];B[oo];W[po];B[qo];W[np];W[op];W[pp];B[qp];W[kq];B[oq];B[pq];W[qq];B[rq];W[lr];W[qr];T[op];T[pp];T[po];T[np]",
+          "answer1": ";B[mq]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
-          "start": "BA",
+          "start": "B",
           "reference": "논리바둑 3 | 4. 장문-활로가 두 개일 때 | #7145",
           "_orig": {
             "code": "7145",
@@ -3453,14 +3454,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "7146",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";W[sq];W[rr];W[qr];W[qq];W[rp];W[pp];W[op];W[mq];B[pr];B[pq];B[qp];B[qo];B[po];B[oo];B[no];T[op];T[pp]",
+          "data": ";B[no];B[oo];B[po];B[qo];B[ro];W[op];W[pp];B[qp];W[rp];W[kq];W[mq];B[pq];W[qq];W[sq];B[pr];W[qr];W[rr];T[op];T[pp]",
           "answer1": ";B[nq];W[oq];B[or]",
           "answer2": "",
           "answer3": "",
@@ -3488,14 +3491,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7147",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "장문으로 백△를 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[qq];B[pq];B[oq];B[np];B[mo];B[no];B[oo];W[op];W[pp];W[qn];W[mp];W[mq];W[nq];W[or];W[pr];T[op];T[pp]",
+          "data": ";W[ql];W[qn];B[ko];B[mo];B[no];B[oo];B[lp];W[mp];B[np];W[op];W[pp];W[mq];W[nq];B[oq];B[pq];B[qq];B[kr];W[mr];W[or];W[pr];W[ns];T[op];T[pp]",
           "answer1": ";B[qo];W[po];B[pn]",
           "answer2": "",
           "answer3": "",
@@ -3523,14 +3527,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7148",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "장문으로 백을 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[pr];B[qr];B[rq];B[qp];B[qo];B[oq];B[nq];W[qq];W[pq];W[pp];W[mo];W[mq];W[mr];W[nr];W[or]",
+          "data": ";W[qk];W[qm];W[nn];W[rn];W[mo];B[qo];W[pp];B[qp];W[mq];B[nq];B[oq];W[pq];W[qq];B[rq];B[sq];W[mr];W[nr];W[or];B[pr];B[qr];W[rr];W[sr];B[rs]",
           "answer1": ";B[oo];W[op];B[np]",
           "answer2": "",
           "answer3": "",
@@ -3558,14 +3563,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7149",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "장문으로 백을 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[rs];B[rr];B[qq];B[rp];W[qr];W[qs];W[ps];W[mr];W[nq];W[op]",
+          "data": ";W[qn];W[rn];W[po];B[ro];W[op];B[rp];W[lq];W[nq];B[qq];W[mr];W[qr];B[rr];B[sr];W[ps];W[qs];W[rs];B[ss]",
           "answer1": ";B[or];W[os];B[ns]",
           "answer2": "",
           "answer3": "",
@@ -3593,14 +3599,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7150",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "장문으로 백을 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";W[pr];W[qr];W[qq];W[qp];W[oq];W[op];W[mn];B[mr];B[nq];B[or];B[pq];B[pp];B[po];T[oq];T[op]",
+          "data": ";W[nm];W[pm];W[mn];W[rn];W[lo];B[po];W[op];B[pp];W[qp];B[nq];W[oq];B[pq];W[qq];B[mr];B[or];W[pr];W[qr];B[ps];T[oq];T[op]",
           "answer1": ";B[no];W[oo];B[on]",
           "answer2": "",
           "answer3": "",
@@ -3628,14 +3635,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7151",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "장문으로 백을 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[oo];B[po];B[qo];B[np];B[nq];B[oq];W[rq];W[op];W[pp];W[no];W[mo];W[mp];W[mq];T[op];T[pp]",
+          "data": ";W[qm];W[on];W[pn];W[mo];W[no];B[oo];B[po];B[qo];W[mp];B[np];W[op];W[pp];W[mq];B[nq];B[oq];W[rq];W[lr];B[mr];B[ms];T[op];T[pp]",
           "answer1": ";B[qq];W[pq];B[pr]",
           "answer2": "",
           "answer3": "",
@@ -3663,14 +3671,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7152",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "장문으로 백을 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[rp];B[ro];B[qo];B[qq];B[oq];B[pq];B[or];W[pr];W[qr];W[rq];W[sr];W[rs];W[qp];W[pp];W[mo];W[mq]",
+          "data": ";W[pk];W[pm];B[rn];W[mo];B[qo];B[ro];W[pp];W[qp];B[rp];W[sp];W[lq];W[mq];B[oq];B[pq];B[qq];W[rq];W[lr];B[mr];B[or];W[pr];W[qr];W[sr];B[ms];B[os];W[rs]",
           "answer1": ";B[oo];W[op];B[np]",
           "answer2": "",
           "answer3": "",
@@ -3698,14 +3707,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7153",
           "type": "3",
-          "question": "4. 장문-활로가 두 개일 때\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시)\r\n\r\n",
+          "question": "장문으로 백을 잡아보세요.",
           "hint": "장문은 직접 단수쳐서 잡는 것이 아니라 달아나지 못하게 포위해서 잡는 방법입니다.",
-          "data": ";B[rs];B[rr];B[qr];B[pq];W[qs];W[ps];W[pr];W[os];W[lr];W[mq]",
+          "data": ";W[po];W[np];W[qp];W[rp];W[mq];B[pq];B[qq];B[rq];W[lr];W[pr];B[qr];W[os];W[ps];W[qs];B[rs]",
           "answer1": ";B[nr];W[ns];B[ms]",
           "answer2": "",
           "answer3": "",
@@ -3733,13 +3743,52 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
+        },
+        {
+          "code": "teacher_mx19zie7_hqq7yfak_0",
+          "type": "3",
+          "question": "장문으로 백을 잡아보세요.",
+          "hint": "",
+          "data": ";W[nl];W[pl];W[qm];B[pn];W[lo];W[oo];B[po];W[qo];W[ro];B[np];W[op];W[pp];B[qp];W[rp];W[lq];B[nq];W[oq];W[pq];B[qq];B[rq];W[mr];W[nr];B[or];B[pr]",
+          "answer1": ";B[nn]",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "B",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 27,
+          "no": 27,
+          "name": "27번 문제",
+          "answerMode": "unordered"
+        },
+        {
+          "code": "teacher_mx19zie7_mcef39h4_1",
+          "type": "3",
+          "question": "장문으로 백을 잡아보세요.",
+          "hint": "",
+          "data": ";B[qn];W[po];B[qo];W[kp];W[mp];W[op];B[qp];W[jq];B[nq];W[oq];B[pq];W[jr];B[nr];W[or];B[pr];W[ms];W[ns];B[os];B[ps]",
+          "answer1": ";B[lr];W[mr];B[mq]",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "B",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 28,
+          "no": 28,
+          "name": "28번 문제",
+          "answerMode": "sequence"
         }
       ],
       "code": "s17_logic_03_04",
-      "title": "4. 장문-활로가 두 개일 때",
-      "problemCount": 26,
-      "problemsCount": 26
+      "title": "4. 장문-활로가 두 개일 때 (28제)",
+      "problemCount": 28,
+      "problemsCount": 28
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -14014,8 +14063,8 @@
     }
   ],
   "code": "std30_s17_logic_03",
-  "_buildVer": "s17-logic-b03-v4-ch02p23-edited",
+  "_buildVer": "s17-logic-b03-v5-ch04-edited",
   "chapterCount": 16,
-  "totalProblems": 395,
-  "problemCount": 395
+  "totalProblems": 397,
+  "problemCount": 397
 }
