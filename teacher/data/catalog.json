@@ -25998,7 +25998,7 @@
   {
     "title": "📘 논리바둑시리즈 (복제본)",
     "bookCount": 24,
-    "totalProblems": 9120,
+    "totalProblems": 9096,
     "books": [
       {
         "code": "std30_s17_logic_01",
@@ -26291,8 +26291,8 @@
       {
         "code": "std30_s17_logic_03",
         "title": "논리바둑 3",
-        "chapterCount": 16,
-        "totalProblems": 405,
+        "chapterCount": 15,
+        "totalProblems": 381,
         "chapters": [
           {
             "code": "s17_logic_03_01",
@@ -26313,120 +26313,112 @@
           {
             "code": "s17_logic_03_03",
             "chapterCode": "s17_logic_03_03",
-            "title": "3. 연결과 끊음 종합문제",
-            "chapter": "3. 연결과 끊음 종합문제",
-            "problemCount": 24,
-            "count": 24
+            "title": "3. 장문-활로가 두 개일 때 (28제)",
+            "chapter": "3. 장문-활로가 두 개일 때 (28제)",
+            "problemCount": 28,
+            "count": 28
           },
           {
             "code": "s17_logic_03_04",
             "chapterCode": "s17_logic_03_04",
-            "title": "4. 장문-활로가 두 개일 때 (28제)",
-            "chapter": "4. 장문-활로가 두 개일 때 (28제)",
+            "title": "4. 장문-활로가 세 개일 때 (28제)",
+            "chapter": "4. 장문-활로가 세 개일 때 (28제)",
             "problemCount": 28,
             "count": 28
           },
           {
             "code": "s17_logic_03_05",
             "chapterCode": "s17_logic_03_05",
-            "title": "5. 장문-활로가 세 개일 때 (28제)",
-            "chapter": "5. 장문-활로가 세 개일 때 (28제)",
+            "title": "5. 환격-1선에서 환격 (28제)",
+            "chapter": "5. 환격-1선에서 환격 (28제)",
             "problemCount": 28,
             "count": 28
           },
           {
             "code": "s17_logic_03_06",
             "chapterCode": "s17_logic_03_06",
-            "title": "6. 환격-1선에서 환격 (28제)",
-            "chapter": "6. 환격-1선에서 환격 (28제)",
+            "title": "6. 환격-중앙에서 환격 (28제)",
+            "chapter": "6. 환격-중앙에서 환격 (28제)",
             "problemCount": 28,
             "count": 28
           },
           {
             "code": "s17_logic_03_07",
             "chapterCode": "s17_logic_03_07",
-            "title": "7. 환격-중앙에서 환격 (28제)",
-            "chapter": "7. 환격-중앙에서 환격 (28제)",
+            "title": "7. 수상전-2궁, 3궁 수 줄이기 (28제)",
+            "chapter": "7. 수상전-2궁, 3궁 수 줄이기 (28제)",
             "problemCount": 28,
             "count": 28
           },
           {
             "code": "s17_logic_03_08",
             "chapterCode": "s17_logic_03_08",
-            "title": "8. 수상전-2궁, 3궁 수 줄이기 (28제)",
-            "chapter": "8. 수상전-2궁, 3궁 수 줄이기 (28제)",
-            "problemCount": 28,
-            "count": 28
-          },
-          {
-            "code": "s17_logic_03_09",
-            "chapterCode": "s17_logic_03_09",
-            "title": "9. 수상전-안쪽에서 수 줄이기",
-            "chapter": "9. 수상전-안쪽에서 수 줄이기",
+            "title": "8. 수상전-안쪽에서 수 줄이기",
+            "chapter": "8. 수상전-안쪽에서 수 줄이기",
             "problemCount": 26,
             "count": 26
           },
           {
-            "code": "s17_logic_03_10",
-            "chapterCode": "s17_logic_03_10",
-            "title": "10. 수상전 종합문제",
-            "chapter": "10. 수상전 종합문제",
+            "code": "s17_logic_03_09",
+            "chapterCode": "s17_logic_03_09",
+            "title": "9. 수상전 종합문제",
+            "chapter": "9. 수상전 종합문제",
             "problemCount": 24,
             "count": 24
           },
           {
+            "code": "s17_logic_03_10",
+            "chapterCode": "s17_logic_03_10",
+            "title": "10. 사는 수-따내면서 두 집 내기",
+            "chapter": "10. 사는 수-따내면서 두 집 내기",
+            "problemCount": 26,
+            "count": 26
+          },
+          {
             "code": "s17_logic_03_11",
             "chapterCode": "s17_logic_03_11",
-            "title": "11. 사는 수-따내면서 두 집 내기",
-            "chapter": "11. 사는 수-따내면서 두 집 내기",
+            "title": "11. 사는 수-살리면서 두 집 내기",
+            "chapter": "11. 사는 수-살리면서 두 집 내기",
             "problemCount": 26,
             "count": 26
           },
           {
             "code": "s17_logic_03_12",
             "chapterCode": "s17_logic_03_12",
-            "title": "12. 사는 수-살리면서 두 집 내기",
-            "chapter": "12. 사는 수-살리면서 두 집 내기",
+            "title": "12. 잡는 수-따내면서 두 집 없애기",
+            "chapter": "12. 잡는 수-따내면서 두 집 없애기",
             "problemCount": 26,
             "count": 26
           },
           {
             "code": "s17_logic_03_13",
             "chapterCode": "s17_logic_03_13",
-            "title": "13. 잡는 수-따내면서 두 집 없애기",
-            "chapter": "13. 잡는 수-따내면서 두 집 없애기",
+            "title": "13. 잡는 수-살리면서 두 집 없애기",
+            "chapter": "13. 잡는 수-살리면서 두 집 없애기",
             "problemCount": 26,
             "count": 26
           },
           {
             "code": "s17_logic_03_14",
             "chapterCode": "s17_logic_03_14",
-            "title": "14. 잡는 수-살리면서 두 집 없애기",
-            "chapter": "14. 잡는 수-살리면서 두 집 없애기",
+            "title": "14. 끝내기-완전한 집 만들기",
+            "chapter": "14. 끝내기-완전한 집 만들기",
             "problemCount": 26,
             "count": 26
           },
           {
             "code": "s17_logic_03_15",
             "chapterCode": "s17_logic_03_15",
-            "title": "15. 끝내기-완전한 집 만들기",
-            "chapter": "15. 끝내기-완전한 집 만들기",
-            "problemCount": 26,
-            "count": 26
-          },
-          {
-            "code": "s17_logic_03_16",
-            "chapterCode": "s17_logic_03_16",
-            "title": "16. 포석-3선과 4선에 먼저 두기",
-            "chapter": "16. 포석-3선과 4선에 먼저 두기",
+            "title": "15. 포석-3선과 4선에 먼저 두기",
+            "chapter": "15. 포석-3선과 4선에 먼저 두기",
             "problemCount": 5,
             "count": 5
           }
         ],
         "bookCode": "std30_s17_logic_03",
         "file": "book_std30_s17_logic_03.json",
-        "_buildVer": "s17-logic-b03-v10-ch08-edited",
-        "problemCount": 405
+        "_buildVer": "s17-logic-b03-v11-remove-ch03",
+        "problemCount": 381
       },
       {
         "code": "std30_s17_logic_04",
