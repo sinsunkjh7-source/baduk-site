@@ -970,6 +970,8 @@
     localStorage.setItem('teacher_last_problem', idx.toString());
     state.showAnswer = false;
     state.solved = false;
+    state.editingAnswerSlot = 1;
+    state.previewBranchIdx = 0;
 
     if (state.autoNextTimer) {
       clearTimeout(state.autoNextTimer);
@@ -1053,6 +1055,11 @@
     
     // SGF 파싱 및 보드 초기화 (정답 분기 파싱 포함)
     parseProblemSgf(p, state.boardSpec);
+    if (btnAnsEl) {
+      btnAnsEl.textContent = (state.answerBranches && state.answerBranches.length > 1)
+        ? ('👁️ 정답(' + state.answerBranches.length + ')')
+        : '👁️ 정답';
+    }
 
     // 🌟 문제 시작 색상 정확하게 판정 (정답 1수 기준 & WA/WH 메타데이터 동기화)
     var defColor = getProblemStartingColor(p);
@@ -1251,6 +1258,7 @@
 
     // 🌟 [원장님 지침] 모든 정답 수순 분기 파싱 (answer1 ~ answer5) 🌟
     state.answerBranches = [];
+    state.answerSlotMoves = [[], [], [], [], []];
     for (var bi = 1; bi <= 5; bi++) {
       var rawAns = p['answer' + bi] || (bi === 1 ? p.answer : '');
       if (rawAns && typeof rawAns === 'string' && rawAns.trim()) {
@@ -1265,13 +1273,17 @@
             bMoves.push({ x: ax, y: ay, color: acolor, step: bMoves.length + 1 });
           }
         }
+        state.answerSlotMoves[bi - 1] = bMoves;
         if (bMoves.length > 0) {
           state.answerBranches.push(bMoves);
         }
       }
     }
     state.activeBranches = state.answerBranches.slice();
-    state.answerMoves = state.answerBranches.length > 0 ? state.answerBranches[0] : [];
+    var editSlotIdx = Math.max(0, Math.min(4, (state.editingAnswerSlot || 1) - 1));
+    state.answerMoves = (state.boardEditTool === 'answer')
+      ? (state.answerSlotMoves[editSlotIdx] || []).slice()
+      : (state.answerBranches.length > 0 ? state.answerBranches[0] : []);
     state.playedMoves = [];
     state.isOpponentResponding = false;
 
@@ -2375,10 +2387,30 @@
       clearTimeout(state.autoNextTimer);
       state.autoNextTimer = null;
     }
-    state.showAnswer = !state.showAnswer;
-    this.textContent = state.showAnswer ? '🙈 숨김' : '👁️ 정답';
+    var curProb = state.currentProblems[state.currentProblemIndex];
+    var totalBr = (state.answerBranches || []).length;
+    if (state.boardEditTool !== 'answer' && totalBr > 1 && !(curProb && curProb.answerMode === 'unordered')) {
+      if (!state.showAnswer) {
+        state.showAnswer = true;
+        state.previewBranchIdx = 0;
+        state.answerMoves = state.answerBranches[0];
+        this.textContent = '🙈 정답 1/' + totalBr;
+      } else if ((state.previewBranchIdx || 0) + 1 < totalBr) {
+        state.previewBranchIdx = (state.previewBranchIdx || 0) + 1;
+        state.answerMoves = state.answerBranches[state.previewBranchIdx];
+        this.textContent = '🙈 정답 ' + (state.previewBranchIdx + 1) + '/' + totalBr;
+      } else {
+        state.showAnswer = false;
+        state.previewBranchIdx = 0;
+        state.answerMoves = state.answerBranches[0];
+        this.textContent = '👁️ 정답(' + totalBr + ')';
+      }
+    } else {
+      state.showAnswer = !state.showAnswer;
+      this.textContent = state.showAnswer ? '🙈 숨김' : (totalBr > 1 ? ('👁️ 정답(' + totalBr + ')') : '👁️ 정답');
+    }
     if (state.showAnswer) {
-      if (typeof highlightCorrectChoice === 'function') highlightCorrectChoice(state.currentProblems[state.currentProblemIndex]);
+      if (typeof highlightCorrectChoice === 'function') highlightCorrectChoice(curProb);
     } else {
       if (typeof clearChoiceHighlights === 'function') clearChoiceHighlights();
     }
@@ -2392,7 +2424,7 @@
       updatePlacementUI();
     }
     drawBoard();
-    if (typeof renderChoiceButtons === 'function') renderChoiceButtons(p);
+    if (typeof renderChoiceButtons === 'function') renderChoiceButtons(curProb);
   });
 
   var btnResetEl = document.getElementById('btnReset');
@@ -3229,6 +3261,80 @@
     }).map(function (m, i) { return { x: m.x, y: m.y, color: state.answerSetColor, step: i + 1 }; }) : [];
   }
 
+  function syncAnswerSlotButtonsUI() {
+    var p = state.currentProblems[state.currentProblemIndex];
+    var row = document.getElementById('pedAnsBranchRow');
+    if (!row) return;
+    var isChoice = p && typeof isChoiceProblem === 'function' && isChoiceProblem(p);
+    var isUnord = p && (state.boardEditTool === 'answerSet' || p.answerMode === 'unordered');
+    row.hidden = !!(isChoice || isUnord);
+    var curSlot = state.editingAnswerSlot || 1;
+    var slots = state.answerSlotMoves || [[], [], [], [], []];
+    row.querySelectorAll('.ped-ans-slot-btn').forEach(function (btn) {
+      var s = parseInt(btn.dataset.ansSlot, 10);
+      var cnt = (slots[s - 1] || []).length;
+      btn.textContent = '정답' + s + (cnt > 0 ? '(' + cnt + ')' : '');
+      var isCur = (s === curSlot);
+      btn.classList.toggle('active', isCur);
+      if (isCur) {
+        btn.style.border = '1.5px solid #2563eb';
+        btn.style.background = '#dbeafe';
+        btn.style.color = '#1d4ed8';
+      } else if (cnt > 0) {
+        btn.style.border = '1.5px solid #10b981';
+        btn.style.background = '#ecfdf5';
+        btn.style.color = '#047857';
+      } else {
+        btn.style.border = '1px solid #cbd5e1';
+        btn.style.background = '#f8fafc';
+        btn.style.color = '#64748b';
+      }
+    });
+  }
+
+  function compactAnswerSlotsIfNeeded(p) {
+    if (!p || p.answerMode === 'unordered') return;
+    var nonEmpty = [];
+    for (var bi = 1; bi <= 5; bi++) {
+      var val = (p['answer' + bi] || '').trim();
+      if (val) nonEmpty.push(val);
+    }
+    if (nonEmpty.length > 0 && !(p.answer1 && p.answer1.trim())) {
+      for (var k = 1; k <= 5; k++) {
+        if (k <= nonEmpty.length) p['answer' + k] = nonEmpty[k - 1];
+        else delete p['answer' + k];
+      }
+      state.editingAnswerSlot = 1;
+      parseProblemSgf(p, state.boardSpec);
+    }
+  }
+
+  function selectAnswerSlot(slotNum) {
+    var p = state.currentProblems[state.currentProblemIndex];
+    if (!p) return;
+    slotNum = Math.max(1, Math.min(5, parseInt(slotNum, 10) || 1));
+    state.editingAnswerSlot = slotNum;
+    if (p.answerMode === 'unordered') {
+      pushProbEditSnapshot();
+      p.answerMode = 'sequence';
+      state.answerSlotMoves = [[], [], [], [], []];
+      p.answer1 = '';
+      delete p.answer2; delete p.answer3; delete p.answer4; delete p.answer5;
+    }
+    if (!state.answerSlotMoves) parseProblemSgf(p, state.boardSpec);
+    if (state.boardEditTool !== 'answer') {
+      state.boardEditTool = null;
+      setBoardEditTool('answer');
+    } else {
+      state.answerMoves = (state.answerSlotMoves[slotNum - 1] || []).slice();
+      state.showAnswer = true;
+      var bt = document.getElementById('pedModeBannerText');
+      if (bt) bt.textContent = '🎯 [정답' + slotNum + '] 수순 편집: 흑백 교대로 클릭하세요 (마지막 수 재클릭 시 1수 취소)';
+      syncAnswerSlotButtonsUI();
+      drawBoard();
+    }
+  }
+
   function setBoardEditTool(tool) {
     var p = state.currentProblems[state.currentProblemIndex];
     state.boardEditTool = (state.boardEditTool === tool) ? null : tool;
@@ -3248,6 +3354,7 @@
       state.playedMoves = [];
       state.board = state.initialBoard.map(function (r) { return r.slice(); });
 
+      var curSlot = state.editingAnswerSlot || 1;
       var toolMsgMap = {
         black: '⚫ 바둑판 교차점을 클릭해 흑돌을 놓거나 지우세요',
         white: '⚪ 바둑판 교차점을 클릭해 백돌을 놓거나 지우세요',
@@ -3255,7 +3362,7 @@
         erase: '❌ 바둑판의 돌이나 표시를 클릭해 지우세요',
         triangle: '△ 바둑판의 돌 위를 클릭해 세모 표시를 넣거나 빼세요',
         circle: '○ 바둑판을 클릭해 동그라미 표시를 넣거나 빼세요',
-        answer: '정답 수순: 흑백이 번갈아 놓입니다. 순서대로 클릭하세요',
+        answer: '🎯 [정답' + curSlot + '] 수순 편집: 흑백 교대로 클릭하세요 (마지막 수 재클릭 시 1수 취소)',
         answerSet: '정답 위치(순서 무관): 같은 색으로 모든 정답 자리를 지정합니다. 다시 누르면 해제됩니다. 편집 시 기존 정답 갈래를 이 위치 목록으로 대체합니다.'
       };
       if (bannerText) bannerText.textContent = toolMsgMap[state.boardEditTool] || '바둑판을 클릭해 편집하세요';
@@ -3263,6 +3370,10 @@
       updateAltBanner();
 
       if (state.boardEditTool === 'answerSet' && p) prepareAnswerPositionDraft(p);
+      if (state.boardEditTool === 'answer') {
+        if (!state.answerSlotMoves) parseProblemSgf(p, state.boardSpec);
+        state.answerMoves = (state.answerSlotMoves[curSlot - 1] || []).slice();
+      }
       if (state.boardEditTool === 'answer' || state.boardEditTool === 'answerSet') {
         state.showAnswer = true;
         var btnAns = document.getElementById('btnAnswer');
@@ -3270,8 +3381,10 @@
       }
     } else {
       // Finishing editing must return to the unsolved starting diagram, not the answer preview.
+      if (p) compactAnswerSlotsIfNeeded(p);
       if (banner) banner.hidden = true;
       state.showAnswer = false;
+      state.previewBranchIdx = 0;
       state.answerSetDraft = null;
       state.playedMoves = [];
       state.trialMoves = [];
@@ -3280,9 +3393,15 @@
       if (state.autoNextTimer) { clearTimeout(state.autoNextTimer); state.autoNextTimer = null; }
       state.board = state.initialBoard.map(function (row) { return row.slice(); });
       state.activeBranches = state.answerBranches.map(function (branch) { return branch.slice(); });
+      state.answerMoves = state.answerBranches.length > 0 ? state.answerBranches[0] : [];
       var answerButton = document.getElementById('btnAnswer');
-      if (answerButton) answerButton.textContent = '👁️ 정답';
+      if (answerButton) {
+        answerButton.textContent = state.answerBranches.length > 1
+          ? ('👁️ 정답(' + state.answerBranches.length + ')')
+          : '👁️ 정답';
+      }
     }
+    syncAnswerSlotButtonsUI();
     drawBoard();
     if (typeof renderChoiceButtons === 'function') renderChoiceButtons(p);
   }
@@ -3413,6 +3532,7 @@
       });
       state.answerSetDraft = setMoves;
       state.answerMoves = setMoves;
+      state.answerSlotMoves = [setMoves.slice(), [], [], [], []];
       state.answerBranches = setMoves.length ? [setMoves.slice()] : [];
       state.activeBranches = state.answerBranches.slice();
       p.answerMode = 'unordered';
@@ -3421,17 +3541,26 @@
       delete p.answer2; delete p.answer3; delete p.answer4; delete p.answer5;
       state.showAnswer = true;
       sfx('playStone');
+      syncAnswerSlotButtonsUI();
       saveCustomBookState('순서 무관 정답 위치 ' + setMoves.length + '곳 저장됨');
       drawBoard();
     } else if (state.boardEditTool === 'answer') {
       pushProbEditSnapshot();
+      var slot = Math.max(1, Math.min(5, state.editingAnswerSlot || 1));
       var replacePositionSet = p.answerMode === 'unordered';
       p.answerMode = 'sequence';
       state.showAnswer = true;
       var btnAns = document.getElementById('btnAnswer');
       if (btnAns) btnAns.textContent = '🙈 숨김';
 
-      var moves = replacePositionSet ? [] : (state.answerMoves ? state.answerMoves.slice() : []);
+      if (!state.answerSlotMoves || replacePositionSet) {
+        state.answerSlotMoves = [[], [], [], [], []];
+        if (replacePositionSet) {
+          p.answer1 = '';
+          delete p.answer2; delete p.answer3; delete p.answer4; delete p.answer5;
+        }
+      }
+      var moves = (state.answerSlotMoves[slot - 1] || []).slice();
       var lastM = moves.length > 0 ? moves[moves.length - 1] : null;
       if (lastM && lastM.x === gx && lastM.y === gy) {
         moves.pop();
@@ -3440,13 +3569,23 @@
         var nextCol = (moves.length % 2 === 0) ? startCol : (startCol === 1 ? 2 : 1);
         moves.push({ x: gx, y: gy, color: nextCol, step: moves.length + 1 });
       }
+      state.answerSlotMoves[slot - 1] = moves.slice();
       state.answerMoves = moves;
-      state.answerBranches = moves.length > 0 ? [moves.slice()] : [];
+      if (moves.length > 0) {
+        p['answer' + slot] = serializeAnswerMovesToSgf(moves);
+      } else if (slot === 1) {
+        p.answer1 = '';
+      } else {
+        delete p['answer' + slot];
+      }
+      state.answerBranches = state.answerSlotMoves.filter(function (b) { return b && b.length > 0; }).map(function (b) { return b.slice(); });
       state.activeBranches = state.answerBranches.slice();
-      p.answer1 = serializeAnswerMovesToSgf(moves);
-      delete p.answer2; delete p.answer3; delete p.answer4; delete p.answer5;
+      var maxLen = state.answerBranches.reduce(function (mx, b) { return Math.max(mx, b.length); }, 0);
+      if (maxLen >= 2) p.type = '3';
+      else if (maxLen === 1) p.type = '1';
       sfx('playStone');
-      saveCustomBookState('정답 수순(' + moves.length + '수) 저장됨');
+      syncAnswerSlotButtonsUI();
+      saveCustomBookState('정답' + slot + ' 수순(' + moves.length + '수) 저장됨');
       drawBoard();
     }
   }
@@ -3545,7 +3684,17 @@
     var newTurn = (curTurn === 1) ? 2 : 1;
     p.start = (newTurn === 2) ? 'W' : 'B';
 
-    if (state.answerMoves && state.answerMoves.length > 0) {
+    if (state.answerSlotMoves) {
+      for (var bi = 1; bi <= 5; bi++) {
+        var sl = state.answerSlotMoves[bi - 1];
+        if (sl && sl.length > 0) {
+          sl.forEach(function (m, idx) {
+            m.color = p.answerMode === 'unordered' ? newTurn : ((idx % 2 === 0) ? newTurn : (newTurn === 1 ? 2 : 1));
+          });
+          p['answer' + bi] = serializeAnswerMovesToSgf(sl);
+        }
+      }
+    } else if (state.answerMoves && state.answerMoves.length > 0) {
       state.answerMoves.forEach(function (m, idx) {
         m.color = p.answerMode === 'unordered' ? newTurn : ((idx % 2 === 0) ? newTurn : (newTurn === 1 ? 2 : 1));
       });
@@ -3620,6 +3769,7 @@
     if (undoBtn) {
       undoBtn.hidden = !(state.lastDeletedProblem && state.lastDeletedProblem.bookCode === getBookCode());
     }
+    syncAnswerSlotButtonsUI();
   }
 
   function refreshChapterDropdownCounts() {
@@ -3722,6 +3872,12 @@
     document.querySelectorAll('.ped-tool-btn').forEach(function (btn) {
       btn.addEventListener('click', function () {
         setBoardEditTool(btn.dataset.editTool);
+      });
+    });
+
+    document.querySelectorAll('.ped-ans-slot-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        selectAnswerSlot(parseInt(btn.dataset.ansSlot, 10) || 1);
       });
     });
 
@@ -3918,15 +4074,31 @@
         if (!p) return;
         pushProbEditSnapshot();
         var clearToPositions = state.boardEditTool === 'answerSet' || p.answerMode === 'unordered';
-        state.answerMoves = [];
-        state.answerSetDraft = null;
-        state.answerBranches = [];
-        state.activeBranches = [];
-        p.answer1 = '';
-        delete p.answer2; delete p.answer3; delete p.answer4; delete p.answer5;
-        state.boardEditTool = null;
-        setBoardEditTool(clearToPositions ? 'answerSet' : 'answer');
-        saveCustomBookState('정답 비움 — 바둑판에 새 정답을 찍으세요');
+        if (clearToPositions) {
+          state.answerMoves = [];
+          state.answerSetDraft = null;
+          state.answerSlotMoves = [[], [], [], [], []];
+          state.answerBranches = [];
+          state.activeBranches = [];
+          p.answer1 = '';
+          delete p.answer2; delete p.answer3; delete p.answer4; delete p.answer5;
+          state.boardEditTool = null;
+          setBoardEditTool('answerSet');
+          saveCustomBookState('정답 위치 모두 비움 — 바둑판에 새 정답 위치를 찍으세요');
+        } else {
+          var slot = Math.max(1, Math.min(5, state.editingAnswerSlot || 1));
+          if (!state.answerSlotMoves) parseProblemSgf(p, state.boardSpec);
+          state.answerSlotMoves[slot - 1] = [];
+          state.answerMoves = [];
+          if (slot === 1) p.answer1 = '';
+          else delete p['answer' + slot];
+          state.answerBranches = state.answerSlotMoves.filter(function (b) { return b && b.length > 0; }).map(function (b) { return b.slice(); });
+          state.activeBranches = state.answerBranches.slice();
+          state.boardEditTool = null;
+          setBoardEditTool('answer');
+          syncAnswerSlotButtonsUI();
+          saveCustomBookState('정답' + slot + ' 비움 — 바둑판에 새 정답 수순을 찍으세요');
+        }
         drawBoard();
       });
     }
