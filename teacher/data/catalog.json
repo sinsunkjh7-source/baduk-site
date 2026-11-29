@@ -26353,8 +26353,8 @@
           {
             "code": "s17_logic_03_08",
             "chapterCode": "s17_logic_03_08",
-            "title": "8. 수상전-안쪽에서 수 줄이기",
-            "chapter": "8. 수상전-안쪽에서 수 줄이기",
+            "title": "8. 수상전-안쪽에서 수 줄이기 (26제)",
+            "chapter": "8. 수상전-안쪽에서 수 줄이기 (26제)",
             "problemCount": 26,
             "count": 26
           },
@@ -26409,7 +26409,7 @@
         ],
         "bookCode": "std30_s17_logic_03",
         "file": "book_std30_s17_logic_03.json",
-        "_buildVer": "s17-logic-b03-v13-ch8to13-4corner-no-ch9",
+        "_buildVer": "s17-logic-b03-v14-ch08-edited",
         "problemCount": 357
       },
       {
