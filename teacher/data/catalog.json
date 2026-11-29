@@ -29584,8 +29584,8 @@
           {
             "code": "s18_think_03_01",
             "chapterCode": "s18_think_03_01",
-            "title": "1. 단수치는 방향-자충 조심",
-            "chapter": "1. 단수치는 방향-자충 조심",
+            "title": "1. 단수치는 방향-자충 조심 (24제)",
+            "chapter": "1. 단수치는 방향-자충 조심 (24제)",
             "problemCount": 24,
             "count": 24
           },
@@ -29680,7 +29680,7 @@
         ],
         "bookCode": "std30_s18_think_03",
         "file": "book_std30_s18_think_03.json",
-        "_buildVer": "s18-think-v1-exact-clone",
+        "_buildVer": "s18-think-b03-v2-ch01-edited",
         "problemCount": 308
       },
       {
