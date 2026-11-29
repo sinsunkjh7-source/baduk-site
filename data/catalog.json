@@ -29358,7 +29358,7 @@
   {
     "title": "📗 씽크탱크시리즈 (복제본)",
     "bookCount": 18,
-    "totalProblems": 4588,
+    "totalProblems": 4592,
     "books": [
       {
         "code": "std30_s18_think_01",
@@ -29579,8 +29579,8 @@
       {
         "code": "std30_s18_think_03",
         "title": "씽크탱크 3",
-        "chapterCount": 12,
-        "totalProblems": 308,
+        "chapterCount": 13,
+        "totalProblems": 312,
         "chapters": [
           {
             "code": "s18_think_03_01",
@@ -29593,96 +29593,104 @@
           {
             "code": "s18_think_03_02",
             "chapterCode": "s18_think_03_02",
-            "title": "2. 입구자(마늘모) 연결, 호구 연결",
-            "chapter": "2. 입구자(마늘모) 연결, 호구 연결",
-            "problemCount": 20,
-            "count": 20
+            "title": "2. 입구자 연결 (12제)",
+            "chapter": "2. 입구자 연결 (12제)",
+            "problemCount": 12,
+            "count": 12
           },
           {
             "code": "s18_think_03_03",
             "chapterCode": "s18_think_03_03",
-            "title": "3. 뚫어서 끊음",
-            "chapter": "3. 뚫어서 끊음",
-            "problemCount": 24,
-            "count": 24
+            "title": "3. 호구 연결 (12제)",
+            "chapter": "3. 호구 연결 (12제)",
+            "problemCount": 12,
+            "count": 12
           },
           {
             "code": "s18_think_03_04",
             "chapterCode": "s18_think_03_04",
-            "title": "4. 양단수 피하기",
-            "chapter": "4. 양단수 피하기",
+            "title": "4. 뚫어서 끊음",
+            "chapter": "4. 뚫어서 끊음",
             "problemCount": 24,
             "count": 24
           },
           {
             "code": "s18_think_03_05",
             "chapterCode": "s18_think_03_05",
-            "title": "5. 1선의 촉촉수",
-            "chapter": "5. 1선의 촉촉수",
-            "problemCount": 36,
-            "count": 36
+            "title": "5. 양단수 피하기",
+            "chapter": "5. 양단수 피하기",
+            "problemCount": 24,
+            "count": 24
           },
           {
             "code": "s18_think_03_06",
             "chapterCode": "s18_think_03_06",
-            "title": "6. 축-어느 쪽으로 몰까?",
-            "chapter": "6. 축-어느 쪽으로 몰까?",
-            "problemCount": 24,
-            "count": 24
+            "title": "6. 1선의 촉촉수",
+            "chapter": "6. 1선의 촉촉수",
+            "problemCount": 36,
+            "count": 36
           },
           {
             "code": "s18_think_03_07",
             "chapterCode": "s18_think_03_07",
-            "title": "7. 장문",
-            "chapter": "7. 장문",
-            "problemCount": 28,
-            "count": 28
-          },
-          {
-            "code": "s18_think_03_08",
-            "chapterCode": "s18_think_03_08",
-            "title": "8. 1선의 환격",
-            "chapter": "8. 1선의 환격",
-            "problemCount": 20,
-            "count": 20
-          },
-          {
-            "code": "s18_think_03_09",
-            "chapterCode": "s18_think_03_09",
-            "title": "9. 수상전-바깥부터 수 줄이기",
-            "chapter": "9. 수상전-바깥부터 수 줄이기",
+            "title": "7. 축-어느 쪽으로 몰까?",
+            "chapter": "7. 축-어느 쪽으로 몰까?",
             "problemCount": 24,
             "count": 24
           },
           {
-            "code": "s18_think_03_10",
-            "chapterCode": "s18_think_03_10",
-            "title": "10. 수상전-단수쳐서 수 줄이기",
-            "chapter": "10. 수상전-단수쳐서 수 줄이기",
+            "code": "s18_think_03_08",
+            "chapterCode": "s18_think_03_08",
+            "title": "8. 장문",
+            "chapter": "8. 장문",
+            "problemCount": 28,
+            "count": 28
+          },
+          {
+            "code": "s18_think_03_09",
+            "chapterCode": "s18_think_03_09",
+            "title": "9. 1선의 환격",
+            "chapter": "9. 1선의 환격",
             "problemCount": 20,
             "count": 20
           },
           {
+            "code": "s18_think_03_10",
+            "chapterCode": "s18_think_03_10",
+            "title": "10. 수상전-바깥부터 수 줄이기",
+            "chapter": "10. 수상전-바깥부터 수 줄이기",
+            "problemCount": 24,
+            "count": 24
+          },
+          {
             "code": "s18_think_03_11",
             "chapterCode": "s18_think_03_11",
-            "title": "11. 살리기-3궁 집 나누기",
-            "chapter": "11. 살리기-3궁 집 나누기",
-            "problemCount": 32,
-            "count": 32
+            "title": "11. 수상전-단수쳐서 수 줄이기",
+            "chapter": "11. 수상전-단수쳐서 수 줄이기",
+            "problemCount": 20,
+            "count": 20
           },
           {
             "code": "s18_think_03_12",
             "chapterCode": "s18_think_03_12",
-            "title": "12. 잡기-3궁 급소에 두기",
-            "chapter": "12. 잡기-3궁 급소에 두기",
+            "title": "12. 살리기-3궁 집 나누기",
+            "chapter": "12. 살리기-3궁 집 나누기",
+            "problemCount": 32,
+            "count": 32
+          },
+          {
+            "code": "s18_think_03_13",
+            "chapterCode": "s18_think_03_13",
+            "title": "13. 잡기-3궁 급소에 두기",
+            "chapter": "13. 잡기-3궁 급소에 두기",
             "problemCount": 32,
             "count": 32
           }
         ],
         "bookCode": "std30_s18_think_03",
         "file": "book_std30_s18_think_03.json",
-        "_buildVer": "s18-think-b03-v2-ch01-edited",
-        "problemCount": 308
+        "_buildVer": "s18-think-b03-v3-split-ch02-03",
+        "problemCount": 312
       },
       {
         "code": "std30_s18_think_04",
