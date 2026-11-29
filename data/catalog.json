@@ -25999,7 +25999,7 @@
   {
     "title": "📘 논리바둑시리즈 (복제본)",
     "bookCount": 24,
-    "totalProblems": 9073,
+    "totalProblems": 9067,
     "books": [
       {
         "code": "std30_s17_logic_01",
@@ -26293,7 +26293,7 @@
         "code": "std30_s17_logic_03",
         "title": "논리바둑 3",
         "chapterCount": 14,
-        "totalProblems": 358,
+        "totalProblems": 352,
         "chapters": [
           {
             "code": "s17_logic_03_01",
@@ -26378,10 +26378,10 @@
           {
             "code": "s17_logic_03_11",
             "chapterCode": "s17_logic_03_11",
-            "title": "11. 잡는 수-따내면서 두 집 없애기",
-            "chapter": "11. 잡는 수-따내면서 두 집 없애기",
-            "problemCount": 26,
-            "count": 26
+            "title": "11. 잡는 수-따내면서 두 집 없애기 (20제)",
+            "chapter": "11. 잡는 수-따내면서 두 집 없애기 (20제)",
+            "problemCount": 20,
+            "count": 20
           },
           {
             "code": "s17_logic_03_12",
@@ -26410,8 +26410,8 @@
         ],
         "bookCode": "std30_s17_logic_03",
         "file": "book_std30_s17_logic_03.json",
-        "_buildVer": "s17-logic-b03-v16-ch10-edited",
-        "problemCount": 358
+        "_buildVer": "s17-logic-b03-v17-ch11-edited",
+        "problemCount": 352
       },
       {
         "code": "std30_s17_logic_04",

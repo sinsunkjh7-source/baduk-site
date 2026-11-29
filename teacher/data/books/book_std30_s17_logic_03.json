@@ -9846,15 +9846,15 @@
       "series": "📘 논리바둑시리즈 (복제본)",
       "book": "논리바둑 3",
       "bookCode": "std30_s17_logic_03",
-      "chapter": "11. 잡는 수-따내면서 두 집 없애기",
+      "chapter": "11. 잡는 수-따내면서 두 집 없애기 (20제)",
       "chapterCode": "s17_logic_03_11",
       "problems": [
         {
           "code": "7360",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[ss];W[ps];W[qr];W[rr];W[rq];W[sq];B[os];B[pr];B[oq];B[qq];B[qp];B[rp];B[sp]",
+          "data": ";B[qo];B[ro];B[so];B[qp];W[rp];B[sp];B[oq];B[qq];W[rq];W[sq];B[pr];W[qr];W[rr];B[os];W[ps];W[ss]",
           "answer1": ";B[qs]",
           "answer2": "",
           "answer3": "",
@@ -9883,14 +9883,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "7361",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[aq];W[bq];W[bp];W[bo];W[bn];W[bm];W[ao];W[al];B[ak];B[bk];B[bl];B[cm];B[cn];B[co];B[cp];B[cq];B[cr];B[br];B[ar]",
+          "data": ";B[aj];B[bj];W[ak];B[bk];W[al];B[bl];W[bm];B[cm];W[bn];B[cn];W[ao];W[bo];B[co];W[bp];B[cp];W[aq];W[bq];B[cq];B[ar];W[br];B[cr];B[as];B[bs];B[cs]",
           "answer1": ";B[am]",
           "answer2": "",
           "answer3": "",
@@ -9919,14 +9920,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         },
         {
           "code": "7362",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[ca];W[ab];W[bb];W[bc];W[bd];W[ad];B[eb];B[da];B[cb];B[cc];B[cd];B[ce];B[be];B[ae]",
+          "data": ";W[ca];B[da];W[ab];W[bb];B[cb];B[db];B[eb];W[bc];W[cc];B[dc];W[ad];W[bd];B[cd];B[ae];B[be];B[ce]",
           "answer1": ";B[ba]",
           "answer2": "",
           "answer3": "",
@@ -9955,15 +9957,16 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TL"
+          "quadrant": "TL",
+          "is_modified": true
         },
         {
           "code": "7363",
-          "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "type": "1",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[sb];W[ra];W[rb];W[rc];W[rd];W[se];B[sf];B[re];B[qf];B[qd];B[qc];B[qb];B[qa]",
-          "answer1": ";B[sd]",
+          "data": ";B[qa];W[ra];B[qb];W[rb];B[qc];W[rc];W[sc];B[qd];W[rd];B[qe];W[re];B[se];B[qf];W[rf];B[rg];W[sg];B[qh];B[sh]",
+          "answer1": ";B[sf]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -9991,15 +9994,17 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TR"
+          "quadrant": "TR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7364",
-          "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "type": "1",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[rs];W[sr];W[rr];W[qr];W[pr];W[oq];W[pp];W[qp];W[rq];B[sq];B[sp];B[rp];B[ro];B[qo];B[po];B[oo];B[op];B[nq];B[nr];B[or];B[os];B[ps];B[qs]",
-          "answer1": ";B[pq]",
+          "data": ";B[oo];B[po];B[qo];B[ro];B[op];W[pp];W[qp];B[rp];B[sp];B[nq];W[oq];B[pq];W[rq];B[sq];B[nr];W[or];W[pr];W[qr];W[rr];W[sr];B[ns];B[os];B[ps];W[qs]",
+          "answer1": ";B[qq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -10027,14 +10032,16 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7365",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";B[ar];B[as];B[bs];B[cs];B[cr];B[dq];B[dp];B[er];B[co];B[cn];B[cm];B[bm];B[am];W[an];W[bn];W[bo];W[cp];W[cq];W[br];W[aq];W[ap]",
+          "data": ";B[al];B[bl];B[cl];B[am];W[bm];B[cm];W[an];W[bn];B[cn];W[bo];B[co];B[eo];W[ap];W[cp];W[dp];B[ep];W[aq];W[cq];B[dq];B[ar];W[br];B[cr];B[er];B[as];B[bs];B[cs]",
           "answer1": ";B[bq]",
           "answer2": "",
           "answer3": "",
@@ -10063,14 +10070,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         },
         {
           "code": "7366",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[ca];W[cb];W[bb];W[ab];W[ac];W[ad];W[bd];W[cd];W[dc];B[ae];B[be];B[ce];B[dd];B[ed];B[ec];B[eb];B[db];B[da]",
+          "data": ";W[ca];B[da];W[ab];W[bb];W[cb];B[db];B[eb];B[bc];W[dc];B[ec];W[ad];W[bd];W[cd];B[dd];B[ed];B[ae];B[be];B[ce]",
           "answer1": ";B[cc]",
           "answer2": "",
           "answer3": "",
@@ -10099,14 +10107,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TL"
+          "quadrant": "TL",
+          "is_modified": true
         },
         {
           "code": "7367",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";B[sa];B[ra];B[qa];B[pa];B[pb];B[nb];B[oc];B[od];B[oe];B[pe];B[qf];B[rf];B[re];B[se];W[qe];W[pd];W[pc];W[rd];W[rc];W[rb];W[qb];W[sb];W[sd]",
+          "data": ";B[pa];B[qa];B[ra];B[sa];B[nb];B[pb];W[qb];W[rb];W[sb];B[oc];W[pc];W[rc];B[od];W[pd];W[rd];W[sd];B[oe];B[pe];W[qe];B[re];B[se];B[pf];W[qf];B[rf];B[pg];W[qg];B[rg];B[qh]",
           "answer1": ";B[qd]",
           "answer2": "",
           "answer3": "",
@@ -10135,14 +10144,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TR"
+          "quadrant": "TR",
+          "is_modified": true
         },
         {
           "code": "7368",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[sr];W[rr];W[qr];W[pr];W[or];W[qs];W[ns];B[ms];B[mr];B[nr];B[oq];B[pq];B[qq];B[rq];B[sq]",
+          "data": ";B[qn];W[oo];B[lp];W[np];W[nq];B[oq];B[pq];B[qq];B[rq];B[sq];B[lr];B[mr];B[nr];W[or];W[pr];W[qr];W[rr];W[sr];B[ls];W[ms];W[ns];W[qs]",
           "answer1": ";B[os]",
           "answer2": "",
           "answer3": "",
@@ -10171,14 +10181,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "7369",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[aq];W[bq];W[cq];W[cp];W[co];W[ap];W[ao];W[bn];W[bm];W[al];B[ak];B[bk];B[bl];B[cm];B[cn];B[do];B[dp];B[dq];B[dr];B[cr];B[br];B[ar]",
+          "data": ";B[aj];B[bj];W[ak];B[bk];W[al];B[bl];W[bm];B[cm];W[bn];B[cn];W[ao];W[co];B[do];W[ap];W[cp];B[dp];W[bq];W[cq];B[dq];B[ar];B[br];B[cr];B[dr]",
           "answer1": ";B[am]",
           "answer2": "",
           "answer3": "",
@@ -10207,14 +10218,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         },
         {
           "code": "7370",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[ba];W[ac];W[bc];W[cc];W[cb];W[db];W[ea];B[ab];B[ad];B[bd];B[cd];B[dc];B[ec];B[eb];B[fa];B[gb]",
+          "data": ";W[ba];W[ea];W[fa];B[ga];B[ab];W[cb];W[db];B[eb];B[fb];B[gb];W[ac];W[bc];W[cc];B[dc];B[ad];B[bd];W[cd];B[dd];B[ce];B[de];B[bf]",
           "answer1": ";B[da]",
           "answer2": "",
           "answer3": "",
@@ -10243,14 +10255,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TL"
+          "quadrant": "TL",
+          "is_modified": true
         },
         {
           "code": "7371",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";B[sb];B[sd];B[se];B[re];B[rf];B[qf];B[pf];B[pe];B[od];B[oc];B[ob];B[pb];B[pa];W[ra];W[qa];W[qb];W[pc];W[pd];W[qe];W[rd];W[rc];W[sc]",
+          "data": ";B[pa];W[qa];B[ob];B[pb];W[qb];B[sb];B[oc];W[pc];W[rc];W[sc];B[od];W[pd];W[rd];B[sd];B[pe];W[qe];B[re];B[se];B[pf];W[qf];B[rf];B[qg];B[rh]",
           "answer1": ";B[qd]",
           "answer2": "",
           "answer3": "",
@@ -10279,14 +10292,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TR"
+          "quadrant": "TR",
+          "is_modified": true
         },
         {
           "code": "7372",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[qs];W[rs];W[sr];W[sq];W[rq];W[qq];W[pr];W[or];B[ps];B[os];B[ns];B[nr];B[nq];B[oq];B[pq];B[qp];B[rp];B[sp]",
+          "data": ";B[qo];B[ro];B[so];B[qp];W[rp];B[sp];B[mq];B[nq];B[oq];B[pq];W[qq];W[rq];W[sq];B[mr];W[nr];W[or];W[pr];W[sr];B[ns];B[os];B[ps];W[qs];W[rs]",
           "answer1": ";B[qr]",
           "answer2": "",
           "answer3": "",
@@ -10315,14 +10329,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "7373",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[ar];W[bq];W[br];W[bs];W[cs];W[ds];W[dr];W[dq];W[cp];W[co];W[bo];B[aq];B[bp];B[ap];B[ao];B[an];B[bn];B[cn];B[dn];B[do];B[dp];B[eq];B[er];B[es]",
+          "data": ";B[an];B[bn];B[cn];B[dn];B[ao];W[bo];W[co];B[do];B[ap];B[bp];W[cp];B[dp];B[aq];W[bq];W[dq];B[eq];W[ar];W[dr];B[er];B[gr];W[bs];W[cs];W[ds];W[es];B[fs]",
           "answer1": ";B[cq]",
           "answer2": "",
           "answer3": "",
@@ -10351,24 +10366,21 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         },
         {
           "code": "7374",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[ba];W[bb];W[ac];W[bc];W[cc];W[dc];W[db];W[ea];B[ca];B[fa];B[gb];B[eb];B[ec];B[ed];B[dd];B[cd];B[bd];B[ad]",
-          "answer1": ";B[da]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[ba];B[ca];B[da];W[ea];B[fa];W[ab];W[bb];W[cb];W[eb];B[fb];W[ac];B[bc];W[cc];W[dc];B[ec];B[ad];B[bd];B[cd];B[dd];B[ed]",
+          "answer1": ";B[db]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "6",
-          "start": "BA",
+          "start": "B",
           "reference": "논리바둑 3 | 13. 잡는 수-따내면서 두 집 없애기 | #7374",
           "_orig": {
             "code": "7374",
@@ -10387,14 +10399,16 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TL"
+          "quadrant": "TL",
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "7375",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[pa];W[qb];W[qc];W[rc];W[sc];W[sb];W[rd];W[re];W[se];B[ra];B[pb];B[pc];B[oa];B[nb];B[qd];B[qe];B[qf];B[rf];B[sf]",
+          "data": ";B[oa];W[pa];B[ra];B[nb];B[pb];W[qb];W[sb];B[pc];W[qc];W[rc];W[sc];B[qd];W[rd];B[qe];W[re];B[qf];W[rf];W[sf];B[qg];B[rg];B[sg]",
           "answer1": ";B[qa]",
           "answer2": "",
           "answer3": "",
@@ -10423,15 +10437,16 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TR"
+          "quadrant": "TR",
+          "is_modified": true
         },
         {
           "code": "7376",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[qs];W[qr];W[qq];W[pr];W[or];W[nr];W[ns];W[mq];W[np];W[op];W[pp];B[rs];B[rr];B[rq];B[rp];B[qp];B[po];B[oo];B[no];B[mp];B[lp];B[lq];B[lr];B[mr];B[ms];B[oq]",
-          "answer1": ";B[nq]",
+          "data": ";B[mo];B[no];B[oo];B[po];B[kp];B[lp];W[mp];W[np];W[op];W[pp];B[qp];B[kq];W[lq];B[nq];W[pq];B[qq];B[kr];B[lr];W[mr];W[nr];W[or];W[pr];W[qr];B[rr];B[ls];W[ms];W[ps];B[qs];B[rs]",
+          "answer1": ";B[mq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -10459,14 +10474,15 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "7377",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[bs];W[br];W[bq];W[ar];W[cq];W[cp];W[bo];W[ao];B[ap];B[an];B[bn];B[cn];B[co];B[dp];B[dq];B[dr];B[cr];B[cs]",
+          "data": ";B[bl];B[am];W[an];B[bn];B[cn];W[ao];W[bo];B[co];B[ap];W[cp];B[dp];W[bq];W[cq];B[dq];W[ar];W[br];B[cr];B[dr];B[fr];W[bs];W[cs];W[ds];B[es]",
           "answer1": ";B[bp]",
           "answer2": "",
           "answer3": "",
@@ -10495,159 +10511,16 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
-        },
-        {
-          "code": "7378",
-          "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-          "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[ac];W[ab];W[bd];W[cc];W[cb];W[ca];W[ba];W[db];B[da];B[ea];B[eb];B[ec];B[dc];B[cd];B[ce];B[be];B[ae];B[ad]",
-          "answer1": ";B[bc]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "6",
-          "start": "BA",
-          "reference": "논리바둑 3 | 13. 잡는 수-따내면서 두 집 없애기 | #7378",
-          "_orig": {
-            "code": "7378",
-            "type": "3",
-            "question": "13. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-            "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-            "data": ";W[sq];W[sr];W[rp];W[qq];W[qr];W[qs];W[rs];W[pr];B[ps];B[os];B[or];B[oq];B[pq];B[qp];B[qo];B[ro];B[so];B[sp]",
-            "answer1": ";B[rq]",
-            "answer2": "",
-            "answer3": "",
-            "answer4": "",
-            "answer5": "",
-            "sample": "",
-            "answer": "",
-            "auto": "false",
-            "size": "4",
-            "start": "BA"
-          },
-          "quadrant": "TL"
-        },
-        {
-          "code": "7379",
-          "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-          "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[ra];W[rb];W[rc];W[sc];W[se];W[re];W[qd];W[pd];B[sf];B[rf];B[qe];B[pe];B[oe];B[od];B[oc];B[pc];B[qc];B[qb];B[qa]",
-          "answer1": ";B[rd]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "5",
-          "start": "BA",
-          "reference": "논리바둑 3 | 13. 잡는 수-따내면서 두 집 없애기 | #7379",
-          "_orig": {
-            "code": "7379",
-            "type": "3",
-            "question": "13. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-            "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-            "data": ";W[sr];W[rr];W[qr];W[qs];W[os];W[or];W[pq];W[pp];B[ns];B[nr];B[oq];B[op];B[oo];B[po];B[qo];B[qp];B[qq];B[rq];B[sq]",
-            "answer1": ";B[pr]",
-            "answer2": "",
-            "answer3": "",
-            "answer4": "",
-            "answer5": "",
-            "sample": "",
-            "answer": "",
-            "auto": "false",
-            "size": "4",
-            "start": "BA"
-          },
-          "quadrant": "TR"
-        },
-        {
-          "code": "7380",
-          "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-          "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[ss];W[qs];W[qr];W[sq];W[rq];W[qq];W[pq];W[oq];W[or];W[ns];B[ps];B[rr];B[lr];B[ms];B[nr];B[nq];B[op];B[pp];B[qp];B[rp];B[sp]",
-          "answer1": ";B[os]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "4",
-          "start": "BA",
-          "reference": "논리바둑 3 | 13. 잡는 수-따내면서 두 집 없애기 | #7380",
-          "_orig": {
-            "code": "7380",
-            "type": "3",
-            "question": "13. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-            "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-            "data": ";W[ss];W[qs];W[qr];W[sq];W[rq];W[qq];W[pq];W[oq];W[or];W[ns];B[ps];B[rr];B[lr];B[ms];B[nr];B[nq];B[op];B[pp];B[qp];B[rp];B[sp]",
-            "answer1": ";B[os]",
-            "answer2": "",
-            "answer3": "",
-            "answer4": "",
-            "answer5": "",
-            "sample": "",
-            "answer": "",
-            "auto": "false",
-            "size": "4",
-            "start": "BA"
-          },
-          "quadrant": "BR"
-        },
-        {
-          "code": "7381",
-          "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-          "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";B[ar];B[br];B[cq];B[dq];B[eq];B[ep];B[do];B[co];B[cn];B[cm];B[cl];B[bl];B[al];W[am];W[bm];W[bn];W[bo];W[ao];W[aq];W[bq];W[cp];W[dp]",
-          "answer1": ";B[bp]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "7",
-          "start": "BA",
-          "reference": "논리바둑 3 | 13. 잡는 수-따내면서 두 집 없애기 | #7381",
-          "_orig": {
-            "code": "7381",
-            "type": "3",
-            "question": "13. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-            "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-            "data": ";B[rs];B[rr];B[qq];B[qp];B[qo];B[po];B[op];B[oq];B[nq];B[mq];B[lq];B[lr];B[ls];W[ms];W[mr];W[nr];W[or];W[os];W[qs];W[qr];W[pq];W[pp]",
-            "answer1": ";B[pr]",
-            "answer2": "",
-            "answer3": "",
-            "answer4": "",
-            "answer5": "",
-            "sample": "",
-            "answer": "",
-            "auto": "false",
-            "size": "4",
-            "start": "BA"
-          },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         },
         {
           "code": "7382",
-          "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "type": "1",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[ab];W[ba];W[bb];W[bc];W[bd];W[ae];B[be];B[bf];B[af];B[cd];B[cc];B[cb];B[ca]",
-          "answer1": ";B[ad]",
+          "data": ";W[ba];B[ca];B[da];W[bb];W[cb];B[db];W[ac];W[bc];B[cc];B[ec];W[bd];B[cd];W[be];B[ce];W[af];B[bf];W[ag];B[bg];B[ah];B[bh]",
+          "answer1": ";B[ae]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -10675,86 +10548,16 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "TL"
-        },
-        {
-          "code": "7383",
-          "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-          "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[sa];W[ra];W[rc];W[rb];W[sc];W[sd];W[se];W[qd];W[qe];B[rd];B[sf];B[rf];B[qf];B[pe];B[pd];B[oc];B[qc];B[qb];B[qa]",
-          "answer1": ";B[re]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "5",
-          "start": "BA",
-          "reference": "논리바둑 3 | 13. 잡는 수-따내면서 두 집 없애기 | #7383",
-          "_orig": {
-            "code": "7383",
-            "type": "3",
-            "question": "13. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-            "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-            "data": ";W[ss];W[sr];W[qr];W[rr];W[qs];W[ps];W[os];W[pq];W[oq];B[pr];B[ns];B[nr];B[nq];B[op];B[pp];B[qo];B[qq];B[rq];B[sq]",
-            "answer1": ";B[or]",
-            "answer2": "",
-            "answer3": "",
-            "answer4": "",
-            "answer5": "",
-            "sample": "",
-            "answer": "",
-            "auto": "false",
-            "size": "4",
-            "start": "BA"
-          },
-          "quadrant": "TR"
-        },
-        {
-          "code": "7384",
-          "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-          "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[qs];W[pq];W[pr];W[or];W[ns];W[nr];W[nq];W[np];W[op];B[rs];B[qr];B[qq];B[qp];B[pp];B[oo];B[no];B[mp];B[mq];B[mr];B[ms]",
-          "answer1": ";B[ps]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "4",
-          "start": "BA",
-          "reference": "논리바둑 3 | 13. 잡는 수-따내면서 두 집 없애기 | #7384",
-          "_orig": {
-            "code": "7384",
-            "type": "3",
-            "question": "13. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
-            "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-            "data": ";W[qs];W[pq];W[pr];W[or];W[ns];W[nr];W[nq];W[np];W[op];B[rs];B[qr];B[qq];B[qp];B[pp];B[oo];B[no];B[mp];B[mq];B[mr];B[ms]",
-            "answer1": ";B[ps]",
-            "answer2": "",
-            "answer3": "",
-            "answer4": "",
-            "answer5": "",
-            "sample": "",
-            "answer": "",
-            "auto": "false",
-            "size": "4",
-            "start": "BA"
-          },
-          "quadrant": "BR"
+          "quadrant": "TL",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7385",
           "type": "3",
-          "question": "11. 잡는 수-따내면서 두 집 없애기\r\n흑이 둘 차례입니다. 백을 잡아보세요.\r\n\r\n",
+          "question": "따내면서 두 집 없애기를 해 보세요.",
           "hint": "따내면서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[ar];W[aq];W[ap];W[am];W[bm];W[bn];W[bo];W[cn];W[dn];W[do];W[dp];W[dq];W[cq];W[cp];B[bp];B[bq];B[br];B[as];B[bs];B[cr];B[dr];B[eq];B[ep];B[eo];B[en];B[em];B[dm];B[cm];B[bl];B[al]",
+          "data": ";B[al];B[bl];W[am];W[bm];B[cm];B[dm];B[em];W[bn];W[cn];W[dn];B[en];W[bo];W[do];B[eo];W[ap];B[bp];W[cp];W[dp];B[ep];W[aq];B[bq];W[cq];W[dq];B[eq];W[ar];B[br];B[cr];B[dr];B[er];W[as];W[bs];W[cs];B[ds]",
           "answer1": ";B[ao]",
           "answer2": "",
           "answer3": "",
@@ -10783,13 +10586,14 @@
             "size": "4",
             "start": "BA"
           },
-          "quadrant": "BL"
+          "quadrant": "BL",
+          "is_modified": true
         }
       ],
       "code": "s17_logic_03_11",
-      "title": "11. 잡는 수-따내면서 두 집 없애기",
-      "problemCount": 26,
-      "problemsCount": 26
+      "title": "11. 잡는 수-따내면서 두 집 없애기 (20제)",
+      "problemCount": 20,
+      "problemsCount": 20
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -12879,8 +12683,8 @@
     }
   ],
   "code": "std30_s17_logic_03",
-  "_buildVer": "s17-logic-b03-v16-ch10-edited",
+  "_buildVer": "s17-logic-b03-v17-ch11-edited",
   "chapterCount": 14,
-  "totalProblems": 358,
-  "problemCount": 358
+  "totalProblems": 352,
+  "problemCount": 352
 }
