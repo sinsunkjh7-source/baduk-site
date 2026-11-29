@@ -985,15 +985,15 @@
       "series": "📘 논리바둑시리즈 (복제본)",
       "book": "논리바둑 3",
       "bookCode": "std30_s17_logic_03",
-      "chapter": "2. 끊음-들여다 본 곳을 끊음",
+      "chapter": "2. 끊음-들여다 본 곳을 끊음 (28제)",
       "chapterCode": "s17_logic_03_02",
       "problems": [
         {
           "code": "7078",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";W[qp];W[pq];W[op];B[po];B[oq];B[nq];B[mp];T[qp];T[pq];C[op]",
+          "data": ";B[pk];B[pm];W[rn];W[no];B[po];B[kp];B[mp];W[op];W[qp];B[nq];B[oq];W[pq];B[or];B[pr];W[qr];T[qp];T[pq];C[op];T[qr];C[no]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -1021,14 +1021,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7079",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qp];B[po];B[oo];B[nq];W[mp];W[no];W[op];T[mp];T[no];C[op]",
+          "data": ";B[nm];W[mn];B[nn];W[no];B[oo];B[po];W[mp];W[op];B[qp];B[nq];T[mp];T[no];C[op];T[mn]",
           "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
@@ -1056,24 +1057,21 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7080",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qq];B[pq];B[np];W[oq];W[pp];W[oo];C[oq];T[pp];T[oo]",
-          "answer1": ";B[op]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";B[pn];W[oo];W[qo];W[pp];B[qp];W[nq];W[oq];B[pq];B[qq];B[nr];B[or];C[oq];T[pp];T[oo];T[qo];C[nq]",
+          "answer1": ";B[po]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
-          "start": "BA",
+          "start": "B",
           "reference": "논리바둑 3 | 2. 끊음-들여다 본 곳을 끊음 | #7080",
           "_orig": {
             "code": "7080",
@@ -1091,14 +1089,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "7081",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qp];B[pq];B[oq];B[no];W[mp];W[nq];W[op];T[op];T[nq];C[mp]",
+          "data": ";B[qn];B[no];W[kp];W[mp];W[op];B[qp];W[nq];B[oq];B[pq];T[op];C[mp];C[kp];C[nq]",
           "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
@@ -1126,14 +1126,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7082",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qp];B[oq];B[nq];W[pq];W[op];W[po];T[po];T[op];C[pq]",
+          "data": ";B[qj];B[qm];W[mn];W[nn];B[lo];B[mo];W[no];W[po];B[ro];B[np];W[op];B[qp];B[nq];B[oq];W[pq];W[pr];T[po];T[op];C[pq];T[no];T[nn];C[pr];T[mn]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -1161,14 +1162,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7083",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qo];B[qn];B[op];W[qp];W[pq];W[po];T[pq];T[qp];C[po]",
+          "data": ";B[qk];B[qn];W[po];B[qo];B[so];B[op];W[qp];B[rp];W[pq];W[rq];T[pq];T[qp];C[po];T[rq]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -1196,14 +1198,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7084",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qq];B[qp];B[pp];B[op];B[nr];W[oq];W[pq];W[np];W[mq];T[pq];T[oq];C[mq];C[np]",
+          "data": ";W[mn];B[nn];W[mo];B[no];W[np];B[op];B[pp];B[qp];B[kq];W[mq];W[oq];W[pq];B[qq];B[nr];T[pq];T[oq];C[mq];C[np];C[mn];C[mo]",
           "answer1": ";B[nq]",
           "answer2": "",
           "answer3": "",
@@ -1231,14 +1234,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7085",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[po];B[oq];B[nq];B[mq];W[np];W[op];W[pq];W[qp];T[np];T[op];C[pq];C[qp]",
+          "data": ";B[qj];B[qm];B[po];B[lp];W[mp];W[np];W[op];W[qp];B[jq];B[mq];B[nq];B[oq];W[pq];B[pr];W[qr];B[os];T[np];T[op];C[pq];C[qp];C[qr];T[mp]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -1266,14 +1270,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7086",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qo];B[qn];B[op];B[nq];W[po];W[qp];W[pq];T[pq];T[qp];C[po]",
+          "data": ";B[qj];B[qm];W[pn];B[qn];W[po];B[qo];B[op];W[qp];B[kq];B[nq];W[pq];W[or];T[pq];T[qp];C[po];C[pn];T[or]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -1301,14 +1306,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7087",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qp];B[pp];B[no];B[mp];W[on];W[po];W[op];W[oq];T[oq];T[op];C[po];C[on]",
+          "data": ";W[qm];W[rm];W[on];W[qn];B[rn];B[no];W[po];B[qo];B[mp];W[op];B[pp];B[qp];B[lq];W[oq];B[qr];T[oq];T[op];C[po];C[on];C[qm];C[qn];C[rm]",
           "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",
@@ -1336,14 +1342,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7088",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[pp];B[qp];B[mq];B[nq];W[oo];W[np];W[oq];T[oo];T[np];C[oq]",
+          "data": ";B[qm];W[lo];W[mo];W[oo];B[qo];B[kp];B[mp];W[np];B[pp];B[jq];B[mq];B[nq];W[oq];W[or];T[oo];T[np];C[oq];T[lo];T[mo];C[or]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -1371,14 +1378,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7089",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[rp];B[qq];B[op];B[np];B[mq];W[pr];W[oq];W[pp];W[po];T[pp];T[po];C[oq];C[pr]",
+          "data": ";B[qk];B[qm];W[nn];W[pn];B[qn];W[po];B[lp];B[np];B[op];W[pp];B[rp];B[mq];W[nq];W[oq];B[qq];B[mr];W[pr];T[pp];T[po];C[oq];C[pr];T[nn];T[pn];C[nq]",
           "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
@@ -1406,14 +1414,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7090",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[rq];B[pq];B[pp];B[on];W[po];W[qo];W[no];W[op];W[nq];T[no];T[op];T[nq];C[po];C[qo]",
+          "data": ";B[pj];B[pm];B[on];W[no];W[po];W[qo];W[op];B[pp];W[nq];B[oq];B[pq];B[rq];W[nr];T[no];T[op];T[nq];C[po];C[qo];T[nr]",
           "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",
@@ -1441,14 +1450,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7091",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[pn];B[qm];B[op];B[np];B[mp];W[no];W[oo];W[qo];W[pp];W[pq];T[qo];T[pp];T[pq];C[no];C[oo]",
+          "data": ";B[qj];B[qm];B[pn];B[rn];W[mo];W[no];W[oo];W[qo];B[lp];B[mp];B[np];B[op];W[pp];W[pq];B[or];T[qo];T[pp];T[pq];C[no];C[oo];C[mo]",
           "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
@@ -1476,14 +1486,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7092",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qp];B[po];B[np];B[mp];B[mq];W[nq];W[oq];W[op];W[no];W[on];C[no];C[on];T[op];T[oq];T[nq]",
+          "data": ";B[qj];B[qm];W[on];W[lo];W[mo];W[no];B[po];B[kp];B[mp];B[np];W[op];B[qp];B[mq];W[nq];W[oq];B[qq];B[mr];C[no];C[on];T[op];T[oq];T[nq];C[lo];C[mo]",
           "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",
@@ -1511,14 +1522,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7093",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qp];B[qq];B[pq];B[oq];B[mp];B[lo];W[no];W[op];W[pp];W[nq];W[nr];T[no];T[op];T[pp];C[nq];C[nr]",
+          "data": ";W[qn];W[no];W[qo];B[ro];B[mp];W[op];W[pp];B[qp];B[kq];W[nq];B[oq];B[pq];B[qq];W[nr];T[no];T[op];T[pp];C[nq];C[nr];T[qo];T[qn]",
           "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
@@ -1546,14 +1558,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7094",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[pp];B[qp];B[qn];B[nq];B[mq];W[pr];W[oq];W[np];W[oo];T[pr];T[oq];C[np];C[oo]",
+          "data": ";B[qk];B[qn];W[oo];B[lp];W[mp];W[np];B[pp];B[lq];B[mq];B[nq];W[oq];B[qq];W[nr];W[pr]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -1581,14 +1594,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7095",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백△와 백◎를 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qp];B[qq];B[pq];B[oq];B[no];B[nm];W[op];W[pp];W[pn];W[nq];W[mp];W[lq];T[lq];T[mp];T[nq];C[op];C[pp];C[pn]",
+          "data": ";B[pl];B[nm];W[pn];B[no];W[qo];W[mp];W[op];W[pp];B[qp];W[jq];W[nq];B[oq];B[pq];B[qq]",
           "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
@@ -1616,14 +1630,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7096",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백을 끊어보세요.\r\n\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";W[pq];W[qp];W[po];B[qo];B[qn];B[op];B[oq];T[pq];T[qp];C[po]",
+          "data": ";B[qk];B[pl];W[om];B[pm];W[pn];B[qn];W[po];B[qo];B[op];W[qp];B[lq];B[oq];W[pq]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -1651,14 +1666,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7097",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백을 끊어보세요.\r\n\r\n",
+          "question": "백△와 백◎를 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[pq];B[qq];B[oo];B[on];B[pm];W[qp];W[po];W[op];W[np];T[np];T[op];C[po];C[qp]",
+          "data": ";B[pm];B[on];B[oo];W[po];W[ro];W[lp];W[np];W[op];W[qp];B[rp];B[pq];B[qq];B[rq]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -1686,14 +1702,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7098",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백을 끊어보세요.\r\n\r\n",
+          "question": "백을 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";W[rr];W[qq];W[rp];W[pp];W[op];B[pq];B[oq];B[nq];B[qo];B[ro]",
+          "data": ";B[qk];B[qm];W[nn];W[pn];B[qo];B[ro];B[so];W[op];W[pp];W[rp];B[sp];B[nq];B[oq];B[pq];W[qq];W[sq];B[pr];W[rr]",
           "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
@@ -1721,14 +1738,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7099",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백을 끊어보세요.\r\n\r\n",
+          "question": "백을 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";W[qp];W[qq];W[pq];W[op];W[np];W[mp];W[nn];B[on];B[po];B[mq];B[nq];B[oq];B[pr];B[qr]",
+          "data": ";B[qk];W[nn];B[qn];B[rn];B[po];W[ro];B[lp];W[mp];W[np];W[op];W[qp];B[kq];B[mq];B[nq];B[oq];W[pq];W[qq];B[pr];B[qr]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -1756,14 +1774,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7100",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백을 끊어보세요.\r\n\r\n",
+          "question": "백을 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qp];B[qo];B[oq];B[nr];W[pp];W[qq];W[pr];C[pp];T[pr];T[qq]",
+          "data": ";B[pm];W[on];B[pn];B[lo];W[po];B[qo];W[pp];B[qp];B[lq];B[oq];W[qq];W[pr];C[pp];T[pr];T[qq];C[on];C[po]",
           "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
@@ -1791,14 +1810,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7101",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백을 끊어보세요.\r\n\r\n",
+          "question": "백을 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";W[qs];W[qr];W[pq];W[oq];W[qp];B[rr];B[rq];B[pr];B[or];B[nq];B[np];T[qp];T[pq];T[oq];C[qr];C[qs]",
+          "data": ";B[ql];W[mn];W[on];B[qn];W[po];B[np];W[qp];B[nq];W[oq];W[pq];B[rq];B[or];B[pr];W[qr];B[rr];W[qs]",
           "answer1": ";B[qq]",
           "answer2": "",
           "answer3": "",
@@ -1826,14 +1846,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7102",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백을 끊어보세요.\r\n\r\n",
+          "question": "백을 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[rq];B[qr];B[pr];B[op];B[qo];W[pq];W[or];W[nq];W[mr]",
+          "data": ";B[ql];B[qo];B[op];B[rp];W[jq];W[mq];W[nq];W[pq];W[qq];B[rq];W[or];B[pr];B[qr]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -1861,14 +1882,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7103",
           "type": "3",
-          "question": "2. 끊음-들여다 본 곳을 끊음\r\n흑이 둘 차례입니다. 백을 끊어보세요.\r\n\r\n",
+          "question": "백을 끊어보세요.",
           "hint": "들여다 본 곳을 상대방이 연결하지 않으면 끊어야 합니다.",
-          "data": ";B[qo];B[pp];B[or];B[nr];B[mq];W[oq];W[pr];W[qq];W[rp];W[rr]",
+          "data": ";B[ql];B[qo];B[ro];W[mp];W[np];B[pp];W[rp];B[jq];B[mq];W[oq];W[qq];B[nr];B[or];W[pr];W[rr]",
           "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
@@ -1896,13 +1918,52 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
+        },
+        {
+          "code": "teacher_mx174m68_69908jxe_0",
+          "type": "3",
+          "question": "백을 끊어보세요.",
+          "hint": "",
+          "data": ";B[pl];W[nm];B[pn];W[no];B[kp];B[mp];B[pp];W[nq];B[qq];W[kr];W[pr]",
+          "answer1": ";B[np]",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "B",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 27,
+          "no": 27,
+          "name": "27번 문제",
+          "answerMode": "unordered"
+        },
+        {
+          "code": "teacher_mx174m68_8x27yhs5_1",
+          "type": "3",
+          "question": "백을 끊어보세요.",
+          "hint": "",
+          "data": ";B[qn];W[mo];B[no];W[mp];W[op];B[qp];W[jq];W[nq];B[oq];B[pq];W[mr];B[nr]",
+          "answer1": ";B[np]",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "B",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 28,
+          "no": 28,
+          "name": "28번 문제",
+          "answerMode": "unordered"
         }
       ],
       "code": "s17_logic_03_02",
-      "title": "2. 끊음-들여다 본 곳을 끊음",
-      "problemCount": 26,
-      "problemsCount": 26
+      "title": "2. 끊음-들여다 본 곳을 끊음 (28제)",
+      "problemCount": 28,
+      "problemsCount": 28
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -13953,8 +14014,8 @@
     }
   ],
   "code": "std30_s17_logic_03",
-  "_buildVer": "s17-logic-b03-v2-ch01-edited",
+  "_buildVer": "s17-logic-b03-v3-ch02-edited",
   "chapterCount": 16,
-  "totalProblems": 393,
-  "problemCount": 393
+  "totalProblems": 395,
+  "problemCount": 395
 }
