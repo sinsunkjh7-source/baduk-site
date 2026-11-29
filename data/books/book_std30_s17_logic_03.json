@@ -6554,17 +6554,17 @@
       "series": "📘 논리바둑시리즈 (복제본)",
       "book": "논리바둑 3",
       "bookCode": "std30_s17_logic_03",
-      "chapter": "8. 수상전-2궁, 3궁 수 줄이기",
+      "chapter": "8. 수상전-2궁, 3궁 수 줄이기 (28제)",
       "chapterCode": "s17_logic_03_08",
       "problems": [
         {
           "code": "7232",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";W[sr];W[rr];W[qr];W[qs];W[pq];W[oq];W[nr];B[ps];B[pr];B[qq];B[rq];B[sq];B[pp];B[qo];T[ps];T[pr];C[qs];C[qr];C[rr];C[sr]",
-          "answer1": ";B[rs]",
-          "answer2": ";B[ss]",
+          "data": ";B[oo];B[mp];B[np];W[lq];W[mq];W[nq];B[oq];B[pq];B[qq];B[rq];B[sq];W[kr];B[mr];B[nr];W[or];W[pr];W[qr];W[rr];B[sr];B[ns];W[os];W[rs];B[ss];T[ns];T[nr];C[os];C[or];C[pr];C[qr];T[mr];C[rr];C[rs]",
+          "answer1": ";B[ps];W[lr];B[qs]",
+          "answer2": ";B[qs];W[lr];B[ps]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -6590,16 +6590,18 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7233",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";W[sr];W[rr];W[qs];W[qr];W[qq];W[pp];W[op];W[oq];W[nr];B[ps];B[pq];B[pr];B[sq];B[rq];B[qp];B[ro];B[po];T[ps];T[pr];T[pq];C[sr];C[rr];C[qq];C[qr];C[qs]",
-          "answer1": ";B[rs]",
-          "answer2": ";B[ss]",
+          "data": ";B[pn];W[oo];B[po];B[ro];W[op];W[pp];B[qp];W[nq];W[oq];B[pq];W[qq];B[rq];B[sq];W[mr];B[nr];B[or];B[pr];W[qr];W[rr];W[sr];B[ps];W[qs];T[ps];T[pr];T[pq];C[sr];C[rr];C[qq];C[qr];C[qs];T[nr];T[or]",
+          "answer1": ";B[rs];W[ns];B[ss]",
+          "answer2": ";B[ss];W[ns];B[rs]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -6625,16 +6627,18 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7234",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[rr];B[rq];B[qp];B[pp];B[op];B[np];B[nq];B[nr];B[ns];W[os];W[or];W[oq];W[pq];W[qq];W[qr];W[qs];W[sq];W[rp];W[qo];W[rn];T[rs];T[rr];T[rq];C[os];C[or];C[oq];C[pq];C[qq];C[qr];C[qs]",
-          "answer1": ";B[pr]",
-          "answer2": ";B[ps]",
+          "data": ";W[mm];W[qn];W[mo];W[ro];B[lp];W[mp];B[np];B[op];B[pp];W[qp];B[kq];B[mq];W[nq];W[oq];W[pq];B[qq];W[rq];B[mr];W[nr];W[pr];B[qr];B[ms];W[ns];W[ps];B[qs];T[qs];T[qr];T[qq];C[ns];C[nr];C[nq];C[oq];C[pq];C[pr];C[ps]",
+          "answer1": ";B[or];W[rr];B[os]",
+          "answer2": ";B[os];W[rr];B[or]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -6660,17 +6664,18 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7235",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[rr];B[qr];B[pq];B[oq];B[nq];B[mq];B[lq];B[lr];B[ls];W[ms];W[mr];W[nr];W[or];W[pr];W[ps];W[qs];W[qq];W[rq];W[qo];T[rs];T[rr];T[qr];C[qs];C[ps];C[pr];C[or];C[nr];C[mr];C[ms]",
-          "answer1": ";B[os]",
-          "answer2": ";B[ns]",
-          "answer3": "",
+          "data": ";W[mo];W[oo];W[qo];W[lp];B[kq];W[lq];B[mq];B[nq];B[oq];B[pq];W[qq];W[rq];B[jr];B[lr];W[mr];W[nr];W[or];W[pr];B[qr];B[rr];B[ls];W[ms];W[ps];W[qs];B[rs];T[rs];T[rr];T[qr];C[qs];C[ps];C[pr];C[or];C[nr];C[mr];C[ms]",
+          "answer1": ";B[os];W[sr];B[ns]",
+          "answer2": ";B[ns];W[sr];B[os]",
           "answer4": "",
           "answer5": "",
           "sample": "",
@@ -6695,16 +6700,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7236",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";W[qs];W[rs];W[rr];W[rq];W[sq];W[qp];W[pp];W[oq];W[or];B[ps];B[pr];B[qr];B[qq];B[rp];B[sp];B[qo];B[rn];T[ps];T[pr];T[qr];T[qq];C[qs];C[rs];C[rr];C[rq];C[sq]",
-          "answer1": ";B[sr]",
-          "answer2": ";B[ss]",
+          "data": ";B[rm];B[qn];W[po];W[qo];B[ro];B[so];W[op];B[qp];W[rp];B[sp];W[oq];B[pq];B[qq];W[rq];W[sq];W[or];B[pr];W[qr];W[rr];B[ps];B[qs];W[rs];T[pr];T[pq];T[qq];T[qp];C[qr];C[rr];C[rq];C[rp];T[ps];T[qs];C[sq];C[rs]",
+          "answer1": ";B[sr];W[os];B[ss]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -6730,16 +6736,19 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[ss];W[os];B[sr]"
         },
         {
           "code": "7237",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[qs];B[qr];B[qq];B[pq];B[op];B[oo];B[nq];B[mq];B[lq];B[lr];B[ls];W[ms];W[mr];W[nr];W[or];W[oq];W[pr];W[ps];W[pp];W[qp];W[rq];W[ro];T[pq];T[qq];T[qr];T[qs];C[ps];C[pr];C[oq];C[or];C[nr];C[mr];C[ms]",
-          "answer1": ";B[os]",
-          "answer2": ";B[ns]",
+          "data": ";B[no];W[qo];B[np];W[op];W[pp];B[kq];B[lq];B[mq];W[nq];B[oq];B[pq];W[qq];W[rq];W[sq];B[kr];W[lr];W[mr];W[nr];W[or];B[pr];B[qr];B[rr];W[sr];B[ks];W[ls];W[os];B[ps];T[oq];T[pq];T[pr];T[ps];C[os];C[or];C[nq];C[nr];C[mr];C[lr];C[ls];T[qr];T[rr]",
+          "answer1": ";B[ns];W[rs];B[ms]",
+          "answer2": ";B[ms];W[rs];B[ns]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -6765,16 +6774,18 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7238",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[qs];B[qr];B[qq];B[rq];B[pp];B[op];B[np];B[mp];B[mq];B[mr];B[ms];W[ns];W[nr];W[nq];W[oq];W[pq];W[pr];W[ps];W[qp];W[rp];W[sq];W[sr];W[po];W[qn];T[qs];T[qr];T[qq];T[rq];C[ps];C[pr];C[pq];C[oq];C[nq];C[nr];C[ns]",
-          "answer1": ";B[or]",
-          "answer2": ";B[os]",
+          "data": ";B[mn];W[pn];W[oo];B[mp];B[np];B[op];W[pp];W[qp];B[lq];W[mq];W[nq];W[oq];B[pq];B[qq];W[rq];B[lr];W[mr];W[or];B[pr];W[rr];B[ls];W[ms];W[os];B[ps];T[ps];T[pr];T[pq];T[qq];C[os];C[or];C[oq];C[nq];C[mq];C[mr];C[ms]",
+          "answer1": ";B[nr];W[qr];B[ns]",
+          "answer2": ";B[ns];W[qr];B[nr]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -6800,16 +6811,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "7239",
-          "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "type": "1",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[rr];B[rq];B[qp];B[pp];B[op];B[np];B[nq];B[mr];B[ms];B[lq];B[ps];W[ns];W[nr];W[or];W[oq];W[pq];W[qq];W[qr];W[qs];W[sq];W[rp];W[qo];W[rn];T[rs];T[rr];T[rq];C[ns];C[nr];C[or];C[oq];C[pq];C[qq];C[qr];C[qs]",
+          "data": ";W[pm];B[on];W[pn];W[rn];B[oo];B[po];W[qo];B[np];W[op];B[pp];B[qp];W[rp];B[lq];B[nq];W[oq];W[pq];W[qq];B[rq];W[sq];B[mr];W[nr];W[or];W[qr];B[rr];B[ls];W[ms];W[ns];B[ps];W[qs];B[rs];T[rs];T[rr];T[rq];C[ns];C[nr];C[or];C[oq];C[pq];C[qq];C[qr];C[qs];C[op];C[ms]",
           "answer1": ";B[os]",
-          "answer2": ";B[pr]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -6835,14 +6847,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[pr]"
         },
         {
           "code": "7240",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[ss];B[ps];B[pr];B[pq];B[qq];B[rp];B[sp];B[qo];B[rn];W[sq];W[rq];W[rr];W[qr];W[qs];W[qp];W[pp];W[op];W[nq];W[or];T[ps];T[pr];T[pq];T[qq];C[qs];C[qr];C[rr];C[rq];C[sq]",
+          "data": ";B[pm];W[on];B[pn];B[rn];W[no];W[po];B[qo];W[op];W[pp];W[qp];B[rp];B[sp];W[nq];B[oq];B[pq];B[qq];W[rq];W[sq];W[nr];B[pr];W[qr];W[rr];B[ps];W[qs];B[ss];T[ps];T[pr];T[pq];T[qq];C[qs];C[qr];C[rr];C[rq];C[sq];T[oq]",
           "answer1": ";B[sr]",
           "answer2": ";B[rs]",
           "answer3": "",
@@ -6870,16 +6885,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7241",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[rr];B[rq];B[qp];B[pp];B[op];B[np];B[nq];B[mr];B[ms];B[lq];B[ps];W[ns];W[nr];W[or];W[oq];W[pq];W[qq];W[qr];W[qs];W[rp];W[sq];W[qo];W[rn];T[rs];T[rr];T[rq];C[ns];C[nr];C[or];C[oq];C[pq];C[qq];C[qr];C[qs]",
-          "answer1": ";B[pr]",
-          "answer2": ";B[os]",
+          "data": ";W[qn];W[po];W[ro];B[mp];B[np];B[op];B[pp];W[qp];B[kq];B[mq];W[nq];W[oq];W[pq];B[qq];W[rq];B[lr];W[mr];W[nr];W[pr];B[qr];B[ks];W[ls];W[ms];B[os];W[ps];B[qs];T[qs];T[qr];T[qq];C[ms];C[mr];C[nr];C[nq];C[oq];C[pq];C[pr];C[ps];C[ls]",
+          "answer1": ";B[or]",
+          "answer2": ";B[ns]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -6905,16 +6921,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7242",
-          "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "type": "1",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[sq];B[rq];B[qp];B[ro];B[po];B[pq];B[oq];B[or];B[os];W[qq];W[ps];W[pr];W[qr];W[rr];W[sr];W[pp];W[op];W[np];W[nq];W[mr];T[os];T[or];T[oq];T[pq];C[qq];C[sr];C[rr];C[qr];C[pr];C[ps]",
-          "answer1": ";B[ss]",
-          "answer2": ";B[qs]",
+          "data": ";B[pn];W[mo];W[oo];B[po];B[ro];W[op];W[pp];B[qp];W[kq];W[mq];W[nq];B[oq];B[pq];W[qq];B[rq];B[sq];W[lr];B[mr];B[nr];B[or];W[pr];W[qr];W[rr];W[sr];B[os];W[ps];B[rs];T[os];T[or];T[oq];T[pq];C[qq];C[sr];C[rr];C[qr];C[pr];C[ps];T[mr];T[nr]",
+          "answer1": ";B[qs]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -6940,14 +6956,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[ss]"
         },
         {
           "code": "7243",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[sr];B[rq];B[qr];B[qs];B[rs];B[pq];B[oq];B[nq];B[mq];B[lq];B[ns];B[kr];B[ks];B[jr];B[jq];W[ls];W[lr];W[mr];W[nr];W[or];W[pr];W[ps];W[kq];W[kp];W[lp];W[mp];W[qq];W[qp];W[pp];T[lq];T[mq];T[nq];T[oq];T[pq];C[ls];C[lr];C[mr];C[nr];C[or];C[pr];C[ps]",
+          "data": ";W[ko];W[lo];W[mo];B[jp];W[kp];B[lp];W[mp];W[pp];W[qp];W[rp];B[jq];W[kq];B[lq];B[mq];B[nq];B[oq];B[pq];W[qq];B[rq];B[jr];B[kr];W[lr];W[mr];W[nr];W[or];W[pr];B[qr];B[sr];B[js];W[ks];W[ls];B[ns];W[ps];B[qs];B[rs];T[lq];T[mq];T[nq];T[oq];T[pq];C[ls];C[lr];C[mr];C[nr];C[or];C[pr];C[ps];T[lp];C[ks]",
           "answer1": ";B[os]",
           "answer2": ";B[ms]",
           "answer3": "",
@@ -6975,16 +6994,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7244",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[rr];B[sr];B[qq];B[pq];B[oq];B[nq];B[mq];B[mr];B[ms];W[ns];W[nr];W[or];W[pr];W[qr];W[qs];W[rq];W[rp];W[qo];T[sr];T[rr];T[rs];C[qs];C[qr];C[pr];C[or];C[nr];C[ns]",
-          "answer1": ";B[ps]",
-          "answer2": ";B[os]",
+          "data": ";W[lo];W[no];W[qo];W[pp];B[lq];B[mq];B[nq];B[oq];B[pq];W[qq];W[rq];W[sq];B[lr];W[mr];W[nr];W[or];W[pr];B[qr];B[rr];B[ls];W[ms];W[ps];B[qs];T[rr];T[qr];T[qs];C[ps];C[pr];C[or];C[nr];C[mr];C[ms]",
+          "answer1": ";B[os]",
+          "answer2": ";B[ns]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -7010,16 +7030,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7245",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[rr];B[rq];B[qq];B[pp];B[op];B[oq];B[nq];B[mq];B[lq];B[lr];B[ls];B[os];W[ms];W[mr];W[nr];W[or];W[pr];W[pq];W[qr];W[qs];W[qp];W[rp];W[sq];W[po];W[qn];T[rs];T[rr];T[rq];T[qq];C[ms];C[mr];C[nr];C[or];C[pq];C[pr];C[qr];C[qs]",
-          "answer1": ";B[ps]",
-          "answer2": ";B[ns]",
+          "data": ";W[nn];W[pn];B[ko];B[no];W[oo];B[lp];B[np];B[op];W[pp];W[qp];W[rp];B[kq];W[lq];B[mq];B[nq];W[oq];B[pq];B[qq];W[rq];W[sq];B[kr];W[lr];W[mr];W[nr];W[or];W[pr];B[qr];B[rr];B[sr];B[ks];W[ls];B[ns];W[ps];B[qs];T[qs];T[qr];T[qq];T[pq];C[ls];C[lr];C[mr];C[nr];C[oq];C[or];C[pr];C[ps];C[lq];T[rr];T[sr]",
+          "answer1": ";B[os]",
+          "answer2": ";B[ms]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -7045,14 +7066,15 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7246",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[rr];B[rq];B[sq];B[qp];B[pp];B[op];B[np];B[nq];B[nr];B[ns];W[os];W[or];W[oq];W[pq];W[qq];W[qr];W[qs];W[rp];W[sp];W[rn];W[qo];W[po];T[rs];T[rr];T[rq];T[sq];C[qs];C[qr];C[qq];C[pq];C[oq];C[or];C[os]",
+          "data": ";W[rn];W[po];W[qo];B[np];B[op];B[pp];B[qp];W[rp];W[sp];B[nq];B[oq];W[pq];W[qq];B[rq];B[sq];B[mr];W[nr];W[or];W[qr];B[rr];B[ms];B[ns];W[os];W[qs];B[rs];T[rs];T[rr];T[rq];T[sq];C[qs];C[qr];C[qq];C[pq];C[or];C[os];C[nr]",
           "answer1": ";B[pr]",
           "answer2": ";B[ps]",
           "answer3": "",
@@ -7080,16 +7102,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7247",
-          "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "type": "1",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[sq];B[rq];B[qq];B[pp];B[po];B[ro];B[oq];B[or];B[os];B[nq];B[mq];B[mr];B[ms];W[ps];W[pr];W[pq];W[qr];W[rr];W[sr];W[op];W[np];W[mp];W[lp];W[lq];W[lr];W[ls];T[ms];T[mr];T[mq];T[nq];T[oq];T[or];T[os];C[ps];C[pr];C[pq];C[qr];C[rr];C[sr]",
-          "answer1": ";B[qs]",
-          "answer2": ";B[ss]",
+          "data": ";B[oo];B[qo];W[kp];W[lp];W[mp];W[np];B[op];W[kq];B[lq];B[mq];B[nq];W[oq];B[pq];B[qq];B[rq];B[sq];W[jr];B[kr];B[lr];B[nr];W[or];W[pr];W[qr];W[rr];B[sr];W[js];W[ks];B[ls];B[ns];W[os];W[rs];B[ss];T[ls];T[lr];T[lq];T[mq];T[nq];T[nr];T[ns];C[os];C[or];C[oq];C[pr];C[qr];C[rr];T[kr];C[rs]",
+          "answer1": ";B[ps]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -7115,14 +7137,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[qs]"
         },
         {
           "code": "7248",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[sr];B[rr];B[qr];B[qs];B[pq];B[oq];B[nq];B[mq];B[lq];B[kq];B[kr];B[ks];W[ls];W[lr];W[mr];W[nr];W[or];W[pr];W[ps];W[qq];W[rq];W[sq];W[pp];W[qo];B[ns];T[sr];T[rr];T[qr];T[qs];C[ls];C[lr];C[mr];C[nr];C[or];C[pr];C[ps]",
+          "data": ";W[on];B[no];W[oo];W[ro];B[kp];B[np];B[op];W[pp];W[qp];B[lq];B[mq];W[nq];W[oq];B[pq];B[qq];W[rq];W[sq];B[kr];W[lr];W[mr];W[nr];W[or];W[pr];B[qr];B[rr];B[sr];B[ks];W[ls];B[ns];W[ps];B[qs];T[sr];T[rr];T[qr];T[qs];C[ls];C[lr];C[mr];C[nr];C[or];C[pr];C[ps];C[nq];C[oq];T[pq];T[qq]",
           "answer1": ";B[os]",
           "answer2": ";B[ms]",
           "answer3": "",
@@ -7150,16 +7175,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7249",
-          "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백◎를 잡아보세요.\r\n\r\n",
+          "type": "1",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[sr];B[sq];B[rq];B[qq];B[qr];B[qs];B[pp];B[np];B[op];B[mp];B[mq];B[lr];B[ls];B[kq];B[os];W[ms];W[mr];W[nr];W[nq];W[oq];W[pq];W[pr];W[ps];W[rs];W[qp];W[rp];W[sp];W[po];W[qn];T[sr];T[sq];T[rq];T[qq];T[qr];T[qs];C[ps];C[pr];C[pq];C[oq];C[nq];C[nr];C[mr];C[ms]",
-          "answer1": ";B[or]",
-          "answer2": ";B[ns]",
+          "data": ";W[qn];W[po];B[kp];B[mp];B[np];B[op];B[pp];W[qp];W[rp];W[sp];B[lq];W[mq];W[nq];W[oq];W[pq];B[qq];B[rq];B[sq];B[lr];W[mr];W[or];W[pr];B[qr];B[ls];W[ms];B[ns];W[ps];B[qs];W[rs];T[sq];T[rq];T[qq];T[qr];T[qs];C[ps];C[pr];C[pq];C[oq];C[nq];C[mr];C[ms];C[mq];C[or]",
+          "answer1": ";B[nr]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -7185,16 +7210,18 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[os]"
         },
         {
           "code": "7250",
-          "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시) \r\n\r\n",
+          "type": "1",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[qs];B[qr];B[pq];B[oq];B[nq];B[mq];B[lq];B[lr];B[ls];W[ms];W[mr];W[nr];W[or];W[pr];W[ps];W[qq];W[rq];W[qo];T[rs];T[qs];T[qr];C[ms];C[mr];C[nr];C[or];C[pr];C[ps]",
-          "answer1": ";B[os];W[rr];B[ns]",
-          "answer2": ";B[ns];W[rr];B[os]",
+          "data": ";W[po];B[kq];B[lq];B[mq];B[nq];B[oq];W[pq];W[qq];B[jr];W[kr];W[lr];W[mr];W[nr];W[or];B[pr];W[rr];B[js];W[ks];W[ns];B[os];B[ps];B[qs];T[qs];T[ps];T[pr];C[lr];C[mr];C[nr];C[or];T[os];C[kr];C[ks];C[ns]",
+          "answer1": ";B[ls]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -7220,16 +7247,18 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[ms]"
         },
         {
           "code": "7251",
-          "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시) \r\n\r\n",
+          "type": "1",
+          "question": "백○의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[ps];B[pr];B[pq];B[rr];B[qp];B[rp];B[sp];B[po];B[qn];W[qs];W[qr];W[qq];W[rq];W[sq];W[ss];W[pp];W[op];W[oq];W[nr];T[ps];T[pr];T[pq];C[ss];C[qs];C[qr];C[qq];C[rq];C[sq]",
-          "answer1": ";B[sr];W[or];B[rs]",
-          "answer2": ";B[rs];W[or];B[sr]",
+          "data": ";B[no];B[oo];W[mp];W[np];W[op];B[pp];B[qp];B[rp];B[sp];B[oq];W[pq];W[qq];W[rq];W[sq];W[nr];B[pr];W[qr];B[rr];B[ps];W[qs];W[ss];T[ps];T[pr];C[ss];C[qs];C[qr];C[qq];C[rq];C[sq];T[oq];C[pq]",
+          "answer1": ";B[sr]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -7255,16 +7284,18 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[rs]"
         },
         {
           "code": "7252",
-          "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시) \r\n\r\n",
+          "type": "1",
+          "question": "백돌의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";W[qs];W[qr];W[qq];W[sq];W[rq];W[sr];W[ss];W[pp];W[op];W[np];W[mp];W[mq];W[mr];W[ms];B[ns];B[nr];B[nq];B[oq];B[pq];B[pr];B[ps];B[qp];B[rp];B[sp];B[po];B[qn]",
-          "answer1": ";B[rr];W[or];B[rs]",
-          "answer2": ";B[rs];W[or];B[rr]",
+          "data": ";W[ol];B[ql];W[nn];W[on];B[qn];B[mo];B[po];B[kp];B[lp];B[mp];W[np];W[op];W[pp];B[qp];B[rp];B[jq];W[kq];W[lq];W[mq];B[nq];B[oq];B[pq];W[qq];W[rq];B[jr];W[kr];W[mr];B[nr];B[pr];W[qr];W[sr];B[js];W[ks];W[ms];B[ns];B[ps];W[qs];W[rs]",
+          "answer1": ";B[lr]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -7290,16 +7321,18 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[ls]"
         },
         {
           "code": "7253",
-          "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시) \r\n\r\n",
+          "type": "1",
+          "question": "백돌의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[qs];B[qr];B[rr];B[rq];B[sq];B[qp];B[pp];B[op];B[np];B[mp];B[mq];B[lr];B[ls];W[ms];W[mr];W[nr];W[nq];W[oq];W[pq];W[qq];W[pr];W[ps];W[rp];W[sp];W[qo];W[rn];W[ss];B[os]",
-          "answer1": ";B[or];W[sr];B[ns]",
-          "answer2": ";B[ns];W[sr];B[or]",
+          "data": ";W[pm];W[rn];W[qo];B[lp];B[np];B[op];B[pp];B[qp];W[rp];W[sp];B[mq];W[nq];W[oq];W[pq];W[qq];B[rq];B[sq];B[lr];W[mr];B[or];W[pr];B[qr];B[rr];B[ls];W[ms];W[ns];W[ps];B[qs];W[ss]",
+          "answer1": ";B[os]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -7325,14 +7358,17 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[nr]"
         },
         {
           "code": "7254",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백을 잡아보세요. \r\n\r\n",
+          "question": "백돌의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[rr];B[rq];B[sp];B[rp];B[qp];B[pq];B[oq];W[sr];W[qs];W[qr];W[qq];W[pp];W[po];W[qo];W[ro];W[so];T[rs];T[rr];T[rq];T[qp];T[rp];T[sp];C[qq];C[qr];C[qs]",
+          "data": ";W[qm];W[rn];W[sn];W[po];W[qo];B[ro];W[so];W[lp];B[np];W[pp];B[qp];B[rp];B[sp];W[mq];B[oq];B[pq];W[qq];B[rq];W[mr];W[qr];B[rr];W[sr];W[ns];W[qs];B[rs]",
           "answer1": ";B[pr]",
           "answer2": ";B[ps]",
           "answer3": "",
@@ -7360,16 +7396,16 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true
         },
         {
           "code": "7255",
-          "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시) \r\n\r\n",
+          "type": "1",
+          "question": "백돌의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[rs];B[rr];B[qr];B[qq];B[pp];B[op];B[np];B[mp];B[mq];B[mr];B[ms];W[ns];W[nr];W[nq];W[oq];W[pq];W[pr];W[ps];W[qs];W[qp];W[rp];W[rq];T[rr];T[rs];T[qr];T[qq];C[qs];C[ps];C[pr];C[pq];C[oq];C[nq];C[nr];C[ns]",
-          "answer1": ";B[or];W[sr];B[os]",
-          "answer2": ";B[os];W[sr];B[or]",
+          "data": ";B[qn];W[rn];B[qo];W[ro];B[mp];B[np];B[op];B[pp];W[qp];W[rp];B[lq];W[mq];W[nq];W[oq];W[pq];B[qq];W[rq];B[kr];B[mr];W[nr];W[pr];B[qr];B[ms];W[ns];W[ps];B[qs];B[rs];T[rs];T[qr];T[qq];C[ps];C[pr];C[pq];C[oq];C[nq];C[nr];C[ns];C[mq];T[qs]",
+          "answer1": ";B[or]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -7395,18 +7431,18 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[os]"
         },
         {
           "code": "7256",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시) \r\n\r\n",
+          "question": "백돌의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[sr];B[rr];B[qr];B[qs];B[pq];B[oq];B[nq];B[mq];B[lr];B[kq];W[ms];W[mr];W[nr];W[or];W[pr];W[ps];W[qq];W[rq];W[qo];W[ro]",
-          "answer1": ";B[ls];W[sq];B[ns]",
-          "answer2": ";B[ns];W[sq];B[ls]",
-          "answer3": ";B[os];W[sq];B[ls]",
-          "answer4": ";B[ls];W[sq];B[os]",
+          "data": ";W[pm];B[no];W[po];B[lp];B[mp];B[jq];B[lq];W[mq];B[nq];B[oq];W[pq];W[qq];W[rq];W[sq];B[kr];W[lr];W[mr];W[nr];W[or];B[pr];B[qr];B[rr];W[ls];W[os];B[ps]",
+          "answer1": ";B[ks];W[sr];B[ms]",
           "answer5": "",
           "sample": "",
           "answer": "",
@@ -7430,18 +7466,20 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[ks];W[sr];B[ns]",
+          "answer3": ";B[ms];W[sr];B[ks]",
+          "answer4": ";B[ns];W[sr];B[ks]"
         },
         {
           "code": "7257",
           "type": "3",
-          "question": "8. 수상전-2궁, 3궁 수 줄이기\r\n흑이 둘 차례입니다. 백을 잡아보세요. (3수 표시) \r\n\r\n",
+          "question": "백돌의 수를 줄여서 백돌을 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
-          "data": ";B[qs];B[qr];B[rr];B[rq];B[sq];B[os];B[qp];B[pp];B[op];B[np];B[mp];B[mq];B[lr];B[kq];W[ms];W[mr];W[nr];W[nq];W[oq];W[pq];W[qq];W[pr];W[ps];W[ss];W[rp];W[ro];W[qo];W[po]",
-          "answer1": ";B[ls];W[sp];B[or]",
-          "answer2": ";B[or];W[sp];B[ls]",
-          "answer3": ";B[ns];W[sp];B[ls]",
-          "answer4": ";B[ls];W[sp];B[ns]",
+          "data": ";W[oo];W[po];W[qo];B[lp];B[mp];B[np];B[op];B[pp];W[qp];W[rp];W[sp];B[jq];B[lq];W[mq];W[nq];W[oq];W[pq];B[qq];B[rq];B[kr];W[lr];W[mr];W[or];B[pr];B[qr];W[ls];B[ns];W[os];B[ps];W[rs]",
+          "answer1": ";B[ks];W[sq];B[nr];W[rr];B[ms]",
           "answer5": "",
           "sample": "",
           "answer": "",
@@ -7465,13 +7503,64 @@
             "auto": "false",
             "size": "4",
             "start": "BA"
-          }
+          },
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[ks];W[sq];B[ms];W[rr];B[nr]",
+          "answer3": ";B[nr];W[sq];B[ks];W[rr];B[ms]",
+          "answer4": ";B[ms];W[sq];B[ks];W[rr];B[nr]"
+        },
+        {
+          "code": "teacher_mx1kdjm6_ds6o8tim_0",
+          "type": "1",
+          "question": "백돌의 수를 줄여서 백돌을 잡아보세요.",
+          "hint": "",
+          "data": ";W[qj];W[rj];W[sj];W[pk];B[qk];B[rk];B[sk];W[pl];B[ql];W[nm];W[pm];B[qm];B[rm];B[sm];W[mn];B[on];B[pn];W[qn];W[rn];W[sn];B[oo];W[po];B[ro];W[lp];W[mp];W[np];B[op];W[pp];W[qp];W[rp];W[sp];W[lq];B[mq];B[nq];B[oq];W[pq];B[qq];B[rq];B[sq];W[or];B[pr];B[rr];B[qs]",
+          "answer1": ";B[qo]",
+          "answer2": ";B[so]",
+          "answer3": "",
+          "answer4": "",
+          "answer5": "",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "BA",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 27,
+          "no": 27,
+          "name": "27번 문제",
+          "answerMode": "sequence"
+        },
+        {
+          "code": "teacher_mx1kdjm6_t80k23gs_1",
+          "type": "1",
+          "question": "백돌의 수를 줄여서 백돌을 잡아보세요.",
+          "hint": "",
+          "data": ";W[lp];W[mp];W[np];W[op];B[pp];B[qp];B[rp];B[sp];W[kq];B[lq];B[mq];B[nq];W[oq];B[pq];W[qq];W[rq];W[sq];W[kr];B[lr];B[nr];B[or];W[pr];W[qr];W[sr];W[ks];B[ls];W[ms];B[os];B[ps];W[qs];B[rs]",
+          "answer1": ";B[rr]",
+          "answer2": ";B[ss]",
+          "answer3": "",
+          "answer4": "",
+          "answer5": "",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "BA",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 28,
+          "no": 28,
+          "name": "28번 문제",
+          "answerMode": "sequence"
         }
       ],
       "code": "s17_logic_03_08",
-      "title": "8. 수상전-2궁, 3궁 수 줄이기",
-      "problemCount": 26,
-      "problemsCount": 26
+      "title": "8. 수상전-2궁, 3궁 수 줄이기 (28제)",
+      "problemCount": 28,
+      "problemsCount": 28
     },
     {
       "series": "📘 논리바둑시리즈 (복제본)",
@@ -14054,8 +14143,8 @@
     }
   ],
   "code": "std30_s17_logic_03",
-  "_buildVer": "s17-logic-b03-v9-ch07-edited",
+  "_buildVer": "s17-logic-b03-v10-ch08-edited",
   "chapterCount": 16,
-  "totalProblems": 403,
-  "problemCount": 403
+  "totalProblems": 405,
+  "problemCount": 405
 }
