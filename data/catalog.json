@@ -29617,8 +29617,8 @@
           {
             "code": "s18_think_03_05",
             "chapterCode": "s18_think_03_05",
-            "title": "5. 양단수 피하기",
-            "chapter": "5. 양단수 피하기",
+            "title": "5. 양단수 피하기 (24제)",
+            "chapter": "5. 양단수 피하기 (24제)",
             "problemCount": 24,
             "count": 24
           },
@@ -29689,7 +29689,7 @@
         ],
         "bookCode": "std30_s18_think_03",
         "file": "book_std30_s18_think_03.json",
-        "_buildVer": "s18-think-b03-v4-ch04-edited",
+        "_buildVer": "s18-think-b03-v5-ch05-edited",
         "problemCount": 312
       },
       {
