@@ -43,7 +43,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로는 돌이 살아가는 길을 말합니다. 활로가 하나 남으면 '단수'라고 하고, 하나도 없으면 잡히게 됩니다.",
           "data": ";W[ss];T[ss]",
           "answer1": ";B[sr];B[rs]",
@@ -81,7 +81,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로는 돌이 살아가는 길을 말합니다. 활로가 하나 남으면 '단수'라고 하고, 하나도 없으면 잡히게 됩니다.",
           "data": ";W[ps];B[pr];T[ps]",
           "answer1": ";B[os];B[qs]",
@@ -119,7 +119,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로는 돌이 살아가는 길을 말합니다. 활로가 하나 남으면 '단수'라고 하고, 하나도 없으면 잡히게 됩니다.",
           "data": ";W[ps];T[ps];B[os]",
           "answer1": ";B[pr];B[qs]",
@@ -157,7 +157,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로는 돌이 살아가는 길을 말합니다. 활로가 하나 남으면 '단수'라고 하고, 하나도 없으면 잡히게 됩니다.",
           "data": ";W[ps];B[qs];T[ps]",
           "answer1": ";B[pr];B[os]",
@@ -195,7 +195,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "",
           "data": ";B[or];W[os]",
           "answer1": ";B[ns];B[ps]",
@@ -233,7 +233,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "",
           "data": ";B[ns];W[os]",
           "answer1": ";B[or];B[ps]",
@@ -271,7 +271,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로는 돌이 살아가는 길을 말합니다. 활로가 하나 남으면 '단수'라고 하고, 하나도 없으면 잡히게 됩니다.",
           "data": ";W[pp];B[po];B[op];T[pp]",
           "answer1": ";B[qp];B[pq]",
@@ -309,7 +309,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로는 돌이 살아가는 길을 말합니다. 활로가 하나 남으면 '단수'라고 하고, 하나도 없으면 잡히게 됩니다.",
           "data": ";W[pp];B[qp];B[op];T[pp]",
           "answer1": ";B[po];B[pq]",
@@ -347,7 +347,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로는 돌이 살아가는 길을 말합니다. 활로가 하나 남으면 '단수'라고 하고, 하나도 없으면 잡히게 됩니다.",
           "data": ";B[qp];B[rq];W[qq];T[qq]",
           "answer1": ";B[pq];B[qr]",
@@ -385,7 +385,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "",
           "data": ";B[qp];B[po];W[pp]",
           "answer1": ";B[op];B[pq]",
@@ -423,7 +423,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "",
           "data": ";W[sp];W[so];B[sn];B[rp]",
           "answer1": ";B[ro];B[sq]",
@@ -461,7 +461,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "",
           "data": ";W[sp];W[so];B[rp];B[ro]",
           "answer1": ";B[sq];B[sn]",
@@ -499,7 +499,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로 4개, 활로는 직선으로만 이어집니다.",
           "data": ";W[rr];W[sr];W[ss];W[rs];B[rq];B[sq]",
           "answer1": ";B[qr];B[qs]",
@@ -537,7 +537,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로는 돌이 살아가는 길을 말합니다. 활로가 하나 남으면 '단수'라고 하고, 하나도 없으면 잡히게 됩니다.",
           "data": ";B[rq];B[qp];B[pp];W[qq];W[pq];T[pq];T[qq];B[oq]",
           "answer1": ";B[pr];B[qr]",
@@ -575,7 +575,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로는 돌이 살아가는 길을 말합니다. 활로가 하나 남으면 '단수'라고 하고, 하나도 없으면 잡히게 됩니다.",
           "data": ";W[qq];W[qr];B[qp];B[pq];T[qr];T[qq];B[pr];B[rq]",
           "answer1": ";B[rr];B[qs]",
@@ -613,7 +613,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로 4개, 활로는 직선으로만 이어집니다.",
           "data": ";W[sr];W[rr];W[ss];W[rs];W[qs];B[rq];B[qr]",
           "answer1": ";B[ps];B[sq]",
@@ -651,7 +651,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백△의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로는 돌이 살아가는 길을 말합니다. 활로가 하나 남으면 '단수'라고 하고, 하나도 없으면 잡히게 됩니다.",
           "data": ";W[qs];W[qr];W[qq];B[pq];B[rr];B[rq];T[qq];T[qr];T[qs];B[qp];B[pr]",
           "answer1": ";B[ps];B[rs]",
@@ -689,7 +689,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로 6개, 활로는 직선으로만 이어집니다.",
           "data": ";W[ps];W[pr];W[or];W[os];W[ns];B[oq];B[pq];B[nr];B[qr]",
           "answer1": ";B[ms];B[qs]",
@@ -727,7 +727,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로 8개, 활로는 직선으로만 이어집니다.",
           "data": ";W[pp];W[po];W[pq];W[op];B[pn];B[oo];B[np];B[qo];B[qp];B[qq]",
           "answer1": ";B[pr];B[oq]",
@@ -765,7 +765,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로 8개, 활로는 직선으로만 이어집니다.",
           "data": ";W[pp];W[po];W[oo];W[op];B[on];B[pn];B[qo];B[qp];B[no];B[np]",
           "answer1": ";B[oq];B[pq]",
@@ -803,7 +803,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로 8개, 활로는 직선으로만 이어집니다.",
           "data": ";W[pp];W[qp];W[pq];W[oq];B[po];B[op];B[nq];B[or];B[pr];B[qq]",
           "answer1": ";B[rp];B[qo]",
@@ -841,7 +841,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로 9개, 활로는 직선으로만 이어집니다.",
           "data": ";W[pp];W[pq];W[oq];W[nq];B[po];B[op];B[qp];B[qq];B[pr];B[or];B[nr]",
           "answer1": ";B[np];B[mq]",
@@ -879,7 +879,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로 8개, 활로는 직선으로만 이어집니다.",
           "data": ";W[pp];W[qp];W[po];W[op];W[pq];B[pn];B[oo];B[np];B[qo];B[rp];B[pr]",
           "answer1": ";B[oq];B[qq]",
@@ -917,7 +917,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "백 돌의 활로(살아가는 길)를 모두 막아 보세요. (2곳)",
+          "question": "백의 활로(살아가는 길)를 모두 막아 보세요.",
           "hint": "활로 9개, 활로는 직선으로만 이어집니다.",
           "data": ";W[pp];W[po];W[oo];W[op];W[np];B[on];B[pn];B[qo];B[qp];B[no];B[mp];B[pq]",
           "answer1": ";B[nq];B[oq]",
