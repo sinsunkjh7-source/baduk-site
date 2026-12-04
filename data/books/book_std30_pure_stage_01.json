@@ -7,7 +7,7 @@
   "chapterCount": 15,
   "totalProblems": 325,
   "problemCount": 325,
-  "_buildVer": "std30-s16-v14-pure-3series-u05",
+  "_buildVer": "std30-s16-v15-pure-3series-u06",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -3679,7 +3679,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "",
           "data": ";W[pp];W[po];W[no];W[np];W[oq];B[op];B[oo];T[op];T[oo]",
           "answer1": ";B[on]",
@@ -3716,7 +3716,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";B[mn];B[mo];W[no];W[oo];B[po];B[np];B[op];W[pp];B[mq];W[nq];W[oq];B[mr];T[np];T[op]",
           "answer1": ";B[mp]",
@@ -3753,7 +3753,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";B[mn];W[no];B[oo];W[po];B[lp];W[np];B[op];W[pp];B[mq];B[nq];W[oq];T[op];T[oo]",
           "answer1": ";B[on]",
@@ -3790,7 +3790,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "",
           "data": ";W[no];B[oo];W[po];W[mp];B[np];B[op];W[pp];W[lq];B[mq];B[nq];W[oq];W[mr];W[nr];T[np];T[op];T[oo];T[mq];T[nq]",
           "answer1": ";B[on]",
@@ -3827,7 +3827,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";W[pm];B[nn];W[on];B[pn];W[qn];B[no];W[oo];B[po];W[qo];B[np];B[pp];W[qp];B[oq];W[pq];W[qq];B[nr];W[or];T[po];T[pp];T[pn]",
           "answer1": ";B[op]",
@@ -3864,7 +3864,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";W[po];W[np];W[op];B[lq];B[nq];B[oq];W[pq];B[nr];W[or];W[pr];W[qr];B[os];B[ps];B[qs];W[rs];T[os];T[ps];T[qs]",
           "answer1": ";B[ns]",
@@ -3901,7 +3901,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";W[mo];B[lp];B[mp];W[np];W[op];B[nq];W[oq];B[mr];B[or];W[pr];W[qr];B[ps];B[qs];W[rs];T[ps];T[qs]",
           "answer1": ";B[os]",
@@ -3938,7 +3938,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";W[nn];W[on];B[pn];W[no];B[oo];W[po];W[ro];B[mp];W[np];B[op];W[pp];B[lq];B[nq];B[pq];B[qq];T[oo];T[op]",
           "answer1": ";B[oq]",
@@ -3975,7 +3975,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "",
           "data": ";W[pn];W[oo];B[po];W[qo];B[op];B[pp];B[qp];W[rp];W[oq];W[pq];B[qq];B[rq];W[sq];W[qr];B[rr];W[sr];W[rs];T[po];T[pp];T[qp];T[op];T[qq];T[rq];T[rr]",
           "answer1": ";B[np]",
@@ -4012,7 +4012,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "단수된 곳을 이어서 활로를 늘립니다.",
           "data": ";B[on];B[qn];W[no];W[oo];B[po];W[np];B[op];B[qp];W[nq];W[oq];B[pq];W[qq];B[rq];W[pr];W[qr];B[rr];B[qs];T[pq];T[op]",
           "answer1": ";B[pp]",
@@ -4049,7 +4049,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "단수된 곳을 이어서 활로를 늘립니다.",
           "data": ";B[nm];B[om];B[pm];W[nn];B[on];W[pn];W[no];B[oo];W[po];W[mp];B[np];B[pp];W[qp];W[nq];B[oq];W[pq];W[or];T[np];T[oq];T[pp]",
           "answer1": ";B[op]",
@@ -4086,7 +4086,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "단수된 곳을 이어서 활로를 늘립니다.",
           "data": ";W[mn];B[nn];W[pn];B[mo];W[no];W[oo];B[lp];B[np];B[op];W[pp];B[mq];W[nq];B[oq];W[pq];B[mr];W[nr];W[or];B[ns];T[np];T[op];T[oq]",
           "answer1": ";B[mp]",
@@ -4123,7 +4123,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑 돌을 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";W[ko];B[mo];B[po];B[op];W[kq];W[nq];W[oq];B[pq];B[qq];W[lr];W[mr];B[nr];W[or];W[pr];B[qr];W[ls];B[ms];B[ns];B[os];B[ps];T[nr];T[ns];T[os];T[ps];T[ms]",
           "answer1": ";B[qs]",
@@ -4160,7 +4160,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "단수된 곳을 이어서 활로를 늘립니다.",
           "data": ";B[lp];B[np];B[op];B[pp];B[qp];W[kq];W[mq];W[nq];W[oq];W[pq];B[qq];W[lr];B[mr];B[nr];B[or];W[pr];B[qr];W[ls];W[ms];B[ns];B[ps];B[qs];T[ns];T[nr];T[or];T[mr]",
           "answer1": ";B[os]",
@@ -4197,7 +4197,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "단수된 곳을 이어서 활로를 늘립니다.",
           "data": ";B[nn];W[po];B[np];W[op];B[nq];W[pq];W[qq];W[rq];W[sq];B[or];W[pr];B[qr];B[rr];B[sr];B[os];B[ps];B[rs];B[ss];T[rr];T[sr];T[ss];T[qr];T[rs]",
           "answer1": ";B[qs]",
@@ -4235,7 +4235,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "단수된 곳을 이어서 활로를 늘립니다.",
           "data": ";W[nm];W[om];W[mn];B[nn];B[on];W[pn];W[qn];W[lo];B[mo];B[no];B[po];W[qo];B[lp];W[mp];W[np];B[op];B[qp];B[rp];B[oq];T[mo];T[no];T[nn];T[on]",
           "answer1": ";B[oo]",
@@ -4272,7 +4272,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";W[no];W[oo];W[po];W[np];B[op];B[pp];W[qp];W[lq];W[mq];B[nq];W[oq];B[qq];W[rq];B[mr];B[nr];B[pr];B[rr];T[op];T[pp]",
           "answer1": ";B[pq]",
@@ -4309,7 +4309,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";B[pn];B[po];W[kp];W[mp];W[np];W[op];W[pp];B[qp];B[kq];W[lq];B[mq];B[nq];B[oq];B[pq];B[kr];W[mr];W[nr];W[or];W[pr];B[qr];B[ns];B[os];B[ps];T[mq];T[nq];T[oq];T[pq]",
           "answer1": ";B[qq]",
@@ -4347,7 +4347,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";B[rm];W[on];W[qn];B[rn];W[po];B[qo];W[ro];W[np];W[op];B[pp];B[qp];W[rp];W[nq];B[oq];W[qq];B[rq];W[or];B[pr];B[rr];T[pp];T[qp];T[qo];T[oq]",
           "answer1": ";B[pq]",
@@ -4384,7 +4384,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑 돌을 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";W[on];W[no];B[oo];B[qo];B[ro];W[np];B[op];B[pp];W[qp];W[rp];W[mq];W[oq];W[pq];B[qq];W[rq];W[pr];B[qr];B[rr];B[sr];W[qs];B[rs];T[oo];T[op];T[pp]",
           "answer1": ";B[po]",
@@ -4421,7 +4421,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑 돌을 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";W[mo];W[no];W[oo];W[qo];W[lp];B[mp];B[np];B[op];W[pp];B[rp];W[lq];W[mq];B[nq];B[pq];W[qq];W[nr];B[or];B[qr];B[rr];T[mp];T[np];T[op];T[nq]",
           "answer1": ";B[oq]",
@@ -4458,7 +4458,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 이어서 활로를 늘려 구출해 보세요.",
+          "question": "단수된 흑△를 이어서 살려보세요.",
           "hint": "단수된 곳을 이어서 활로를 늘립니다.",
           "data": ";W[on];W[pn];W[no];B[oo];B[po];W[qo];B[mp];B[np];B[pp];B[qp];W[rp];W[nq];B[oq];B[pq];W[qq];W[rq];B[mr];W[or];W[pr];B[qr];B[rr];B[ps];T[oo];T[po];T[pp];T[pq];T[oq];T[qp]",
           "answer1": ";B[op]",
