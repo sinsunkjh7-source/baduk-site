@@ -7,7 +7,7 @@
   "chapterCount": 15,
   "totalProblems": 328,
   "problemCount": 328,
-  "_buildVer": "std30-s16-v2-pure-3series-u01",
+  "_buildVer": "std30-s16-v3-pure-3series-u02",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -941,8 +941,8 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_02",
       "chapterCode": "std30_pure_unit_01_02",
-      "title": "02. [규칙] 단수의 원리와 위기 돌 찾기 (24제)",
-      "chapter": "02. [규칙] 단수의 원리와 위기 돌 찾기 (24제)",
+      "title": "02. 단수 만들기",
+      "chapter": "02. 단수 만들기",
       "goal": "활로가 1개만 남은 단수 상태를 바둑판 위에서 즉시 식별하기",
       "problemCount": 24,
       "problemsCount": 24,
@@ -968,7 +968,7 @@
             "quadrant": "BR"
           },
           "type": "4",
-          "question": "백△의 활로 개수는?",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[qp];B[po];B[pq];W[pp];T[pp]",
           "answer1": "",
@@ -1004,7 +1004,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "백△가 단수(활로가 1개)면 ○, 아니면 Χ 하세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[qp];B[pq];W[qq];W[pp];T[pp]",
           "answer1": "",
@@ -1040,7 +1040,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "백△가 단수(활로가 1개)면 ○, 아니면 Χ 하세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[qp];B[po];B[pq];W[qq];W[pp];T[pp]",
           "answer1": "",
@@ -1076,7 +1076,7 @@
             "quadrant": "BR"
           },
           "type": "4",
-          "question": "백△의 활로 개수는?",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[qp];B[po];B[oo];B[pq];W[pp];W[op];T[op];T[pp]",
           "answer1": "",
@@ -1112,7 +1112,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "백△가 단수(활로가 1개)면 ○, 아니면 Χ 하세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[qq];B[pq];B[po];B[qo];W[qp];W[pp];T[pp];T[qp]",
           "answer1": "",
@@ -1148,7 +1148,7 @@
             "quadrant": "BR"
           },
           "type": "4",
-          "question": "백△의 활로 개수는?",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[rp];B[qq];B[pr];B[qo];B[po];B[op];W[qp];W[pp];W[pq];T[pq];T[pp];T[qp]",
           "answer1": "",
@@ -1184,7 +1184,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "백△가 단수(활로가 1개)면 ○, 아니면 Χ 하세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[rp];B[qo];B[po];B[oo];B[qq];B[pq];B[oq];W[ro];W[qp];W[pp];W[op];T[op];T[pp];T[qp]",
           "answer1": "",
@@ -1220,7 +1220,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 백△를 단수로 만드는 자리를 골라 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[qp];B[pq];W[pp];T[pp];L[po:가];L[oo:나]",
           "answer1": ";B[po]",
@@ -1256,7 +1256,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△를 활로가 1개만 남는 ‘단수’ 상태로 만들어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";W[rp];W[qo];W[po];T[rp];B[qp];B[rq]",
           "answer1": ";B[ro]",
@@ -1292,7 +1292,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 백△를 단수로 만드는 자리를 골라 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[qp];B[pq];B[oq];B[np];W[op];W[pp];T[op];T[pp];L[qo:가];L[oo:나]",
           "answer1": ";B[oo]",
@@ -1328,7 +1328,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△를 활로가 1개만 남는 ‘단수’ 상태로 만들어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";W[rp];W[qo];W[pp];W[qq];T[pp];B[po];B[op]",
           "answer1": ";B[pq]",
@@ -1364,7 +1364,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 백△를 단수로 만드는 자리를 골라 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[qp];B[pq];B[oq];B[np];B[no];W[pp];W[op];W[oo];T[oo];T[op];T[pp];L[nn:가];L[on:나]",
           "answer1": ";B[on]",
@@ -1400,7 +1400,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△를 활로가 1개만 남는 ‘단수’ 상태로 만들어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";W[qs];W[ps];W[pr];W[oq];W[op];T[pr];T[ps];T[qs];B[pq];B[qq];B[qr];B[rs]",
           "answer1": ";B[or]",
@@ -1436,7 +1436,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△를 활로가 1개만 남는 ‘단수’ 상태로 만들어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";W[qp];W[qq];W[pq];W[po];W[or];T[pq];T[qq];T[qp];B[qr];B[pr];B[rq];B[rp];B[ro];B[qo]",
           "answer1": ";B[oq]",
@@ -1472,7 +1472,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 백△를 단수로 만드는 자리를 골라 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[rp];B[ro];B[qp];B[qn];B[oo];B[op];W[qo];W[po];W[pp];W[oq];W[pr];W[qq];T[qo];T[po];T[pp];L[pn:가];L[on:나]",
           "answer1": ";B[pn]",
@@ -1508,7 +1508,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△를 활로가 1개만 남는 ‘단수’ 상태로 만들어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";W[sr];W[sq];W[rq];W[rs];W[qs];W[ps];W[pr];W[pq];W[nq];T[rq];T[sq];T[sr];B[rr];B[qr];B[qq];B[qp];B[rp]",
           "answer1": ";B[sp]",
@@ -1544,7 +1544,7 @@
             "quadrant": "TL"
           },
           "type": "1",
-          "question": "백 돌을 활로가 1개만 남는 ‘단수’ 상태로 만들어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[ba];B[bb];B[bc];B[bd];B[cd];B[de];B[df];B[ef];B[ff];B[gf];B[gg];B[gh];B[gi];B[hg];B[da];W[ca];W[cb];W[cc];W[dd];W[ec];W[eb];W[ee];W[fe];W[ge];W[hd];W[ie];W[if];W[hf];W[ig];W[hh];W[hi];W[ii]",
           "answer1": ";B[ih]",
@@ -1580,7 +1580,7 @@
             "quadrant": "TL"
           },
           "type": "1",
-          "question": "백 돌을 활로가 1개만 남는 ‘단수’ 상태로 만들어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[hi];B[hh];B[hg];B[gg];B[fg];B[eh];B[ee];B[ef];B[df];B[fd];B[fc];B[gb];B[eb];B[ea];B[da];B[ca];B[cc];W[ba];W[bb];W[bc];W[cb];W[db];W[ec];W[ed];W[de];W[ce];W[cf];W[eg];W[dg];W[dh];W[di];W[fh];W[gh];W[gi]",
           "answer1": ";B[fi]",
@@ -1616,7 +1616,7 @@
             "quadrant": "TL"
           },
           "type": "1",
-          "question": "백 돌을 활로가 1개만 남는 ‘단수’ 상태로 만들어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[hi];B[gh];B[gg];B[fg];B[ff];B[eg];B[dg];B[cg];B[ch];B[ci];B[ee];B[ed];B[dc];B[cc];B[cb];B[ca];B[fa];W[da];W[db];W[ec];W[fb];W[gb];W[ga];W[fd];W[fe];W[gf];W[he];W[hg];W[hh];W[gi];W[fi];W[fh];W[eh];W[dh];W[di]",
           "answer1": ";B[ei]",
@@ -1652,7 +1652,7 @@
             "quadrant": "TL"
           },
           "type": "1",
-          "question": "백 돌을 활로가 1개만 남는 ‘단수’ 상태로 만들어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[gi];B[gh];B[gg];B[ff];B[fe];B[eg];B[eh];B[ce];B[cc];B[bc];B[ca];B[da];B[db];B[eb];B[fb];B[gc];B[gd];W[cb];W[bb];W[ba];W[dc];W[ec];W[fc];W[fd];W[cd];W[bd];W[de];W[ee];W[ef];W[cf];W[dg];W[dh];W[di];W[fg];W[fh];W[fi]",
           "answer1": ";B[ei]",
@@ -1688,7 +1688,7 @@
             "quadrant": "TL"
           },
           "type": "1",
-          "question": "활로가 1개만 남은 ‘단수’ 상태의 백 돌을 찾아 따내어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[ib];B[hb];B[gb];B[gc];B[gd];B[ge];B[hf];B[if];B[ff];B[df];B[bg];B[fd];B[ed];B[dd];B[cd];B[bd];B[ad];B[ce];W[ic];W[hc];W[hd];W[he];W[gf];W[gg];W[hg];W[ig];W[fe];W[ee];W[de];W[fg];W[eg];W[dg];W[cg];W[cf];W[be];W[ae];W[af];W[bh]",
           "answer1": ";B[ef]",
@@ -1724,7 +1724,7 @@
             "quadrant": "TL"
           },
           "type": "1",
-          "question": "활로가 1개만 남은 ‘단수’ 상태의 백 돌을 찾아 따내어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[di];B[ci];B[ch];B[bh];B[bg];B[bf];B[fh];B[df];B[ef];B[ff];B[ce];B[cd];B[cc];B[dd];B[ed];B[db];B[eb];B[fb];B[fa];B[ga];W[ha];W[gb];W[hc];W[fc];W[ec];W[dc];W[fd];W[ee];W[de];W[ge];W[gf];W[gh];W[fg];W[eg];W[ei];W[dg];W[dh];W[cg];W[cf]",
           "answer1": ";B[fe]",
@@ -1760,7 +1760,7 @@
             "quadrant": "TL"
           },
           "type": "1",
-          "question": "활로가 1개만 남은 ‘단수’ 상태의 백 돌을 찾아 따내어 보세요.",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";B[ca];B[cb];B[cc];B[cd];B[ce];B[cf];B[bg];B[dg];B[dh];B[di];B[eg];B[fg];B[ff];B[gi];B[fd];B[fc];B[ec];B[dc];B[gb];B[ga];W[fb];W[eb];W[db];W[da];W[hb];W[ha];W[gc];W[gd];W[ge];W[fe];W[ed];W[dd];W[de];W[df];W[ef];W[gf];W[gg];W[fh];W[eh];W[ei];W[hh];W[hi]",
           "answer1": ";B[ee]",
@@ -1797,7 +1797,7 @@
             "answerMode": "unordered"
           },
           "type": "3",
-          "question": "바둑판에서 단수된 백 돌을 모두 찾아 따내어 보세요. (4곳)",
+          "question": "백△를 활로가 1개만 남는 ‘단수’로 만들어 보세요.",
           "hint": "",
           "data": ";W[mp];W[lp];W[kp];W[kq];W[kr];W[ks];W[is];W[ir];W[iq];W[ip];W[hp];W[gp];W[fo];W[fn];W[fm];W[fl];W[el];W[dl];W[cl];W[bm];W[am];W[bk];W[bj];W[aj];W[no];W[nn];W[nm];W[nl];W[ol];W[pl];W[ql];W[rm];W[rk];W[rj];W[sj];W[ah];W[bh];W[af];W[bf];W[cg];W[dg];W[eg];W[ff];W[fe];W[ee];W[ge];W[hf];W[hg];W[gg];W[ig];W[dd];W[dc];W[db];W[ec];W[fb];W[gb];W[ga];W[ha];W[rh];W[sh];W[rf];W[sf];W[qg];W[pg];W[og];W[ng];W[mg];W[lg];W[kg];W[lf];W[me];W[ne];W[oe];W[pd];W[pc];W[pb];W[oc];W[nb];W[mb];W[ma];B[ak];B[eb];B[fc];B[fd];B[ed];B[gd];B[gc];B[hb];B[ia];B[ja];B[ka];B[lb];B[ob];B[mc];B[nc];B[md];B[nd];B[od];B[ld];B[le];B[jg];B[jf];B[if];B[kf];B[ih];B[ji];B[kh];B[he];B[hd];B[id];B[jd];B[kd];B[fg];B[fh];B[ai];B[bi];B[ci];B[ch];B[dh];B[eh];B[gh];B[hh];B[lh];B[rg];B[mh];B[nh];B[oh];B[ph];B[qh];B[qi];B[ri];B[si];B[qj];B[qk];B[pk];B[ok];B[nk];B[mk];B[ml];B[mm];B[mn];B[mo];B[lo];B[ko];B[jo];B[jp];B[jq];B[jr];B[js];B[io];B[ho];B[go];B[gn];B[gm];B[gl];B[gk];B[fk];B[ek];B[dk];B[ck];B[cj];B[jk];B[jm]",
           "answer1": ";B[fa];B[gf];B[sg];B[bl]",
