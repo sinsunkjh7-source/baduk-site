@@ -5,9 +5,9 @@
   "bookCode": "std30_pure_stage_01",
   "code": "std30_pure_stage_01",
   "chapterCount": 15,
-  "totalProblems": 325,
-  "problemCount": 325,
-  "_buildVer": "std30-s16-v16-pure-3series-u07",
+  "totalProblems": 326,
+  "problemCount": 326,
+  "_buildVer": "std30-s16-v17-pure-3series-u09",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -6197,48 +6197,12 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_09",
       "chapterCode": "std30_pure_unit_01_09",
-      "title": "09. [규칙] 착수금지 자리 판별하기 (23제)",
-      "chapter": "09. [규칙] 착수금지 자리 판별하기 (23제)",
+      "title": "09. 착수금지 자리 판별",
+      "chapter": "09. 착수금지 자리 판별",
       "goal": "스스로 활로가 0개가 되어 둘 수 없는 자살수 금지 구역 이해",
-      "problemCount": 23,
-      "problemsCount": 23,
+      "problemCount": 24,
+      "problemsCount": 24,
       "problems": [
-        {
-          "code": "std16_01_09_01",
-          "_orig_code": "27193",
-          "reference": "논리바둑 1 | 14. 착수금지1 | #27193",
-          "_orig": {
-            "code": "27193",
-            "source": "논리바둑 1 | 14. 착수금지1 | #27193",
-            "question": "흑1로 둘 수 있으면 ○, 없으면 ×를 선택하세요.",
-            "hint": "`착수금지`는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-            "type": "5",
-            "data": ";W[sr];W[rr];W[qr];W[qs];B[rs];L[rs:1]",
-            "answer1": "",
-            "answer2": "",
-            "answer3": "",
-            "sample": "○|Χ",
-            "answer": "1",
-            "size": "4",
-            "start": "NO",
-            "quadrant": "BR"
-          },
-          "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
-          "hint": "`착수금지`는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-          "data": ";W[sr];W[rr];W[qr];W[qs];B[rs];L[rs:1]",
-          "answer1": "",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "○|Χ",
-          "answer": "1",
-          "auto": "false",
-          "size": "4",
-          "start": "NO",
-          "quadrant": "BR"
-        },
         {
           "code": "std16_01_09_02",
           "_orig_code": "18451",
@@ -6260,9 +6224,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";W[pp];W[oo];W[np];W[oq];B[po];B[op];L[op:1]",
+          "data": ";W[oo];W[np];B[op];W[pp];W[oq];L[op:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6273,7 +6237,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_03",
@@ -6296,9 +6261,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";W[qp];W[po];W[oo];W[np];W[oq];W[pq];B[pp];L[pp:1]",
+          "data": ";W[no];W[oo];W[mp];B[op];W[pp];W[nq];W[oq];L[op:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6309,7 +6274,68 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
+          "quadrant": "BR",
+          "is_modified": true
+        },
+        {
+          "code": "teacher_mx94c37h_b07k8nod_0",
+          "type": "5",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
+          "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
+          "data": ";W[no];W[oo];W[mp];B[np];B[op];W[pp];W[nq];W[oq];L[np:1]",
+          "answer1": "",
+          "answer2": "",
+          "answer3": "",
+          "answer4": "",
+          "answer5": "",
+          "sample": "○|Χ",
+          "answer": "2",
+          "auto": "false",
+          "size": "4",
+          "start": "NO",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 24,
+          "no": 3,
+          "name": "3번 문제",
           "quadrant": "BR"
+        },
+        {
+          "code": "std16_01_09_01",
+          "_orig_code": "27193",
+          "reference": "논리바둑 1 | 14. 착수금지1 | #27193",
+          "_orig": {
+            "code": "27193",
+            "source": "논리바둑 1 | 14. 착수금지1 | #27193",
+            "question": "흑1로 둘 수 있으면 ○, 없으면 ×를 선택하세요.",
+            "hint": "`착수금지`는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
+            "type": "5",
+            "data": ";W[sr];W[rr];W[qr];W[qs];B[rs];L[rs:1]",
+            "answer1": "",
+            "answer2": "",
+            "answer3": "",
+            "sample": "○|Χ",
+            "answer": "1",
+            "size": "4",
+            "start": "NO",
+            "quadrant": "BR"
+          },
+          "type": "5",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
+          "hint": "`착수금지`는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
+          "data": ";B[oq];B[qq];B[rq];B[sq];B[pr];W[qr];W[rr];W[sr];W[qs];B[rs];L[rs:1]",
+          "answer1": "",
+          "answer2": "",
+          "answer3": "",
+          "answer4": "",
+          "answer5": "",
+          "sample": "○|Χ",
+          "answer": "1",
+          "auto": "false",
+          "size": "4",
+          "start": "NO",
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_04",
@@ -6332,9 +6358,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";W[rs];W[rr];W[sr];B[qr];B[qq];B[rq];B[ss];L[ss:1]",
+          "data": ";B[nq];B[pq];B[qq];B[rq];B[sq];B[or];W[pr];W[qr];W[rr];W[sr];B[os];W[ps];W[rs];B[ss];L[ss:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6345,7 +6371,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_05",
@@ -6368,9 +6395,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "`착수금지`는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-          "data": ";W[sr];W[rr];W[qr];W[pr];W[ps];B[ss];B[rs];L[rs:1]",
+          "data": ";B[pq];B[qq];B[rq];B[sq];B[or];W[pr];W[qr];W[rr];W[sr];B[os];W[ps];B[rs];B[ss];L[rs:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6381,7 +6408,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_06",
@@ -6404,9 +6432,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "`착수금지`는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-          "data": ";W[qs];W[qr];W[rq];W[sq];B[rs];B[sr];B[ss];L[sr:1]",
+          "data": ";B[po];B[qp];B[rp];B[sp];B[pq];W[qq];W[rq];W[sq];B[pr];W[qr];B[sr];W[qs];B[rs];B[ss];L[sr:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6417,7 +6445,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_07",
@@ -6440,9 +6469,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "`착수금지`는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-          "data": ";W[rs];W[sr];W[rr];W[qr];W[pr];W[ps];B[qs];L[qs:1]",
+          "data": ";B[lq];B[nq];B[oq];B[pq];B[qq];B[rq];B[sq];B[mr];W[nr];W[or];W[pr];W[qr];W[rr];W[sr];B[ms];W[ns];B[os];B[ps];B[qs];W[rs];L[qs:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6453,7 +6482,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_08",
@@ -6476,9 +6506,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "`착수금지`는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-          "data": ";W[rs];W[rr];W[rq];W[rp];W[sp];B[sr];B[sq];L[sq:1]",
+          "data": ";B[qm];B[rn];B[sn];B[qo];W[ro];W[so];B[qp];W[rp];B[qq];W[rq];B[sq];B[qr];W[rr];B[sr];B[qs];W[rs];L[sq:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6489,7 +6519,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_09",
@@ -6512,9 +6543,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";W[rs];W[rr];W[sr];B[qs];B[qr];B[qq];B[rq];B[sq];B[ss];L[ss:1]",
+          "data": ";B[rq];B[sq];B[qr];W[rr];W[sr];B[qs];W[rs];B[ss];L[ss:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6525,7 +6556,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_10",
@@ -6548,9 +6580,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "`착수금지`는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-          "data": ";W[qs];W[qr];W[pr];W[or];W[os];W[nr];W[mr];W[ms];B[ns];L[ns:1]",
+          "data": ";B[kq];B[mq];B[nq];B[oq];B[pq];B[qq];B[lr];W[mr];W[nr];W[or];W[pr];W[qr];B[rr];B[ls];W[ms];B[ns];W[os];W[qs];B[rs];L[ns:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6561,7 +6593,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_11",
@@ -6584,9 +6617,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";W[qp];W[po];W[oo];W[no];W[mp];W[nq];W[oq];W[pq];B[pp];B[op];L[op:1]",
+          "data": ";W[mo];W[no];W[oo];W[po];W[lp];B[np];B[op];B[pp];W[qp];W[mq];W[nq];W[oq];W[pq];L[np:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6597,7 +6630,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_12",
@@ -6620,9 +6654,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "'착수금지'는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-          "data": ";W[qs];W[qr];W[pr];W[or];W[nr];W[mr];W[ms];B[ns];B[os];B[ps];L[ps:1]",
+          "data": ";B[kq];B[mq];B[nq];B[oq];B[pq];B[qq];B[lr];W[mr];W[nr];W[or];W[pr];W[qr];B[rr];B[ls];W[ms];B[ns];B[os];B[ps];W[qs];L[ps:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6633,7 +6667,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_13",
@@ -6656,9 +6691,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "'착수금지'는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-          "data": ";W[qs];W[qr];W[pq];W[oq];W[nr];W[ns];B[pr];B[ps];B[os];B[or];L[or:1]",
+          "data": ";B[qp];W[oq];W[pq];B[qq];W[nr];B[or];B[pr];W[qr];W[ns];B[os];B[ps];W[qs];L[or:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6669,7 +6704,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_14",
@@ -6692,9 +6728,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "`착수금지`는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-          "data": ";W[qs];W[qr];W[pr];W[pq];W[oq];W[nq];W[nr];W[ns];B[os];B[or];L[or:1]",
+          "data": ";B[np];B[nq];W[oq];W[pq];B[mr];W[nr];B[or];W[pr];W[qr];B[ms];W[ns];B[os];B[ps];W[qs];L[or:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6705,7 +6741,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_15",
@@ -6728,9 +6765,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";W[qp];W[pq];W[op];W[oo];W[po];B[qo];B[qn];B[oq];B[nq];B[nn];B[pp];L[pp:1]",
+          "data": ";B[nn];B[on];B[pn];B[mo];W[no];W[oo];B[po];W[np];B[op];W[pp];B[qp];B[mq];B[nq];W[oq];W[pq];W[qq];L[op:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6741,7 +6778,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_16",
@@ -6764,20 +6802,21 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "'착수금지'는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-          "data": ";W[qp];W[qo];W[pn];W[on];W[no];W[np];W[oq];W[pq];B[op];B[pp];B[po];L[op:1]",
+          "data": ";W[on];W[pn];W[no];B[oo];B[po];W[qo];B[lp];W[np];B[op];B[pp];W[qp];B[mq];B[nq];W[oq];W[pq];B[qq];B[rq];B[pr];L[op:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
           "answer4": "",
           "answer5": "",
           "sample": "○|Χ",
-          "answer": "1",
+          "answer": "2",
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_17",
@@ -6800,9 +6839,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";B[pq];B[qp];B[qo];B[pn];B[oo];W[pp];W[po];W[on];W[no];W[np];W[oq];B[op];L[op:1]",
+          "data": ";W[nm];B[om];W[mn];B[nn];W[on];B[pn];W[mo];B[no];W[oo];B[po];W[mp];B[np];W[op];B[pp];W[nq];B[oq];L[no:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6813,7 +6852,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_18",
@@ -6836,9 +6876,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";W[ps];W[pr];W[oq];W[nq];W[nr];W[ns];B[os];B[or];B[pq];B[qq];B[qr];B[qs];L[or:1]",
+          "data": ";W[mo];W[no];B[oo];B[po];W[mp];B[np];W[op];B[pp];W[mq];B[nq];W[oq];B[pq];W[mr];B[nr];W[or];B[pr];W[ms];B[ns];W[os];B[ps];L[nq:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6849,7 +6889,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_19",
@@ -6872,20 +6913,21 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";B[qp];B[po];B[oo];W[pp];W[op];W[no];W[mo];W[lp];W[mq];W[nq];B[pq];B[oq];B[mp];B[np];L[np:1]",
+          "data": ";W[mo];W[no];B[oo];B[po];W[lp];B[mp];B[np];W[op];B[qp];W[mq];W[nq];B[oq];B[pq];L[np:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
           "answer4": "",
           "answer5": "",
           "sample": "○|Χ",
-          "answer": "1",
+          "answer": "2",
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_20",
@@ -6908,9 +6950,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";W[qp];W[pq];W[op];W[oo];W[po];B[oq];B[nq];B[np];B[no];B[nn];B[on];B[pn];B[qn];B[qo];B[pp];L[pp:1]",
+          "data": ";B[on];B[pn];B[no];W[oo];W[po];B[qo];B[np];W[op];B[pp];W[qp];W[rp];B[oq];W[pq];W[pr];L[pp:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6921,7 +6963,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_21",
@@ -6944,9 +6987,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";W[qq];W[pr];W[or];W[nr];W[mq];W[np];W[op];W[pp];B[mp];B[no];B[oo];B[po];B[qp];B[pq];B[oq];B[nq];L[pq:1]",
+          "data": ";B[no];B[oo];B[po];B[mp];W[np];W[op];W[pp];B[qp];W[rp];W[mq];B[nq];B[oq];B[pq];W[qq];W[nr];W[or];W[pr];W[rr];L[pq:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6957,7 +7000,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_22",
@@ -6980,9 +7024,9 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "`착수금지`는 바둑돌을 두지 못하는 곳을 말합니다. 착수금지인 곳에 두면 반칙으로 바둑에서 지게 됩니다.",
-          "data": ";W[pr];W[pq];W[pp];W[op];W[oo];W[no];W[mo];W[mp];W[lp];W[lq];W[mr];W[nr];W[or];B[oq];B[nq];B[np];L[np:1]",
+          "data": ";B[nn];B[mo];W[no];B[oo];B[po];W[lp];W[mp];B[np];W[op];W[pp];B[qp];W[lq];B[nq];B[oq];W[pq];B[qq];W[mr];B[nr];W[or];W[pr];B[qr];W[ns];L[np:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6993,7 +7037,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_09_23",
@@ -7016,20 +7061,21 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "표시된 흑1의 자리에 둘 수 있으면 ○, 착수금지여서 둘 수 없으면 Χ를 선택하세요.",
+          "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
           "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
-          "data": ";W[qq];W[qp];W[po];W[oo];W[no];W[np];W[oq];W[pr];B[op];B[pp];B[pq];B[qo];B[ro];B[rp];B[rq];B[rr];B[qr];L[pq:1]",
+          "data": ";B[pn];W[no];W[oo];B[po];W[mp];B[np];B[op];W[pp];B[qp];W[nq];B[oq];W[pq];W[or];B[pr];B[qr];L[oq:1]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
           "answer4": "",
           "answer5": "",
           "sample": "○|Χ",
-          "answer": "1",
+          "answer": "2",
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         }
       ]
     },
