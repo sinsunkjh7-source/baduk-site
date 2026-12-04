@@ -21645,10 +21645,10 @@
         "file": "book_std30_pure_stage_01.json",
         "title": "1단계",
         "name": "제1단계 : 바둑의 첫걸음 — 활로·단수·따내기와 착수금지",
-        "_buildVer": "std30-s16-v11-pure-3series-u05",
+        "_buildVer": "std30-s16-v12-pure-3series-u06",
         "chapterCount": 15,
-        "totalProblems": 325,
-        "problemCount": 325,
+        "totalProblems": 323,
+        "problemCount": 323,
         "chapters": [
           {
             "code": "std30_pure_unit_01_01",
@@ -21693,8 +21693,8 @@
           {
             "code": "std30_pure_unit_01_06",
             "chapterCode": "std30_pure_unit_01_06",
-            "title": "06. [생존] 두 점 이상 단수된 내 돌 구출하기 (22제)",
-            "chapter": "06. [생존] 두 점 이상 단수된 내 돌 구출하기 (22제)",
+            "title": "06. 두 점 이상 단수맞은 돌 살리기",
+            "chapter": "06. 두 점 이상 단수맞은 돌 살리기",
             "problemCount": 22,
             "count": 22
           },
@@ -21771,7 +21771,7 @@
             "count": 24
           }
         ],
-        "problem_count": 325,
+        "problem_count": 323,
         "book": "1단계"
       },
       {
