@@ -7,7 +7,7 @@
   "chapterCount": 15,
   "totalProblems": 325,
   "problemCount": 325,
-  "_buildVer": "std30-s16-v13-pure-3series-u05u06",
+  "_buildVer": "std30-s16-v14-pure-3series-u05",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -2776,8 +2776,8 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_05",
       "chapterCode": "std30_pure_unit_01_05",
-      "title": "05. 두 점 이상 뭉친 돌 따내기",
-      "chapter": "05. 두 점 이상 뭉친 돌 따내기",
+      "title": "05. 두 점 이상 뭉친 돌 따내기 (24제)",
+      "chapter": "05. 두 점 이상 뭉친 돌 따내기 (24제)",
       "goal": "여러 점이 연결된 돌의 마지막 공동 활로를 찾아 제압하기",
       "problemCount": 24,
       "problemsCount": 24,
@@ -3249,7 +3249,7 @@
           "type": "1",
           "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[lo];W[no];W[po];W[kq];W[lq];B[mq];B[nq];B[oq];W[pq];W[qq];B[lr];W[mr];W[nr];W[or];B[pr];B[ls];W[ms];W[os];B[ps]",
+          "data": ";W[lo];W[po];W[mp];W[kq];W[lq];B[mq];B[nq];B[oq];W[pq];W[qq];B[lr];W[mr];W[nr];W[or];B[pr];B[ls];W[ms];W[os];B[ps];T[mr];T[nr];T[or];T[os];T[ms]",
           "answer1": ";B[ns]",
           "answer2": "",
           "answer3": "",
@@ -3261,7 +3261,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "is_modified": true
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_05_14",
@@ -3286,7 +3287,7 @@
           "type": "1",
           "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[op];W[on];W[no];W[po];B[oq];B[np];B[mo];B[nn];B[om];B[pn];B[qo];B[pp]",
+          "data": ";B[om];B[nn];W[on];B[pn];B[mo];W[no];W[po];B[qo];B[np];W[op];B[pp];B[oq];T[no];T[on];T[op];T[po]",
           "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",

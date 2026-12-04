@@ -21646,7 +21646,7 @@
         "file": "book_std30_pure_stage_01.json",
         "title": "1단계",
         "name": "제1단계 : 바둑의 첫걸음 — 활로·단수·따내기와 착수금지",
-        "_buildVer": "std30-s16-v13-pure-3series-u05u06",
+        "_buildVer": "std30-s16-v14-pure-3series-u05",
         "chapterCount": 15,
         "totalProblems": 325,
         "problemCount": 325,
@@ -21686,8 +21686,8 @@
           {
             "code": "std30_pure_unit_01_05",
             "chapterCode": "std30_pure_unit_01_05",
-            "title": "05. 두 점 이상 뭉친 돌 따내기",
-            "chapter": "05. 두 점 이상 뭉친 돌 따내기",
+            "title": "05. 두 점 이상 뭉친 돌 따내기 (24제)",
+            "chapter": "05. 두 점 이상 뭉친 돌 따내기 (24제)",
             "problemCount": 24,
             "count": 24
           },
