@@ -7,7 +7,7 @@
   "chapterCount": 15,
   "totalProblems": 324,
   "problemCount": 324,
-  "_buildVer": "std30-s16-v6-pure-3series-u03",
+  "_buildVer": "std30-s16-v7-pure-3series-u01title",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -15,8 +15,8 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_01",
       "chapterCode": "std30_pure_unit_01_01",
-      "title": "01. [규칙] 돌의 활로 이해하기 (24제)",
-      "chapter": "01. [규칙] 돌의 활로 이해하기 (24제)",
+      "title": "01. 돌의 활로 막기",
+      "chapter": "01. 돌의 활로 막기",
       "goal": "귀·변·중앙 위치에 따라 달라지는 돌의 숨구멍 개수 세기",
       "problemCount": 24,
       "problemsCount": 24,
