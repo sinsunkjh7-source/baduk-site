@@ -5,9 +5,9 @@
   "bookCode": "std30_pure_stage_01",
   "code": "std30_pure_stage_01",
   "chapterCount": 15,
-  "totalProblems": 324,
-  "problemCount": 324,
-  "_buildVer": "std30-s16-v8-pure-3series-u01",
+  "totalProblems": 323,
+  "problemCount": 323,
+  "_buildVer": "std30-s16-v9-pure-3series-u04",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -2029,10 +2029,10 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_04",
       "chapterCode": "std30_pure_unit_01_04",
-      "title": "04. [생존] 단수된 내 돌 뻗어서 살리기 (20제)",
-      "chapter": "04. [생존] 단수된 내 돌 뻗어서 살리기 (20제)",
+      "title": "04. 돌 살리기",
+      "chapter": "04. 돌 살리기",
       "goal": "위기에 처한 내 돌을 연결해 활로를 2개 이상으로 늘리기",
-      "problemCount": 21,
+      "problemCount": 20,
       "problemsCount": 20,
       "problems": [
         {
@@ -2056,10 +2056,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "",
-          "data": ";W[qs];W[os];B[ps];T[ps]",
-          "answer1": ";B[pr]",
+          "data": ";W[ps];W[ns];B[os];T[os]",
+          "answer1": ";B[or]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2069,7 +2069,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_02",
@@ -2092,20 +2093,18 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "",
-          "data": ";W[qp];W[pq];W[po];B[pp];T[pp]",
-          "answer1": ";B[op]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[np];B[op];W[pp];W[oq];T[op]",
+          "answer1": ";B[oo]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "std16_01_04_03",
@@ -2128,20 +2127,18 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "",
-          "data": ";W[qp];W[po];W[op];B[pp];T[pp]",
-          "answer1": ";B[pq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";W[oo];B[op];W[pp];W[oq];T[op]",
+          "answer1": ";B[np]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "std16_01_04_04",
@@ -2164,10 +2161,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";B[pp];B[np];W[po];W[qp];W[pq];T[pp]",
-          "answer1": ";B[op]",
+          "data": ";W[pn];B[ko];W[oo];B[lp];B[mp];B[op];W[pp];W[oq];T[op]",
+          "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2177,7 +2174,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_05",
@@ -2200,10 +2198,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "활로가 모두 막힌 돌은 상대에게 잡힙니다. 따라서 단수가 되어 있는 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";W[qp];W[po];W[op];B[pp];B[qo];B[qn];T[pp]",
-          "answer1": ";B[pq]",
+          "data": ";B[om];B[pn];W[no];W[oo];B[po];W[np];B[op];W[pp];T[op]",
+          "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2213,7 +2211,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_06",
@@ -2236,10 +2235,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "",
-          "data": ";W[qp];W[pq];W[po];B[pp];B[oo];B[oq];T[pp]",
-          "answer1": ";B[op]",
+          "data": ";W[on];B[mo];B[no];W[oo];B[lp];B[op];W[pp];B[lq];B[nq];W[oq];B[mr];W[nr];W[or];T[op]",
+          "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2249,7 +2248,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_07",
@@ -2272,10 +2272,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "활로가 모두 막힌 돌은 상대에게 잡힙니다. 따라서 단수가 되어 있는 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";W[pq];W[qp];W[po];B[pp];B[qq];B[rq];T[pp]",
-          "answer1": ";B[op]",
+          "data": ";W[pn];W[oo];B[ro];B[op];W[pp];W[oq];B[pq];B[qq];T[op]",
+          "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2285,7 +2285,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_08",
@@ -2308,9 +2309,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";W[qp];W[pq];W[op];W[np];B[pp];B[oo];B[qo];T[pp]",
+          "data": ";B[rn];B[no];B[oo];B[qo];W[ro];W[mp];W[np];W[op];B[pp];W[qp];W[pq];T[pp]",
           "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
@@ -2321,7 +2322,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_09",
@@ -2344,7 +2346,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "활로가 모두 막힌 돌은 상대에게 잡힙니다. 따라서 단수가 되어 있는 돌을 살리려면 활로를 늘려야 합니다.",
           "data": ";W[pq];W[or];W[nq];W[mp];B[pp];B[oq];B[np];B[no];T[oq]",
           "answer1": ";B[op]",
@@ -2380,10 +2382,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";W[pp];W[oq];W[np];W[no];W[nr];B[nq];B[mp];B[mr];T[nq]",
-          "answer1": ";B[mq]",
+          "data": ";W[on];B[lo];B[no];W[oo];B[np];W[op];W[qp];W[lq];B[oq];W[pq];B[nr];W[or];T[oq]",
+          "answer1": ";B[nq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2393,7 +2395,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_11",
@@ -2416,10 +2419,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";B[qr];B[pq];B[qp];B[qo];W[pp];W[op];W[oq];W[or];W[pr];T[pq]",
-          "answer1": ";B[qq]",
+          "data": ";B[po];W[np];W[op];B[pp];W[nq];B[oq];W[or];B[pr];B[rr];W[os];W[ps];B[qs];T[oq]",
+          "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2429,7 +2432,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_12",
@@ -2452,9 +2456,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "",
-          "data": ";B[qr];B[qq];B[qp];B[qo];W[pr];W[pq];W[pp];W[os];B[ps];T[ps]",
+          "data": ";B[on];W[no];W[oo];B[po];B[qo];W[pp];B[qp];W[lq];W[pq];B[qq];W[pr];B[qr];W[os];B[ps];T[ps]",
           "answer1": ";B[qs]",
           "answer2": "",
           "answer3": "",
@@ -2465,7 +2469,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_13",
@@ -2488,10 +2493,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "활로가 모두 막힌 돌은 상대에게 잡힙니다. 따라서 단수가 되어 있는 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";B[rq];B[qq];B[pp];B[oq];B[nq];T[pp];W[rp];W[qp];W[po];W[qn];W[op]",
-          "answer1": ";B[pq]",
+          "data": ";W[pn];W[oo];B[kp];W[np];B[op];W[pp];W[qp];W[rp];B[mq];B[nq];B[pq];B[qq];W[rq];W[or];B[qr];B[rr];W[sr];T[op]",
+          "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2501,7 +2506,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_14",
@@ -2524,9 +2530,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";B[pp];B[qo];B[oq];B[np];B[mp];W[nq];W[or];W[pq];W[qp];W[po];T[oq];T[pp]",
+          "data": ";B[qn];W[po];B[qo];B[mp];B[np];B[pp];W[qp];B[lq];W[mq];W[nq];B[oq];W[pq];W[lr];W[or];T[oq];T[pp]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -2537,7 +2543,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_15",
@@ -2560,10 +2567,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "활로가 모두 막힌 돌은 상대에게 잡힙니다. 따라서 단수가 되어 있는 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";W[qs];W[pr];W[pq];W[qp];W[op];W[oo];B[ps];B[or];B[oq];B[np];B[mq];T[ps]",
-          "answer1": ";B[os]",
+          "data": ";W[mn];B[mo];W[no];B[mp];W[np];W[pp];B[lq];B[nq];W[oq];B[nr];W[or];B[os];W[ps];T[os]",
+          "answer1": ";B[ns]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2573,7 +2580,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_16",
@@ -2596,9 +2604,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "",
-          "data": ";W[sr];W[sq];W[rq];W[qq];W[qr];B[ss];B[rr];B[qs];B[ps];B[pr];B[pq];T[rr];T[ss]",
+          "data": ";B[qn];B[mp];W[np];W[op];B[lq];B[nq];B[oq];W[pq];W[qq];W[rq];W[sq];B[nr];B[pr];W[qr];B[rr];W[sr];B[ps];B[qs];B[ss];T[rr];T[ss]",
           "answer1": ";B[rs]",
           "answer2": "",
           "answer3": "",
@@ -2609,7 +2617,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_17",
@@ -2632,9 +2641,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";B[ss];B[rr];B[qq];B[pr];B[pp];B[op];W[sr];W[sq];W[rq];W[ro];W[qp];W[po];T[ss]",
+          "data": ";W[oo];W[po];W[ro];B[np];B[op];B[pp];W[qp];B[qq];W[rq];W[sq];W[or];B[pr];B[rr];W[sr];B[ss];T[ss]",
           "answer1": ";B[rs]",
           "answer2": "",
           "answer3": "",
@@ -2645,7 +2654,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_18",
@@ -2668,10 +2678,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";B[pq];B[pr];B[or];B[ns];B[qp];B[qo];W[pp];W[op];W[oq];W[nr];W[mq];W[ms];T[ns]",
-          "answer1": ";B[os]",
+          "data": ";B[po];W[mp];W[op];B[pp];W[nq];B[oq];B[qq];W[lr];W[mr];B[nr];B[or];W[ls];B[ms];T[ms]",
+          "answer1": ";B[ns]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2681,7 +2691,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_19",
@@ -2704,9 +2715,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";B[rp];B[rq];B[qr];B[pr];B[oq];B[pp];W[or];W[nq];W[op];W[oo];W[po];W[qp];T[oq];T[pp]",
+          "data": ";B[ql];B[qn];W[oo];W[po];W[np];B[op];B[pp];W[qp];B[rp];W[kq];W[nq];B[oq];B[rq];W[or];B[pr];B[qr];T[oq];T[pp];T[op]",
           "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
@@ -2717,7 +2728,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_04_20",
@@ -2740,10 +2752,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수된 흑△를 뻗어서 안전하게 살려 보세요.",
+          "question": "단수된 흑△를 살려 보세요.",
           "hint": "돌을 잡을 때는 활로를 막았지만 돌을 살리려면 활로를 늘려야 합니다.",
-          "data": ";B[rq];B[qr];B[or];B[pq];B[pp];B[po];W[rr];W[qs];W[os];W[nr];W[oq];W[op];W[mq];T[or]",
-          "answer1": ";B[pr]",
+          "data": ";W[mo];B[no];B[oo];W[np];B[op];B[qp];B[rp];W[lq];W[nq];B[oq];B[qq];W[rq];B[sq];W[mr];B[nr];B[pr];W[qr];W[rr];W[ns];W[ps];T[nr]",
+          "answer1": ";B[or]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2753,45 +2765,7 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
-        },
-        {
-          "code": "std16_01_02_24",
-          "_orig_code": "39445",
-          "reference": "알파바둑 2 | 16. 단수 찾기 | #39445",
-          "_orig": {
-            "code": "39445",
-            "source": "알파바둑 2 | 16. 단수 찾기 | #39445",
-            "question": "백 모양에서 단수된 돌을 찾아 잡아보세요. (4곳)",
-            "hint": "",
-            "type": "3",
-            "data": ";W[mp];W[lp];W[kp];W[kq];W[kr];W[ks];W[is];W[ir];W[iq];W[ip];W[hp];W[gp];W[fo];W[fn];W[fm];W[fl];W[el];W[dl];W[cl];W[bm];W[am];W[bk];W[bj];W[aj];W[no];W[nn];W[nm];W[nl];W[ol];W[pl];W[ql];W[rm];W[rk];W[rj];W[sj];W[ah];W[bh];W[af];W[bf];W[cg];W[dg];W[eg];W[ff];W[fe];W[ee];W[ge];W[hf];W[hg];W[gg];W[ig];W[dd];W[dc];W[db];W[ec];W[fb];W[gb];W[ga];W[ha];W[rh];W[sh];W[rf];W[sf];W[qg];W[pg];W[og];W[ng];W[mg];W[lg];W[kg];W[lf];W[me];W[ne];W[oe];W[pd];W[pc];W[pb];W[oc];W[nb];W[mb];W[ma];B[ak];B[eb];B[fc];B[fd];B[ed];B[gd];B[gc];B[hb];B[ia];B[ja];B[ka];B[lb];B[ob];B[mc];B[nc];B[md];B[nd];B[od];B[ld];B[le];B[jg];B[jf];B[if];B[kf];B[ih];B[ji];B[kh];B[he];B[hd];B[id];B[jd];B[kd];B[fg];B[fh];B[ai];B[bi];B[ci];B[ch];B[dh];B[eh];B[gh];B[hh];B[lh];B[rg];B[mh];B[nh];B[oh];B[ph];B[qh];B[qi];B[ri];B[si];B[qj];B[qk];B[pk];B[ok];B[nk];B[mk];B[ml];B[mm];B[mn];B[mo];B[lo];B[ko];B[jo];B[jp];B[jq];B[jr];B[js];B[io];B[ho];B[go];B[gn];B[gm];B[gl];B[gk];B[fk];B[ek];B[dk];B[ck];B[cj];B[jk];B[jm]",
-            "answer1": ";B[fa];B[gf];B[sg];B[bl]",
-            "answer2": "",
-            "answer3": "",
-            "sample": "",
-            "answer": "",
-            "size": "1",
-            "start": "B",
-            "quadrant": "",
-            "answerMode": "unordered"
-          },
-          "type": "3",
-          "question": "바둑판에서 단수된 백 돌을 모두 찾아 따내어 보세요. (4곳)",
-          "hint": "",
-          "data": ";W[mp];W[lp];W[kp];W[kq];W[kr];W[ks];W[is];W[ir];W[iq];W[ip];W[hp];W[gp];W[fo];W[fn];W[fm];W[fl];W[el];W[dl];W[cl];W[bm];W[am];W[bk];W[bj];W[aj];W[no];W[nn];W[nm];W[nl];W[ol];W[pl];W[ql];W[rm];W[rk];W[rj];W[sj];W[ah];W[bh];W[af];W[bf];W[cg];W[dg];W[eg];W[ff];W[fe];W[ee];W[ge];W[hf];W[hg];W[gg];W[ig];W[dd];W[dc];W[db];W[ec];W[fb];W[gb];W[ga];W[ha];W[rh];W[sh];W[rf];W[sf];W[qg];W[pg];W[og];W[ng];W[mg];W[lg];W[kg];W[lf];W[me];W[ne];W[oe];W[pd];W[pc];W[pb];W[oc];W[nb];W[mb];W[ma];B[ak];B[eb];B[fc];B[fd];B[ed];B[gd];B[gc];B[hb];B[ia];B[ja];B[ka];B[lb];B[ob];B[mc];B[nc];B[md];B[nd];B[od];B[ld];B[le];B[jg];B[jf];B[if];B[kf];B[ih];B[ji];B[kh];B[he];B[hd];B[id];B[jd];B[kd];B[fg];B[fh];B[ai];B[bi];B[ci];B[ch];B[dh];B[eh];B[gh];B[hh];B[lh];B[rg];B[mh];B[nh];B[oh];B[ph];B[qh];B[qi];B[ri];B[si];B[qj];B[qk];B[pk];B[ok];B[nk];B[mk];B[ml];B[mm];B[mn];B[mo];B[lo];B[ko];B[jo];B[jp];B[jq];B[jr];B[js];B[io];B[ho];B[go];B[gn];B[gm];B[gl];B[gk];B[fk];B[ek];B[dk];B[ck];B[cj];B[jk];B[jm]",
-          "answer1": ";B[fa];B[gf];B[sg];B[bl]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "1",
-          "start": "B",
-          "quadrant": "",
-          "answerMode": "unordered",
+          "quadrant": "BR",
           "is_modified": true
         }
       ]
