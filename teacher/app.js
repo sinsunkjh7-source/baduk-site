@@ -2877,6 +2877,16 @@
   }
 
   /* ---------- 🌟 문제별 접이식 간편 편집 엔진 (제거 / 돌 위치 변경 / 단원 이동 / 순서 변경) 🌟 ---------- */
+  // 숫자·글자 표시 다음 값: 1→2, 가→나, A→B (그 외는 그대로)
+  function nextLabelText(t) {
+    if (/^\d+$/.test(t)) return String(parseInt(t, 10) + 1);
+    var HANGUL = '가나다라마바사아자차카타파하';
+    var hi = HANGUL.indexOf(t);
+    if (t.length === 1 && hi >= 0 && hi < HANGUL.length - 1) return HANGUL.charAt(hi + 1);
+    if (/^[A-Ya-y]$/.test(t)) return String.fromCharCode(t.charCodeAt(0) + 1);
+    return t;
+  }
+
   function serializeBoardToSgfData() {
     var parts = [];
     for (var y = 0; y < state.boardRows; y++) {
@@ -3362,6 +3372,7 @@
         erase: '❌ 바둑판의 돌이나 표시를 클릭해 지우세요',
         triangle: '△ 바둑판의 돌 위를 클릭해 세모 표시를 넣거나 빼세요',
         circle: '○ 바둑판을 클릭해 동그라미 표시를 넣거나 빼세요',
+        label: '1 바둑판을 클릭해 숫자·글자 표시를 넣으세요 (같은 표시를 다시 누르면 삭제)',
         answer: '🎯 [정답' + curSlot + '] 수순 편집: 흑백 교대로 클릭하세요 (마지막 수 재클릭 시 1수 취소)',
         answerSet: '정답 위치(순서 무관): 같은 색으로 모든 정답 자리를 지정합니다. 다시 누르면 해제됩니다. 편집 시 기존 정답 갈래를 이 위치 목록으로 대체합니다.'
       };
@@ -3499,6 +3510,27 @@
       autoEvaluateAtariChoice(p);
       sfx('playStone');
       saveCustomBookState('△ 표시 수정됨');
+      drawBoard();
+    } else if (state.boardEditTool === 'label') {
+      var lblInput = document.getElementById('pedLabelText');
+      var lblText = lblInput ? lblInput.value.trim() : '1';
+      if (!lblText) { showToast('넣을 숫자·글자를 입력하세요.'); return; }
+      pushProbEditSnapshot();
+      var lblIdx = -1;
+      (state.marks || []).forEach(function (mk, idx) {
+        if (mk.x === gx && mk.y === gy && mk.type === 'label') lblIdx = idx;
+      });
+      if (lblIdx >= 0 && state.marks[lblIdx].label === lblText) {
+        // 같은 글자를 다시 누르면 삭제
+        state.marks.splice(lblIdx, 1);
+      } else {
+        state.marks = (state.marks || []).filter(function (mk) { return !(mk.x === gx && mk.y === gy); });
+        state.marks.push({ x: gx, y: gy, type: 'label', label: lblText });
+        if (lblInput) lblInput.value = nextLabelText(lblText);
+      }
+      p.data = serializeBoardToSgfData();
+      sfx('playStone');
+      saveCustomBookState('숫자·글자 표시 수정됨');
       drawBoard();
     } else if (state.boardEditTool === 'circle') {
       pushProbEditSnapshot();

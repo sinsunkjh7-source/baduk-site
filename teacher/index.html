@@ -192,6 +192,12 @@
               <div class="ped-tool-row-marks">
                 <button type="button" class="ped-tool-btn" data-edit-tool="triangle" title="바둑판 클릭 시 △ 세모 표시 추가/제거 (한 번 더 누르면 삭제)">△ 세모 표시</button>
                 <button type="button" class="ped-tool-btn" data-edit-tool="circle" title="바둑판 클릭 시 ○ 동그라미 표시 추가/제거 (한 번 더 누르면 삭제)">○ 동그라미</button>
+                <button type="button" class="ped-tool-btn" data-edit-tool="label" title="바둑판 클릭 시 아래 칸의 숫자·글자(1, 가, A 등) 표시 추가/제거. 숫자·가나다·ABC는 놓을 때마다 다음 글자로 자동 증가">1 숫자·글자</button>
+              </div>
+              <div class="ped-label-row" style="display:flex; gap:4px; align-items:center; margin-top:4px; font-size:12px; color:#475569;">
+                <span style="white-space:nowrap;">넣을 글자</span>
+                <input type="text" id="pedLabelText" value="1" maxlength="3" style="width:56px; padding:4px 6px; border:1px solid #cbd5e1; border-radius:6px; font-weight:800; text-align:center;" title="다음에 놓을 숫자·글자 (예: 1, 가, A)">
+                <span style="color:#94a3b8;">놓을 때마다 1→2, 가→나, A→B</span>
               </div>
               <div class="ped-tool-row-answers">
                 <button type="button" class="ped-tool-btn" data-edit-tool="answer" title="흑백 교대 정답 수순을 순서대로 입력">🎯 정답 수순</button>
