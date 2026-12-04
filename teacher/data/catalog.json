@@ -21645,10 +21645,10 @@
         "file": "book_std30_pure_stage_01.json",
         "title": "1단계",
         "name": "제1단계 : 바둑의 첫걸음 — 활로·단수·따내기와 착수금지",
-        "_buildVer": "std30-s16-v17-pure-3series-u09",
-        "chapterCount": 15,
-        "totalProblems": 326,
-        "problemCount": 326,
+        "_buildVer": "std30-s16-v18-pure-3series-drop0810",
+        "chapterCount": 13,
+        "totalProblems": 284,
+        "problemCount": 284,
         "chapters": [
           {
             "code": "std30_pure_unit_01_01",
@@ -21707,28 +21707,12 @@
             "count": 24
           },
           {
-            "code": "std30_pure_unit_01_08",
-            "chapterCode": "std30_pure_unit_01_08",
-            "title": "08. [공방] 상대 돌을 따내며 위기 탈출하기 (22제)",
-            "chapter": "08. [공방] 상대 돌을 따내며 위기 탈출하기 (22제)",
-            "problemCount": 22,
-            "count": 22
-          },
-          {
             "code": "std30_pure_unit_01_09",
             "chapterCode": "std30_pure_unit_01_09",
             "title": "09. 착수금지 자리 판별",
             "chapter": "09. 착수금지 자리 판별",
             "problemCount": 24,
             "count": 24
-          },
-          {
-            "code": "std30_pure_unit_01_10",
-            "chapterCode": "std30_pure_unit_01_10",
-            "title": "10. [규칙] 따내면서 들어가는 착수금지 예외 (20제)",
-            "chapter": "10. [규칙] 따내면서 들어가는 착수금지 예외 (20제)",
-            "problemCount": 20,
-            "count": 20
           },
           {
             "code": "std30_pure_unit_01_11",
