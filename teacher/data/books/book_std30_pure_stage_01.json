@@ -7,7 +7,7 @@
   "chapterCount": 15,
   "totalProblems": 325,
   "problemCount": 325,
-  "_buildVer": "std30-s16-v15-pure-3series-u06",
+  "_buildVer": "std30-s16-v16-pure-3series-u07",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -4483,48 +4483,12 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_07",
       "chapterCode": "std30_pure_unit_01_07",
-      "title": "07. [공방] 서로 단수에서 선수 잡기 (24제)",
-      "chapter": "07. [공방] 서로 단수에서 선수 잡기 (24제)",
+      "title": "07. 서로 단수에서 먼저 따내기",
+      "chapter": "07. 서로 단수에서 먼저 따내기",
       "goal": "피아 모두 단수인 맞보기의 순간 먼저 따내어 승리하기",
       "problemCount": 24,
       "problemsCount": 24,
       "problems": [
-        {
-          "code": "std16_01_07_01",
-          "_orig_code": "817",
-          "reference": "씽크탱크 1 | 5. 서로 단수 | #817",
-          "_orig": {
-            "code": "817",
-            "source": "씽크탱크 1 | 5. 서로 단수 | #817",
-            "question": "흑△와 백○가 서로 단수입니다. 백○를 따내어 보세요.",
-            "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-            "type": "1",
-            "data": ";B[qr];B[pq];B[or];W[pr];W[oq];W[nr];T[or];C[pr]",
-            "answer1": ";B[ps]",
-            "answer2": "",
-            "answer3": "",
-            "sample": "",
-            "answer": "",
-            "size": "4",
-            "start": "B",
-            "quadrant": "BR"
-          },
-          "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
-          "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";B[qr];B[pq];B[or];W[pr];W[oq];W[nr];T[or];C[pr]",
-          "answer1": ";B[ps]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "4",
-          "start": "B",
-          "quadrant": "BR"
-        },
         {
           "code": "std16_01_07_02",
           "_orig_code": "819",
@@ -4546,7 +4510,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
           "data": ";B[pp];B[oq];B[np];W[nq];W[op];W[no];T[np];C[op]",
           "answer1": ";B[oo]",
@@ -4582,7 +4546,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
           "data": ";W[pp];W[oq];W[oo];B[po];B[op];B[pq];T[op];C[pp]",
           "answer1": ";B[qp]",
@@ -4595,7 +4559,45 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
+        },
+        {
+          "code": "std16_01_07_01",
+          "_orig_code": "817",
+          "reference": "씽크탱크 1 | 5. 서로 단수 | #817",
+          "_orig": {
+            "code": "817",
+            "source": "씽크탱크 1 | 5. 서로 단수 | #817",
+            "question": "흑△와 백○가 서로 단수입니다. 백○를 따내어 보세요.",
+            "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
+            "type": "1",
+            "data": ";B[qr];B[pq];B[or];W[pr];W[oq];W[nr];T[or];C[pr]",
+            "answer1": ";B[ps]",
+            "answer2": "",
+            "answer3": "",
+            "sample": "",
+            "answer": "",
+            "size": "4",
+            "start": "B",
+            "quadrant": "BR"
+          },
+          "type": "1",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
+          "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
+          "data": ";B[qr];B[pq];B[or];W[pr];W[oq];W[nr];T[or];C[pr]",
+          "answer1": ";B[ps]",
+          "answer2": "",
+          "answer3": "",
+          "answer4": "",
+          "answer5": "",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "B",
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_04",
@@ -4618,10 +4620,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[qp];W[po];W[pq];W[oq];W[np];B[pp];B[qo];B[qq];B[qr];T[pp];C[qp]",
-          "answer1": ";B[rp]",
+          "data": ";B[om];B[mn];W[on];B[pn];W[oo];B[po];W[mp];B[op];W[pp];W[nq];W[oq];B[pq];W[qq];W[or];B[pr];T[op];C[pp]",
+          "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4631,7 +4633,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_05",
@@ -4654,9 +4657,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[qr];W[pq];W[qp];W[qo];W[or];W[nr];B[pr];B[oq];B[op];B[pp];C[pq];T[pr]",
+          "data": ";B[qn];B[no];B[po];W[qo];B[ro];B[pp];W[qp];W[rp];B[nq];B[oq];W[pq];B[mr];W[nr];W[or];B[pr];W[qr];C[pq];T[pr]",
           "answer1": ";B[qq]",
           "answer2": "",
           "answer3": "",
@@ -4667,7 +4670,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_06",
@@ -4690,10 +4694,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[qr];W[pq];W[oq];W[nr];B[or];B[pr];B[qq];B[qp];B[rr];T[or];T[pr];C[qr];W[os]",
-          "answer1": ";B[qs]",
+          "data": ";B[pn];B[pp];W[lq];W[nq];W[oq];B[pq];B[qq];W[mr];B[nr];B[or];W[pr];W[qr];B[rr];W[ns];B[qs];T[nr];T[or];C[pr];C[qr]",
+          "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4703,7 +4707,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_07",
@@ -4726,10 +4731,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[qr];W[qq];W[pp];W[oq];W[or];B[pr];B[pq];B[qp];B[qo];B[po];T[pr];T[pq];C[pp]",
-          "answer1": ";B[op]",
+          "data": ";W[on];B[pn];W[oo];B[po];W[np];B[op];W[pp];B[qp];W[nq];B[oq];W[pq];B[qq];W[nr];B[or];W[pr];B[qr];T[or];T[oq];T[op];C[pp];C[pq];C[pr]",
+          "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4739,7 +4744,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_07_08",
@@ -4762,10 +4769,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[pr];W[ps];W[oq];W[op];W[nr];B[os];B[or];B[pq];B[qq];B[qr];C[ps];C[pr];T[os];T[or]",
-          "answer1": ";B[qs]",
+          "data": ";W[op];W[oq];B[pq];B[qq];W[mr];W[nr];B[or];W[pr];B[qr];B[ns];B[os];W[ps];W[qs];C[ps];C[pr];T[os];T[or];T[ns];C[qs]",
+          "answer1": ";B[rs]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4775,7 +4782,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_07_09",
@@ -4798,10 +4807,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "서로 단수 상태입니다. 선수로 상대 백 돌을 먼저 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "'서로단수'는 먼저 두는 쪽이 내돌을 살리면서 동시에 상대방을 잡을 수 있어 유리합니다.",
-          "data": ";W[rq];W[rp];W[qp];W[pq];W[op];B[rr];B[qq];B[pr];B[oq];B[nq];T[pq];T[qq]",
-          "answer1": ";B[pp]",
+          "data": ";W[mp];W[np];W[pp];W[qp];B[mq];B[nq];W[oq];B[pq];W[qq];W[nr];B[or];B[qr];W[rr];B[rs];T[pq];C[oq]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4811,7 +4820,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_07_10",
@@ -4834,10 +4845,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "서로 단수 상태입니다. 선수로 상대 백 돌을 먼저 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "'서로단수'는 먼저 두는 쪽이 내돌을 살리면서 동시에 상대방을 잡을 수 있어 유리합니다.",
-          "data": ";B[pq];B[pp];B[po];B[op];B[nq];W[oq];W[mq];W[np];W[no];W[oo];T[nq];T[oq]",
-          "answer1": ";B[or]",
+          "data": ";W[oo];B[qo];W[op];B[pp];W[nq];B[oq];W[pq];B[qq];T[oq];C[pq]",
+          "answer1": ";B[pr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4847,7 +4858,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_11",
@@ -4870,9 +4882,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "서로 단수 상태입니다. 선수로 상대 백 돌을 먼저 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "'서로단수'는 먼저 두는 쪽이 내돌을 살리면서 동시에 상대방을 잡을 수 있어 유리합니다.",
-          "data": ";B[rr];B[qq];B[pr];B[ro];B[rp];W[qr];W[pq];W[pp];W[qp];W[nq];T[qq];T[qr]",
+          "data": ";W[po];B[qo];W[pp];W[qp];B[rp];W[nq];W[oq];W[pq];B[qq];W[nr];B[or];B[pr];W[qr];B[rr];T[qq];T[qr]",
           "answer1": ";B[qs]",
           "answer2": "",
           "answer3": "",
@@ -4883,7 +4895,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_12",
@@ -4906,10 +4919,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[rs];W[rr];W[qq];W[qp];W[pp];W[pr];B[qs];B[qr];B[pq];B[oq];B[or];T[qs];T[qr];C[pr]",
-          "answer1": ";B[ps]",
+          "data": ";B[oo];W[po];W[qo];B[pp];W[qp];B[oq];W[pq];B[qq];W[rq];B[or];B[qr];W[rr];W[qs];W[rs];T[qr];T[qq];C[pq];T[pp]",
+          "answer1": ";B[pr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4919,7 +4932,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_07_13",
@@ -4942,9 +4957,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";B[sr];B[rr];B[qq];B[rp];B[pp];W[rq];W[sq];W[rs];W[qr];W[pr];W[oq];T[rr];T[sr];C[rq];C[sq]",
+          "data": ";W[qo];B[op];B[pp];W[qp];B[rp];W[nq];W[oq];B[pq];B[qq];W[rq];W[sq];W[pr];W[qr];B[rr];B[sr];W[rs];T[rr];T[sr];C[rq];C[sq]",
           "answer1": ";B[sp]",
           "answer2": "",
           "answer3": "",
@@ -4955,7 +4970,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_14",
@@ -4978,10 +4994,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[qr];W[pq];W[oq];W[nr];W[ns];B[os];B[or];B[pr];B[rr];B[qq];B[qp];T[os];T[or];T[pr];C[qr]",
-          "answer1": ";B[qs]",
+          "data": ";B[op];B[pp];W[qp];W[nq];W[oq];B[pq];W[qq];W[mr];B[nr];B[or];W[pr];B[qr];W[ms];B[ns];T[ns];T[nr];T[or];C[pr]",
+          "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4991,7 +5007,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_15",
@@ -5014,10 +5031,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";B[rr];B[qq];B[pr];B[ps];B[oq];B[nr];W[qs];W[qr];W[rq];W[pq];W[pp];W[qo];C[qs];C[qr];T[qq]",
-          "answer1": ";B[rs]",
+          "data": ";W[pn];B[no];W[oo];B[np];W[op];B[pp];W[qp];B[nq];W[oq];B[pq];W[qq];B[mr];B[or];W[pr];B[qr];B[os];W[ps];C[ps];C[pr];T[pq];T[pp]",
+          "answer1": ";B[qs]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5027,7 +5044,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_16",
@@ -5050,10 +5068,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[rr];W[qs];W[qq];W[pq];W[or];W[nr];B[pr];B[qr];B[oq];B[nq];B[mr];B[ns];C[nr];C[or];T[pr];T[qr]",
-          "answer1": ";B[os]",
+          "data": ";B[lq];B[mq];B[nq];W[oq];W[pq];W[qq];B[kr];W[lr];W[mr];W[nr];B[or];B[pr];B[qr];W[rr];B[ls];B[ms];W[ps];W[qs];C[mr];C[nr];T[or];T[pr];T[qr];C[lr]",
+          "answer1": ";B[ns]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5063,7 +5081,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_17",
@@ -5086,10 +5105,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[rr];W[qr];W[pq];W[oq];W[qp];W[rp];B[pr];B[qq];B[rq];B[pp];B[op];B[nq];T[qq];T[rq];C[oq];C[pq]",
-          "answer1": ";B[or]",
+          "data": ";B[np];B[op];W[pp];W[qp];W[rp];B[mq];W[nq];W[oq];B[pq];B[qq];B[rq];B[or];W[pr];W[qr];W[rr];T[pq];T[qq];C[nq];C[oq];T[rq]",
+          "answer1": ";B[nr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5099,7 +5118,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_18",
@@ -5122,9 +5142,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[qs];W[qr];W[qq];W[pq];W[oq];W[nr];B[ps];B[pr];B[or];B[nq];B[mq];B[mr];T[ps];T[pr];T[or];C[nr]",
+          "data": ";B[np];B[op];B[nq];W[oq];W[pq];W[qq];B[rq];B[mr];W[nr];B[or];B[pr];B[qr];W[rr];B[ps];W[qs];W[rs];T[ps];T[pr];T[or];C[nr];T[qr]",
           "answer1": ";B[ns]",
           "answer2": "",
           "answer3": "",
@@ -5135,7 +5155,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_07_19",
@@ -5158,10 +5180,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[rq];W[qp];W[qr];W[pr];W[oq];W[op];B[qq];B[pq];B[rr];B[ps];B[or];B[nr];T[pq];T[qq];C[pr];C[qr]",
-          "answer1": ";B[qs]",
+          "data": ";W[no];W[po];W[np];B[op];W[pp];W[nq];B[oq];B[pq];W[qq];W[rq];B[mr];B[nr];W[or];W[pr];B[qr];B[rr];W[sr];B[os];T[oq];T[pq];C[or];C[pr];T[op]",
+          "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5171,7 +5193,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_20",
@@ -5194,10 +5217,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[qs];W[qr];W[qq];W[pq];W[or];W[nr];B[pr];B[ps];B[oq];B[nq];B[mr];B[mq];B[ns];T[pr];T[ps];C[nr];C[or]",
-          "answer1": ";B[os]",
+          "data": ";B[oo];B[lp];B[mp];B[np];W[op];W[pp];B[lq];W[mq];W[nq];B[oq];W[pq];B[mr];W[nr];B[or];B[pr];W[qr];W[ps];T[oq];T[or];C[mq];C[nq];T[pr];C[nr]",
+          "answer1": ";B[ns]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5207,7 +5230,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_07_21",
@@ -5230,10 +5255,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[pr];W[pq];W[qp];W[rp];W[po];W[oo];W[np];B[op];B[pp];B[or];B[ps];B[qr];B[qq];T[op];T[pp];C[pr];C[pq]",
-          "answer1": ";B[oq]",
+          "data": ";W[mo];W[no];W[oo];W[lp];B[mp];B[np];B[op];W[pp];W[qp];W[oq];B[pq];B[qq];W[rq];B[nr];W[or];B[pr];W[qr];B[os];W[qs];C[or];C[oq];T[pq];T[pr];T[qq]",
+          "answer1": ";B[nq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5243,7 +5268,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_22",
@@ -5266,9 +5292,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[qq];W[qr];W[pr];W[pp];W[op];W[nq];W[nr];B[or];B[oq];B[pq];B[qp];B[rp];B[rq];B[rr];B[qs];T[or];T[oq];T[pq];C[pr];C[qr];C[qq]",
+          "data": ";W[qo];W[np];W[op];W[pp];B[qp];B[rp];B[oq];B[pq];W[qq];B[rq];W[nr];B[or];W[pr];W[qr];B[rr];W[os];B[qs];T[or];T[oq];T[pq];C[pr];C[qr];C[qq]",
           "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
@@ -5279,7 +5305,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_23",
@@ -5302,9 +5329,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[qq];W[pq];W[oq];W[np];W[mp];W[lq];W[lr];W[nr];B[mq];B[nq];B[op];B[pp];B[qp];B[rq];B[qr];B[or];T[mq];T[nq];C[oq];C[pq];C[qq]",
+          "data": ";W[mo];W[no];W[lp];B[mp];W[np];B[op];B[pp];B[qp];B[rp];W[kq];B[lq];B[mq];B[nq];W[oq];W[pq];W[qq];W[rq];B[sq];W[lr];W[nr];B[or];B[qr];B[rr];T[mq];T[nq];C[oq];C[pq];C[qq];C[rq];T[lq];T[mp]",
           "answer1": ";B[pr]",
           "answer2": "",
           "answer3": "",
@@ -5315,7 +5342,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_07_24",
@@ -5338,10 +5366,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 백○가 서로 단수입니다. 먼저 백○를 따내어 보세요.",
+          "question": "흑△와 백○가 서로 단수입니다. 먼저 백을 따내어 보세요.",
           "hint": "흑과 백이 서로 단수일 때는 먼저 따내는 것이 좋습니다.",
-          "data": ";W[rr];W[rq];W[qp];W[qo];W[po];W[no];W[np];W[oq];W[pq];W[or];B[pr];B[qr];B[qq];B[pp];B[op];B[nr];B[nq];T[op];T[pp];C[or];C[pq];C[oq]",
-          "answer1": ";B[os]",
+          "data": ";W[nn];W[on];B[oo];W[po];W[mp];W[np];B[op];B[pp];W[qp];B[nq];W[oq];W[pq];B[qq];W[rq];B[nr];W[or];B[pr];B[qr];W[rr];B[ns];W[os];T[op];T[pp];C[or];C[pq];C[oq];C[os];T[oo]",
+          "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5351,7 +5379,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         }
       ]
     },
