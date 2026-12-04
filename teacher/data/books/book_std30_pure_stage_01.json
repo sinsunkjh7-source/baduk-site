@@ -5,9 +5,9 @@
   "bookCode": "std30_pure_stage_01",
   "code": "std30_pure_stage_01",
   "chapterCount": 15,
-  "totalProblems": 323,
-  "problemCount": 323,
-  "_buildVer": "std30-s16-v10-pure-3series-u04",
+  "totalProblems": 325,
+  "problemCount": 325,
+  "_buildVer": "std30-s16-v11-pure-3series-u05",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -2029,8 +2029,8 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_04",
       "chapterCode": "std30_pure_unit_01_04",
-      "title": "04. 단수 맞은 돌 한 점 살리기",
-      "chapter": "04. 단수 맞은 돌 한 점 살리기",
+      "title": "04. 돌 살리기 (20제)",
+      "chapter": "04. 돌 살리기 (20제)",
       "goal": "위기에 처한 내 돌을 연결해 활로를 2개 이상으로 늘리기",
       "problemCount": 20,
       "problemsCount": 20,
@@ -2776,11 +2776,11 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_05",
       "chapterCode": "std30_pure_unit_01_05",
-      "title": "05. [포획] 두 점 이상 뭉친 돌 따내기 (22제)",
-      "chapter": "05. [포획] 두 점 이상 뭉친 돌 따내기 (22제)",
+      "title": "05. 두 점 이상 뭉친 돌 따내기",
+      "chapter": "05. 두 점 이상 뭉친 돌 따내기",
       "goal": "여러 점이 연결된 돌의 마지막 공동 활로를 찾아 제압하기",
-      "problemCount": 22,
-      "problemsCount": 22,
+      "problemCount": 24,
+      "problemsCount": 24,
       "problems": [
         {
           "code": "std16_01_05_01",
@@ -2803,7 +2803,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
           "data": ";W[ss];W[rs];B[qs];B[rr];T[rs];T[ss]",
           "answer1": ";B[sr]",
@@ -2839,10 +2839,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";B[qs];B[pr];B[or];W[ps];W[os];T[ps];T[os]",
-          "answer1": ";B[ns]",
+          "data": ";B[ps];B[or];B[nr];W[os];W[ns];T[os];T[ns]",
+          "answer1": ";B[ms]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2852,7 +2852,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_03",
@@ -2875,7 +2876,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
           "data": ";W[rs];W[ss];W[sr];B[sq];B[qs];T[rs];T[ss];T[sr]",
           "answer1": ";B[rr]",
@@ -2911,10 +2912,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";B[qs];B[qr];B[os];B[or];W[ps];W[pr];T[ps];T[pr]",
-          "answer1": ";B[pq]",
+          "data": ";B[ps];B[pr];B[ns];B[nr];W[os];W[or];T[os];T[or]",
+          "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2924,7 +2925,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_05",
@@ -2947,10 +2949,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";B[pq];B[qp];B[po];B[oo];B[np];W[pp];W[op];T[pp];T[op]",
-          "answer1": ";B[oq]",
+          "data": ";B[oo];B[mp];W[np];W[op];B[pp];B[nq];B[oq];T[op];T[np]",
+          "answer1": ";B[no]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2960,7 +2962,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_05_06",
@@ -2983,9 +2987,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";B[pp];B[oq];B[qo];B[pn];B[np];W[op];W[po];T[op];T[po]",
+          "data": ";W[mm];W[qm];B[pn];W[qn];W[po];B[qo];B[np];W[op];B[pp];B[oq];T[op];T[po]",
           "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",
@@ -2996,7 +3000,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_07",
@@ -3019,10 +3024,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";B[qs];B[pr];B[or];B[nr];W[ps];W[os];W[ns];T[ps];T[os];T[ns]",
-          "answer1": ";B[ms]",
+          "data": ";W[kp];W[kr];W[lr];B[mr];B[nr];B[or];B[pr];B[qr];W[ms];W[ns];W[os];W[ps];W[qs];B[rs];T[qs];T[ps];T[os];T[ns];T[ms]",
+          "answer1": ";B[ls]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3032,7 +3037,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_05_08",
@@ -3055,10 +3062,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";B[oq];B[pp];B[po];B[on];B[np];B[mo];W[no];W[oo];W[op];T[no];T[oo];T[op]",
-          "answer1": ";B[nn]",
+          "data": ";W[nk];W[ml];W[lm];B[pn];B[no];W[oo];W[po];B[qo];B[op];W[pp];B[qp];B[oq];W[pq];B[qq];B[pr];T[oo];T[po];T[pp];T[pq]",
+          "answer1": ";B[on]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3068,7 +3075,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_09",
@@ -3091,9 +3099,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백 돌을 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[qs];W[qr];W[rr];W[sr];B[ss];B[ps];B[pr];B[qq];B[rq];B[sq]",
+          "data": ";W[pp];W[qp];B[oq];W[pq];B[qq];B[rq];B[sq];B[or];B[pr];W[qr];W[rr];W[sr];B[os];W[ps];W[qs];B[ss];T[ps];T[qs];T[qr];T[rr];T[sr]",
           "answer1": ";B[rs]",
           "answer2": "",
           "answer3": "",
@@ -3104,7 +3112,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_10",
@@ -3127,10 +3136,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[pp];W[op];W[no];W[mp];W[nq];T[op];T[pp];B[oq];B[pq];B[qp];B[po];B[oo]",
-          "answer1": ";B[np]",
+          "data": ";W[mo];B[no];B[oo];W[lp];W[np];W[op];B[pp];B[qp];W[mq];B[nq];B[oq];W[pq];B[qq];W[pr];T[np];T[op]",
+          "answer1": ";B[mp]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3140,7 +3149,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_11",
@@ -3163,9 +3173,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";B[qp];B[pq];B[oq];B[po];B[oo];B[no];B[mp];W[np];W[op];W[pp];T[np];T[op];T[pp]",
+          "data": ";W[ko];B[no];B[oo];B[po];B[qo];B[mp];W[np];W[op];W[pp];W[qp];B[rp];W[kq];B[oq];B[pq];B[qq];W[rq];W[mr];W[rr];T[np];T[op];T[pp];T[qp]",
           "answer1": ";B[nq]",
           "answer2": "",
           "answer3": "",
@@ -3176,7 +3186,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_12",
@@ -3199,10 +3210,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";W[pp];W[po];W[oo];W[op];B[np];B[oq];B[qp];B[pq];B[qo];B[pn];B[on];T[op];T[oo];T[po];T[pp]",
-          "answer1": ";B[no]",
+          "data": ";W[mm];W[pm];W[ln];B[nn];B[on];W[pn];W[ko];W[no];W[oo];B[po];B[mp];W[np];W[op];B[pp];B[nq];B[oq];W[pq];W[pr];T[np];T[no];T[oo];T[op]",
+          "answer1": ";B[mo]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3212,7 +3223,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_13",
@@ -3235,9 +3247,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백 돌을 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[os];W[or];W[nr];W[mr];W[ms];B[ps];B[pr];B[oq];B[nq];B[mq];B[lr];B[ls]",
+          "data": ";W[lo];W[no];W[po];W[kq];W[lq];B[mq];B[nq];B[oq];W[pq];W[qq];B[lr];W[mr];W[nr];W[or];B[pr];B[ls];W[ms];W[os];B[ps]",
           "answer1": ";B[ns]",
           "answer2": "",
           "answer3": "",
@@ -3248,7 +3260,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_14",
@@ -3271,10 +3284,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백 돌을 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[pq];W[po];W[op];W[qp];B[pr];B[oq];B[np];B[oo];B[pn];B[qo];B[rp];B[qq]",
-          "answer1": ";B[pp]",
+          "data": ";W[op];W[on];W[no];W[po];B[oq];B[np];B[mo];B[nn];B[om];B[pn];B[qo];B[pp]",
+          "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3284,7 +3297,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_15",
@@ -3307,10 +3321,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[pq];W[op];W[po];W[pn];W[qp];T[pq];T[op];B[qq];B[qr];B[pr];B[oq];B[nq];B[np];B[oo]",
-          "answer1": ";B[pp]",
+          "data": ";W[on];B[no];W[oo];W[qo];B[mp];W[np];W[pp];B[qp];B[nq];W[oq];B[pq];B[mr];B[or];B[pr];T[oq];T[np]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3320,7 +3334,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_16",
@@ -3343,9 +3358,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[pq];W[pp];W[op];W[nq];W[mp];W[no];T[op];T[pp];T[pq];B[oq];B[or];B[pr];B[qq];B[qp];B[po];B[oo]",
+          "data": ";B[nm];W[mn];B[nn];W[no];B[oo];B[po];W[mp];W[op];W[pp];B[qp];W[nq];B[oq];W[pq];B[qq];W[nr];B[or];B[pr];W[qr];W[rr];T[op];T[pp];T[pq]",
           "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
@@ -3356,7 +3371,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_17",
@@ -3379,10 +3395,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[ps];W[qs];W[qr];W[qq];W[qp];W[or];W[nr];W[ns];B[ms];B[mr];B[nq];B[oq];B[pq];B[pr];T[ns];T[nr];T[or]",
-          "answer1": ";B[os]",
+          "data": ";W[lo];W[np];W[op];W[pp];W[qp];B[mq];B[nq];B[oq];B[pq];W[qq];B[lr];W[mr];W[nr];B[or];W[pr];W[rr];B[ls];W[ms];W[os];W[ps];T[ms];T[mr];T[nr]",
+          "answer1": ";B[ns]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3392,7 +3408,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_18",
@@ -3415,10 +3432,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[ss];W[sr];W[rr];W[qs];W[ps];W[pr];W[pq];W[nq];T[rr];T[sr];T[ss];B[qr];B[qq];B[rq];B[sq];B[pp];B[qo]",
-          "answer1": ";B[rs]",
+          "data": ";B[po];W[op];W[mq];W[oq];B[pq];B[qq];B[rq];B[sq];W[or];B[pr];W[qr];W[rr];W[sr];W[os];W[ps];W[rs];W[ss];T[rr];T[sr];T[ss];T[qr];T[rs]",
+          "answer1": ";B[qs]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3428,7 +3445,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_05_19",
@@ -3451,10 +3470,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[rq];W[qp];W[pq];W[oq];W[op];W[po];W[pn];T[op];T[oq];T[pq];B[oo];B[np];B[nq];B[or];B[pr];B[qr];B[qq]",
-          "answer1": ";B[pp]",
+          "data": ";W[on];B[no];W[oo];B[mp];W[np];W[pp];B[mq];W[nq];W[oq];B[pq];W[qq];W[rq];B[mr];W[nr];B[or];B[pr];B[qr];B[ns];T[np];T[nq];T[oq];T[nr]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3464,7 +3483,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_20",
@@ -3487,10 +3507,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[qp];W[po];W[oo];W[op];W[np];W[pq];W[pr];B[oq];B[nq];B[mp];B[no];B[on];B[pn];B[qo];T[np];T[op];T[oo];T[po]",
-          "answer1": ";B[pp]",
+          "data": ";B[nn];B[on];B[mo];W[no];W[oo];B[po];B[lp];W[mp];W[np];W[pp];B[qp];B[rp];W[sp];B[mq];B[nq];W[oq];W[qq];W[rq];W[or];T[mp];T[np];T[no];T[oo]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3500,7 +3520,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_21",
@@ -3523,10 +3544,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백△를 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[oo];W[po];W[pp];W[pq];W[oq];W[np];W[mp];T[oo];T[po];T[pp];T[pq];T[oq];B[no];B[on];B[pn];B[qo];B[qp];B[qq];B[pr];B[or];B[nq]",
-          "answer1": ";B[op]",
+          "data": ";W[pl];W[km];W[qm];B[nn];B[on];B[pn];W[qn];W[ko];B[mo];W[no];W[oo];W[po];B[qo];W[lp];W[mp];W[op];B[pp];B[mq];W[nq];W[oq];B[pq];B[nr];B[or];T[no];T[oo];T[op];T[oq];T[nq];T[po]",
+          "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3536,7 +3557,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_05_22",
@@ -3559,9 +3581,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 뭉친 백 돌을 한꺼번에 따내어 보세요.",
+          "question": "단수 맞은 백△를 따내어 보세요.",
           "hint": "상대의 돌을 따낼 때는 내 돌이 잡히지 않습니다.",
-          "data": ";W[pq];W[oq];W[oo];W[op];W[po];W[qo];W[qp];B[qq];B[rp];B[ro];B[qn];B[pn];B[on];B[no];B[np];B[nq];B[or];B[pr]",
+          "data": ";B[nn];B[on];B[pn];B[qn];B[mo];W[no];W[oo];W[po];W[qo];B[ro];B[lp];B[np];W[op];W[qp];B[rp];B[mq];W[nq];W[oq];W[pq];B[qq];B[nr];B[or];B[pr];T[no];T[oo];T[po];T[qo];T[qp];T[pq];T[oq];T[nq];T[op]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -3572,7 +3594,54 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
+        },
+        {
+          "code": "teacher_mx8dcnqq_a3egwjzu_0",
+          "type": "1",
+          "question": "단수 맞은 백△를 따내어 보세요.",
+          "hint": "",
+          "data": ";W[pp];W[qp];W[nq];W[oq];B[pq];B[qq];B[rq];B[sq];B[or];W[pr];W[qr];W[rr];W[sr];B[os];W[ps];B[rs];B[ss];T[pr];T[ps];T[qr];T[rr];T[sr]",
+          "answer1": ";B[qs]",
+          "answer2": "",
+          "answer3": "",
+          "answer4": "",
+          "answer5": "",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "BA",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 23,
+          "no": 23,
+          "name": "23번 문제",
+          "answerMode": "sequence"
+        },
+        {
+          "code": "teacher_mx8dcnqq_qrwor2zh_1",
+          "type": "1",
+          "question": "단수 맞은 백△를 따내어 보세요.",
+          "hint": "",
+          "data": ";B[nm];B[om];B[pm];B[mn];W[nn];W[on];W[pn];B[qn];B[mo];W[no];B[oo];W[po];B[qo];B[mp];W[np];B[op];W[pp];B[qp];B[mq];W[nq];B[oq];W[pq];B[qq];B[mr];W[nr];B[or];W[pr];B[qr];B[ms];W[ns];W[ps];B[qs];T[on];T[nn];T[no];T[np];T[nq];T[pr];T[pq];T[pp];T[po];T[pn];T[nr];T[ps];T[ns]",
+          "answer1": ";B[os]",
+          "answer2": "",
+          "answer3": "",
+          "answer4": "",
+          "answer5": "",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "BA",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 24,
+          "no": 24,
+          "name": "24번 문제",
+          "answerMode": "sequence"
         }
       ]
     },
