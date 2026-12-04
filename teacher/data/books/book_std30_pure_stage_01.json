@@ -6281,7 +6281,7 @@
           "code": "teacher_mx94c37h_b07k8nod_0",
           "type": "5",
           "question": "흑1의 자리에 둘 수 있으면 ○, 착수금지면 Χ를 선택하세요.",
-          "hint": "착수금지란 돌을 두는 순간 잡히기 때문에 돌을 놓을 수 없는 곳입니다. \r\n상대의 돌을 따낼 때는 착수금지가 아닙니다.",
+          "hint": "",
           "data": ";W[no];W[oo];W[mp];B[np];B[op];W[pp];W[nq];W[oq];L[np:1]",
           "answer1": "",
           "answer2": "",
