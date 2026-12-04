@@ -5,9 +5,9 @@
   "bookCode": "std30_pure_stage_01",
   "code": "std30_pure_stage_01",
   "chapterCount": 15,
-  "totalProblems": 321,
-  "problemCount": 321,
-  "_buildVer": "std30-s16-v5-pure-3series-u02",
+  "totalProblems": 324,
+  "problemCount": 324,
+  "_buildVer": "std30-s16-v6-pure-3series-u03",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -1486,11 +1486,11 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_03",
       "chapterCode": "std30_pure_unit_01_03",
-      "title": "03. [포획] 단수된 돌 한 점 따내기 (13제)",
-      "chapter": "03. [포획] 단수된 돌 한 점 따내기 (13제)",
+      "title": "03. 단수된 돌 한 점 따내기",
+      "chapter": "03. 단수된 돌 한 점 따내기",
       "goal": "상대 돌의 마지막 활로를 막아 바둑판에서 들어내기",
-      "problemCount": 13,
-      "problemsCount": 13,
+      "problemCount": 16,
+      "problemsCount": 16,
       "problems": [
         {
           "code": "std16_01_03_01",
@@ -1513,7 +1513,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백△를 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
           "data": ";W[ss];B[rs];T[ss]",
           "answer1": ";B[sr]",
@@ -1526,7 +1526,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_03_02",
@@ -1549,10 +1550,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백△를 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";W[ps];B[os];B[pr];T[ps]",
-          "answer1": ";B[qs]",
+          "data": ";W[os];B[ns];B[or];T[os]",
+          "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1562,7 +1563,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_03_03",
@@ -1585,10 +1587,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백△를 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";B[qs];B[os];W[ps];T[ps]",
-          "answer1": ";B[pr]",
+          "data": ";B[os];B[ms];W[ns];T[ns]",
+          "answer1": ";B[nr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1598,7 +1600,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_03_04",
@@ -1621,10 +1624,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백 돌을 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "",
-          "data": ";W[sp];B[sq];B[rp]",
-          "answer1": ";B[so]",
+          "data": ";B[rn];W[sn];B[so];T[sn]",
+          "answer1": ";B[sm]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1634,7 +1637,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_03_05",
@@ -1657,20 +1661,18 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백△를 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";W[pp];B[qp];B[pq];B[op];T[pp]",
-          "answer1": ";B[po]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";B[po];B[op];W[pp];B[qp];T[pp]",
+          "answer1": ";B[pq]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "std16_01_03_06",
@@ -1693,20 +1695,18 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백 돌을 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "",
-          "data": ";W[pp];B[po];B[op];B[pq]",
-          "answer1": ";B[qp]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
+          "data": ";B[po];W[pp];B[qp];B[pq];T[pp]",
+          "answer1": ";B[op]",
           "sample": "",
           "answer": "",
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "unordered"
         },
         {
           "code": "std16_01_03_07",
@@ -1729,10 +1729,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백△를 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "",
-          "data": ";W[qo];W[pp];T[pp];B[po];B[op];B[qp]",
-          "answer1": ";B[pq]",
+          "data": ";B[oo];W[po];W[qo];B[np];W[op];B[pp];B[qp];T[op]",
+          "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1742,7 +1742,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_03_08",
@@ -1765,10 +1766,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백△를 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "",
-          "data": ";W[pp];W[oq];T[pp];B[qp];B[po];B[pq]",
-          "answer1": ";B[op]",
+          "data": ";B[oo];W[op];B[pp];W[nq];B[oq];W[nr];T[op]",
+          "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1778,7 +1779,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_03_09",
@@ -1801,10 +1803,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백△를 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "활로가 하나밖에 없을 때(단수일 때) 마지막 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";W[qq];W[pp];W[oq];W[nq];B[op];B[po];B[qp];T[pp]",
-          "answer1": ";B[pq]",
+          "data": ";B[nn];B[oo];B[mp];B[np];W[op];B[pp];W[mq];W[nq];W[pq];W[qq];T[op]",
+          "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1814,7 +1816,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_03_10",
@@ -1837,10 +1840,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백△를 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "활로가 하나일 때 단수라고 합니다. 단수인 돌의 남은 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";B[rs];B[qr];B[qq];B[pq];W[qs];W[pr];W[or];W[oq];T[qs]",
-          "answer1": ";B[ps]",
+          "data": ";B[no];W[mp];B[np];B[pp];W[lq];W[nq];B[oq];W[nr];W[or];B[pr];W[ps];B[qs];T[ps]",
+          "answer1": ";B[os]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1850,7 +1853,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_03_11",
@@ -1873,9 +1877,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백△를 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "활로가 하나밖에 없을 때(단수일 때) 마지막 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";W[qr];W[pq];W[oq];W[np];B[qs];B[rr];B[qq];B[qp];B[po];T[qr]",
+          "data": ";B[po];W[np];B[qp];W[kq];W[oq];W[pq];B[qq];W[qr];B[rr];B[qs];T[qr]",
           "answer1": ";B[pr]",
           "answer2": "",
           "answer3": "",
@@ -1886,7 +1890,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_03_12",
@@ -1909,9 +1914,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백△를 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "활로가 하나밖에 없을 때(단수일 때) 마지막 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";W[ss];W[rr];W[qr];W[qq];W[oq];B[sr];B[sq];B[rq];B[qp];B[ro];T[ss]",
+          "data": ";B[rn];B[qo];W[op];W[qp];B[rp];B[sp];W[qq];W[rq];B[sq];B[rr];W[sr];W[qs];W[ss];T[sr];T[ss]",
           "answer1": ";B[rs]",
           "answer2": "",
           "answer3": "",
@@ -1922,7 +1927,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_03_13",
@@ -1945,10 +1952,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "단수되어 있는 백△를 마지막 활로를 막아 따내어 보세요.",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
           "hint": "활로가 하나밖에 없을 때(단수일 때) 마지막 활로를 막으면 돌을 따낼 수 있습니다.",
-          "data": ";W[rq];W[qq];W[pp];W[oq];W[nq];W[qo];W[qn];B[rp];B[qp];B[po];B[oo];B[op];T[pp]",
-          "answer1": ";B[pq]",
+          "data": ";B[nm];W[pn];W[rn];B[no];B[oo];W[po];B[np];W[op];B[pp];B[qp];B[rp];W[mq];W[nq];W[pq];W[qq];T[op]",
+          "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1958,7 +1965,77 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
+        },
+        {
+          "code": "teacher_mx89d67y_niccnjdk_0",
+          "type": "1",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
+          "hint": "",
+          "data": ";B[ro];W[np];W[pp];W[rp];B[sp];W[qq];B[rq];B[sq];W[qr];B[rr];W[qs];B[rs];T[rp]",
+          "answer1": ";B[qp]",
+          "answer2": "",
+          "answer3": "",
+          "answer4": "",
+          "answer5": "",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "BA",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 14,
+          "no": 14,
+          "name": "14번 문제",
+          "answerMode": "sequence"
+        },
+        {
+          "code": "teacher_mx89d67y_0rr0cfeb_1",
+          "type": "1",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
+          "hint": "",
+          "data": ";B[so];W[op];W[pp];W[rp];W[sp];W[nq];B[oq];B[pq];W[qq];B[rq];B[sq];W[nr];B[qr];B[rr];W[ps];B[rs];T[qq]",
+          "answer1": ";B[qp]",
+          "answer2": "",
+          "answer3": "",
+          "answer4": "",
+          "answer5": "",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "BA",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 15,
+          "no": 15,
+          "name": "15번 문제",
+          "answerMode": "sequence"
+        },
+        {
+          "code": "teacher_mx89d67y_rxyf0ugj_2",
+          "type": "1",
+          "question": "단수되어 있는 백△를 따내어 보세요.",
+          "hint": "",
+          "data": ";W[oo];W[po];W[qo];W[ro];W[so];W[op];B[pp];B[qp];B[rp];B[sp];B[mq];B[nq];B[oq];W[pq];B[qq];B[sq];W[qr];W[rr];T[pq]",
+          "answer1": ";B[pr]",
+          "answer2": "",
+          "answer3": "",
+          "answer4": "",
+          "answer5": "",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "BA",
+          "source_book": "선생님 직접 작성",
+          "source_chapter": "",
+          "source_p_num": 16,
+          "no": 16,
+          "name": "16번 문제",
+          "answerMode": "sequence"
         }
       ]
     },
