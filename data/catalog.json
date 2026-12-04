@@ -21646,10 +21646,10 @@
         "file": "book_std30_pure_stage_01.json",
         "title": "1단계",
         "name": "제1단계 : 바둑의 첫걸음 — 활로·단수·따내기와 착수금지",
-        "_buildVer": "std30-s16-v12-pure-3series-u06",
+        "_buildVer": "std30-s16-v13-pure-3series-u05u06",
         "chapterCount": 15,
-        "totalProblems": 323,
-        "problemCount": 323,
+        "totalProblems": 325,
+        "problemCount": 325,
         "chapters": [
           {
             "code": "std30_pure_unit_01_01",
@@ -21772,7 +21772,7 @@
             "count": 24
           }
         ],
-        "problem_count": 323,
+        "problem_count": 325,
         "book": "1단계"
       },
       {
