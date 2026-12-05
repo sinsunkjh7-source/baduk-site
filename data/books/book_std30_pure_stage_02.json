@@ -5,9 +5,9 @@
   "bookCode": "std30_pure_stage_02",
   "code": "std30_pure_stage_02",
   "chapterCount": 16,
-  "totalProblems": 354,
-  "problemCount": 354,
-  "_buildVer": "std30-s16-v4-pure-3series-u2cut",
+  "totalProblems": 350,
+  "problemCount": 350,
+  "_buildVer": "std30-s16-v5-pure-3series-u3",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -1083,11 +1083,11 @@
       "bookCode": "std30_stage_02",
       "code": "std30_pure_unit_02_03",
       "chapterCode": "std30_pure_unit_02_03",
-      "title": "03. [형태] 강한 돌과 약한 돌 식별하기 (24제)",
-      "chapter": "03. [형태] 강한 돌과 약한 돌 식별하기 (24제)",
+      "title": "03. 강한 돌과 약한 돌",
+      "chapter": "03. 강한 돌과 약한 돌",
       "goal": "연결되어 탄탄한 돌과 고립되어 위험한 돌을 구분하기",
-      "problemCount": 24,
-      "problemsCount": 24,
+      "problemCount": 20,
+      "problemsCount": 20,
       "problems": [
         {
           "code": "std16_02_03_01",
@@ -1110,10 +1110,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";W[qq];W[pq];W[po];W[oo];B[qp];B[op];B[oq]",
-          "answer1": ";B[pp]",
+          "data": ";W[no];W[oo];W[po];B[np];B[pp];B[qp];B[lq];B[nq];W[oq];W[pq];B[qq];B[mr];W[nr];W[or];W[qr];B[rr];W[ps]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1123,7 +1123,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_02",
@@ -1146,9 +1147,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[pq];B[pp];B[qo];W[qq];W[qp];W[op];W[oo]",
+          "data": ";B[ql];B[rm];B[qn];W[rn];W[oo];B[qo];W[ro];W[op];B[pp];W[qp];W[lq];B[pq];W[qq]",
           "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
@@ -1159,7 +1160,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_03",
@@ -1182,9 +1184,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[qp];B[pp];B[np];W[nq];W[oq];W[po];W[qo]",
+          "data": ";W[on];W[po];W[qo];W[ro];B[mp];B[np];B[pp];B[qp];W[rp];W[nq];W[oq];B[rq];B[qr]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -1195,7 +1197,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_04",
@@ -1218,9 +1221,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[qr];B[qq];B[pp];B[po];W[qo];W[qn];W[pq];W[oq]",
+          "data": ";W[qn];B[po];W[qo];W[mp];B[pp];B[rp];W[oq];W[pq];B[qq];W[qr];B[rr]",
           "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
@@ -1231,7 +1234,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_05",
@@ -1254,10 +1258,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[pq];B[op];B[np];B[mp];W[mq];W[nq];W[oq];W[po]",
-          "answer1": ";B[pp]",
+          "data": ";W[qo];B[np];B[op];B[pp];W[kq];W[nq];W[oq];W[pq];B[qq];B[qr]",
+          "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1267,7 +1271,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_06",
@@ -1290,9 +1295,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[qq];B[qr];B[pp];B[oo];W[oq];W[pq];W[qo];W[qm]",
+          "data": ";B[om];B[oo];W[qo];B[pp];W[lq];W[oq];W[pq];B[qq]",
           "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
@@ -1303,7 +1308,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_07",
@@ -1326,10 +1332,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑을 강한 돌로 만들어 보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "",
-          "data": ";B[pq];B[oq];B[oo];B[po];W[pp];W[qp];W[np];W[nq]",
-          "answer1": ";B[op]",
+          "data": ";B[ln];B[no];B[oo];B[po];W[mp];W[op];W[pp];W[mq];B[nq];B[oq];W[pq]",
+          "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1339,7 +1345,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_08",
@@ -1362,10 +1369,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";W[qr];W[qq];W[qp];W[op];W[oo];B[po];B[qo];B[oq];B[pq]",
-          "answer1": ";B[pp]",
+          "data": ";W[nn];W[no];B[oo];B[po];B[qo];B[ro];W[np];W[pp];W[rp];B[lq];B[nq];B[oq];W[pq];W[pr]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1375,7 +1382,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_09",
@@ -1398,9 +1406,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[pq];B[op];B[oo];B[po];W[pp];W[qp];W[qq];W[np];W[nq]",
+          "data": ";B[no];B[po];B[qo];W[np];B[op];W[pp];W[qp];W[nq];B[pq];W[qq];B[pr];W[qr];W[sr]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -1411,7 +1419,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_10",
@@ -1434,10 +1443,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[op];B[pp];B[qp];B[on];W[po];W[qo];W[ro];W[no];W[np]",
-          "answer1": ";B[oo]",
+          "data": ";B[nn];B[qn];B[oo];W[np];W[pp];W[qp];W[nq];B[oq];B[pq];B[qq];W[rq];B[pr];W[qr];W[sr];W[qs]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1447,7 +1456,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_11",
@@ -1470,10 +1480,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[qq];B[qp];B[op];B[oo];W[po];W[pn];W[on];W[oq];W[pq]",
-          "answer1": ";B[pp]",
+          "data": ";W[om];W[pm];B[rm];B[mn];B[on];W[pn];B[oo];B[qo];W[pp];B[qp];B[sp];W[qq];B[rq];W[pr];W[rr]",
+          "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1483,7 +1493,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_12",
@@ -1506,9 +1517,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";W[qq];W[pq];W[oq];W[mp];W[lq];B[nr];B[nq];B[op];B[pp]",
+          "data": ";W[lp];W[mp];B[op];B[pp];B[qp];B[kq];B[lq];B[nq];W[oq];W[pq];W[qq];W[rq];B[nr];W[or]",
           "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
@@ -1519,7 +1530,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_13",
@@ -1542,9 +1554,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[rq];B[qq];B[oq];B[nq];W[op];W[pp];W[qp];W[or];W[pr]",
+          "data": ";W[lo];B[np];W[op];W[pp];W[qp];W[lq];B[nq];B[oq];B[qq];B[rq];W[lr];W[or];W[pr];B[qr]",
           "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
@@ -1555,7 +1567,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_14",
@@ -1578,9 +1591,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[pq];B[qq];B[qp];B[op];B[oo];W[pp];W[po];W[qo];W[np];W[nq]",
+          "data": ";B[ol];B[qm];B[on];W[rn];B[oo];W[po];W[qo];W[np];B[op];W[pp];B[qp];W[rp];W[nq];B[pq];B[qq];W[rq]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -1591,7 +1604,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_15",
@@ -1614,9 +1628,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[qp];B[rp];B[sp];B[op];B[oq];W[pq];W[qq];W[rq];W[qo];W[ro]",
+          "data": ";W[ql];W[qo];W[ro];W[lp];B[op];B[qp];B[rp];B[sp];B[mq];B[oq];W[pq];W[qq];W[rq];B[nr];W[or];W[ps]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -1627,7 +1641,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_16",
@@ -1650,10 +1665,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[qp];B[qq];B[qr];B[op];B[oo];W[on];W[pn];W[po];W[pq];W[pr]",
-          "answer1": ";B[pp]",
+          "data": ";W[nn];W[on];W[rn];B[no];W[oo];W[qo];B[ro];B[np];B[pp];B[rp];W[oq];B[pq];W[or];B[pr]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1663,43 +1678,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
-        },
-        {
-          "code": "std16_02_03_17",
-          "_orig_code": "6518",
-          "reference": "논리바둑 1 | 7. 강한 돌과 약한 돌 | #6518",
-          "_orig": {
-            "code": "6518",
-            "source": "논리바둑 1 | 7. 강한 돌과 약한 돌 | #6518",
-            "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
-            "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-            "type": "1",
-            "data": ";B[rr];B[rq];B[rp];B[pq];B[oq];W[pr];W[qr];W[qp];W[qo];W[ro]",
-            "answer1": ";B[qq]",
-            "answer2": "",
-            "answer3": "",
-            "sample": "",
-            "answer": "",
-            "size": "4",
-            "start": "B",
-            "quadrant": "BR"
-          },
-          "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
-          "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[rr];B[rq];B[rp];B[pq];B[oq];W[pr];W[qr];W[qp];W[qo];W[ro]",
-          "answer1": ";B[qq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "4",
-          "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_18",
@@ -1722,10 +1702,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[qq];B[qo];B[po];B[no];B[mo];W[oq];W[np];W[on];W[pn];W[qn]",
-          "answer1": ";B[oo]",
+          "data": ";B[ln];W[pn];W[qn];W[rn];W[sn];B[no];B[oo];B[qo];B[ro];B[lp];B[np];W[op];W[mq];W[nq];W[pq];B[rq];W[qr];B[rr]",
+          "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1735,79 +1715,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
-        },
-        {
-          "code": "std16_02_03_19",
-          "_orig_code": "6511",
-          "reference": "논리바둑 1 | 7. 강한 돌과 약한 돌 | #6511",
-          "_orig": {
-            "code": "6511",
-            "source": "논리바둑 1 | 7. 강한 돌과 약한 돌 | #6511",
-            "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
-            "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-            "type": "1",
-            "data": ";B[op];B[pp];B[qp];B[mp];B[mq];W[nq];W[nr];W[no];W[oo];W[po];W[qo]",
-            "answer1": ";B[np]",
-            "answer2": "",
-            "answer3": "",
-            "sample": "",
-            "answer": "",
-            "size": "4",
-            "start": "B",
-            "quadrant": "BR"
-          },
-          "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
-          "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[op];B[pp];B[qp];B[mp];B[mq];W[nq];W[nr];W[no];W[oo];W[po];W[qo]",
-          "answer1": ";B[np]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "4",
-          "start": "B",
-          "quadrant": "BR"
-        },
-        {
-          "code": "std16_02_03_20",
-          "_orig_code": "6512",
-          "reference": "논리바둑 1 | 7. 강한 돌과 약한 돌 | #6512",
-          "_orig": {
-            "code": "6512",
-            "source": "논리바둑 1 | 7. 강한 돌과 약한 돌 | #6512",
-            "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
-            "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-            "type": "1",
-            "data": ";B[qr];B[qq];B[pq];B[nq];B[np];B[no];W[pr];W[or];W[op];W[pp];W[qo]",
-            "answer1": ";B[oq]",
-            "answer2": "",
-            "answer3": "",
-            "sample": "",
-            "answer": "",
-            "size": "4",
-            "start": "B",
-            "quadrant": "BR"
-          },
-          "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
-          "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[qr];B[qq];B[pq];B[nq];B[np];B[no];W[pr];W[or];W[op];W[pp];W[qo]",
-          "answer1": ";B[oq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "4",
-          "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_21",
@@ -1830,10 +1739,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[rq];B[rp];B[pp];B[op];B[oq];W[rr];W[qq];W[pq];W[or];W[nr];W[qo]",
-          "answer1": ";B[qp]",
+          "data": ";W[po];B[lp];B[np];B[op];B[qp];B[kq];B[nq];W[oq];W[pq];B[qq];W[mr];W[nr];W[pr];W[qr];B[rr]",
+          "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1843,7 +1752,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_22",
@@ -1866,10 +1776,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";W[rq];W[qr];W[pr];W[pq];W[nr];W[nq];W[np];B[os];B[or];B[oq];B[pp];B[qp]",
-          "answer1": ";B[op]",
+          "data": ";W[mp];B[op];B[pp];B[qp];B[rp];W[mq];B[nq];W[oq];W[qq];W[rq];W[mr];B[nr];W[or];B[ns];W[rs]",
+          "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1879,43 +1789,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
-        },
-        {
-          "code": "std16_02_03_23",
-          "_orig_code": "6520",
-          "reference": "논리바둑 1 | 7. 강한 돌과 약한 돌 | #6520",
-          "_orig": {
-            "code": "6520",
-            "source": "논리바둑 1 | 7. 강한 돌과 약한 돌 | #6520",
-            "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
-            "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-            "type": "1",
-            "data": ";B[qr];B[pr];B[or];B[pp];B[op];B[np];W[oq];W[nq];W[nr];W[rr];W[qq];W[qp]",
-            "answer1": ";B[pq]",
-            "answer2": "",
-            "answer3": "",
-            "sample": "",
-            "answer": "",
-            "size": "4",
-            "start": "B",
-            "quadrant": "BR"
-          },
-          "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
-          "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
-          "data": ";B[qr];B[pr];B[or];B[pp];B[op];B[np];W[oq];W[nq];W[nr];W[rr];W[qq];W[qp]",
-          "answer1": ";B[pq]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "4",
-          "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_03_24",
@@ -1938,7 +1813,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑이 둘 차례입니다. 흑을 강한 돌로 만들어보세요.",
+          "question": "흑을 연결하여 강한 돌로 만들어보세요.",
           "hint": "연결이 잘 되어 있는 돌을 강한 돌, 끊겨있는 돌을 약한 돌이라 합니다.",
           "data": ";B[pp];B[oo];B[qo];B[oq];B[nq];B[nr];W[qq];W[pr];W[op];W[np];W[mp];W[mq]",
           "answer1": ";B[pq]",
@@ -1951,7 +1826,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         }
       ]
     },

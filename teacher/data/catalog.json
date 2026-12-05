@@ -21748,10 +21748,10 @@
         "file": "book_std30_pure_stage_02.json",
         "title": "2단계",
         "name": "제2단계 : 연결과 끊음의 원리 · 단수 몰기 기초",
-        "_buildVer": "std30-s16-v4-pure-3series-u2cut",
+        "_buildVer": "std30-s16-v5-pure-3series-u3",
         "chapterCount": 16,
-        "totalProblems": 354,
-        "problemCount": 354,
+        "totalProblems": 350,
+        "problemCount": 350,
         "chapters": [
           {
             "code": "std30_pure_unit_02_01",
@@ -21772,10 +21772,10 @@
           {
             "code": "std30_pure_unit_02_03",
             "chapterCode": "std30_pure_unit_02_03",
-            "title": "03. [형태] 강한 돌과 약한 돌 식별하기 (24제)",
-            "chapter": "03. [형태] 강한 돌과 약한 돌 식별하기 (24제)",
-            "problemCount": 24,
-            "count": 24
+            "title": "03. 강한 돌과 약한 돌",
+            "chapter": "03. 강한 돌과 약한 돌",
+            "problemCount": 20,
+            "count": 20
           },
           {
             "code": "std30_pure_unit_02_04",
@@ -21882,7 +21882,7 @@
             "count": 24
           }
         ],
-        "problem_count": 354,
+        "problem_count": 350,
         "book": "2단계"
       },
       {
