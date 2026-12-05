@@ -1,0 +1,12 @@
+{
+  "sourceBook": "std30_pure_stage_01",
+  "bookVersion": "std30-s16-v26-pure-3series-renum",
+  "bookSHA256": "4543e683075e352cdf0714f3d68eeb7d6530800d83e6a5c97c1ac09b94b6f687",
+  "stage01Units": 11,
+  "stage01Problems": 241,
+  "engineSource": "teacher/app.js",
+  "engineStorageNamespace": "learning_stage01_",
+  "teacherSourceModified": false,
+  "readyVideos": 0,
+  "readySummaries": 0
+}

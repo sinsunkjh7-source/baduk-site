@@ -119,3 +119,5 @@
     padding: 14px;
   }
 }
+/* 강의 → 문제 → 단계 총정리, 세 과정의 학습 동선 */
+#learn-screen .learning-menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#learn-screen .learning-menu-card{min-height:240px}#learn-screen .learning-course-entry{display:flex;align-items:center;justify-content:space-between;gap:20px;border:1.5px solid #98bd80;border-radius:18px;background:#edf6e3;margin-top:22px;padding:24px;color:#31562b}#learn-screen .learning-course-entry strong{font-size:19px;display:block}#learn-screen .learning-course-entry small{display:block;margin-top:9px;line-height:1.6;color:#62795b}#learn-screen .learning-course-entry b{white-space:nowrap;font-size:15px}#learn-screen .empty-heading #learn-icon{object-fit:contain}@media(max-width:900px){#learn-screen .learning-menu-grid{grid-template-columns:1fr}#learn-screen .learning-menu-card{min-height:190px}}@media(max-width:600px){#learn-screen .learning-course-entry{align-items:flex-start;flex-direction:column;padding:20px}}

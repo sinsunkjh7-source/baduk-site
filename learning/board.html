@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><base href="/teacher/">
+<script>
+(function() {
+  try {
+    localStorage.removeItem('customBook_master_stage_01');
+    localStorage.removeItem('customBook_test_stage_01_quadrant');
+    localStorage.removeItem('teacher_book_custom_master_stage_01');
+    localStorage.removeItem('teacher_book_custom_test_stage_01_quadrant');
+    var k0 = 'teacher_book_custom_gpt_anti_stage_01';
+    var v0 = localStorage.getItem(k0);
+    if (v0) {
+      try {
+        var p0 = JSON.parse(v0);
+        if (p0._buildVer !== 'v29-quadrant-circulation-ch3-5-6') {
+          localStorage.removeItem(k0);
+        }
+      } catch(e) { localStorage.removeItem(k0); }
+    }
+    var k1 = 'teacher_book_custom_new_tech_jangmun';
+    var v1 = localStorage.getItem(k1);
+    if (v1 && v1.indexOf('10. 빈축') === -1) {
+      localStorage.removeItem(k1);
+    }
+  } catch(e) {}
+  try {
+    var k2 = 'teacher_book_custom_new_tech_sahwal';
+    var v2 = localStorage.getItem(k2);
+    if (v2) {
+      try {
+        var p2 = JSON.parse(v2);
+        if (!p2.chapters || p2.chapters.length !== 9 || p2._buildVer !== 'v17-sahwal-9ch-234probs-okjip2' || p2.chapters.some(function(c){ return !c.problems || c.problems.length === 0; })) {
+          localStorage.removeItem(k2);
+          console.log('[AUTO-PURGE] Outdated sahwal cache purged from localStorage');
+        }
+      } catch(e) {
+        localStorage.removeItem(k2);
+      }
+    }
+  } catch(e) {}
+})();
+</script>
+
+  <style>[hidden]{display:none!important;}</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>단원 문제 풀이 · 바둑스쿨</title>
+<link rel="preload" as="image" href="images/board_wood_grain.png">
+
+<link rel="stylesheet" href="style.css?v=correct-characters-20261205-2">
+
+
+<style>#gridOrderToolbar button:disabled{opacity:.45;cursor:not-allowed}#gridOrderToolbar label{white-space:nowrap}#gridOrderToolbar input,#gridOrderToolbar select{font:inherit}#gridOrderToolbar button{font-size:13px;padding:7px 10px}</style>
+<link rel="stylesheet" href="/learning/board.css?v=20261205-learning-v1"><script>try{var p=new URLSearchParams(location.search);localStorage.setItem('learning_stage01_last_series','15');localStorage.setItem('learning_stage01_last_book','std30_pure_stage_01');localStorage.setItem('learning_stage01_last_chapter',String(Math.max(0,(Number(p.get('unit'))||1)-1)));localStorage.setItem('learning_stage01_last_problem','0');}catch(e){}</script></head>
+<body data-bks-page="teacher">
+
+<!-- 메인 강사 모드 레이아웃 -->
+<div id="teacherApp" class="teacher-app">
+  
+  <!-- 상단 강사 헤더바 -->
+  <header class="teacher-header">
+    <div class="header-left">
+      <span class="badge-teacher">🎓 Teaching Zone</span>
+      <h1 id="currentBookTitle">교재를 선택해 주세요</h1>
+      <span id="currentChapterTitle" class="chapter-title-tag"></span>
+    </div>
+    <div class="header-right">
+        <button type="button" id="btnHeaderGridView" class="btn-tool" style="background:#059669; color:#fff; font-weight:700; border-color:#047857;" title="한 화면에서 모든 문제 모아보기 및 드래그 순서 편집 (10열 5행)">📊 10×5 모아보기</button>
+        <button type="button" id="btnOpenSettings" class="btn-tool" title="환경설정 (바탕화면, 바둑판, 바둑알, 음량)">
+          <span>⚙️</span> 환경설정
+        </button>
+      <button type="button" onclick="location.reload(true)" class="btn-tool" style="background:#f8fafc; color:#0f172a; font-weight:700; border-color:#94a3b8;" title="최신 교재 및 단원 새로고침">🔄 새로고침</button>
+      <button type="button" id="btnFullscreen" class="btn-tool" title="빔프로젝터/대형화면용 전체화면">⛶ 전체화면</button>
+      <a href="/#home" class="btn-tool home">← 홈으로</a>
+    </div>
+  </header>
+
+  <div class="teacher-body" id="teacherBody">
+    
+    <!-- 대칭용 빈 더미 공간 (바둑판이 모니터 화면 정가운데에 고정되도록 사이드바와 균형 유지) -->
+    <div class="sidebar-spacer" id="sidebarSpacer" aria-hidden="true"></div>
+
+    <!-- 메인 대형 수업 바둑판 영역 (화면 정중앙 고정) -->
+    <main class="teacher-stage">
+      <!-- 대형 수업 바둑판 캔버스 (화면 최대 크기 100% 온전히 유지) -->
+      <div class="board-container" id="boardContainer">
+        <canvas id="teachingBoard"></canvas>
+
+        <!-- 🌟 차분하고 품격 있는 바둑판 옆 피드백 카드 (정답 / 오답) 🌟 -->
+        <div id="sideFeedbackCard" class="side-feedback-card" role="status" aria-live="polite" aria-atomic="true" hidden>
+          <div class="correct-feedback-art" aria-hidden="true"><img id="correctFeedbackImage" alt="" decoding="async"></div>
+          <div class="feedback-emblem" id="feedbackEmblem"></div>
+          <div class="feedback-text" id="feedbackText">정답입니다</div>
+        </div>
+      </div>
+    </main>
+
+    <!-- 사이드바: 12개 시리즈 및 166권 교재 선택 -->
+    <aside class="teacher-sidebar" id="teacherSidebar">
+      <!-- 🌟 사이드바 위치 (좌/우) 빠른 전환 바 🌟 -->
+      <div class="sidebar-pos-bar">
+        <span class="sidebar-pos-label">📌 메뉴 위치</span>
+        <div class="sidebar-pos-toggle" role="group" aria-label="메뉴판 위치">
+          <button type="button" id="btnPosLeft" class="btn-pos-switch" title="메뉴판을 바둑판 왼쪽으로 이동">◀ 왼쪽</button>
+          <button type="button" id="btnPosRight" class="btn-pos-switch active" title="메뉴판을 바둑판 오른쪽으로 이동">오른쪽 ▶</button>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <label for="seriesSelect" class="sidebar-label" style="display:flex; justify-content:space-between; align-items:center;">
+          <span id="seriesLabelText">📚 교육 시리즈</span>
+          <button type="button" onclick="location.reload(true)" style="background:#e2e8f0; border:1px solid #cbd5e1; border-radius:4px; padding:2px 7px; font-size:0.75rem; cursor:pointer; color:#1e293b; font-weight:700;" title="최신 목록 불러오기">🔄 새로고침</button>
+        </label>
+        <select id="seriesSelect" class="form-select"></select>
+      </div>
+
+      <div class="sidebar-section">
+        <label for="bookSelect" class="sidebar-label"><span id="booksLabelText">📖 권 선택</span></label>
+        <select id="bookSelect" class="form-select"></select>
+      </div>
+
+      <div class="sidebar-section">
+        <label for="chapterSelect" class="sidebar-label">📑 단원 (챕터)</label>
+        <select id="chapterSelect" class="form-select"></select>
+      </div>
+
+      <div class="sidebar-section problem-list-section">
+        <div class="section-title-row">
+          <span class="sidebar-label">🎯 단원 문제 목록</span>
+          <span id="problemProgress" class="problem-progress">0 / 0</span>
+        </div>
+        
+        <div style="margin: 6px 0 10px 0;">
+          <button type="button" id="btnOpenGridView" class="btn-grid-open" title="한 화면에서 모든 문제 모아보기 및 마우스 드래그 순서 변경">
+            📊 10×5 모아보기 &amp; 순서편집
+          </button>
+        </div>
+        <div id="problemGrid" class="problem-grid"></div>
+        <div class="sidebar-nav-controls" id="sidebarNavControls">
+          <button type="button" id="btnPrevProblem" class="btn-nav">이전 문제</button>
+          <span class="problem-nav-indicator" id="navIndicator">1 / 25</span>
+          <button type="button" id="btnNextProblem" class="btn-nav primary">다음 문제</button>
+        </div>
+
+        <!-- 🌟 문제 지문 및 힌트/정답 박스 (우측 사이드바 이전문제 버튼 하단) 🌟 -->
+        <section class="question-bar" id="sidebarQuestionBar">
+          <div class="question-header">
+            <span class="q-num" id="qNumBadge">문제 1</span>
+            <span class="q-series" id="qSeriesBadge" hidden></span>
+            <span class="q-turn" id="qTurnBadge">⚫ 흑선</span>
+            <button type="button" id="btnHint" class="btn-hint">💡 힌트</button>
+            <button type="button" id="btnAnswer" class="btn-answer">👁️ 정답</button>
+            <button type="button" id="btnToggleProbEdit" class="btn-prob-edit" title="현재 문제 편집 메뉴 펼치기/접기">🛠️ 편집 ▾</button>
+            <button type="button" id="btnShowOrig" class="btn-prob-edit" hidden style="border-color:#0284c7;color:#0369a1;background:#f0f9ff;font-weight:800;" title="이 문제가 참고한 교재 원본을 옆에 나란히 띄워 비교합니다">📖 원본 비교</button>
+          </div>
+          <!-- 🌟 문제 메타데이터 뱃지 행 (코드 / 학습유형 / 섹션 / 출처 / 복습) 🌟 -->
+          <div class="q-meta-row" id="qMetaRow" style="display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 6px 0;font-size:11px;" hidden></div>
+          <p class="question-text" id="questionText">문제를 불러오는 중입니다...</p>
+          <div class="hint-box" id="hintBox" hidden>
+            <span class="hint-icon">💡</span> <span id="hintText"></span>
+          </div>
+
+          <!-- 🌟 O X 및 객관식 선택 버튼 컨테이너 (문제 지문 바로 아래 컴팩트 단독 배치) 🌟 -->
+          <div class="sidebar-choice-container" id="sidebarChoiceContainer" hidden></div>
+
+          <!-- 🌟 문제별 접이식 간편 편집 메뉴 (클릭 시 펼쳐짐) 🌟 -->
+          <div class="prob-edit-drawer" id="probEditDrawer" hidden>
+            <div id="pedDragHandle" title="끌어서 옮기기 (더블클릭하면 원위치)" style="display:flex;align-items:center;justify-content:space-between;padding-bottom:6px;border-bottom:1.5px solid #e2e8f0;margin-bottom:2px;cursor:move;user-select:none;touch-action:none;">
+              <span style="font-size:13px;font-weight:900;color:#065f46;">🛠️ 문제 편집 도구 <span style="font-size:11px;font-weight:700;color:#64748b;">(끌어서 이동)</span></span>
+              <button type="button" id="btnPedCloseDrawer" style="border:none;background:#f1f5f9;color:#475569;font-weight:900;border-radius:6px;padding:3px 8px;cursor:pointer;">✕ 닫기</button>
+            </div>
+            <div class="ped-status-banner" id="pedModeBanner" hidden>
+              <span id="pedModeBannerText">바둑판 위를 클릭해 돌을 편집하세요</span>
+              <button type="button" id="btnPedExitTool" class="ped-btn-mini">완료</button>
+            </div>
+
+            <!-- 1. 돌 위치 및 정답 수순 변경 -->
+            <div class="ped-group">
+              <div class="ped-group-header">
+                <span class="ped-label">🪨 돌 위치 · 정답 편집 (바둑판 클릭)</span>
+                <button type="button" id="btnPedToggleTurn" class="ped-btn-mini" title="흑선/백선 전환">흑↔백선</button>
+              </div>
+              <div class="ped-tool-row-stones">
+                <button type="button" class="ped-tool-btn" data-edit-tool="black" title="바둑판 클릭 시 흑돌 추가/제거">⚫ 흑돌</button>
+                <button type="button" class="ped-tool-btn" data-edit-tool="white" title="바둑판 클릭 시 백돌 추가/제거">⚪ 백돌</button>
+                <button type="button" class="ped-tool-btn" data-edit-tool="alternate" title="바둑판을 클릭할 때마다 흑·백이 번갈아 놓입니다 (놓인 돌을 누르면 지워짐)">⚫⚪ 교대</button>
+                <button type="button" class="ped-tool-btn" data-edit-tool="erase" title="바둑판 클릭 시 돌/표시 지우기">❌ 지움</button>
+              </div>
+              <div class="ped-tool-row-marks">
+                <button type="button" class="ped-tool-btn" data-edit-tool="triangle" title="바둑판 클릭 시 △ 세모 표시 추가/제거 (한 번 더 누르면 삭제)">△ 세모 표시</button>
+                <button type="button" class="ped-tool-btn" data-edit-tool="circle" title="바둑판 클릭 시 ○ 동그라미 표시 추가/제거 (한 번 더 누르면 삭제)">○ 동그라미</button>
+                <button type="button" class="ped-tool-btn" data-edit-tool="label" title="바둑판 클릭 시 아래 칸의 숫자·글자(1, 가, A 등) 표시 추가/제거. 숫자·가나다·ABC는 놓을 때마다 다음 글자로 자동 증가">1 숫자·글자</button>
+              </div>
+              <div class="ped-label-row" style="display:flex; gap:4px; align-items:center; margin-top:4px; font-size:12px; color:#475569;">
+                <span style="white-space:nowrap;">넣을 글자</span>
+                <input type="text" id="pedLabelText" value="1" maxlength="3" style="width:56px; padding:4px 6px; border:1px solid #cbd5e1; border-radius:6px; font-weight:800; text-align:center;" title="다음에 놓을 숫자·글자 (예: 1, 가, A)">
+                <span style="color:#94a3b8;">놓을 때마다 1→2, 가→나, A→B</span>
+              </div>
+              <div class="ped-tool-row-answers">
+                <button type="button" class="ped-tool-btn" data-edit-tool="answer" title="흑백 교대 정답 수순을 순서대로 입력">🎯 정답 수순</button>
+                <button type="button" class="ped-tool-btn" data-edit-tool="answerSet" title="순서 관계없이 같은 색으로 모든 정답 위치 지정·해제">📍 정답 위치(순서 무관)</button>
+              </div>
+              <div id="pedAnsBranchRow" style="display:flex; gap:4px; margin:5px 0 6px 0; align-items:center;">
+                <button type="button" class="ped-ans-slot-btn active" data-ans-slot="1" style="flex:1; padding:5px 2px; font-size:11.5px; font-weight:800; border-radius:6px; border:1.5px solid #2563eb; background:#dbeafe; color:#1d4ed8; cursor:pointer;" title="1번 정답 수순 선택·편집">정답1</button>
+                <button type="button" class="ped-ans-slot-btn" data-ans-slot="2" style="flex:1; padding:5px 2px; font-size:11.5px; font-weight:800; border-radius:6px; border:1px solid #cbd5e1; background:#f8fafc; color:#64748b; cursor:pointer;" title="2번 정답 수순(복수 해법) 선택·편집">정답2</button>
+                <button type="button" class="ped-ans-slot-btn" data-ans-slot="3" style="flex:1; padding:5px 2px; font-size:11.5px; font-weight:800; border-radius:6px; border:1px solid #cbd5e1; background:#f8fafc; color:#64748b; cursor:pointer;" title="3번 정답 수순(복수 해법) 선택·편집">정답3</button>
+                <button type="button" class="ped-ans-slot-btn" data-ans-slot="4" style="flex:1; padding:5px 2px; font-size:11.5px; font-weight:800; border-radius:6px; border:1px solid #cbd5e1; background:#f8fafc; color:#64748b; cursor:pointer;" title="4번 정답 수순(복수 해법) 선택·편집">정답4</button>
+                <button type="button" class="ped-ans-slot-btn" data-ans-slot="5" style="flex:1; padding:5px 2px; font-size:11.5px; font-weight:800; border-radius:6px; border:1px solid #cbd5e1; background:#f8fafc; color:#64748b; cursor:pointer;" title="5번 정답 수순(복수 해법) 선택·편집">정답5</button>
+              </div>
+              <div class="ped-sub-row">
+                <button type="button" class="ped-mini-act" data-shift-dir="up" title="모든 돌 위로 1칸 이동">↑</button>
+                <button type="button" class="ped-mini-act" data-shift-dir="down" title="모든 돌 아래로 1칸 이동">↓</button>
+                <button type="button" class="ped-mini-act" data-shift-dir="left" title="모든 돌 왼쪽으로 1칸 이동">←</button>
+                <button type="button" class="ped-mini-act" data-shift-dir="right" title="모든 돌 오른쪽으로 1칸 이동">→</button>
+                <button type="button" class="ped-mini-act" id="btnPedDiagFlip" title="귀 대각선 대칭 회전">🔄대칭</button>
+                <button type="button" class="ped-mini-act" id="btnPedColorSwap" title="흑백 돌 색상 맞바꾸기">☯흑백</button>
+                <button type="button" class="ped-mini-act danger-soft" id="btnPedClearAns" title="정답 수순 비우고 새로 찍기">정답비움</button>
+              </div>
+              <div style="margin-top: 6px; display: flex; gap: 6px;">
+                <button type="button" class="ped-mini-act" id="btnPedUndoProblemAction" style="flex: 1; background: #f8fafc; color: #334155; font-weight: 700; border: 1px solid #cbd5e1; padding: 5px 6px;" title="직전 편집 동작(돌 놓기/이동/색상변경 등) 1단계 취소">↩️ 1수 되돌리기</button>
+                <button type="button" class="ped-mini-act" id="btnPedRevertCurrentProb" style="flex: 1.4; background: #fef2f2; color: #b91c1c; border: 1px solid #fca5a5; font-weight: 800; padding: 5px 6px;" title="현재 선택된 이 문제만 편집 전 최초 원본 상태로 완전히 복구">↩️ 이 문제 원본 복원</button>
+              </div>
+            </div>
+
+            
+            <!-- 🌟 1-2. O/X 및 객관식 정답 설정 및 선택지 편집 🌟 -->
+            <div class="ped-group" id="pedChoiceGroup" hidden>
+              <div class="ped-group-header">
+                <span class="ped-label">⭕/❌ 선택형 정답 설정</span>
+                <span id="pedChoiceCurAns" style="font-size:12px; font-weight:800; color:#059669;">현재 정답: ⭕ O</span>
+              </div>
+              <div class="ped-tool-row" style="margin-bottom:6px; display:flex; gap:6px;">
+                <button type="button" id="btnPedSetAnsO" class="ped-tool-btn" style="flex:1; border-color:#10b981; color:#065f46; background:#f0fdf4; font-weight:800; padding:8px 4px; cursor:pointer;" title="현재 문제의 정답을 'O'(1번)로 설정">⭕ 정답을 'O'로 설정</button>
+                <button type="button" id="btnPedSetAnsX" class="ped-tool-btn" style="flex:1; border-color:#f43f5e; color:#9f1239; background:#fff1f2; font-weight:800; padding:8px 4px; cursor:pointer;" title="현재 문제의 정답을 'X'(2번)로 설정">❌ 정답을 'X'로 설정</button>
+              </div>
+              <div style="display:flex; gap:6px; align-items:center;">
+                <input type="text" id="pedSampleInput" class="ped-text-input" placeholder="선택지 (예: ○|Χ 또는 둘 수 있다|둘 수 없다)" style="flex:1; font-size:12px; padding:5px 8px;" />
+                <button type="button" id="btnPedSaveSample" class="ped-act-btn" style="padding:5px 10px; font-size:12px;">선택지 저장</button>
+              </div>
+            </div>
+
+            <!-- 2. 단원 내 문제 위치(번호) 이동 및 문제 제거 -->
+            <div class="ped-group">
+              <span class="ped-label">🔢 문제 순서 변경 · 제거</span>
+              <div class="ped-action-row ped-order-row">
+                <button type="button" id="btnPedMovePrev" class="ped-act-btn" title="번호 앞으로 한 칸 이동">◀앞</button>
+                <button type="button" id="btnPedMoveNext" class="ped-act-btn" title="번호 뒤로 한 칸 이동">뒤▶</button>
+                <input type="number" id="pedTargetNumInput" class="ped-num-input" min="1" placeholder="번호" title="이동할 문제 번호 입력" />
+                <button type="button" id="btnPedJumpMove" class="ped-act-btn" title="입력한 번호 위치로 문제 이동">이동</button>
+                <button type="button" id="btnPedDeleteProb" class="ped-act-btn danger" title="현재 문제를 이 단원에서 삭제">🗑️삭제</button>
+              </div>
+            </div>
+
+            <!-- 3. 다른 단원으로 문제 옮기기 -->
+            <div class="ped-group">
+              <span class="ped-label">📂 다른 단원으로 옮기기</span>
+              <div class="ped-action-row">
+                <select id="pedTargetChapterSelect" class="ped-select"></select>
+                <button type="button" id="btnPedMoveChapter" class="ped-act-btn primary">단원 이동</button>
+              </div>
+            </div>
+
+            <!-- 4. 지문 수정 & 교재 파일 내보내기 / 복원 -->
+            <div class="ped-group">
+              <div class="ped-action-row">
+                <input type="text" id="pedQuestionInput" class="ped-text-input" placeholder="문제 지문 수정..." />
+                <button type="button" id="btnPedSaveQuestion" class="ped-act-btn">지문 적용</button>
+              </div>
+              <div class="ped-footer-row">
+                <span class="ped-save-badge" id="pedSaveBadge">✓ 변경 시 자동저장</span>
+                <button type="button" id="btnPedUndoDelete" class="ped-link-btn" hidden>↩ 삭제취소</button>
+                <button type="button" id="btnPedExportJson" class="ped-link-btn" title="교재 JSON 파일 다운로드">📥 JSON 다운로드</button>
+                <button type="button" id="btnPedResetBook" class="ped-link-btn danger-text" title="이 교재의 모든 편집을 원본으로 초기화">원본복원</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- 🌟 강사용 수업 특수 툴바 (우측 사이드바 내장형) 🌟 -->
+      <div class="teaching-toolbar" id="teachingToolbar">
+        <div class="tool-group tool-group-trial">
+          <button type="button" class="tool-btn btn-trial" id="btnToggleTrial" title="놓아보기 모드 토글">
+            <span>✍️</span> 놓아보기
+          </button>
+        </div>
+        <div class="tool-group placement-group">
+          <button type="button" class="tool-btn active" data-place-mode="alternate" title="흑·백 교차 착수">⚫⚪</button>
+          <button type="button" class="tool-btn" data-place-mode="blackOnly" title="흑돌만 연속 착수">⚫</button>
+          <button type="button" class="tool-btn" data-place-mode="whiteOnly" title="백돌만 연속 착수">⚪</button>
+        </div>
+        <div class="tool-group nav-group">
+          <button type="button" class="tool-btn" id="btnNavFirst" title="처음으로">|◀</button>
+          <button type="button" class="tool-btn" id="btnNavPrev" title="한 수 무르기(뒤로)">◀</button>
+          <button type="button" class="tool-btn" id="btnNavNext" title="한 수 앞으로">▶</button>
+          <button type="button" class="tool-btn" id="btnNavLast" title="끝으로">▶|</button>
+          <button type="button" class="tool-btn" id="btnClearBoard" title="문제 처음 상태로 초기화">🔄 초기화</button>
+        </div>
+        <div class="tool-group assist-group">
+          <button type="button" class="tool-btn" id="btnToggleAtari" title="단수 맞은 돌 빨간 링 표시">🚨</button>
+          <button type="button" class="tool-btn" id="btnToggleSweat" title="단수 돌 3D 땀방울 연출">💦</button>
+          <button type="button" class="tool-btn" id="btnToggleCoords" title="바둑판 좌표 표시">🔤 좌표</button>
+          <button type="button" class="tool-btn" id="btnToggleNumbers" title="착수 수순 번호 표시">🔢 수순</button>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+</div>
+
+
+<!-- 🌟 환경설정 모달 (바탕화면, 바둑판, 바둑알, 음량) 🌟 -->
+<div id="settingsModal" class="settings-modal" hidden>
+  <div class="settings-dialog">
+    <div class="settings-header">
+      <h2>⚙️ 환경설정</h2>
+      <button type="button" id="btnCloseSettings" class="btn-modal-close" title="닫기">✕</button>
+    </div>
+    <div class="settings-body">
+      <!-- 1. 바탕화면 테마 -->
+      <section class="settings-sec">
+        <h3>🎨 바둑판 바탕</h3>
+        <div class="settings-options" data-setting="theme">
+          <button type="button" class="opt-card active" data-val="theme-green">
+            <span class="color-dot" style="background:#eff7e4;border:2px solid #4a8a3a;"></span>
+            <span>시그니처 초록</span>
+          </button>
+          <button type="button" class="opt-card" data-val="theme-forest">
+            <span class="color-dot" style="background:#274720;border:2px solid #142710;"></span>
+            <span>포레스트</span>
+          </button>
+          <button type="button" class="opt-card" data-val="theme-cream">
+            <span class="color-dot" style="background:#fef9ed;border:2px solid #f5a623;"></span>
+            <span>크림화이트</span>
+          </button>
+          <button type="button" class="opt-card" data-val="theme-slate">
+            <span class="color-dot" style="background:#334155;border:2px solid #0f172a;"></span>
+            <span>모던 슬레이트</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 2. 바둑판 스킨 -->
+      <section class="settings-sec">
+        <h3>🪵 바둑판 스킨</h3>
+        <div class="settings-options" data-setting="boardSkin">
+          <button type="button" class="opt-card active" data-val="wood">
+            <span class="color-dot" style="background:#f2cc84;border:2px solid #7c481e;"></span>
+            <span>밝은 비자목</span>
+          </button>
+          <button type="button" class="opt-card" data-val="darkwood">
+            <span class="color-dot" style="background:#deb06c;border:2px solid #5c300c;"></span>
+            <span>진한 원목</span>
+          </button>
+          <button type="button" class="opt-card" data-val="sky">
+            <span class="color-dot" style="background:#dbeafe;border:2px solid #2563eb;"></span>
+            <span>시원한 스카이</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 3. 바둑알 스타일 -->
+      <section class="settings-sec">
+        <h3>⚪ 바둑알 스타일</h3>
+        <div class="settings-options" data-setting="stoneStyle">
+          <button type="button" class="opt-card active" data-val="classic">
+            <span class="stone-icon-pair">⚫⚪</span>
+            <span>정통 명품돌</span>
+          </button>
+          <button type="button" class="opt-card" data-val="gem">
+            <span class="stone-icon-pair">💎💖</span>
+            <span>영롱 보석돌</span>
+          </button>
+          <button type="button" class="opt-card" data-val="cute">
+            <span class="stone-icon-pair">👀✨</span>
+            <span>눈 두개 돌</span>
+          </button>
+          <button type="button" class="opt-card" data-val="cat">
+            <span class="stone-icon-pair">🐱🐾</span>
+            <span>고양이</span>
+          </button>
+          <button type="button" class="opt-card" data-val="galaxy">
+            <span class="stone-icon-pair">🌌✨</span>
+            <span>신비 우주</span>
+          </button>
+          <button type="button" class="opt-card" data-val="crystal">
+            <span class="stone-icon-pair">💠🤍</span>
+            <span>흑백 다이아</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 4. 메뉴판 위치 -->
+      <section class="settings-sec">
+        <h3>📌 메뉴판 위치</h3>
+        <div class="settings-options" data-setting="sidebarPos">
+          <button type="button" class="opt-card" data-val="left">
+            <span>◀ 바둑판 왼쪽</span>
+          </button>
+          <button type="button" class="opt-card active" data-val="right">
+            <span>바둑판 오른쪽 ▶</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 5. 음량 & 착수음 -->
+      <section class="settings-sec">
+        <h3>🔊 음량 및 착수 효과음</h3>
+        <div class="volume-slider-box">
+          <div class="vol-label-row">
+            <span>마스터 볼륨</span>
+            <b id="volValLabel">100%</b>
+          </div>
+          <input type="range" id="volRange" min="0" max="150" value="100" class="vol-range">
+        </div>
+        <div class="settings-options sound-options" data-setting="soundType">
+          <button type="button" class="opt-card active" data-val="classic">
+            <span>🎵 명품 바둑돌</span>
+          </button>
+          <button type="button" class="opt-card" data-val="deep">
+            <span>🪵 묵직한 통나무</span>
+          </button>
+          <button type="button" class="opt-card" data-val="crisp">
+            <span>⚡ 경쾌한 딱!</span>
+          </button>
+          <button type="button" class="opt-card" data-val="pop">
+            <span>🫧 귀여운 퐁퐁</span>
+          </button>
+        </div>
+      </section>
+    </div>
+    <div class="settings-footer">
+      <button type="button" id="btnSaveSettings" class="btn-primary">✕ 닫기</button>
+    </div>
+  </div>
+</div>
+
+<!-- 정답 / 오답 알림 토스트 -->
+<div id="teacherToast" class="teacher-toast" hidden></div>
+
+  <!-- ================= 10×5 문제 모아보기 & 순서 편집 모달 ================= -->
+  <div id="probGridViewModal" class="prob-grid-modal" hidden>
+    <div class="prob-grid-window">
+      <div class="prob-grid-header">
+        <div class="prob-grid-title">
+          <h3>📊 <span id="gridChapterTitle">1단원</span> 모아보기 및 순서 편집 (<span id="gridProbCount">0</span>문제)</h3>
+          <p>💡 <b>문제를 클릭</b>하면 바둑판으로 즉시 확대되어 편집할 수 있습니다. <b>카드를 누른 채 목록 위·아래 가장자리로 가져가면 자동 스크롤</b>됩니다. 원하는 문제 위에 놓으면 이동합니다. (우상단 ✕ 버튼 클릭 시 즉시 삭제)</p>
+        </div>
+        <div class="prob-grid-actions">
+          <div id="gridSeriesFilterGroup" class="prob-grid-filter-group" hidden>
+            <button type="button" class="grid-filter-btn active" data-series="all">전체 (<span id="cntAll">62</span>)</button>
+            <button type="button" class="grid-filter-btn think" data-series="씽크탱크">🔵 씽크탱크 (<span id="cntThink">24</span>)</button>
+            <button type="button" class="grid-filter-btn logic" data-series="논리바둑">🟢 논리바둑 (<span id="cntLogic">19</span>)</button>
+            <button type="button" class="grid-filter-btn alpha" data-series="알파바둑">🟠 알파바둑 (<span id="cntAlpha">19</span>)</button>
+          </div>
+
+          <button type="button" id="btnGridSave" class="prob-grid-btn primary" title="현재 순서 및 편집 상태 저장">💾 저장</button>
+          <button type="button" id="btnGridExport" class="prob-grid-btn" title="교재 JSON 파일 다운로드">📥 JSON 다운로드</button>
+          <button type="button" id="btnGridFullscreen" class="prob-grid-btn" title="모아보기 창을 화면 전체로 확대/복원">⛶ 전체화면</button>
+          <button type="button" id="btnGridClose" class="prob-grid-btn danger" title="모아보기 창 닫고 바둑판으로 복귀">✕ 닫기</button>
+        </div>
+      </div>
+      <div id="gridOrderToolbar" style="padding:9px 16px;background:#f8fafc;border-bottom:1px solid #dbe5ed;font-size:13px;flex-shrink:0;">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <label>새 문제 위치 <select id="gridAddPosition" aria-label="새 문제 추가 위치" style="padding:6px;border:1px solid #cbd5e1;border-radius:6px;"><option value="front">맨 앞</option><option value="before">현재 문제 앞</option><option value="after" selected>현재 문제 뒤</option><option value="end">맨 뒤</option></select></label>
+          <label>개수 <input id="gridAddCount" aria-label="추가할 문제 개수" type="number" min="1" max="100" value="1" style="width:60px;padding:6px;border:1px solid #cbd5e1;border-radius:6px;"></label>
+          <button type="button" id="btnGridAddProb" class="prob-grid-btn success">+ 문제 추가</button>
+          <button type="button" id="btnGridSelectMode" class="prob-grid-btn" aria-pressed="false">여러 문제 선택</button>
+          <button type="button" id="btnGridUndoOrder" class="prob-grid-btn" disabled>이동 취소</button>
+          <span id="gridBatchStatus" role="status" aria-live="polite" style="color:#047857;font-weight:700;"></span>
+        </div>
+        <div id="gridBatchActions" style="display:none;align-items:center;gap:8px;flex-wrap:wrap;margin-top:9px;">
+          <strong id="gridSelectionCount">0개 선택</strong>
+          <button type="button" id="btnGridSelectVisible" class="prob-grid-btn" title="현재 출처 필터에 표시되는 문제 전체 선택">현재 보기 전체 선택</button>
+          <button type="button" id="btnGridClearSelection" class="prob-grid-btn" disabled>선택 해제</button>
+          <button type="button" id="btnGridMoveFront" class="prob-grid-btn primary" disabled>맨 앞으로</button>
+          <button type="button" id="btnGridMoveEnd" class="prob-grid-btn" disabled>맨 뒤로</button>
+          <label>이동 후 첫 번호 <input id="gridMoveNumber" aria-label="이동 후 첫 문제 번호" type="number" min="1" value="1" style="width:65px;padding:6px;border:1px solid #cbd5e1;border-radius:6px;"></label>
+          <button type="button" id="btnGridMoveNumber" class="prob-grid-btn" disabled>번호로 이동</button>
+          <span style="color:#64748b;font-size:12px;">여러 문제를 클릭하세요. Shift+클릭은 구간 선택입니다. 선택한 문제의 기존 순서는 유지됩니다.</span>
+        </div>
+      </div>
+      <div class="prob-grid-content">
+        <div id="probGridCards" class="prob-grid-cards"></div>
+      </div>
+    </div>
+  </div>
+
+
+<script src="audio.js?v=20261028-solidwood&t=teacher-panel-v15"></script>
+<div id="origPanel" hidden style="position:fixed;left:20px;top:86px;z-index:10040;background:#fff;border:2px solid #0284c7;border-radius:12px;box-shadow:0 12px 32px rgba(15,23,42,.26);overflow:hidden;width:300px;max-width:94vw;">
+  <div id="origPanelHead" title="끌어서 원하는 위치로 옮기기" style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;background:#e0f2fe;border-bottom:1px solid #bae6fd;cursor:move;user-select:none;touch-action:none;">
+    <span style="font-size:13px;font-weight:900;color:#075985;">📖 교재 원본 비교</span>
+    <div style="display:flex;align-items:center;gap:4px;">
+      <button type="button" id="origPanelToggleAns" style="border:1px solid #7dd3fc;background:#fff;color:#0369a1;font-size:11px;font-weight:800;border-radius:6px;padding:2px 6px;cursor:pointer;" title="원본 정답 수순 표시 켜기/끄기">정답 ON</button>
+      <button type="button" id="origPanelClose" style="border:none;background:#f1f5f9;color:#475569;font-weight:900;border-radius:6px;padding:2px 8px;cursor:pointer;" title="닫기">✕</button>
+    </div>
+  </div>
+  <div id="origPanelBody" style="padding:8px;display:flex;justify-content:center;background:#f8fafc;"></div>
+  <div id="origPanelCap" style="padding:7px 10px;font-size:11.5px;line-height:1.45;color:#334155;border-top:1px solid #e2e8f0;background:#fff;"></div>
+  <div id="origPanelActions" style="padding:6px 10px 9px;background:#f8fafc;border-top:1px solid #e2e8f0;display:flex;gap:6px;">
+    <button type="button" id="origPanelApplyBtn" style="flex:1;border:1px solid #0284c7;background:#0284c7;color:#fff;font-size:12px;font-weight:800;border-radius:7px;padding:6px 8px;cursor:pointer;" title="이 원본 문제의 돌 배치와 정답을 현재 메인 바둑판으로 가져와 바로 수정합니다">📥 원본 배치를 메인판에 가져오기</button>
+  </div>
+</div>
+<script src="/learning/board-engine.js?v=20261205-learning-v1"></script>
+
+</body>
+</html>
