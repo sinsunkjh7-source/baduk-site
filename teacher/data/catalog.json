@@ -21748,7 +21748,7 @@
         "file": "book_std30_pure_stage_02.json",
         "title": "2단계",
         "name": "제2단계 : 연결과 끊음의 원리 · 단수 몰기 기초",
-        "_buildVer": "std30-s16-v8-pure-3series-u6",
+        "_buildVer": "std30-s16-v9-pure-3series-u7u8swap",
         "chapterCount": 16,
         "totalProblems": 350,
         "problemCount": 350,
@@ -21802,18 +21802,18 @@
             "count": 24
           },
           {
-            "code": "std30_pure_unit_02_07",
-            "chapterCode": "std30_pure_unit_02_07",
-            "title": "07. [포획] 아군 지원군이 있는 방향으로 단수쳐 몰기 (24제)",
-            "chapter": "07. [포획] 아군 지원군이 있는 방향으로 단수쳐 몰기 (24제)",
+            "code": "std30_pure_unit_02_08",
+            "chapterCode": "std30_pure_unit_02_08",
+            "title": "07. 끊으면서 단수치기",
+            "chapter": "07. 끊으면서 단수치기",
             "problemCount": 24,
             "count": 24
           },
           {
-            "code": "std30_pure_unit_02_08",
-            "chapterCode": "std30_pure_unit_02_08",
-            "title": "08. [포획] 연결을 끊으면서 동시에 단수치기 (24제)",
-            "chapter": "08. [포획] 연결을 끊으면서 동시에 단수치기 (24제)",
+            "code": "std30_pure_unit_02_07",
+            "chapterCode": "std30_pure_unit_02_07",
+            "title": "08. [포획] 아군 지원군이 있는 방향으로 단수쳐 몰기 (24제)",
+            "chapter": "08. [포획] 아군 지원군이 있는 방향으로 단수쳐 몰기 (24제)",
             "problemCount": 24,
             "count": 24
           },
