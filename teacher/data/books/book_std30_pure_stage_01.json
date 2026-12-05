@@ -7,7 +7,7 @@
   "chapterCount": 13,
   "totalProblems": 289,
   "problemCount": 289,
-  "_buildVer": "std30-s16-v22-pure-3series-u14title",
+  "_buildVer": "std30-s16-v23-pure-3series-u13title2",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -7963,8 +7963,8 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_13",
       "chapterCode": "std30_pure_unit_01_13",
-      "title": "13. 집과 경계 완성하기",
-      "chapter": "13. 집과 경계 완성하기",
+      "title": "13. 집 완성하기",
+      "chapter": "13. 집 완성하기",
       "goal": "돌로 에워싼 빈 교차점(집)의 원리와 틈새 막기",
       "problemCount": 27,
       "problemsCount": 27,
