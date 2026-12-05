@@ -21646,7 +21646,7 @@
         "file": "book_std30_pure_stage_01.json",
         "title": "1단계",
         "name": "제1단계 : 바둑의 첫걸음 — 활로·단수·따내기와 착수금지",
-        "_buildVer": "std30-s16-v21-pure-3series-u14",
+        "_buildVer": "std30-s16-v22-pure-3series-u14title",
         "chapterCount": 13,
         "totalProblems": 289,
         "problemCount": 289,
@@ -21742,8 +21742,8 @@
           {
             "code": "std30_pure_unit_01_14",
             "chapterCode": "std30_pure_unit_01_14",
-            "title": "14. [집] 완성된 집의 크기 비교하기 (22제)",
-            "chapter": "14. [집] 완성된 집의 크기 비교하기 (22제)",
+            "title": "14. 집의 크기",
+            "chapter": "14. 집의 크기",
             "problemCount": 22,
             "count": 22
           },

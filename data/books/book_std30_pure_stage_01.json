@@ -7,7 +7,7 @@
   "chapterCount": 13,
   "totalProblems": 289,
   "problemCount": 289,
-  "_buildVer": "std30-s16-v21-pure-3series-u14",
+  "_buildVer": "std30-s16-v22-pure-3series-u14title",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -8902,8 +8902,8 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_14",
       "chapterCode": "std30_pure_unit_01_14",
-      "title": "14. [집] 완성된 집의 크기 비교하기 (22제)",
-      "chapter": "14. [집] 완성된 집의 크기 비교하기 (22제)",
+      "title": "14. 집의 크기",
+      "chapter": "14. 집의 크기",
       "goal": "소형 바둑판에서 흑집과 백집을 각각 세어 우열 가리기",
       "problemCount": 22,
       "problemsCount": 22,
