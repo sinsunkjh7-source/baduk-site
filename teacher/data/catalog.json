@@ -21645,10 +21645,10 @@
         "file": "book_std30_pure_stage_01.json",
         "title": "1단계",
         "name": "제1단계 : 바둑의 첫걸음 — 활로·단수·따내기와 착수금지",
-        "_buildVer": "std30-s16-v25-pure-3series-u11q",
-        "chapterCount": 13,
-        "totalProblems": 289,
-        "problemCount": 289,
+        "_buildVer": "std30-s16-v26-pure-3series-renum",
+        "chapterCount": 11,
+        "totalProblems": 241,
+        "problemCount": 241,
         "chapters": [
           {
             "code": "std30_pure_unit_01_01",
@@ -21709,50 +21709,34 @@
           {
             "code": "std30_pure_unit_01_09",
             "chapterCode": "std30_pure_unit_01_09",
-            "title": "09. 착수금지 자리 판별",
-            "chapter": "09. 착수금지 자리 판별",
+            "title": "08. 착수금지 자리 판별",
+            "chapter": "08. 착수금지 자리 판별",
             "problemCount": 24,
             "count": 24
           },
           {
             "code": "std30_pure_unit_01_11",
             "chapterCode": "std30_pure_unit_01_11",
-            "title": "11. 패의 규칙",
-            "chapter": "11. 패의 규칙",
+            "title": "09. 패의 규칙",
+            "chapter": "09. 패의 규칙",
             "problemCount": 22,
             "count": 22
           },
           {
-            "code": "std30_pure_unit_01_12",
-            "chapterCode": "std30_pure_unit_01_12",
-            "title": "12. [행마] 수비선이 없는 넓은 곳으로 활로 넓히기 (24제)",
-            "chapter": "12. [행마] 수비선이 없는 넓은 곳으로 활로 넓히기 (24제)",
-            "problemCount": 24,
-            "count": 24
-          },
-          {
             "code": "std30_pure_unit_01_13",
             "chapterCode": "std30_pure_unit_01_13",
-            "title": "13. 집 완성하기",
-            "chapter": "13. 집 완성하기",
+            "title": "10. 집 완성하기",
+            "chapter": "10. 집 완성하기",
             "problemCount": 27,
             "count": 27
           },
           {
             "code": "std30_pure_unit_01_14",
             "chapterCode": "std30_pure_unit_01_14",
-            "title": "14. 집의 크기",
-            "chapter": "14. 집의 크기",
+            "title": "11. 집의 크기",
+            "chapter": "11. 집의 크기",
             "problemCount": 22,
             "count": 22
-          },
-          {
-            "code": "std30_pure_unit_01_15",
-            "chapterCode": "std30_pure_unit_01_15",
-            "title": "15. [판별] 입문 기초 규칙과 따내기·살리기 실전 판별 (24제)",
-            "chapter": "15. [판별] 입문 기초 규칙과 따내기·살리기 실전 판별 (24제)",
-            "problemCount": 24,
-            "count": 24
           }
         ],
         "problem_count": 325,
