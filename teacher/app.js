@@ -209,9 +209,11 @@
     return bookSelect ? bookSelect.value : '';
   }
 
-  function saveCustomBookState(statusText) {
+  function saveCustomBookState(statusText, opts) {
     var code = getBookCode();
     if (!code || !state.currentBook) return;
+    // 안전장치: 마지막 편집 시각 기록 (JSON 다운로드 직후 저장은 편집으로 치지 않음)
+    if (!(opts && opts.fromExport)) state.currentBook._editedAt = Date.now();
     sanitizeBookData(state.currentBook, code);
     var curP = state.currentProblems ? state.currentProblems[state.currentProblemIndex] : null;
     if (curP && curP.source_book !== '선생님 직접 작성') {
@@ -264,19 +266,60 @@
   }
   window.saveCustomBookToLocalStorage = saveCustomBookToLocalStorage;
 
+  // 안전장치용 기록 칸(_editedAt, _exportedAt)은 내려받는 파일에 넣지 않는다
+  function stripSafetyFields(key, value) {
+    if (key === '_editedAt' || key === '_exportedAt') return undefined;
+    return value;
+  }
+
+  // 안전장치: 서버 교재 버전이 바뀌어 브라우저 편집본을 지우기 전에,
+  // 다운로드하지 않은 편집이 있으면 백업 파일로 내려받고 브라우저에도 한 부 보관한다.
+  function backupStaleCustomBook(code, customData) {
+    try {
+      var edited = customData._editedAt || 0;
+      var exported = customData._exportedAt || 0;
+      // 기록이 없는 예전 편집본은 확인할 수 없으므로 안전하게 백업한다
+      var hasUnsaved = !customData._editedAt || edited > exported;
+      if (!hasUnsaved) return;
+      var d = new Date();
+      var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+      var stamp = d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes());
+      var fileName = 'book_' + code + '_백업_' + stamp + '.json';
+      var text = JSON.stringify(customData, stripSafetyFields, 2);
+      try { localStorage.setItem('teacher_book_backup_' + code, text); } catch (e) {}
+      var blob = new Blob([text], { type: 'application/json;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = fileName;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+      setTimeout(function () {
+        window.alert('서버의 교재가 새 버전으로 바뀌어 새 교재를 불러옵니다.\n\n' +
+          '다운로드하지 않은 편집 내용이 있어서, 지우기 전에 다운로드 폴더에 백업했습니다.\n' +
+          '파일 이름: ' + fileName);
+      }, 300);
+    } catch (e) {
+      console.warn('Stale custom book backup failed:', e);
+    }
+  }
+
   function exportCustomBookJson() {
     if (!state.currentBook) return;
     var code = getBookCode() || 'custom';
-    var blob = new Blob([JSON.stringify(state.currentBook, null, 2)], { type: 'application/json;charset=utf-8' });
+    var blob = new Blob([JSON.stringify(state.currentBook, stripSafetyFields, 2)], { type: 'application/json;charset=utf-8' });
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
     a.href = url;
     a.download = 'book_' + code + '.json';
+    state.currentBook._exportedAt = Date.now();
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
-    saveCustomBookState('book_' + code + '.json 다운로드됨');
+    saveCustomBookState('book_' + code + '.json 다운로드됨', { fromExport: true });
     showToast('교재 JSON 파일이 다운로드되었습니다.');
   }
   window.exportCustomBookJson = exportCustomBookJson;
@@ -470,6 +513,7 @@
         if (savedCustom) {
           var customData = JSON.parse(savedCustom);
           if (code.indexOf('std30_') === 0 && isStaleBookCustom(code, customData)) {
+            backupStaleCustomBook(code, customData);
             localStorage.removeItem('teacher_book_custom_' + code);
             customData = null;
           }
@@ -487,6 +531,7 @@
             return;
           }
           if (code.indexOf('claude_') === 0 && isStaleBookCustom(code, customData)) { 
+            backupStaleCustomBook(code, customData);
             localStorage.removeItem('teacher_book_custom_' + code); 
           }
         }
