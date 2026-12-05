@@ -21749,7 +21749,7 @@
         "file": "book_std30_pure_stage_02.json",
         "title": "2단계",
         "name": "제2단계 : 연결과 끊음의 원리 · 단수 몰기 기초",
-        "_buildVer": "std30-s16-v2-pure-3series-u1q",
+        "_buildVer": "std30-s16-v3-pure-3series-u1title",
         "chapterCount": 16,
         "totalProblems": 354,
         "problemCount": 354,
@@ -21757,8 +21757,8 @@
           {
             "code": "std30_pure_unit_02_01",
             "chapterCode": "std30_pure_unit_02_01",
-            "title": "01. [연결] 대각선으로 갈라진 내 돌 직접 잇기 (24제)",
-            "chapter": "01. [연결] 대각선으로 갈라진 내 돌 직접 잇기 (24제)",
+            "title": "01. 대각선 돌 연결하기",
+            "chapter": "01. 대각선 돌 연결하기",
             "problemCount": 16,
             "count": 16
           },

@@ -7,7 +7,7 @@
   "chapterCount": 16,
   "totalProblems": 354,
   "problemCount": 354,
-  "_buildVer": "std30-s16-v2-pure-3series-u1q",
+  "_buildVer": "std30-s16-v3-pure-3series-u1title",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -15,8 +15,8 @@
       "bookCode": "std30_stage_02",
       "code": "std30_pure_unit_02_01",
       "chapterCode": "std30_pure_unit_02_01",
-      "title": "01. [연결] 대각선으로 갈라진 내 돌 직접 잇기 (24제)",
-      "chapter": "01. [연결] 대각선으로 갈라진 내 돌 직접 잇기 (24제)",
+      "title": "01. 대각선 돌 연결하기",
+      "chapter": "01. 대각선 돌 연결하기",
       "goal": "끊어질 위기의 두 돌을 하나로 이어 튼튼하게 만들기",
       "problemCount": 16,
       "problemsCount": 16,
