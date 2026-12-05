@@ -433,7 +433,12 @@
     fetch('data/catalog.json?v=' + Date.now())
       .then(function (res) { return res.json(); })
       .then(function (cat) {
-        state.catalog = cat;
+        var releasedBook = null;
+        cat.forEach(function (series) { (series.books || []).forEach(function (book) {
+          if (book.code === 'std30_pure_stage_01') releasedBook = book;
+        }); });
+        if (!releasedBook) throw new Error('공개된 1단계 자료를 찾지 못했습니다.');
+        state.catalog = [{title:'바둑스쿨 30단계 학습',books:[releasedBook]}];
         populateSeries();
       })
       .catch(function (err) {
@@ -445,10 +450,10 @@
   // 🌟 마지막 선택한 교육 시리즈/교재/단원/문제 영구 보존 및 복원 🌟
   function populateSeries() {
     var sLbl = document.getElementById('seriesLabelText');
-    if (sLbl) sLbl.textContent = '📚 교육 시리즈 (총 ' + state.catalog.length + '종)';
+    if (sLbl) sLbl.textContent = '📚 학습 과정';
     var totalBooks = state.catalog.reduce(function(acc, s){ return acc + (s.books ? s.books.length : 0); }, 0);
     var bLbl = document.getElementById('booksLabelText');
-    if (bLbl) bLbl.textContent = '📖 권 선택 (총 ' + totalBooks + '권)';
+    if (bLbl) bLbl.textContent = '📖 학습 단계';
     seriesSelect.innerHTML = '';
     state.catalog.forEach(function (sec, idx) {
       var opt = document.createElement('option');
