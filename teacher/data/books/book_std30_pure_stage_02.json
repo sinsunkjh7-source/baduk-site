@@ -7,7 +7,7 @@
   "chapterCount": 16,
   "totalProblems": 354,
   "problemCount": 354,
-  "_buildVer": "std30-s16-v3-pure-3series-u1title",
+  "_buildVer": "std30-s16-v4-pure-3series-u2cut",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -551,8 +551,8 @@
       "bookCode": "std30_stage_02",
       "code": "std30_pure_unit_02_02",
       "chapterCode": "std30_pure_unit_02_02",
-      "title": "02. [끊음] 상대의 대각선 약점 직접 끊기 (24제)",
-      "chapter": "02. [끊음] 상대의 대각선 약점 직접 끊기 (24제)",
+      "title": "02. 대각선 돌 끊기",
+      "chapter": "02. 대각선 돌 끊기",
       "goal": "상대 돌 사이를 갈라 각각의 활로를 줄이고 약화시키기",
       "problemCount": 14,
       "problemsCount": 14,
@@ -578,9 +578,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "끊음이란, 내 돌로 상대방 돌의 연결을 방해하는 것을 말합니다. 끊어지면 약한 모양이 됩니다. 따라서 내돌은 연결하고 상대방의 돌은 끊어야 합니다.",
-          "data": ";W[qq];W[pp];B[oq];B[pq];B[qo];T[pp];C[qq]",
+          "data": ";B[ql];B[qo];W[op];W[pp];B[kq];B[nq];B[oq];B[pq];W[qq];W[qr];T[pp];C[qq];T[op];C[qr]",
           "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
@@ -591,7 +591,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_02_02",
@@ -614,9 +615,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "돌이 끊어지면 잡히게 되거나 불리해집니다. 내 돌은 연결하고 상대방 돌은 끊어야 합니다.",
-          "data": ";B[qp];B[pq];B[oq];W[op];W[nq];T[op];C[nq]",
+          "data": ";W[mo];B[no];W[mp];W[op];B[qp];W[nq];B[oq];B[pq];W[mr];B[nr];T[op];C[nq];C[mo];C[mp];C[mr]",
           "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
@@ -627,7 +628,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_02_10",
@@ -650,10 +652,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "끊음이란, 내 돌로 상대방 돌의 연결을 방해하는 것을 말합니다. 끊어지면 약한 모양이 됩니다. 따라서 내돌은 연결하고 상대방의 돌은 끊어야 합니다.",
-          "data": ";W[or];W[np];W[nq];B[pr];B[pq];B[oq];B[mr];T[nq];T[np];C[or]",
-          "answer1": ";B[nr]",
+          "data": ";W[on];W[qn];W[no];B[qo];W[np];B[op];B[pp];B[mq];W[oq];B[qq];W[or];T[np];T[no];C[oq];T[on];T[qn];C[or]",
+          "answer1": ";B[nq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -687,9 +689,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "끊음이란, 내 돌로 상대방 돌의 연결을 방해하는 것을 말합니다. 끊어지면 약한 모양이 됩니다. 따라서 내돌은 연결하고 상대방의 돌은 끊어야 합니다.",
-          "data": ";B[qq];B[op];B[np];B[mq];W[oq];W[pp];W[po];T[pp];T[po];C[oq]",
+          "data": ";B[ql];W[nm];W[on];B[qn];W[po];B[np];B[op];W[pp];B[rp];B[mq];W[oq];B[qq];B[mr];W[nr];T[pp];T[po];C[oq];C[nr];T[on];T[nm]",
           "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
@@ -700,7 +702,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_02_12",
@@ -723,9 +726,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "끊음이란, 내 돌로 상대방 돌의 연결을 방해하는 것을 말합니다. 끊어지면 약한 모양이 됩니다. 따라서 내돌은 연결하고 상대방의 돌은 끊어야 합니다.",
-          "data": ";W[op];W[no];W[mp];B[oo];B[po];B[qp];B[nq];T[mp];T[no];C[op]",
+          "data": ";W[mn];B[nn];W[no];B[oo];B[po];W[mp];W[op];B[qp];B[nq];T[mp];T[no];C[op];T[mn]",
           "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
@@ -736,7 +739,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_02_14",
@@ -759,9 +763,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "끊음이란, 내 돌로 상대방 돌의 연결을 방해하는 것을 말합니다. 끊어지면 약한 모양이 됩니다. 따라서 내돌은 연결하고 상대방의 돌은 끊어야 합니다.",
-          "data": ";W[qr];W[qq];W[pp];W[op];B[nq];B[oq];B[pq];B[qo];T[op];T[pp];C[qq];C[qr]",
+          "data": ";B[qk];B[qn];B[rn];B[qo];W[ro];B[np];W[op];W[pp];W[rp];B[nq];B[oq];B[pq];W[qq];W[qr];T[op];T[pp];C[qq];C[qr];C[ro];C[rp]",
           "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
@@ -796,9 +800,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "끊음이란, 내 돌로 상대방 돌의 연결을 방해하는 것을 말합니다. 끊어지면 약한 모양이 됩니다. 따라서 내돌은 연결하고 상대방의 돌은 끊어야 합니다.",
-          "data": ";B[qq];B[qp];B[pp];B[op];B[mq];W[pq];W[oq];W[np];W[no];T[oq];T[pq];C[np];C[no]",
+          "data": ";W[on];W[qn];W[no];W[lp];W[np];B[op];B[pp];B[qp];B[mq];W[oq];W[pq];B[qq];T[oq];T[pq];C[np];C[no];C[lp];C[on];C[qn]",
           "answer1": ";B[nq]",
           "answer2": "",
           "answer3": "",
@@ -833,9 +837,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "끊음이란, 내 돌로 상대방 돌의 연결을 방해하는 것을 말합니다. 끊어지면 약한 모양이 됩니다. 따라서 내돌은 연결하고 상대방의 돌은 끊어야 합니다.",
-          "data": ";W[pq];W[oq];W[np];W[mp];B[mq];B[op];B[pp];B[qq];B[qr];T[oq];T[pq];C[np];C[mp]",
+          "data": ";W[mn];B[ro];B[lp];W[mp];W[np];B[op];B[pp];B[qp];B[kq];B[mq];W[oq];W[pq];W[qq];B[rq];T[oq];T[pq];C[np];C[mp];T[qq];C[mn]",
           "answer1": ";B[nq]",
           "answer2": "",
           "answer3": "",
@@ -846,7 +850,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_02_19",
@@ -869,9 +874,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "끊음이란, 내 돌로 상대방 돌의 연결을 방해하는 것을 말합니다. 끊어지면 약한 모양이 됩니다. 따라서 내돌은 연결하고 상대방의 돌은 끊어야 합니다.",
-          "data": ";W[qr];W[qq];W[pp];W[oo];B[qo];B[qm];B[pq];B[oq];B[mq];T[qr];T[qq];C[pp];C[oo]",
+          "data": ";B[pk];W[nm];B[qm];W[mo];W[oo];B[qo];B[kp];W[pp];B[rp];B[mq];B[oq];B[pq];W[qq];W[rq];W[qr];T[qr];T[qq];C[pp];C[oo];C[nm];C[mo];T[rq]",
           "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
@@ -882,7 +887,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_02_20",
@@ -905,10 +911,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "끊음이란, 내 돌로 상대방 돌의 연결을 방해하는 것을 말합니다. 끊어지면 약한 모양이 됩니다. 따라서 내돌은 연결하고 상대방의 돌은 끊어야 합니다.",
-          "data": ";W[rp];W[qp];W[pq];W[pr];W[ps];B[qr];B[qq];B[op];B[oq];B[or];T[ps];T[pr];T[pq];C[qp];C[rp]",
-          "answer1": ";B[pp]",
+          "data": ";W[ql];B[oo];W[qo];W[ro];B[op];W[pp];B[qp];W[rp];B[oq];W[pq];B[qq];W[pr];B[qr];T[pr];T[pq];T[pp];C[qo];C[ro];C[ql];C[rp]",
+          "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -918,7 +924,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_02_21",
@@ -941,9 +948,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "돌이 끊어지면 잡히게 되거나 불리해집니다. 내 돌은 연결하고 상대방 돌은 끊어야 합니다.",
-          "data": ";B[rq];B[qq];B[pq];B[oo];B[pn];W[qp];W[pp];W[oq];W[np];W[mq];T[mq];T[np];T[oq];C[pp];C[qp]",
+          "data": ";B[pn];B[oo];W[np];W[pp];W[qp];W[rp];W[oq];B[pq];B[qq];B[rq];W[nr];B[or];B[ps];T[np];T[oq];C[pp];C[qp];C[rp];T[nr]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -954,7 +961,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_02_22",
@@ -977,10 +985,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "끊음이란, 내 돌로 상대방 돌의 연결을 방해하는 것을 말합니다. 끊어지면 약한 모양이 됩니다. 따라서 내돌은 연결하고 상대방의 돌은 끊어야 합니다.",
-          "data": ";B[sr];B[rq];B[qq];B[qp];B[qo];B[oq];B[or];W[rr];W[qr];W[pq];W[pp];W[op];T[rr];T[qr];C[pq];C[pp];C[op]",
-          "answer1": ";B[pr]",
+          "data": ";B[pl];B[po];W[mp];W[np];W[op];B[pp];B[rp];B[lq];B[nq];W[oq];B[pq];B[qq];W[rq];B[sq];B[nr];W[pr];W[qr];W[rr];T[qr];T[pr];C[oq];C[op];C[np];T[rq];T[rr];C[mp]",
+          "answer1": ";B[or]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -990,7 +998,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_02_23",
@@ -1013,9 +1022,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "돌이 끊어지면 잡히게 되거나 불리해집니다. 내 돌은 연결하고 상대방 돌은 끊어야 합니다.",
-          "data": ";B[rr];B[qq];B[pq];B[or];B[nr];B[oo];W[nq];W[oq];W[pp];W[qp];W[rp];W[rq];T[pp];T[qp];T[rp];T[rq];C[nq];C[oq]",
+          "data": ";B[pl];B[oo];W[pp];W[qp];W[rp];W[lq];W[mq];W[nq];W[oq];B[pq];B[qq];W[rq];B[mr];B[nr];B[or];B[rr];T[pp];T[qp];T[rp];T[rq];C[nq];C[oq];C[lq];C[mq]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -1026,7 +1035,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_02_24",
@@ -1049,9 +1059,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "백△와 백○를 정확히 끊어 갈라놓아 보세요.",
+          "question": "백△와 백○를 끊어 보세요.",
           "hint": "끊음이란, 내 돌로 상대방 돌의 연결을 방해하는 것을 말합니다. 끊어지면 약한 모양이 됩니다. 따라서 내돌은 연결하고 상대방의 돌은 끊어야 합니다.",
-          "data": ";W[pr];W[or];W[oq];W[nq];W[mp];W[mo];B[rq];B[qr];B[pq];B[pp];B[op];B[np];B[lq];T[nq];T[oq];T[or];T[pr];C[mp];C[mo]",
+          "data": ";W[nn];W[pn];W[mo];B[kp];W[mp];B[np];B[op];B[qp];B[lq];W[nq];W[oq];B[pq];B[rq];W[pr];B[qr];W[os];T[nq];T[oq];T[pr];C[mp];C[mo];T[os];C[nn];C[pn]",
           "answer1": ";B[mq]",
           "answer2": "",
           "answer3": "",
@@ -1062,7 +1072,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         }
       ]
     },

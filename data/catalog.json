@@ -21749,7 +21749,7 @@
         "file": "book_std30_pure_stage_02.json",
         "title": "2단계",
         "name": "제2단계 : 연결과 끊음의 원리 · 단수 몰기 기초",
-        "_buildVer": "std30-s16-v3-pure-3series-u1title",
+        "_buildVer": "std30-s16-v4-pure-3series-u2cut",
         "chapterCount": 16,
         "totalProblems": 354,
         "problemCount": 354,
@@ -21765,8 +21765,8 @@
           {
             "code": "std30_pure_unit_02_02",
             "chapterCode": "std30_pure_unit_02_02",
-            "title": "02. [끊음] 상대의 대각선 약점 직접 끊기 (24제)",
-            "chapter": "02. [끊음] 상대의 대각선 약점 직접 끊기 (24제)",
+            "title": "02. 대각선 돌 끊기",
+            "chapter": "02. 대각선 돌 끊기",
             "problemCount": 14,
             "count": 14
           },
