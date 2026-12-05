@@ -339,6 +339,31 @@
   }
 
   /* ---------- 🌟 바둑판 옆 차분한 피드백 카드 (정답 / 오답) 🌟 ---------- */
+  // 정답 카드만 네 캐릭터를 순환한다. 오답·착수금지는 순서를 소비하지 않는다.
+  var correctFeedbackCharacters = ['hamster', 'capybara', 'bullterrier', 'cat'];
+  var correctFeedbackIndex = 0;
+  var correctFeedbackImages = correctFeedbackCharacters.map(function (name) {
+    var image = new Image();
+    image.src = 'images/correct-feedback/' + name + '.webp?v=20261205-1';
+    return image;
+  });
+  function showCorrectCharacter(card) {
+    var image = document.getElementById('correctFeedbackImage');
+    if (!image) return;
+    var index = correctFeedbackIndex;
+    correctFeedbackIndex = (correctFeedbackIndex + 1) % correctFeedbackCharacters.length;
+    var source = correctFeedbackImages[index];
+    var expectedSource = source.src;
+    image.onload = function () {
+      if (image.src === expectedSource && card.classList.contains('correct')) {
+        card.classList.add('has-character');
+      }
+    };
+    image.onerror = function () { card.classList.remove('has-character'); };
+    image.src = expectedSource;
+    card.dataset.feedbackCharacter = correctFeedbackCharacters[index];
+    if (source.complete && source.naturalWidth > 0) card.classList.add('has-character');
+  }
   var sideFeedbackTimer = null;
   function showSideFeedback(type) {
     var card = document.getElementById('sideFeedbackCard');
@@ -347,14 +372,15 @@
     if (!card || !emblem || !text) return;
 
     clearTimeout(sideFeedbackTimer);
-    card.classList.remove('correct', 'wrong', 'illegal', 'show');
+    card.classList.remove('correct', 'wrong', 'illegal', 'show', 'has-character');
+    delete card.dataset.feedbackCharacter;
 
     // 🌟 바둑판 오른쪽 여백의 '정중앙'에 위치 계산 🌟
     if (canvas && boardContainer) {
       var cRect = canvas.getBoundingClientRect();
       var bRect = boardContainer.getBoundingClientRect();
       var emptySpace = bRect.right - cRect.right;
-      var cardWidth = 140;
+      var cardWidth = type === 'correct' ? 180 : 140;
 
       if (emptySpace >= cardWidth + 16) {
         var targetRight = Math.max(16, Math.floor((emptySpace - cardWidth) / 2));
@@ -374,6 +400,7 @@
       card.classList.add('correct');
       emblem.innerHTML = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
       text.textContent = '정답입니다';
+      showCorrectCharacter(card);
     } else if (type === 'illegal') {
       card.classList.add('illegal');
       emblem.innerHTML = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line></svg>';

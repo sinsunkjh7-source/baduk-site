@@ -51,7 +51,7 @@
 <title>🎓 Teaching Zone — 바둑스쿨 교재 사령탑</title>
 <link rel="preload" as="image" href="images/board_wood_grain.png">
 
-<link rel="stylesheet" href="style.css?v=force_1796431279">
+<link rel="stylesheet" href="style.css?v=correct-characters-20261205-1">
 <link rel="stylesheet" href="/unified-nav.css?v=20261119-settings-sync-v1">
 <script src="/unified-nav.js?v=20261119-settings-sync-v1"></script>
 <style>#gridOrderToolbar button:disabled{opacity:.45;cursor:not-allowed}#gridOrderToolbar label{white-space:nowrap}#gridOrderToolbar input,#gridOrderToolbar select{font:inherit}#gridOrderToolbar button{font-size:13px;padding:7px 10px}</style>
@@ -91,7 +91,8 @@
         <canvas id="teachingBoard"></canvas>
 
         <!-- 🌟 차분하고 품격 있는 바둑판 옆 피드백 카드 (정답 / 오답) 🌟 -->
-        <div id="sideFeedbackCard" class="side-feedback-card" hidden>
+        <div id="sideFeedbackCard" class="side-feedback-card" role="status" aria-live="polite" aria-atomic="true" hidden>
+          <div class="correct-feedback-art" aria-hidden="true"><img id="correctFeedbackImage" alt="" decoding="async"></div>
           <div class="feedback-emblem" id="feedbackEmblem"></div>
           <div class="feedback-text" id="feedbackText">정답입니다</div>
         </div>
@@ -506,7 +507,7 @@
     <button type="button" id="origPanelApplyBtn" style="flex:1;border:1px solid #0284c7;background:#0284c7;color:#fff;font-size:12px;font-weight:800;border-radius:7px;padding:6px 8px;cursor:pointer;" title="이 원본 문제의 돌 배치와 정답을 현재 메인 바둑판으로 가져와 바로 수정합니다">📥 원본 배치를 메인판에 가져오기</button>
   </div>
 </div>
-<script src="app.js?v=force_1796431279"></script>
+<script src="app.js?v=correct-characters-20261205-1"></script>
 
 </body>
 </html>

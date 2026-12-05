@@ -940,6 +940,45 @@ html, body {
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 }
 
+/* 정답 캐릭터 시안: 원본 이미지의 배경 여백만 CSS 뷰포트로 숨긴다. */
+.correct-feedback-art { display: none; }
+.side-feedback-card.correct.has-character {
+  width: 180px;
+  height: 210.6px;
+  padding: 0;
+  gap: 0;
+  border: 0;
+  border-radius: 25px;
+  background: #222a2e;
+  overflow: hidden;
+}
+.side-feedback-card.correct.has-character .correct-feedback-art {
+  display: block;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.correct-feedback-art img {
+  position: absolute;
+  width: 135.75%;
+  max-width: none;
+  height: auto;
+  left: -18.125%;
+  top: -27.778%;
+}
+.side-feedback-card.correct.has-character .feedback-emblem { display: none; }
+.side-feedback-card.correct.has-character .feedback-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+@media (prefers-reduced-motion: reduce) {
+  .side-feedback-card.correct { transition: none; }
+}
+
 /* ❌ 오답: 차분하고 절제된 톤다운 버건디/슬레이트 */
 .side-feedback-card.wrong {
   border: 1.5px solid rgba(244, 63, 94, 0.6);
