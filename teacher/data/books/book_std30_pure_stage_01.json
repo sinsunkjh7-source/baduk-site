@@ -7,7 +7,7 @@
   "chapterCount": 13,
   "totalProblems": 289,
   "problemCount": 289,
-  "_buildVer": "std30-s16-v24-pure-3series-u11ko",
+  "_buildVer": "std30-s16-v25-pure-3series-u11q",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -6378,7 +6378,7 @@
           "type": "5",
           "question": "방금 백△로 흑 돌을 따낸 장면입니다. 흑은 바로 백△를 따낼 수 있을까요?",
           "hint": "",
-          "data": ";W[mn];W[nn];B[on];B[pn];B[qn];W[mo];W[oo];W[po];W[qo];B[ro];W[mp];W[np];B[op];B[pp];B[qp];T[oo]",
+          "data": ";W[mn];W[nn];B[on];B[pn];B[qn];W[mo];W[oo];W[po];W[qo];B[ro];W[mp];W[np];B[op];B[pp];B[qp];T[oo];T[po];T[qo]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -6438,7 +6438,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "패는 서로 계속해서 따낼 수 있는 모양입니다.",
           "data": ";W[kr];W[lr];W[mr];W[nr];B[or];B[pr];B[qr];B[rr];W[ks];W[ms];W[os];B[ps];B[rs]",
           "answer1": ";B[ns]",
@@ -6475,7 +6475,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "",
           "data": ";B[on];W[pn];W[oo];B[po];W[np];W[pp];B[qp];W[oq];B[pq];B[or];W[pr]",
           "answer1": ";B[op]",
@@ -6512,7 +6512,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "",
           "data": ";W[oo];W[po];B[op];W[pp];B[nq];W[oq];W[qq];B[or];W[pr];B[qr];B[os];W[ps]",
           "answer1": ";B[pq]",
@@ -6549,7 +6549,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "패는 서로 계속해서 따낼 수 있는 모양입니다.",
           "data": ";B[qn];B[ro];B[pp];B[qp];W[rp];W[sp];B[pq];W[qq];B[nr];B[or];W[pr];W[rr];B[ns];W[os];W[qs]",
           "answer1": ";B[ps]",
@@ -6586,7 +6586,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "",
           "data": ";B[nn];W[mo];B[no];W[np];B[op];B[pp];W[mq];W[oq];B[pq];W[nr];B[or];W[pr];B[os];W[ps]",
           "answer1": ";B[nq]",
@@ -6623,7 +6623,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "패는 서로 계속해서 따낼 수 있는 모양입니다.",
           "data": ";W[op];W[qp];W[rp];W[sp];W[pq];B[qq];B[rq];W[sq];B[or];W[pr];B[qr];B[sr];W[os];W[qs];B[rs]",
           "answer1": ";B[ps]",
@@ -6660,7 +6660,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "",
           "data": ";B[ql];W[om];W[pm];B[qm];W[on];B[pn];W[no];W[po];B[qo];W[op];B[pp];W[oq];W[pq];B[qq];B[qr]",
           "answer1": ";B[oo]",
@@ -6697,7 +6697,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "",
           "data": ";W[pn];W[qn];W[sn];W[po];B[qo];W[ro];W[pp];B[qp];B[rp];W[sp];W[pq];B[qq];B[sq];W[pr];W[qr];B[rr];B[rs]",
           "answer1": ";B[so]",
@@ -6734,7 +6734,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "",
           "data": ";W[om];W[pm];W[qm];B[on];B[pn];W[qn];W[oo];B[po];W[qo];W[np];W[pp];B[qp];W[rp];W[oq];B[pq];B[qq];B[rq];W[nr];B[or]",
           "answer1": ";B[op]",
@@ -6771,7 +6771,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "",
           "data": ";W[qk];W[ql];B[rl];B[qm];W[rm];W[sm];B[qn];W[rn];W[oo];W[qo];B[ro];W[so];W[qp];B[rp];B[sp];W[qq];B[rq];B[sq];W[qr];B[rr];W[sr];W[qs];B[rs]",
           "answer1": ";B[sn]",
@@ -6808,7 +6808,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "",
           "data": ";W[pn];W[qn];W[rn];W[sn];W[po];B[qo];B[ro];W[so];W[qp];B[rp];B[sp];W[qq];B[rq];W[pr];W[rr];B[sr];W[qs];B[rs]",
           "answer1": ";B[qr]",
@@ -6845,7 +6845,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "",
           "data": ";W[mo];W[oo];W[qo];B[mp];W[np];W[pp];B[qp];B[mq];B[nq];W[oq];B[pq];B[qq];W[nr];B[or];W[pr];B[os];W[ps]",
           "answer1": ";B[op]",
@@ -6882,7 +6882,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "패는 서로 계속해서 따낼 수 있는 모양입니다.",
           "data": ";W[oo];W[po];W[op];B[pp];W[rp];W[nq];W[pq];B[qq];B[nr];W[or];B[pr];B[qr];B[rr];B[sr];W[os];B[ps];B[rs]",
           "answer1": ";B[oq]",
@@ -6919,7 +6919,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "",
           "data": ";W[ro];W[np];W[op];W[pp];W[qp];W[sp];W[lq];W[nq];B[oq];B[pq];B[qq];W[rq];W[mr];B[or];B[rr];W[sr];W[ns];W[os];B[ps];B[qs];B[ss]",
           "answer1": ";B[sq]",
@@ -6956,7 +6956,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "패는 서로 계속해서 따낼 수 있는 모양입니다.",
           "data": ";W[qm];W[pn];B[oo];B[po];W[qo];W[ro];W[so];B[op];W[pp];B[qp];B[rp];B[sp];W[mq];W[oq];W[pq];B[qq];W[or];W[qr];B[rr];B[sr];W[ps];B[qs];B[ss]",
           "answer1": ";B[pr]",
@@ -6993,7 +6993,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "패 모양을 살펴 지금 당장 따낼 수 있는 백 돌을 잡아 보세요.",
+          "question": "패 모양을 찾아 백을 따내보세요.",
           "hint": "",
           "data": ";B[rk];B[kl];B[ll];W[ml];W[ol];W[ql];B[rl];W[lm];B[mm];W[nm];W[pm];B[qm];W[rm];W[ln];B[mn];B[nn];W[on];B[pn];B[qn];W[rn];W[lo];B[mo];B[oo];B[qo];W[ro];W[mp];B[np];B[pp];W[qp];W[mq];W[nq];B[oq];W[pq];W[qq];W[mr];B[nr];B[or];B[pr];W[qr];W[ms];B[ns];B[ps];W[qs]",
           "answer1": ";B[om]",
