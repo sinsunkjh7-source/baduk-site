@@ -21645,10 +21645,10 @@
         "file": "book_std30_pure_stage_01.json",
         "title": "1단계",
         "name": "제1단계 : 바둑의 첫걸음 — 활로·단수·따내기와 착수금지",
-        "_buildVer": "std30-s16-v19-pure-3series-u13add6",
+        "_buildVer": "std30-s16-v20-pure-3series-u13title",
         "chapterCount": 13,
-        "totalProblems": 290,
-        "problemCount": 290,
+        "totalProblems": 289,
+        "problemCount": 289,
         "chapters": [
           {
             "code": "std30_pure_unit_01_01",
@@ -21733,10 +21733,10 @@
           {
             "code": "std30_pure_unit_01_13",
             "chapterCode": "std30_pure_unit_01_13",
-            "title": "13. [집] 집의 개념과 열린 경계 마무리하기 (28제)",
-            "chapter": "13. [집] 집의 개념과 열린 경계 마무리하기 (28제)",
-            "problemCount": 28,
-            "count": 28
+            "title": "13. 집과 경계 완성하기",
+            "chapter": "13. 집과 경계 완성하기",
+            "problemCount": 27,
+            "count": 27
           },
           {
             "code": "std30_pure_unit_01_14",

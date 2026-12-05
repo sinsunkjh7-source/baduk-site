@@ -5,9 +5,9 @@
   "bookCode": "std30_pure_stage_01",
   "code": "std30_pure_stage_01",
   "chapterCount": 13,
-  "totalProblems": 290,
-  "problemCount": 290,
-  "_buildVer": "std30-s16-v19-pure-3series-u13add6",
+  "totalProblems": 289,
+  "problemCount": 289,
+  "_buildVer": "std30-s16-v20-pure-3series-u13title",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -7963,11 +7963,11 @@
       "bookCode": "std30_stage_01",
       "code": "std30_pure_unit_01_13",
       "chapterCode": "std30_pure_unit_01_13",
-      "title": "13. [집] 집의 개념과 열린 경계 마무리하기 (28제)",
-      "chapter": "13. [집] 집의 개념과 열린 경계 마무리하기 (28제)",
+      "title": "13. 집과 경계 완성하기",
+      "chapter": "13. 집과 경계 완성하기",
       "goal": "돌로 에워싼 빈 교차점(집)의 원리와 틈새 막기",
-      "problemCount": 28,
-      "problemsCount": 28,
+      "problemCount": 27,
+      "problemsCount": 27,
       "problems": [
         {
           "code": "std16_01_13_01",
@@ -7990,10 +7990,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "표시된 ○ 공간이 완전한 흑 집이 되도록 열린 경계를 막아 보세요.",
+          "question": "○의 곳이 흑 집이 되도록 경계를 막아 보세요.",
           "hint": "집-한 가지 돌로 완전하게 둘러싸인 곳.",
-          "data": ";B[qs];B[qr];B[or];B[os];C[ps];C[pr]",
-          "answer1": ";B[pq]",
+          "data": ";B[nq];B[pq];B[nr];B[pr];B[ns];B[ps];C[os];C[or];C[oq]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8003,7 +8003,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_02",
@@ -8026,10 +8028,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "표시된 ○ 공간이 완전한 흑 집이 되도록 열린 경계를 막아 보세요.",
+          "question": "○의 곳이 흑 집이 되도록 경계를 막아 보세요.",
           "hint": "집-한 가지 돌로 완전하게 둘러싸인 곳.",
-          "data": ";B[qp];B[po];B[oo];B[pq];B[oq];C[pp];C[op]",
-          "answer1": ";B[np]",
+          "data": ";B[mo];B[no];B[oo];B[pp];B[mq];B[nq];B[oq];C[op];C[np];C[mp]",
+          "answer1": ";B[lp]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8039,7 +8041,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_03",
@@ -8062,10 +8066,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "표시된 ○ 공간이 완전한 흑 집이 되도록 열린 경계를 막아 보세요.",
+          "question": "○의 곳이 흑 집이 되도록 경계를 막아 보세요.",
           "hint": "집-한 가지 돌로 완전하게 둘러싸인 곳.",
-          "data": ";B[qs];B[qr];B[ns];B[nr];B[oq];C[os];C[or];C[pr];C[ps]",
-          "answer1": ";B[pq]",
+          "data": ";B[op];B[mq];B[pq];B[mr];B[pr];B[ms];B[ps];C[ns];C[nr];C[or];C[os];C[nq];C[oq]",
+          "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8075,7 +8079,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_04",
@@ -8098,10 +8104,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "표시된 ○ 공간이 완전한 흑 집이 되도록 열린 경계를 막아 보세요.",
+          "question": "○의 곳이 흑 집이 되도록 경계를 막아 보세요.",
           "hint": "집-한 가지 돌로 완전하게 둘러싸인 곳.",
-          "data": ";B[qp];B[pq];B[po];B[on];B[no];B[np];C[oo];C[op];C[pp]",
-          "answer1": ";B[oq]",
+          "data": ";B[mo];B[oo];B[lp];B[pp];B[mq];B[nq];B[oq];C[no];C[np];C[op];C[mp]",
+          "answer1": ";B[nn]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8111,7 +8117,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_05",
@@ -8134,10 +8142,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "표시된 ○ 공간이 완전한 흑 집이 되도록 열린 경계를 막아 보세요.",
+          "question": "○의 곳이 흑 집이 되도록 경계를 막아 보세요.",
           "hint": "집-한 가지 돌로 완전하게 둘러싸인 곳.",
-          "data": ";B[qs];B[qr];B[qq];B[pp];B[ns];B[nr];C[os];C[or];C[ps];C[pr];C[pq]",
-          "answer1": ";B[oq]",
+          "data": ";B[rq];B[sq];B[pr];B[ps];C[rr];C[sr];C[ss];C[rs];C[qs];C[qr]",
+          "answer1": ";B[qq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8147,7 +8155,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_06",
@@ -8170,10 +8180,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "표시된 ○ 공간이 완전한 흑 집이 되도록 열린 경계를 막아 보세요.",
+          "question": "○의 곳이 흑 집이 되도록 경계를 막아 보세요.",
           "hint": "집-한 가지 돌로 완전하게 둘러싸인 곳.",
-          "data": ";B[qp];B[po];B[oo];B[no];B[mp];B[nq];B[oq];C[np];C[op];C[pp]",
-          "answer1": ";B[pq]",
+          "data": ";B[mn];B[on];B[lo];B[po];B[lp];B[pp];B[mq];B[nq];B[oq];C[mp];C[np];C[op];C[mo];C[no];C[oo];C[nn]",
+          "answer1": ";B[nm]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8183,7 +8193,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_07",
@@ -8206,10 +8218,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "표시된 ○ 공간이 완전한 흑 집이 되도록 열린 경계를 막아 보세요.",
+          "question": "○의 곳이 흑 집이 되도록 경계를 막아 보세요.",
           "hint": "집-한 가지 돌로 완전하게 둘러싸인 곳.",
-          "data": ";B[pq];B[qp];B[qo];B[pn];B[on];B[no];B[np];C[op];C[oo];C[po];C[pp]",
-          "answer1": ";B[oq]",
+          "data": ";B[nn];B[on];B[po];B[mp];B[pp];B[nq];B[oq];C[np];C[no];C[oo];C[op]",
+          "answer1": ";B[mo]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8219,7 +8231,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_08",
@@ -8242,10 +8256,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "표시된 ○ 공간이 완전한 흑 집이 되도록 열린 경계를 막아 보세요.",
+          "question": "○의 곳이 흑 집이 되도록 경계를 막아 보세요.",
           "hint": "집-한 가지 돌로 완전하게 둘러싸인 곳.",
-          "data": ";B[qp];B[po];B[pq];B[oq];B[nq];B[mp];B[no];C[np];C[op];C[pp];C[oo]",
-          "answer1": ";B[on]",
+          "data": ";B[nl];B[mm];B[om];B[ln];B[pn];B[mo];B[oo];C[mn];C[nn];C[on];C[nm];C[no]",
+          "answer1": ";B[np]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8255,7 +8269,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_09",
@@ -8278,9 +8294,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[sr];B[sp];B[rp];B[rq];B[qq];B[qr];W[so];W[ro];W[qp];W[pp];W[pq];W[pr];W[ps];W[qs];T[qs]",
+          "data": ";W[po];W[ro];W[so];W[qp];B[rp];B[sp];W[pq];B[qq];W[pr];B[qr];B[rr];B[sr];W[ps];W[qs];T[qs]",
           "answer1": ";B[rs]",
           "answer2": "",
           "answer3": "",
@@ -8291,7 +8307,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_13_10",
@@ -8314,10 +8331,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[sr];B[rr];B[rs];B[rq];B[rp];B[ro];W[so];W[sn];W[rn];W[qn];W[qo];W[qp];W[qq];W[qr];W[qs];T[so]",
-          "answer1": ";B[sp]",
+          "data": ";W[qm];W[rm];W[sm];W[qn];B[rn];W[sn];W[qo];B[ro];W[qp];B[rp];W[qq];B[rq];W[pr];B[qr];B[rr];B[sr];W[ps];W[qs];B[rs];T[sn]",
+          "answer1": ";B[so]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8327,7 +8344,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_11",
@@ -8350,9 +8369,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[sq];B[rq];B[rr];B[ss];B[qr];B[qs];B[pr];B[or];W[sp];W[rp];W[qq];W[pq];W[oq];W[nq];W[nr];W[ns];T[ns]",
+          "data": ";W[rp];W[sp];W[mq];W[nq];W[oq];W[pq];W[qq];B[rq];B[sq];W[mr];B[nr];B[or];B[pr];B[qr];B[rr];W[ns];B[qs];T[ns]",
           "answer1": ";B[os]",
           "answer2": "",
           "answer3": "",
@@ -8363,7 +8382,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_13_12",
@@ -8386,9 +8406,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[sq];B[sr];B[rr];B[qq];B[qp];B[rp];B[ro];B[so];W[sn];W[rn];W[qn];W[qo];W[pp];W[pq];W[pr];W[qr];W[qs];T[qs]",
+          "data": ";W[pn];W[rn];W[sn];W[qo];B[ro];B[so];W[pp];B[qp];B[rp];W[pq];B[qq];W[pr];B[qr];B[rr];B[sr];W[qs];T[qs]",
           "answer1": ";B[rs]",
           "answer2": "",
           "answer3": "",
@@ -8399,7 +8419,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_01_13_13",
@@ -8422,9 +8443,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[sq];B[rr];B[rp];B[qp];B[pp];B[pq];B[pr];W[sp];W[ro];W[so];W[qo];W[po];W[oo];W[op];W[oq];W[or];W[os];T[os]",
+          "data": ";W[rn];W[oo];W[po];W[qo];W[op];B[pp];B[qp];W[rp];W[sp];W[nq];B[oq];B[pq];B[rq];W[sq];W[nr];B[or];B[qr];B[sr];W[ns];W[os];T[os]",
           "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
@@ -8435,7 +8456,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_14",
@@ -8458,10 +8481,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[rr];B[sp];B[rp];B[qp];B[pp];B[pr];B[ps];W[so];W[ro];W[qo];W[po];W[oo];W[op];W[oq];W[pq];W[or];W[os];T[pq]",
-          "answer1": ";B[qq]",
+          "data": ";W[oo];W[po];W[qo];W[ro];W[so];W[np];B[op];B[pp];B[qp];B[rp];W[sp];W[nq];W[oq];B[sq];W[nr];B[or];B[qr];B[rr];W[ns];B[os];T[oq]",
+          "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8471,7 +8494,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_15",
@@ -8494,10 +8519,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[sr];B[rr];B[rs];B[qr];B[pr];B[ps];B[pq];B[qp];B[rp];W[sq];W[sp];W[so];W[ro];W[qo];W[po];W[pp];W[oq];W[or];W[os];T[sq]",
-          "answer1": ";B[rq]",
+          "data": ";W[oo];W[po];W[qo];W[ro];W[so];W[op];B[pp];B[qp];B[rp];W[sp];W[nq];B[oq];W[rq];W[sq];W[nr];B[or];B[pr];B[qr];B[rr];B[sr];W[ns];W[os];W[ps];B[qs];T[rq]",
+          "answer1": ";B[qq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8507,7 +8532,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_16",
@@ -8530,9 +8557,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[sr];B[sq];B[rq];B[qq];B[qr];B[rs];B[qo];B[ro];B[so];W[sn];W[rn];W[qn];W[po];W[pp];W[qp];W[pq];W[pr];W[ps];W[qs];T[qp]",
+          "data": ";W[pn];W[qn];W[rn];W[sn];W[oo];B[po];B[qo];B[ro];B[so];W[op];W[pp];W[qp];W[oq];B[pq];B[qq];B[rq];W[or];B[pr];B[rr];W[os];W[ps];B[qs];T[qp]",
           "answer1": ";B[rp]",
           "answer2": "",
           "answer3": "",
@@ -8543,7 +8570,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_17",
@@ -8566,10 +8595,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[sr];B[rr];B[rq];B[rs];B[qp];B[pp];B[pq];B[pr];W[rp];W[sp];W[sq];W[rn];W[qo];W[po];W[oo];W[op];W[oq];W[or];W[os];W[ps];T[ps]",
-          "answer1": ";B[qs]",
+          "data": ";W[rn];W[oo];W[po];W[qo];W[op];B[pp];B[qp];W[rp];W[sp];W[oq];B[pq];B[rq];W[sq];W[or];B[pr];B[qr];W[os];W[ps];W[qs];B[rs];T[sq]",
+          "answer1": ";B[sr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8579,7 +8608,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_18",
@@ -8602,9 +8633,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[qr];B[qq];B[qp];B[pp];B[op];B[nq];B[mr];B[ms];B[ns];B[or];W[qs];W[rs];W[rr];W[rq];W[rp];W[qo];W[po];W[oo];W[no];W[np];W[mq];W[lq];W[lr];W[ls];T[qs]",
+          "data": ";W[mo];W[oo];W[po];W[qo];W[np];B[op];B[pp];B[qp];W[rp];W[lq];W[mq];B[nq];B[pq];B[qq];W[rq];W[lr];B[mr];B[or];B[qr];W[rr];W[ls];B[ms];W[qs];W[rs];T[qs]",
           "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
@@ -8615,7 +8646,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_19",
@@ -8638,10 +8671,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[sr];B[rr];B[rq];B[qq];B[pr];B[ps];B[qs];B[qp];B[pp];B[op];B[np];B[nq];B[nr];W[rp];W[sp];W[sq];W[rn];W[qo];W[po];W[oo];W[no];W[mp];W[mq];W[mr];W[ms];W[ns];W[os];W[or];T[or]",
-          "answer1": ";B[oq]",
+          "data": ";W[ko];W[mo];W[no];W[oo];W[po];W[lp];B[mp];B[np];B[op];B[pp];W[qp];W[rp];W[lq];B[mq];B[pq];B[qq];W[rq];W[sq];W[lr];B[mr];W[nr];B[or];B[qr];B[rr];W[sr];W[ls];W[ms];W[ns];B[os];B[ps];W[rs];T[nr]",
+          "answer1": ";B[nq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8651,7 +8684,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_20",
@@ -8674,10 +8709,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[pq];B[qp];B[ro];B[po];B[oo];B[no];B[nq];B[nr];B[ns];B[pm];B[om];B[qm];B[rm];W[mo];W[mp];W[mq];W[mr];W[ms];W[nn];W[on];W[nm];W[nl];W[ol];W[pl];W[ql];W[rl];W[sl];W[sm];T[sm]",
-          "answer1": ";B[sn]",
+          "data": ";W[nm];W[om];W[pm];W[qm];W[rm];W[sm];W[nn];B[on];B[pn];B[qn];B[rn];W[sn];W[no];W[oo];B[po];W[mp];B[np];B[op];B[pp];B[rp];W[mq];B[nq];W[mr];B[nr];B[pr];W[ms];B[ns];T[sn]",
+          "answer1": ";B[so]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8687,7 +8722,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_21",
@@ -8710,10 +8747,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "열려 있는 경계를 막아 흑 집을 빈틈없이 완성해 보세요.",
+          "question": "백△로 두었을 때 흑 집을 완성해 보세요.",
           "hint": "",
-          "data": ";B[qs];B[qr];B[qq];B[qp];B[qo];B[ro];B[so];B[pn];B[on];B[nn];B[no];B[np];B[op];W[qn];W[rn];W[sn];W[ql];W[pm];W[om];W[nm];W[mn];W[mo];W[mp];W[nq];W[oq];W[pq];W[pp];W[pr];W[ps];T[pp]",
-          "answer1": ";B[po]",
+          "data": ";W[ql];W[nm];W[om];W[pm];W[mn];B[nn];B[on];B[pn];W[qn];W[rn];W[sn];W[mo];B[no];B[qo];B[ro];B[so];W[mp];B[np];B[qp];W[mq];B[nq];B[oq];W[pq];B[qq];B[rq];B[sq];W[nr];W[or];W[pr];W[qr];W[rr];W[sr];T[pq]",
+          "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8723,45 +8760,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
-        },
-        {
-          "code": "std16_01_13_22",
-          "_orig_code": "38883",
-          "reference": "알파바둑 1 | 12. 집과 막기 | #38883",
-          "_orig": {
-            "code": "38883",
-            "source": "알파바둑 1 | 12. 집과 막기 | #38883",
-            "question": "백△를 모두 막아 흑 집을 완성해 보세요. (4곳)",
-            "hint": "",
-            "type": "3",
-            "data": ";B[ir];B[hr];B[dr];B[er];B[fr];B[gr];B[kr];B[lr];B[mr];B[nr];B[or];B[pr];B[io];B[ko];B[jo];B[kn];B[km];B[jm];B[im];B[in];B[dk];B[dp];B[do];B[dn];B[dm];B[dl];B[ck];B[bk];B[ak];B[ek];B[fk];B[gk];B[hk];B[ik];B[jk];B[kk];B[lk];B[mk];B[nk];B[ok];B[pk];B[pl];B[pm];B[po];B[pp];B[pq];B[qk];B[rk];B[sk];B[ii];B[ji];B[ki];B[kh];B[kg];B[jg];B[ig];B[ih];B[bj];B[cj];B[ci];B[di];B[dh];B[eh];B[eg];B[fg];B[ff];B[gf];B[ge];B[he];B[hd];B[id];B[ic];B[kc];B[kd];B[ld];B[le];B[me];B[mf];B[nf];B[ng];B[og];B[oh];B[ph];B[pi];B[qi];B[qj];B[rj];W[al];W[bl];W[cl];W[cm];W[cn];W[co];W[cp];W[cq];W[cr];W[cs];W[ds];W[es];W[fs];W[gs];W[hs];W[is];W[js];W[ks];W[ls];W[ms];W[ns];W[os];W[ps];W[qs];W[qr];W[qq];W[qp];W[qo];W[qn];W[qm];W[ql];W[rl];W[sl];W[aj];W[ai];W[bi];W[bh];W[ch];W[cg];W[dg];W[df];W[ef];W[ee];W[fe];W[fd];W[gd];W[gc];W[hc];W[hb];W[ib];W[jb];W[jc];W[kb];W[lb];W[lc];W[mc];W[md];W[nd];W[ne];W[oe];W[of];W[pf];W[pg];W[qg];W[qh];W[rh];W[ri];W[si];W[sj];T[jc];T[cq];T[js];T[qn]",
-            "answer1": ";B[jd];B[dq];B[jr];B[pn]",
-            "answer2": "",
-            "answer3": "",
-            "sample": "",
-            "answer": "",
-            "size": "1",
-            "start": "B",
-            "quadrant": "",
-            "answerMode": "unordered"
-          },
-          "type": "3",
-          "question": "열려 있는 집 경계를 모두 막아 흑 집을 완성해 보세요. (4곳)",
-          "hint": "",
-          "data": ";B[ir];B[hr];B[dr];B[er];B[fr];B[gr];B[kr];B[lr];B[mr];B[nr];B[or];B[pr];B[io];B[ko];B[jo];B[kn];B[km];B[jm];B[im];B[in];B[dk];B[dp];B[do];B[dn];B[dm];B[dl];B[ck];B[bk];B[ak];B[ek];B[fk];B[gk];B[hk];B[ik];B[jk];B[kk];B[lk];B[mk];B[nk];B[ok];B[pk];B[pl];B[pm];B[po];B[pp];B[pq];B[qk];B[rk];B[sk];B[ii];B[ji];B[ki];B[kh];B[kg];B[jg];B[ig];B[ih];B[bj];B[cj];B[ci];B[di];B[dh];B[eh];B[eg];B[fg];B[ff];B[gf];B[ge];B[he];B[hd];B[id];B[ic];B[kc];B[kd];B[ld];B[le];B[me];B[mf];B[nf];B[ng];B[og];B[oh];B[ph];B[pi];B[qi];B[qj];B[rj];W[al];W[bl];W[cl];W[cm];W[cn];W[co];W[cp];W[cq];W[cr];W[cs];W[ds];W[es];W[fs];W[gs];W[hs];W[is];W[js];W[ks];W[ls];W[ms];W[ns];W[os];W[ps];W[qs];W[qr];W[qq];W[qp];W[qo];W[qn];W[qm];W[ql];W[rl];W[sl];W[aj];W[ai];W[bi];W[bh];W[ch];W[cg];W[dg];W[df];W[ef];W[ee];W[fe];W[fd];W[gd];W[gc];W[hc];W[hb];W[ib];W[jb];W[jc];W[kb];W[lb];W[lc];W[mc];W[md];W[nd];W[ne];W[oe];W[of];W[pf];W[pg];W[qg];W[qh];W[rh];W[ri];W[si];W[sj];T[jc];T[cq];T[js];T[qn]",
-          "answer1": ";B[jd];B[dq];B[jr];B[pn]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "1",
-          "start": "B",
-          "quadrant": "",
-          "answerMode": "unordered"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_01_13_23",
@@ -8782,7 +8783,8 @@
           "size": "1",
           "start": "B",
           "quadrant": "",
-          "answerMode": "unordered"
+          "answerMode": "unordered",
+          "is_modified": true
         },
         {
           "code": "std16_01_13_24",
@@ -8812,8 +8814,8 @@
           "type": "3",
           "question": "열려 있는 집 경계를 모두 막아 흑 집을 완성해 보세요. (4곳)",
           "hint": "",
-          "data": ";B[gc];B[hc];B[ic];B[kc];B[lc];B[mc];B[fd];B[gd];B[md];B[nd];B[ee];B[fe];B[ne];B[oe];B[df];B[ef];B[of];B[pf];B[bg];B[cg];B[dg];B[eg];B[fg];B[gg];B[hg];B[ig];B[jg];B[kg];B[lg];B[mg];B[ng];B[og];B[pg];B[qg];B[rg];B[dh];B[ph];B[di];B[fi];B[gi];B[hi];B[li];B[mi];B[ni];B[pi];B[dj];B[fj];B[hj];B[lj];B[nj];B[dk];B[fk];B[gk];B[hk];B[lk];B[mk];B[nk];B[pk];B[il];B[jl];B[kl];B[pl];B[dm];B[im];B[km];B[pm];B[dn];B[in];B[kn];B[pn];B[do];B[io];B[ko];B[po];B[dp];B[ep];B[fp];B[gp];B[hp];B[ip];B[jp];B[kp];B[lp];B[mp];B[op];B[pp];W[fb];W[gb];W[hb];W[ib];W[jb];W[kb];W[lb];W[mb];W[nb];W[ec];W[fc];W[nc];W[oc];W[dd];W[ed];W[od];W[pd];W[ce];W[de];W[pe];W[qe];W[af];W[bf];W[cf];W[qf];W[rf];W[sf];W[ag];W[sg];W[ah];W[bh];W[ch];W[qh];W[rh];W[sh];W[ci];W[qi];W[cj];W[qj];W[ck];W[qk];W[cl];W[ql];W[cm];W[qm];W[cn];W[qn];W[co];W[qo];W[cp];W[qp];W[cq];W[dq];W[eq];W[fq];W[gq];W[hq];W[iq];W[jq];W[kq];W[lq];W[mq];W[nq];W[oq];W[pq];W[qq];T[jb];T[cl];T[qj];T[nq]",
-          "answer1": ";B[jc];B[dl];B[pj];B[np]",
+          "data": ";B[gd];B[hd];B[id];B[kd];B[ld];B[md];B[fe];B[ge];B[me];B[ne];B[ef];B[ff];B[nf];B[of];B[dg];B[eg];B[og];B[pg];B[bh];B[ch];B[dh];B[eh];B[fh];B[gh];B[hh];B[ih];B[jh];B[kh];B[lh];B[mh];B[nh];B[oh];B[ph];B[qh];B[rh];B[di];B[pi];B[dj];B[fj];B[gj];B[hj];B[lj];B[mj];B[nj];B[pj];B[dk];B[fk];B[hk];B[lk];B[nk];B[dl];B[fl];B[gl];B[hl];B[ll];B[ml];B[nl];B[pl];B[im];B[jm];B[km];B[pm];B[dn];B[in];B[kn];B[pn];B[do];B[io];B[ko];B[po];B[dp];B[ip];B[kp];B[pp];B[dq];B[eq];B[fq];B[gq];B[hq];B[iq];B[jq];B[kq];B[lq];B[mq];B[oq];B[pq];W[fc];W[gc];W[hc];W[ic];W[jc];W[kc];W[lc];W[mc];W[nc];W[ed];W[fd];W[nd];W[od];W[de];W[ee];W[oe];W[pe];W[cf];W[df];W[pf];W[qf];W[ag];W[bg];W[cg];W[qg];W[rg];W[sg];W[ah];W[sh];W[ai];W[bi];W[ci];W[qi];W[ri];W[si];W[cj];W[qj];W[ck];W[qk];W[cl];W[ql];W[cm];W[qm];W[cn];W[qn];W[co];W[qo];W[cp];W[qp];W[cq];W[qq];W[cr];W[dr];W[er];W[fr];W[gr];W[hr];W[ir];W[jr];W[kr];W[lr];W[mr];W[nr];W[or];W[pr];W[qr];T[jc];T[cm];T[qk];T[nr]",
+          "answer1": ";B[jd];B[dm];B[pk];B[nq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8824,7 +8826,8 @@
           "size": "1",
           "start": "B",
           "quadrant": "",
-          "answerMode": "unordered"
+          "answerMode": "unordered",
+          "is_modified": true
         },
         {
           "code": "std16_01_13_26",
@@ -8833,7 +8836,7 @@
           "type": "3",
           "question": "열려 있는 집 경계를 모두 막아 흑 집을 완성해 보세요. (4곳)",
           "hint": "",
-          "data": ";B[ka];B[kb];B[dc];B[ec];B[fc];B[hc];B[ic];B[jc];B[kc];B[lc];B[mc];B[nc];B[oc];B[pc];B[qc];B[rc];B[dd];B[rd];B[de];B[fe];B[ge];B[he];B[je];B[ke];B[le];B[ne];B[oe];B[pe];B[re];B[df];B[ff];B[hf];B[jf];B[lf];B[nf];B[pf];B[rf];B[dg];B[fg];B[gg];B[hg];B[jg];B[kg];B[lg];B[ng];B[og];B[pg];B[rg];B[dh];B[rh];B[di];B[fi];B[gi];B[hi];B[ji];B[ki];B[li];B[ni];B[oi];B[pi];B[ri];B[fj];B[hj];B[jj];B[lj];B[nj];B[pj];B[rj];B[dk];B[fk];B[gk];B[hk];B[jk];B[kk];B[lk];B[nk];B[ok];B[pk];B[rk];B[dl];B[rl];B[dm];B[fm];B[gm];B[hm];B[jm];B[km];B[lm];B[nm];B[om];B[pm];B[rm];B[dn];B[fn];B[hn];B[jn];B[ln];B[nn];B[pn];B[do];B[fo];B[go];B[ho];B[jo];B[lo];B[no];B[oo];B[po];B[ro];B[dp];B[jp];B[lp];B[rp];B[dq];B[jq];B[lq];B[rq];B[dr];B[er];B[fr];B[gr];B[hr];B[ir];B[jr];B[kr];B[lr];B[mr];B[nr];B[pr];B[qr];B[rr];W[ja];W[la];W[cb];W[db];W[eb];W[fb];W[gb];W[hb];W[ib];W[jb];W[lb];W[mb];W[nb];W[ob];W[pb];W[qb];W[rb];W[sb];W[cc];W[sc];W[cd];W[sd];W[ce];W[se];W[cf];W[sf];W[cg];W[sg];W[ch];W[sh];W[ci];W[si];W[cj];W[sj];W[ck];W[sk];W[cl];W[sl];W[cm];W[sm];W[cn];W[sn];W[co];W[so];W[cp];W[sp];W[cq];W[sq];W[cr];W[sr];W[cs];W[ds];W[es];W[fs];W[gs];W[hs];W[is];W[js];W[ks];W[ls];W[ms];W[ns];W[os];W[ps];W[qs];W[rs];W[ss];T[gb];T[cj];T[sn];T[os]",
+          "data": ";W[cb];W[db];W[eb];W[fb];W[gb];W[hb];W[ib];W[jb];W[kb];W[lb];W[mb];W[nb];W[ob];W[pb];W[qb];W[rb];W[sb];W[cc];B[dc];B[ec];B[fc];B[hc];B[ic];B[jc];B[kc];B[lc];B[mc];B[nc];B[oc];B[pc];B[qc];B[rc];W[sc];W[cd];B[dd];B[rd];W[sd];W[ce];B[de];B[fe];B[ge];B[he];B[je];B[ke];B[le];B[ne];B[oe];B[pe];B[re];W[se];W[cf];B[df];B[ff];B[hf];B[jf];B[lf];B[nf];B[pf];B[rf];W[sf];W[cg];B[dg];B[fg];B[gg];B[hg];B[jg];B[kg];B[lg];B[ng];B[og];B[pg];B[rg];W[sg];W[ch];B[dh];B[rh];W[sh];W[ci];B[di];B[fi];B[gi];B[hi];B[ji];B[ki];B[li];B[ni];B[oi];B[pi];B[ri];W[si];W[cj];B[fj];B[hj];B[jj];B[lj];B[nj];B[pj];B[rj];W[sj];W[ck];B[dk];B[fk];B[gk];B[hk];B[jk];B[kk];B[lk];B[nk];B[ok];B[pk];B[rk];W[sk];W[cl];B[dl];B[rl];W[sl];W[cm];B[dm];B[rm];W[sm];W[cn];B[dn];B[in];B[jn];B[kn];B[ln];B[mn];W[sn];W[co];B[do];B[io];B[mo];B[ro];W[so];W[cp];B[dp];B[ip];B[mp];B[rp];W[sp];W[cq];B[dq];B[iq];B[mq];B[rq];W[sq];W[cr];B[dr];B[er];B[fr];B[gr];B[hr];B[ir];B[jr];B[kr];B[lr];B[mr];B[nr];B[pr];B[qr];B[rr];W[sr];W[cs];W[ds];W[es];W[fs];W[gs];W[hs];W[is];W[js];W[ks];W[ls];W[ms];W[ns];W[os];W[ps];W[qs];W[rs];W[ss];T[gb];T[cj];T[sn];T[os]",
           "answer1": ";B[gc];B[dj];B[rn];B[or]",
           "answer2": "",
           "answer3": "",
@@ -8845,7 +8848,8 @@
           "size": "1",
           "start": "B",
           "quadrant": "",
-          "answerMode": "unordered"
+          "answerMode": "unordered",
+          "is_modified": true
         },
         {
           "code": "std16_01_13_27",
@@ -8875,7 +8879,7 @@
           "type": "3",
           "question": "열려 있는 집 경계를 모두 막아 흑 집을 완성해 보세요. (4곳)",
           "hint": "",
-          "data": ";B[fb];B[gb];B[mb];B[nb];B[dc];B[fc];B[gc];B[hc];B[ic];B[kc];B[lc];B[mc];B[nc];B[oc];B[pc];B[cd];B[dd];B[id];B[jd];B[kd];B[pd];B[qd];B[be];B[ce];B[qe];B[re];B[bf];B[rf];B[bg];B[bh];B[rh];B[bi];B[ri];B[bj];B[cj];B[qj];B[rj];B[qk];B[cl];B[dl];B[pl];B[ql];B[dm];B[em];B[om];B[pm];B[en];B[fn];B[nn];B[on];B[fo];B[go];B[mo];B[no];B[gp];B[hp];B[lp];B[mp];B[hq];B[iq];B[jq];B[lq];B[jr];W[ea];W[fa];W[ga];W[ha];W[la];W[ma];W[na];W[oa];W[cb];W[db];W[eb];W[hb];W[ib];W[jb];W[kb];W[lb];W[ob];W[pb];W[qb];W[bc];W[cc];W[jc];W[qc];W[rc];W[ad];W[bd];W[rd];W[sd];W[ae];W[se];W[af];W[sf];W[ag];W[sg];W[ah];W[sh];W[ai];W[si];W[aj];W[sj];W[ak];W[bk];W[rk];W[sk];W[bl];W[rl];W[bm];W[cm];W[qm];W[rm];W[cn];W[dn];W[pn];W[qn];W[do];W[eo];W[oo];W[po];W[ep];W[fp];W[np];W[op];W[fq];W[gq];W[mq];W[nq];W[gr];W[hr];W[ir];W[kr];W[lr];W[mr];W[is];W[js];W[ks];T[eb];T[sg];T[bk];T[kr]",
+          "data": ";W[ea];W[fa];W[ga];W[ha];W[la];W[ma];W[na];W[oa];W[cb];W[db];W[eb];B[fb];B[gb];W[hb];W[ib];W[jb];W[kb];W[lb];B[mb];B[nb];W[ob];W[pb];W[qb];W[bc];W[cc];B[dc];B[fc];B[gc];B[hc];B[ic];W[jc];B[kc];B[lc];B[mc];B[nc];B[oc];B[pc];W[qc];W[rc];W[ad];W[bd];B[cd];B[dd];B[id];B[jd];B[kd];B[pd];B[qd];W[rd];W[sd];W[ae];B[be];B[ce];B[je];B[qe];B[re];W[se];W[af];B[bf];B[rf];W[sf];W[ag];B[bg];W[sg];W[ah];B[bh];B[gh];B[mh];B[rh];W[sh];W[ai];B[bi];B[ri];W[si];W[aj];B[bj];B[rj];W[sj];W[ak];W[bk];B[qk];W[rk];W[sk];W[bl];B[cl];B[dl];B[pl];B[ql];W[rl];W[bm];W[cm];B[dm];B[em];B[om];B[pm];W[qm];W[rm];W[cn];W[dn];B[en];B[fn];B[nn];B[on];W[pn];W[qn];W[do];W[eo];B[fo];B[go];B[mo];B[no];W[oo];W[po];W[ep];W[fp];B[gp];B[hp];B[lp];B[mp];W[np];W[op];W[fq];W[gq];B[hq];B[iq];B[jq];B[lq];W[mq];W[nq];W[gr];W[hr];W[ir];B[jr];W[kr];W[lr];W[mr];W[is];W[js];W[ks];T[eb];T[sg];T[bk];T[kr]",
           "answer1": ";B[ec];B[rg];B[ck];B[kq]",
           "answer2": "",
           "answer3": "",
@@ -8887,7 +8891,8 @@
           "size": "1",
           "start": "B",
           "quadrant": "",
-          "answerMode": "unordered"
+          "answerMode": "unordered",
+          "is_modified": true
         }
       ]
     },
