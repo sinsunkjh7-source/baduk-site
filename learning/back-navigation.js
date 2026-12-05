@@ -6,13 +6,14 @@
       const previous=params.get('back');
       if(previous){try{const target=new URL(previous,location.origin);if(target.origin===location.origin&&target.pathname.startsWith('/learning/')&&!target.pathname.endsWith('/board.html'))return {href:target.pathname+target.search+target.hash,label:'이전에 보던 메뉴'};}catch(e){}}
       const unit=window.teacherState?.currentBook?window.teacherState.currentChapterIndex+1:Number(params.get('unit'))||1;
-      return {href:'/learning/?course=30#stage=1&unit='+unit+'&view=overview',label:'1단계 단원 목록'};
+      return {href:'/learning/?course=30#stage=1&unit='+unit+'&view=choose',label:'이 단원의 공부 방법 선택'};
     }
     const course=params.get('course')||(hash.has('stage')?'30':'');
     if(course==='30'){
       if(!hash.has('stage'))return {href:'/learning/',label:'학습 과정 선택'};
       const stage=Number(hash.get('stage'))||1;
       if(hash.get('view')==='overview'||!hash.get('view'))return {href:'/learning/?course=30',label:'30단계 목록'};
+      if(hash.get('view')==='video'||hash.get('view')==='practice')return {href:'/learning/?course=30#stage='+stage+'&unit='+(Number(hash.get('unit'))||1)+'&view=choose',label:'이 단원의 공부 방법 선택'};
       return {href:'/learning/?course=30#stage='+stage+'&unit=1&view=overview',label:stage+'단계 단원 목록'};
     }
     if(course==='intro'||course==='master'){
