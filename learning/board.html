@@ -55,7 +55,7 @@
 <link rel="stylesheet" href="/unified-nav.css?v=20261119-settings-sync-v1">
 <script src="/unified-nav.js?v=20261119-settings-sync-v1"></script>
 <style>#gridOrderToolbar button:disabled{opacity:.45;cursor:not-allowed}#gridOrderToolbar label{white-space:nowrap}#gridOrderToolbar input,#gridOrderToolbar select{font:inherit}#gridOrderToolbar button{font-size:13px;padding:7px 10px}</style>
-<link rel="stylesheet" href="/learning/board.css?v=20261205-learning-v2"><script>try{var p=new URLSearchParams(location.search);localStorage.setItem('learning_stage01_last_series','0');localStorage.setItem('learning_stage01_last_book','std30_pure_stage_01');localStorage.setItem('learning_stage01_last_chapter',String(Math.max(0,(Number(p.get('unit'))||1)-1)));localStorage.setItem('learning_stage01_last_problem','0');}catch(e){}</script></head>
+<link rel="stylesheet" href="/learning/board.css?v=20261205-learning-v3"><script>try{var p=new URLSearchParams(location.search);localStorage.setItem('learning_stage01_last_series','0');localStorage.setItem('learning_stage01_last_book','std30_pure_stage_01');localStorage.setItem('learning_stage01_last_chapter',String(Math.max(0,(Number(p.get('unit'))||1)-1)));localStorage.setItem('learning_stage01_last_problem','0');}catch(e){}</script></head>
 <body data-bks-page="teacher">
 
 <!-- 메인 강사 모드 레이아웃 -->
@@ -100,7 +100,7 @@
     </main>
 
     <!-- 사이드바: 12개 시리즈 및 166권 교재 선택 -->
-    <aside class="teacher-sidebar" id="teacherSidebar"><div class="learning-return-links"><a id="learningUnitLecture" href="/learning/#stage=1&amp;unit=1&amp;view=video">← 이 단원 강의</a><a href="/learning/#stage=1&amp;unit=1&amp;view=overview">단원 목록</a></div>
+    <aside class="teacher-sidebar" id="teacherSidebar"><div class="learning-return-links"><a id="learningUnitLecture" href="/learning/?course=30#stage=1&amp;unit=1&amp;view=video">← 이 단원 강의</a><a href="/learning/?course=30#stage=1&amp;unit=1&amp;view=overview">단원 목록</a></div>
       <!-- 🌟 사이드바 위치 (좌/우) 빠른 전환 바 🌟 -->
       <div class="sidebar-pos-bar">
         <span class="sidebar-pos-label">📌 메뉴 위치</span>
@@ -507,7 +507,7 @@
     <button type="button" id="origPanelApplyBtn" style="flex:1;border:1px solid #0284c7;background:#0284c7;color:#fff;font-size:12px;font-weight:800;border-radius:7px;padding:6px 8px;cursor:pointer;" title="이 원본 문제의 돌 배치와 정답을 현재 메인 바둑판으로 가져와 바로 수정합니다">📥 원본 배치를 메인판에 가져오기</button>
   </div>
 </div>
-<script src="/learning/board-engine.js?v=20261205-learning-v2"></script><script src="/learning/board-navigation.js?v=20261205-learning-v2"></script>
+<script src="/learning/board-engine.js?v=20261205-learning-v3"></script><script src="/learning/board-navigation.js?v=20261205-learning-v3"></script>
 
 </body>
 </html>
