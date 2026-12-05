@@ -21749,7 +21749,7 @@
         "file": "book_std30_pure_stage_02.json",
         "title": "2단계",
         "name": "제2단계 : 연결과 끊음의 원리 · 단수 몰기 기초",
-        "_buildVer": "std30-s16-v10-pure-3series-u8title",
+        "_buildVer": "std30-s16-v11-pure-3series-u9",
         "chapterCount": 16,
         "totalProblems": 350,
         "problemCount": 350,
@@ -21821,8 +21821,8 @@
           {
             "code": "std30_pure_unit_02_09",
             "chapterCode": "std30_pure_unit_02_09",
-            "title": "09. [수비] 스스로 활로를 메우는 자충 단수 피하기 (24제)",
-            "chapter": "09. [수비] 스스로 활로를 메우는 자충 단수 피하기 (24제)",
+            "title": "09. 자충 피해서 단수치기",
+            "chapter": "09. 자충 피해서 단수치기",
             "problemCount": 24,
             "count": 24
           },
