@@ -21749,7 +21749,7 @@
         "file": "book_std30_pure_stage_02.json",
         "title": "2단계",
         "name": "제2단계 : 연결과 끊음의 원리 · 단수 몰기 기초",
-        "_buildVer": "std30-s16-v6-pure-3series-u4",
+        "_buildVer": "std30-s16-v7-pure-3series-u5",
         "chapterCount": 16,
         "totalProblems": 350,
         "problemCount": 350,
@@ -21789,8 +21789,8 @@
           {
             "code": "std30_pure_unit_02_05",
             "chapterCode": "std30_pure_unit_02_05",
-            "title": "05. [끊음] 허술한 연결 고리를 뚫고 나가 분단하기 (24제)",
-            "chapter": "05. [끊음] 허술한 연결 고리를 뚫고 나가 분단하기 (24제)",
+            "title": "05. 뚫어서 끊기",
+            "chapter": "05. 뚫어서 끊기",
             "problemCount": 24,
             "count": 24
           },

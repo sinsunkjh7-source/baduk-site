@@ -7,7 +7,7 @@
   "chapterCount": 16,
   "totalProblems": 350,
   "problemCount": 350,
-  "_buildVer": "std30-s16-v6-pure-3series-u4",
+  "_buildVer": "std30-s16-v7-pure-3series-u5",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -2742,8 +2742,8 @@
       "bookCode": "std30_stage_02",
       "code": "std30_pure_unit_02_05",
       "chapterCode": "std30_pure_unit_02_05",
-      "title": "05. [끊음] 허술한 연결 고리를 뚫고 나가 분단하기 (24제)",
-      "chapter": "05. [끊음] 허술한 연결 고리를 뚫고 나가 분단하기 (24제)",
+      "title": "05. 뚫어서 끊기",
+      "chapter": "05. 뚫어서 끊기",
       "goal": "상대의 엷은 틈새를 찔러 양쪽 돌을 완벽히 갈라놓기",
       "problemCount": 24,
       "problemsCount": 24,
@@ -2770,9 +2770,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qq];B[qp];B[np];B[mq];W[oq];W[oo];W[po];T[oo];T[po];C[oq]",
+          "data": ";W[rn];B[mo];W[no];W[oo];W[po];W[qo];B[ro];B[np];B[qp];B[sp];B[mq];W[oq];B[qq];T[oo];T[po];C[oq];T[no];T[qo];T[rn]",
           "answer1": ";B[op];W[pp];B[pq]",
           "answer2": "",
           "answer3": "",
@@ -2784,7 +2784,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_02",
@@ -2808,10 +2809,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qq];B[pp];B[mp];B[mq];W[nq];W[oq];W[oo];C[oo];T[oq];T[nq]",
-          "answer1": ";B[op];W[np];B[no]",
+          "data": ";B[ql];W[nm];W[pm];B[qm];W[pn];B[qn];B[mo];W[po];B[np];B[qp];B[nq];W[oq];W[pq];B[rq];W[qr];W[rr];C[po];T[pq];T[oq];T[qr];T[rr];C[nm];C[pm];C[pn]",
+          "answer1": ";B[pp];W[op];B[oo]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2822,7 +2823,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_03",
@@ -2846,9 +2848,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qq];B[qp];B[pp];B[mq];W[pq];W[oq];W[oo];W[no];T[oq];T[pq];C[oo];C[no]",
+          "data": ";W[qn];W[lo];W[no];W[oo];B[pp];B[qp];B[kq];B[mq];W[oq];W[pq];B[qq];T[oq];T[pq];C[oo];C[no];C[lo];C[qn]",
           "answer1": ";B[op];W[np];B[nq]",
           "answer2": "",
           "answer3": "",
@@ -2860,7 +2862,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_04",
@@ -2884,10 +2887,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[pq];B[oq];B[np];B[mq];B[qn];W[qq];W[qp];W[op];W[oo];T[op];T[oo];C[qp];C[qq]",
-          "answer1": ";B[pp];W[po];B[qo]",
+          "data": ";B[pl];W[nm];B[pn];W[no];B[mp];W[np];W[pp];B[kq];B[nq];B[oq];W[pq];T[np];T[no];C[pp];C[pq];T[nm]",
+          "answer1": ";B[op];W[oo];B[po]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2898,7 +2901,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_05",
@@ -2922,10 +2926,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qr];B[qq];B[qp];B[nq];B[np];W[oq];W[pq];W[po];W[qo];T[oq];T[pq];C[po];C[qo]",
-          "answer1": ";B[pp];W[op];B[oo]",
+          "data": ";W[pm];W[qn];W[rn];W[oo];W[po];B[qo];B[ro];B[mp];B[pp];B[mq];W[nq];W[oq];B[pq];B[pr];T[nq];T[oq];C[oo];C[po];C[pm];C[qn];C[rn]",
+          "answer1": ";B[op];W[np];B[no]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2936,7 +2940,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_06",
@@ -2960,10 +2965,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qp];B[qq];B[pq];B[mr];B[lq];W[or];W[np];W[op];W[pp];T[pp];T[op];T[np];C[or]",
-          "answer1": ";B[oq];W[nq];B[nr]",
+          "data": ";W[qn];W[rn];W[no];W[oo];W[po];B[qo];B[lp];B[pp];B[qp];B[mq];W[oq];B[rq];W[pr];B[qr];T[po];T[oo];T[no];C[oq];C[pr];T[qn];T[rn]",
+          "answer1": ";B[op];W[np];B[nq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2974,7 +2979,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_07",
@@ -2998,10 +3004,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[pr];B[pq];B[pp];B[mp];B[mq];W[or];W[oq];W[oo];W[no];W[mo];T[mo];T[no];T[oo];C[oq];C[or]",
-          "answer1": ";B[op];W[np];B[nq]",
+          "data": ";W[lo];W[no];W[oo];W[po];W[qo];B[np];B[qp];W[lq];B[nq];W[pq];B[qq];W[pr];B[qr];B[sr];W[ps];W[qs];B[rs];T[no];T[oo];T[po];C[pq];C[pr];T[lo];T[qo];C[ps];C[qs];T[lq]",
+          "answer1": ";B[pp];W[op];B[oq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3012,7 +3018,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_08",
@@ -3036,9 +3043,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qq];B[qp];B[qo];B[nq];B[np];B[no];W[pq];W[oq];W[oo];W[on];W[nn];T[nn];T[on];T[oo];C[oq];C[pq]",
+          "data": ";W[ol];W[nn];W[on];W[qn];W[rn];B[no];W[oo];B[qo];B[np];B[qp];B[lq];B[nq];W[oq];W[pq];B[qq];B[mr];W[nr];W[or];B[qr];T[nn];T[on];T[oo];C[oq];C[pq];T[qn];T[rn];C[nr];C[or];T[ol]",
           "answer1": ";B[op];W[pp];B[po]",
           "answer2": "",
           "answer3": "",
@@ -3050,7 +3057,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_09",
@@ -3074,9 +3082,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[pr];B[qr];B[qq];B[qp];B[qn];B[np];B[mq];W[or];W[oq];W[pq];W[oo];T[or];T[oq];T[pq];C[oo]",
+          "data": ";W[pm];W[qm];W[mn];W[pn];B[qn];W[oo];B[qo];B[np];B[qp];B[mq];W[oq];W[pq];B[qq];W[or];B[pr];B[qr];T[or];T[oq];T[pq];C[oo]",
           "answer1": ";B[op];W[pp];B[po]",
           "answer2": "",
           "answer3": "",
@@ -3088,7 +3096,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_10",
@@ -3112,10 +3121,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qq];B[qp];B[qo];B[np];B[nq];B[nr];W[or];W[pr];W[qr];W[pp];W[po];T[or];T[pr];T[qr];C[pp];C[po]",
-          "answer1": ";B[pq];W[oq];B[op]",
+          "data": ";W[ln];W[on];W[pn];W[rn];W[mo];W[oo];B[po];B[mp];W[op];B[pp];B[mq];B[pq];B[rq];B[mr];W[nr];W[or];W[pr];B[qr];T[nr];T[or];T[pr];C[op];C[oo];C[on];C[pn];C[rn];C[mo];C[ln]",
+          "answer1": ";B[oq];W[nq];B[np]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3126,7 +3135,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_11",
@@ -3150,10 +3160,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qq];B[pq];B[pp];B[oq];B[nq];B[qm];W[qp];W[qo];W[op];W[oo];W[on];T[op];T[oo];T[on];C[qp];C[qo]",
-          "answer1": ";B[po];W[pn];B[qn]",
+          "data": ";B[ql];B[rm];W[pn];W[no];W[po];W[ro];W[pp];B[qp];W[rp];W[oq];B[pq];B[qq];B[rq];W[or];W[pr];T[pp];T[po];T[pn];C[rp];C[ro]",
+          "answer1": ";B[qo];W[qn];B[rn]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3164,7 +3174,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_12",
@@ -3188,10 +3199,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qr];B[pr];B[oq];B[nq];B[nn];B[om];W[mp];W[np];W[pq];W[pp];W[po];T[pq];T[pp];T[po];C[np];C[mp]",
-          "answer1": ";B[op];W[oo];B[no]",
+          "data": ";W[nm];B[pm];B[rm];W[nn];B[on];W[qo];W[np];W[op];W[qp];W[lq];W[nq];B[oq];B[pq];W[qq];W[mr];B[nr];B[or];B[qr];B[rr];T[qq];T[qp];T[qo];C[op];C[np];C[nq];C[nm];C[nn]",
+          "answer1": ";B[pp];W[po];B[oo]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3202,7 +3213,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_13",
@@ -3226,10 +3238,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qq];B[qp];B[qo];B[np];B[nq];B[mr];B[lq];W[nr];W[or];W[oq];W[oo];W[po];T[nr];T[or];T[oq];C[oo];C[po]",
-          "answer1": ";B[op];W[pp];B[pq]",
+          "data": ";W[pn];W[qn];W[mo];W[no];W[oo];B[po];B[mp];B[pp];B[kq];B[mq];W[nq];B[pq];B[rq];B[lr];W[mr];W[nr];W[pr];B[qr];W[ps];T[mr];T[nr];T[nq];C[no];C[oo];T[pr];T[ps];C[mo];C[pn];C[qn]",
+          "answer1": ";B[np];W[op];B[oq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3240,7 +3252,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_14",
@@ -3264,9 +3277,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qr];B[qq];B[qp];B[qo];B[np];B[nr];W[pr];W[pq];W[pp];W[on];W[pn];W[qn];T[pr];T[pq];T[pp];C[on];C[pn];C[qn]",
+          "data": ";W[mn];W[on];W[pn];W[qn];W[no];B[qo];W[ro];W[mp];B[np];W[pp];B[qp];B[lq];B[nq];W[pq];B[qq];B[nr];W[pr];B[qr];T[pr];T[pq];T[pp];C[on];C[pn];C[qn];C[no];C[mn];C[mp]",
           "answer1": ";B[po];W[oo];B[op]",
           "answer2": "",
           "answer3": "",
@@ -3278,7 +3291,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_15",
@@ -3302,10 +3316,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[rr];B[qq];B[qp];B[po];B[qn];B[nq];B[nr];B[lq];W[qr];W[pr];W[pp];W[op];W[np];T[np];T[op];T[pp];C[qr];C[pr]",
-          "answer1": ";B[pq];W[oq];B[or]",
+          "data": ";W[mn];B[qn];B[po];W[mp];W[np];W[op];B[rp];B[lq];B[nq];B[qq];B[nr];W[or];W[pr];W[qr];B[rr];T[np];T[op];C[qr];C[pr];T[mn];T[mp];C[or]",
+          "answer1": ";B[oq];W[pq];B[pp]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3316,7 +3330,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_16",
@@ -3340,9 +3355,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백△와 백○를 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qp];B[qq];B[pq];B[oq];B[nn];B[om];B[qm];W[pp];W[po];W[qo];W[np];W[nq];W[lp];C[lp];C[np];C[nq];T[pp];T[po];T[qo]",
+          "data": ";B[om];B[qm];W[mn];B[nn];W[mo];W[po];W[qo];W[lp];W[np];W[pp];B[qp];W[nq];B[oq];B[pq];B[rq];C[np];C[nq];T[pp];T[po];T[qo];C[mn];C[mo];C[lp]",
           "answer1": ";B[op];W[oo];B[no]",
           "answer2": "",
           "answer3": "",
@@ -3354,7 +3369,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_17",
@@ -3378,10 +3394,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백 돌을 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qq];B[pq];B[oq];B[np];B[no];B[mq];B[qn];B[pm];W[mn];W[nn];W[on];W[op];W[pp];W[qp];T[mn];T[nn];T[on];C[op];C[pp];C[qp]",
-          "answer1": ";B[oo];W[po];B[pn]",
+          "data": ";B[om];W[ln];W[mn];W[nn];B[pn];B[rn];B[mo];W[ro];B[mp];W[np];W[op];W[pp];W[qp];B[lq];B[nq];B[oq];B[pq];W[qq];B[pr]",
+          "answer1": ";B[no];W[oo];B[on]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3392,7 +3408,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_18",
@@ -3416,9 +3433,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백 돌을 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[rq];B[pq];B[oq];B[on];B[pn];B[qm];B[rm];W[qn];W[qo];W[po];W[no];W[np];W[nq];W[lq];T[lq];T[nq];T[np];T[no];C[po];C[qo];C[qn]",
+          "data": ";B[qm];B[rm];B[on];B[pn];W[qn];W[no];W[po];W[qo];W[np];W[qp];W[lq];W[nq];B[oq];B[pq];B[rq];W[mr];B[nr];B[or]",
           "answer1": ";B[oo];W[op];B[pp]",
           "answer2": "",
           "answer3": "",
@@ -3430,7 +3447,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_19",
@@ -3454,10 +3472,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백 돌을 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qq];B[qr];B[pr];B[or];B[oq];B[mp];B[mo];B[nn];W[pq];W[pp];W[po];W[np];W[nq];W[nr];T[pq];T[pp];T[po];C[np];C[nq];C[nr]",
-          "answer1": ";B[op];W[oo];B[no]",
+          "data": ";W[ql];B[on];B[no];W[qo];B[lp];B[np];W[op];W[qp];W[rp];B[mq];W[nq];W[oq];B[pq];W[qq];B[rq];B[sq];B[pr];B[qr]",
+          "answer1": ";B[pp];W[po];B[oo]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3468,7 +3486,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_20",
@@ -3492,9 +3511,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백 돌 사이를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백 돌을 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[rr];B[qr];B[pr];B[po];B[qo];B[ro];B[rp];W[qp];W[qq];W[rq];W[sq];W[or];W[oq];W[mq]",
+          "data": ";W[nn];B[rn];W[no];B[oo];B[po];B[qo];W[np];W[qp];B[rp];W[mq];W[oq];W[qq];W[rq];W[sq];W[or];B[pr];B[qr];B[rr];W[ps]",
           "answer1": ";B[pq];W[pp];B[op]",
           "answer2": "",
           "answer3": "",
@@ -3506,7 +3525,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_21",
@@ -3530,11 +3550,11 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백 돌을 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qq];B[qp];B[rp];B[po];B[pn];B[nr];B[mq];W[pr];W[qr];W[rr];W[rq];W[pp];W[op];W[oo];T[oo];T[op];T[pp];C[pr];C[qr];C[rr];C[rq]",
+          "data": ";B[pn];W[mo];W[oo];B[po];W[op];W[pp];B[qp];B[rp];B[kq];B[mq];B[qq];W[rq];B[nr];W[pr];W[qr];W[rr]",
           "answer1": ";B[pq];W[or];B[oq]",
-          "answer2": "",
+          "answer2": ";B[pq];W[oq];B[or]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -3544,7 +3564,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_22",
@@ -3568,9 +3589,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백 돌 사이를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백 돌을 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[rr];B[qq];B[qp];B[ro];B[rn];B[np];B[nq];B[nr];W[or];W[pr];W[qr];W[pp];W[po];W[qo]",
+          "data": ";W[nn];B[rn];B[mo];W[no];W[po];W[qo];B[ro];B[np];W[pp];B[qp];B[qq];B[rq];B[lr];B[nr];W[or];W[pr];W[qr];B[rr];W[rs]",
           "answer1": ";B[pq];W[oq];B[op]",
           "answer2": "",
           "answer3": "",
@@ -3582,7 +3603,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_23",
@@ -3606,10 +3628,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백 돌을 끊어보세요. (3수 수순)",
           "hint": "상대방의 돌을 뚫어서 끊습니다.",
-          "data": ";B[qr];B[qq];B[qo];B[qp];B[np];B[nq];B[mr];B[lq];W[nr];W[or];W[pr];W[pq];W[po];W[oo];W[no];T[nr];T[or];T[pr];T[pq];C[no];C[oo];C[po]",
-          "answer1": ";B[pp];W[op];B[oq]",
+          "data": ";W[qm];W[rn];W[oo];W[po];W[qo];B[ro];B[op];B[rp];B[mq];B[oq];W[qq];B[rq];B[nr];W[or];W[pr];W[qr];B[rr];B[rs]",
+          "answer1": ";B[qp];W[pp];B[pq]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3620,7 +3642,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_02_05_24",
@@ -3644,10 +3667,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "허술한 연결 틈새를 뚫고 나가 백△와 백○를 분단해 보세요. (3수 수순)",
+          "question": "뚫어서 백 돌을 끊어보세요. (3수 수순)",
           "hint": "연결이 안 된 곳을 뚫어서 끊습니다.",
-          "data": ";B[pr];B[or];B[nq];B[qq];B[qp];B[qo];B[qn];B[pn];B[on];W[qr];W[rq];W[sr];W[rs];W[pq];W[pp];W[po];W[nn];W[no];T[po];T[pp];T[pq];C[nn];C[no]",
-          "answer1": ";B[oo];W[op];B[np]",
+          "data": ";W[mn];B[nn];B[on];B[pn];B[qn];W[mo];W[oo];B[po];W[qo];W[lp];W[op];B[pp];W[qp];W[lq];B[mq];W[oq];B[pq];W[qq];B[nr];B[or];W[pr];W[rr]",
+          "answer1": ";B[no];W[np];B[mp]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -3658,7 +3681,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         }
       ]
     },
