@@ -981,6 +981,10 @@ html, body {
 
 /* ❌ 오답: 차분하고 절제된 톤다운 버건디/슬레이트 */
 .side-feedback-card.wrong {
+  box-sizing: border-box;
+  width: 180px;
+  height: 210.6px;
+  border-radius: 25px;
   border: 1.5px solid rgba(244, 63, 94, 0.6);
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45), 0 0 26px rgba(244, 63, 94, 0.18);
 }

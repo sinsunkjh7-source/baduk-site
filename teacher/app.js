@@ -380,7 +380,7 @@
       var cRect = canvas.getBoundingClientRect();
       var bRect = boardContainer.getBoundingClientRect();
       var emptySpace = bRect.right - cRect.right;
-      var cardWidth = type === 'correct' ? 180 : 140;
+      var cardWidth = type === 'illegal' ? 140 : 180;
 
       if (emptySpace >= cardWidth + 16) {
         var targetRight = Math.max(16, Math.floor((emptySpace - cardWidth) / 2));
