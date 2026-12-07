@@ -730,17 +730,17 @@ body {
 }
 
 /* ========================================================
-   넓은 화면: 점수판을 왼쪽 칸으로 옮겨 빙판을 화면 높이만큼 크게
+   넓은 화면: 점수판을 왼쪽 카드 아래로 옮겨 빙판을 화면 높이만큼 크게
    (아래에는 뒤로 당길 공간까지 한 화면에 들어옴)
    ======================================================== */
 @media (min-width: 901px) {
   .curling-container {
     display: grid;
-    grid-template-columns: minmax(0, 280px) auto minmax(0, 280px);
+    grid-template-columns: minmax(0, 320px) auto minmax(0, 320px);
     grid-template-rows: auto 1fr;
     grid-template-areas:
-      "head rink right"
-      "left rink right";
+      "left rink right"
+      "head rink right";
     justify-content: center;
     align-items: start;
     column-gap: 18px;
@@ -761,11 +761,17 @@ body {
   }
 
   .header-left { flex-wrap: wrap; justify-content: center; }
-  .header-status-center { flex: 0 0 auto; width: 100%; min-height: 52px; padding: 7px 12px; }
+  .header-status-center { flex: 0 0 auto; width: 100%; min-height: 52px; padding: 7px 12px; word-break: keep-all; }
   .mini-score-table th, .mini-score-table td { padding-left: 7px; padding-right: 7px; }
 
   .rink-wrapper {
-    height: max(420px, min(calc(100vh - 84px), 1000px));
-    height: max(420px, min(calc(100dvh - 84px), 1000px));
+    height: max(420px, calc(100vh - 84px));
+    height: max(420px, calc(100dvh - 84px));
   }
+}
+
+/* 넉넉한 화면에서는 양옆 카드와 점수판도 같이 키움 */
+@media (min-width: 1150px) and (min-height: 880px) {
+  .player-column,
+  .curling-header-board { zoom: 1.12; }
 }
