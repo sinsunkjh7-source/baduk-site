@@ -7,7 +7,7 @@
   "chapterCount": 16,
   "totalProblems": 350,
   "problemCount": 350,
-  "_buildVer": "std30-s16-v13-pure-3series-u10",
+  "_buildVer": "std30-s16-v14-pure-3series-u10p13",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -7816,7 +7816,7 @@
           "data": ";B[ro];W[kp];W[np];W[op];B[pp];B[qp];W[lq];W[mq];B[nq];W[oq];B[pq];W[qq];B[rq];W[kr];B[lr];B[mr];B[nr];B[or];W[pr];W[qr];W[rr];B[sr];W[ls];T[lr];T[mr];T[nr];T[or];C[pr];C[qr];C[rr];C[qq];T[nq]",
           "answer1": ";B[rs];W[ms];B[qs];W[ns];B[ps]",
           "answer2": ";B[ps];W[rs];B[sq];W[ms];B[ss];W[ns];B[qs]",
-          "answer3": "",
+          "answer3": ";B[rs];W[ms];B[ps];W[ns];B[qs]",
           "answer4": "",
           "answer5": "",
           "sample": "",

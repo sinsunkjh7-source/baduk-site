@@ -21749,7 +21749,7 @@
         "file": "book_std30_pure_stage_02.json",
         "title": "2단계",
         "name": "제2단계 : 연결과 끊음의 원리 · 단수 몰기 기초",
-        "_buildVer": "std30-s16-v13-pure-3series-u10",
+        "_buildVer": "std30-s16-v14-pure-3series-u10p13",
         "chapterCount": 16,
         "totalProblems": 350,
         "problemCount": 350,
