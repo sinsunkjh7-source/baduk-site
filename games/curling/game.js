@@ -375,6 +375,9 @@
   // -------------------------------------------------------------
   // Draw Aiming Indicator
   // -------------------------------------------------------------
+  // 100% 파워가 되는 당김 길이. 투구 위치 아래 빙판(140) 안에 들어와야 끝까지 당길 수 있음
+  var MAX_PULL = 130;
+
   function drawAimArrow() {
     var sx = engine.rink.teeX;
     var sy = engine.rink.hackY;
@@ -382,19 +385,19 @@
     var dy = sy - state.aimCurrentY;
 
     var dragDist = Math.sqrt(dx * dx + dy * dy);
-    var power = Math.min(dragDist, 180);
-    var ratio = power / 180;
+    var power = Math.min(dragDist, MAX_PULL);
+    var ratio = power / MAX_PULL;
 
-    // Arrow pointing forward
-    var angle = Math.atan2(-dy, -dx);
-    var arrowLen = power * 2.2;
+    // 당긴 반대쪽(돌이 나갈 방향)을 가리키는 안내선
+    var angle = Math.atan2(dy, dx);
+    var arrowLen = ratio * 396;
 
     ctx.save();
     // Power circle indicator
     ctx.strokeStyle = 'rgba(2, 132, 199, 0.4)';
     ctx.lineWidth = 1.5;
     ctx.beginPath();
-    ctx.arc(sx, sy, 35 + power * 0.3, 0, Math.PI * 2);
+    ctx.arc(sx, sy, 35 + ratio * 54, 0, Math.PI * 2);
     ctx.stroke();
 
     // Trajectory dashed guideline
@@ -412,7 +415,8 @@
     ctx.fillStyle = '#0f172a';
     ctx.font = 'bold 12px sans-serif';
     ctx.textAlign = 'center';
-    ctx.fillText('파워: ' + Math.round(ratio * 100) + '%', sx, sy + 50);
+    // 당기는 손가락에 가리지 않도록 돌 옆에 표시
+    ctx.fillText('파워: ' + Math.round(ratio * 100) + '%', sx + 125, sy - 14);
 
     ctx.restore();
   }
@@ -469,6 +473,7 @@
     // Check touch near hack
     var d = Math.sqrt(Math.pow(pos.x - engine.rink.teeX, 2) + Math.pow(pos.y - engine.rink.hackY, 2));
     if (d < 80) {
+      e.preventDefault(); // 당길 때 글자가 선택되거나 화면이 끌리지 않게
       state.isAiming = true;
       state.aimStartX = pos.x;
       state.aimStartY = pos.y;
@@ -504,9 +509,8 @@
 
     if (dist < 10) return; // Too small, cancel
 
-    var power = Math.min(dist, 180);
-    var speedRatio = power / 180;
-    var angle = Math.atan2(-dy, -dx);
+    var speedRatio = Math.min(dist, MAX_PULL) / MAX_PULL;
+    var angle = Math.atan2(dy, dx); // 새총처럼 당긴 반대 방향으로 나감
 
     var maxVelocity = 15.5;
     var launchSpeed = speedRatio * maxVelocity;
@@ -858,6 +862,10 @@
   // Pointer Events on Canvas
   canvas.addEventListener('mousedown', onPointerDown);
   canvas.addEventListener('mousemove', onPointerMove);
+  // 당기다가 마우스가 빙판 밖으로 나가도 계속 따라감
+  window.addEventListener('mousemove', function(e) {
+    if (state.isAiming && e.target !== canvas) onPointerMove(e);
+  });
   window.addEventListener('mouseup', onPointerUp);
 
   canvas.addEventListener('touchstart', onPointerDown, { passive: false });
