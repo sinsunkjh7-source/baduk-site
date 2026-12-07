@@ -10,10 +10,64 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'">
 <link rel="stylesheet" href="style.css?v=big-3">
 <link rel="stylesheet" href="/unified-nav.css?v=nav-v12d">
-<script src="/unified-nav.js?v=nav-v12d" defer></script>
+<script src="/unified-nav.js?v=20261208-alkmenu" defer></script>
 <link rel="stylesheet" href="/games/player-arena.css?v=avatar-square-1793276832428">
-<script src="/games/player-arena.js?v=omok-pets-go-1793324498166" defer></script>
+<script src="/games/player-arena.js?v=20261208-alkmenu" defer></script>
 <link rel="stylesheet" href="reactions.css?v=alkkagi-hamster-1793283267367">
+<style>
+/* 게임 메뉴는 설정창이 아니라 바둑판 위 한 줄에 */
+body[data-bks-page="alkkagi"][data-bks-arena="ready"] > .alkkagi-wrap { padding:8px !important; }
+body[data-bks-page="alkkagi"] .bks-alk-main { gap:6px !important; }
+body[data-bks-page="alkkagi"] .bks-alk-menu { align-self:center; position:relative; z-index:20; flex:0 0 auto; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:8px 14px; max-width:100%; box-sizing:border-box; padding:6px 12px; background:#fff; border:1px solid #cbdcbd; border-radius:12px; box-shadow:0 4px 14px rgba(45,65,30,.07); font-family:'Malgun Gothic',sans-serif; }
+body[data-bks-page="alkkagi"] .bks-alk-menu > * + * { border-left:1px solid #d8e5cd; padding-left:14px; }
+body[data-bks-page="alkkagi"] .bks-alk-menu .bks-alk-mode,
+body[data-bks-page="alkkagi"] .bks-alk-menu .omok-color-box,
+body[data-bks-page="alkkagi"] .bks-alk-menu .omok-diff-box { flex-direction:row; align-items:center; gap:5px; margin:0; padding-top:0; padding-bottom:0; padding-right:0; background:none; border-top:0; border-right:0; border-bottom:0; border-radius:0; box-shadow:none; }
+body[data-bks-page="alkkagi"] .bks-alk-menu .bks-alk-mode { display:flex; }
+body[data-bks-page="alkkagi"] .bks-alk-menu .bks-alk-mode:first-child { padding-left:0; }
+body[data-bks-page="alkkagi"] .bks-alk-menu .omok-sub-label,
+body[data-bks-page="alkkagi"] .bks-alk-menu > div .omok-diff-header,
+body[data-bks-page="alkkagi"] .bks-alk-menu .omok-mode-btn span { display:none; }
+body[data-bks-page="alkkagi"] .bks-alk-menu .omok-color-options,
+body[data-bks-page="alkkagi"] .bks-alk-menu .omok-diff-box .omok-diff-grid { display:flex; gap:5px; margin:0; }
+body[data-bks-page="alkkagi"] .bks-alk-menu .omok-mode-btn,
+body[data-bks-page="alkkagi"] .bks-alk-menu .omok-color-btn,
+body[data-bks-page="alkkagi"] .bks-alk-menu .omok-diff-btn,
+body[data-bks-page="alkkagi"] .bks-alk-menu summary { width:auto !important; min-height:34px; margin:0 !important; padding:0 12px !important; box-sizing:border-box; display:flex; flex-direction:row; align-items:center; justify-content:center; gap:5px; border:2px solid #E4EED9 !important; border-radius:10px !important; background:#FBFFF6 !important; color:#4a5a41 !important; box-shadow:none !important; font:800 13px/1.2 'Malgun Gothic',sans-serif !important; white-space:nowrap; cursor:pointer; }
+body[data-bks-page="alkkagi"] .bks-alk-menu .omok-mode-btn strong { font:inherit; color:inherit; }
+body[data-bks-page="alkkagi"] .bks-alk-menu button.active,
+body[data-bks-page="alkkagi"] .bks-alk-menu details[open] summary { background:#EAF6DC !important; border-color:#5FA34C !important; color:#33682a !important; }
+body[data-bks-page="alkkagi"] .bks-alk-menu summary { list-style:none; }
+body[data-bks-page="alkkagi"] .bks-alk-menu summary::-webkit-details-marker { display:none; }
+body[data-bks-page="alkkagi"] .bks-alk-menu summary::after { content:'▾'; }
+body[data-bks-page="alkkagi"] .bks-alk-pop { position:absolute; top:calc(100% + 6px); left:50%; transform:translateX(-50%); width:min(330px,100%); padding:12px 14px; box-sizing:border-box; background:#fff; border:1px solid #cbdcbd; border-radius:12px; box-shadow:0 12px 30px rgba(45,65,30,.18); text-align:left; }
+body[data-bks-page="alkkagi"] .bks-alk-pop > * { margin:0; padding:0; background:none; border:0; box-shadow:none; }
+body[data-bks-page="alkkagi"] .bks-alk-menu .bks-alk-pop .omok-diff-grid { display:grid; grid-template-columns:repeat(3,1fr) !important; gap:5px; }
+body[data-bks-page="alkkagi"] .bks-alk-menu .bks-alk-pop .custom-placement-btn { grid-column:span 3; margin-top:0 !important; }
+body[data-bks-page="alkkagi"] .bks-alk-menu .bks-arena-actions { position:static !important; display:flex; flex-wrap:nowrap; gap:5px; margin:0 !important; }
+body[data-bks-page="alkkagi"] .bks-alk-menu .bks-arena-actions button { flex:0 0 auto; min-width:0; min-height:36px !important; padding:6px 14px !important; font:800 13px/1.3 'Malgun Gothic',sans-serif !important; border:2px solid #8db67d !important; border-radius:10px !important; white-space:nowrap; }
+body[data-bks-page="alkkagi"] .bks-alk-menu #btnAlkkagiRestart { background:#4a8a3a !important; border-color:#4a8a3a !important; color:#fff !important; }
+body[data-bks-page="alkkagi"] [data-arena-compact] .bks-character-switch { white-space:nowrap; }
+/* 아래 캐릭터 칸을 낮춰 판에 높이를 돌려줌 */
+body[data-bks-page="alkkagi"][data-bks-arena="ready"] [data-arena-compact] > .bks-alk-main { padding-bottom:88px !important; }
+body[data-bks-page="alkkagi"][data-bks-arena="ready"] [data-arena-compact] > .bks-arena-player { height:80px; grid-template-rows:24px minmax(0,1fr); bottom:6px; }
+@media(max-width:1250px) and (min-width:601px){
+  body[data-bks-page="alkkagi"] .bks-alk-menu { gap:8px; }
+  body[data-bks-page="alkkagi"] .bks-alk-menu > * + * { padding-left:8px; }
+  body[data-bks-page="alkkagi"] .bks-alk-menu .omok-mode-btn,
+  body[data-bks-page="alkkagi"] .bks-alk-menu .omok-color-btn,
+  body[data-bks-page="alkkagi"] .bks-alk-menu .omok-diff-btn,
+  body[data-bks-page="alkkagi"] .bks-alk-menu summary { padding:0 8px !important; }
+}
+@media(max-width:600px){
+  body[data-bks-page="alkkagi"] .bks-alk-menu { gap:6px; padding:6px; }
+  body[data-bks-page="alkkagi"] .bks-alk-menu > * + * { border-left:0; padding-left:0; }
+  body[data-bks-page="alkkagi"] .bks-alk-menu .omok-mode-btn,
+  body[data-bks-page="alkkagi"] .bks-alk-menu .omok-color-btn,
+  body[data-bks-page="alkkagi"] .bks-alk-menu .omok-diff-btn,
+  body[data-bks-page="alkkagi"] .bks-alk-menu summary { min-height:32px; padding:0 8px !important; font-size:12px !important; }
+}
+</style>
 </head>
 <body data-bks-page="alkkagi">
 <div class="alkkagi-wrap">
@@ -32,7 +86,7 @@
           <div class="omok-mode-options">
             <!-- 1. 대전 모드 선택 -->
             <button type="button" class="omok-mode-btn active" id="btnAlkkagiModeAi" data-alkkagi-mode="ai">
-              <strong>🤖 AI 대전 (싱글)</strong>
+              <strong>AI 대전</strong>
               <span>인공지능과 실시간 알까기 승부</span>
             </button>
 
@@ -45,7 +99,7 @@
                 <button type="button" class="omok-diff-btn" data-alkkagi-diff="easy">초급</button>
                 <button type="button" class="omok-diff-btn active" data-alkkagi-diff="normal">중급</button>
                 <button type="button" class="omok-diff-btn" data-alkkagi-diff="hard">고급</button>
-                <button type="button" class="omok-diff-btn master" data-alkkagi-diff="master">👑 마스터 (최강)</button>
+                <button type="button" class="omok-diff-btn master" data-alkkagi-diff="master">👑 마스터</button>
               </div>
             </div>
 
@@ -64,7 +118,7 @@
 
             <!-- 4. 2인 로컬 대전 버튼 -->
             <button type="button" class="omok-mode-btn" id="btnAlkkagiModePvp" data-alkkagi-mode="pvp" style="margin-top: 4px;">
-              <strong>👥 2인 대전 (로컬)</strong>
+              <strong>2인 대전</strong>
               <span>친구와 번갈아 튕기기</span>
             </button>
           </div>
@@ -223,6 +277,5 @@
 <script src="engine.js?v=20261207-gamefix"></script>
 <script src="reactions.cat-paw.v1.js?v=20261101-paw"></script>
 <script src="game.js?v=big-3"></script>
-<script src="restart-placement.v1.js?v=20261101-line" defer></script>
 </body>
 </html>
