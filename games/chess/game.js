@@ -441,6 +441,14 @@
     }
   }
 
+  var aiTimer = null;
+
+  // 새 게임·기권 때 예약해 둔 AI 착수를 취소
+  function cancelAIMove() {
+    clearTimeout(aiTimer);
+    state.isAIThinking = false;
+  }
+
   function triggerAIMove() {
     state.isAIThinking = true;
     p2Status.textContent = '수읽는 중...';
@@ -449,7 +457,7 @@
 
     var thinkTime = 250 + Math.random() * 300;
 
-    setTimeout(function() {
+    aiTimer = setTimeout(function() {
       var aiMove = engine.getAIMove(state.aiLevel);
       state.isAIThinking = false;
 
@@ -490,6 +498,7 @@
      🏆 Game Over & Status Handling
      ======================================================== */
   function handleGameOver(status) {
+    cancelAIMove();
     state.gameOver = true;
 
     if (status.reason === 'resignation') {
@@ -545,7 +554,7 @@
       return;
     }
 
-    var isWhiteTurn = (state.game.turn === 'w');
+    var isWhiteTurn = (engine.turn === 'w');
     var confirmMsg = (state.gameMode === 'ai')
       ? '정말 기권하시겠습니까? 기권패로 처리됩니다.'
       : (isWhiteTurn ? '백(White) 진영에서 기권하시겠습니까?' : '흑(Black) 진영에서 기권하시겠습니까?');
@@ -557,7 +566,7 @@
       resignedColor = state.playerSide;
       winnerColor = (resignedColor === 'w') ? 'b' : 'w';
     } else {
-      resignedColor = state.game.turn;
+      resignedColor = engine.turn;
       winnerColor = (resignedColor === 'w') ? 'b' : 'w';
     }
 
@@ -675,6 +684,7 @@
      ⚙️ Game Initialization & Actions
      ======================================================== */
   function newGame() {
+    cancelAIMove();
     engine.reset();
     state.gameOver = false;
     state.isAIThinking = false;
@@ -720,6 +730,8 @@
     if (state.isAIThinking || state.gameOver) return;
 
     if (state.gameMode === 'ai') {
+      // 내가 둔 수가 아직 없으면(흑: AI 첫 수만 있음) 무를 것이 없음
+      if (engine.history.length < 2) return;
       // In AI mode, undo 2 ply (AI's move + Human's move)
       engine.undo();
       engine.undo();
@@ -759,18 +771,8 @@
     }
   });
 
-  // Touch Support
-  canvas.addEventListener('touchstart', function(e) {
-    if (e.touches.length === 1) {
-      var rect = canvas.getBoundingClientRect();
-      var x = e.touches[0].clientX - rect.left;
-      var y = e.touches[0].clientY - rect.top;
-      var coord = canvasToBoardCoord(x, y);
-      if (coord) {
-        onSquareClick(coord.r, coord.c);
-      }
-    }
-  }, { passive: true });
+  // 터치 기기에서도 탭하면 click 이벤트가 오므로 touchstart는 따로 받지 않음
+  // (둘 다 받으면 한 번 탭에 선택 → 바로 해제됨)
 
   
   var btnMobNew = document.getElementById('btnMobNew');

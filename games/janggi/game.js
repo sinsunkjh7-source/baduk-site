@@ -35,6 +35,7 @@
   let legalMovesForSelected = []; // [[tx, ty], ...]
   let lastMove = null; // { from: [fx, fy], to: [tx, ty] }
   let isAiThinking = false;
+  let aiToken = 0; // 새 게임·모드 변경 때 올려서, 진행 중이던 AI 착수를 버림
   let gameOver = false;
 
   // DOM Elements
@@ -143,6 +144,7 @@
     legalMovesForSelected = [];
     lastMove = null;
     isAiThinking = false;
+    aiToken++;
     gameOver = false;
 
     updatePlayerCards();
@@ -200,6 +202,8 @@
       btnUndo.addEventListener('click', () => {
         if (gameOver || isAiThinking) return;
         if (!board.history.length) return;
+        // 내가 둔 수가 아직 없으면(한: AI 첫 수만 있음) 무를 것이 없음
+        if (mode === 'ai' && board.history.length < 2) return;
 
         // In AI mode, undo 2 moves (AI + User); in PvP undo 1 move
         const undoCount = (mode === 'ai' && board.history.length >= 2) ? 2 : 1;
@@ -252,9 +256,15 @@
     if (btnToggleMode) {
       btnToggleMode.addEventListener('click', () => {
         mode = mode === 'ai' ? 'pvp' : 'ai';
-        btnToggleMode.textContent = mode === 'ai' ? '🤖 모드: AI 대전' : '👥 모드: 2인 대전';
-        if (btnDifficulty) btnDifficulty.style.display = mode === 'ai' ? 'inline-flex' : 'none';
+        aiToken++;
+        isAiThinking = false;
+        selectedPos = null;
+        legalMovesForSelected = [];
+        updatePlayerCards();
         updateUI();
+        render();
+        // AI 차례에 AI 대전으로 바꾸면 AI가 바로 이어서 둠
+        if (mode === 'ai' && board.turn === aiSide && !gameOver) checkPostMove();
       });
     }
 
@@ -430,7 +440,9 @@
       isAiThinking = true;
       updateUI();
 
+      const token = ++aiToken;
       const aiMove = await ai.getBestMove(board, aiSide);
+      if (token !== aiToken) return;
       isAiThinking = false;
 
       if (!aiMove) {

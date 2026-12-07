@@ -77,6 +77,7 @@
 
   CurlingEngine.prototype.startNewEnd = function() {
     this.stones = [];
+    this.firstTeam = this.currentTurn; // 이번 엔드에서 먼저 던지는 팀(선공)
     this.redRemaining = this.stonesPerTeam;
     this.yellowRemaining = this.stonesPerTeam;
     this.activeStone = null;
@@ -340,12 +341,12 @@
       if (winnerTeam === 'red') {
         this.scores.red[this.currentEnd - 1] = endResult.points;
         this.scores.yellow[this.currentEnd - 1] = 0;
-        // Next end: winner throws first (or standard curling: winner gives hammer to loser)
-        this.currentTurn = 'yellow';
+        // 다음 엔드는 득점한 팀이 선공 (마지막 돌은 실점한 팀에게)
+        this.currentTurn = 'red';
       } else {
         this.scores.yellow[this.currentEnd - 1] = endResult.points;
         this.scores.red[this.currentEnd - 1] = 0;
-        this.currentTurn = 'red';
+        this.currentTurn = 'yellow';
       }
     }
 
@@ -418,10 +419,12 @@
     var dy = targetY - RINK.hackY;
     var dist = Math.sqrt(dx * dx + dy * dy);
 
-    // Approximate speed needed for distance on ice:
-    // v^2 = 2 * a * d where friction deceleration approx 0.013 * 60
-    var basePower = (shotType === 'takeout') ? 14.5 : 10.8;
-    var speed = basePower * (dist / 640);
+    // 매 프레임 속도에 마찰계수를 곱하고 0.05 아래에서 멈추므로,
+    // 멈출 때까지 가는 거리는 약 (초속 - 0.05) / (1 - 마찰계수)
+    // 드로우는 목표에 멈추는 속도, 테이크아웃은 맞혀 밀어낼 만큼 세게
+    var speed = (shotType === 'takeout')
+      ? 14.5 * (dist / 640)
+      : dist * (1 - RINK.defaultFriction) + 0.05;
 
     // Accuracy noise by AI level
     var noiseAngle = 0;

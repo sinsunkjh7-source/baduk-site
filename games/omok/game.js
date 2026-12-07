@@ -402,65 +402,43 @@
     }, 550);
   }
 
-  /* ---------- 전체 판 열린 3 (활삼) 정밀 판정 엔진 ---------- */
-  function countOpenThrees(board, color) {
+  /* ---------- 방금 둔 돌이 만드는 열린 3 (활삼) 판정 ---------- */
+  // 판의 다른 곳에 이미 있던 열린 3은 세지 않고, (px, py)의 돌이 들어간 것만 셉니다.
+  function countOpenThreesAt(board, color, px, py) {
     var patterns = [
       { pat: '001110', stones: [2, 3, 4] },
       { pat: '011100', stones: [1, 2, 3] },
       { pat: '010110', stones: [1, 3, 4] },
       { pat: '011010', stones: [1, 2, 4] }
     ];
+    var dirs = [[1, 0], [0, 1], [1, 1], [1, -1]];
+    var total = 0;
 
-    function countLine(cells) {
-      var s = '';
-      for (var i = 0; i < cells.length; i++) {
-        var c = cells[i];
+    for (var d = 0; d < dirs.length; d++) {
+      var dx = dirs[d][0], dy = dirs[d][1];
+      var x = px, y = py;
+      while (inRange(x - dx, y - dy)) { x -= dx; y -= dy; }
+
+      var s = '', at = 0;
+      for (; inRange(x, y); x += dx, y += dy) {
+        if (x === px && y === py) at = s.length;
+        var c = board[y][x];
         s += (c === color ? '1' : (c === 0 ? '0' : '2'));
       }
+
       var found = {};
-      var count = 0;
       for (var i = 0; i <= s.length - 6; i++) {
         var sub = s.substr(i, 6);
         for (var p = 0; p < patterns.length; p++) {
-          if (sub === patterns[p].pat) {
-            var offsets = patterns[p].stones;
-            var key = (i + offsets[0]) + ',' + (i + offsets[1]) + ',' + (i + offsets[2]);
-            if (!found[key]) {
-              found[key] = true;
-              count++;
-            }
+          if (sub !== patterns[p].pat) continue;
+          var stones = patterns[p].stones.map(function (o) { return i + o; });
+          var key = stones.join(',');
+          if (stones.indexOf(at) >= 0 && !found[key]) {
+            found[key] = true;
+            total++;
           }
         }
       }
-      return count;
-    }
-
-    var total = 0;
-    // 1. 가로 (Rows)
-    for (var y = 0; y < SIZE; y++) total += countLine(board[y]);
-    // 2. 세로 (Columns)
-    for (var x = 0; x < SIZE; x++) {
-      var col = [];
-      for (var y = 0; y < SIZE; y++) col.push(board[y][x]);
-      total += countLine(col);
-    }
-    // 3. 대각선 (Top-Left to Bottom-Right \)
-    for (var d = -(SIZE - 1); d < SIZE; d++) {
-      var diag = [];
-      for (var y = 0; y < SIZE; y++) {
-        var x = y + d;
-        if (x >= 0 && x < SIZE) diag.push(board[y][x]);
-      }
-      if (diag.length >= 6) total += countLine(diag);
-    }
-    // 4. 대각선 (Bottom-Left to Top-Right /)
-    for (var sum = 0; sum < 2 * SIZE - 1; sum++) {
-      var diag = [];
-      for (var y = 0; y < SIZE; y++) {
-        var x = sum - y;
-        if (x >= 0 && x < SIZE) diag.push(board[y][x]);
-      }
-      if (diag.length >= 6) total += countLine(diag);
     }
     return total;
   }
@@ -482,12 +460,11 @@
     // 5목 완성(승리 수)은 금수 면제
     if (checkWin(x, y, color)) return false;
 
-    var before = countOpenThrees(state.board, color);
     state.board[y][x] = color;
-    var after = countOpenThrees(state.board, color);
+    var threes = countOpenThreesAt(state.board, color, x, y);
     state.board[y][x] = 0;
 
-    return after >= 2 && after > before;
+    return threes >= 2;
   }
 
   function humanMove(x, y) {

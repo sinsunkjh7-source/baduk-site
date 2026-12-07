@@ -473,6 +473,16 @@
     dom.yutResultPop.innerHTML = '';
   }
 
+  // 던지기·이동·AI 차례 예약은 모두 later()로 걸고, 새 게임 때 한꺼번에 취소
+  let pendingTimers = [];
+  function later(fn, ms) {
+    pendingTimers.push(setTimeout(fn, ms));
+  }
+  function cancelPendingTimers() {
+    pendingTimers.forEach(clearTimeout);
+    pendingTimers = [];
+  }
+
   function throwYutAction() {
     if (gameOver || isThrowing || isMoving || phase !== 'throw') return;
     if (vsAI && turn === 1) return; // AI 턴 동안 사용자 클릭 방지
@@ -510,45 +520,45 @@
 
     // 5. 시각적 착지 타이밍과 100% 동기화된 사운드 효과
     // Stick 1 착지 (1050ms)
-    setTimeout(() => {
+    later(() => {
       playSound('land');
     }, 1050);
 
     // Stick 2 착지 (1400ms)
-    setTimeout(() => {
+    later(() => {
       playSound('land');
     }, 1400);
 
     // Stick 3 착지 (1760ms)
-    setTimeout(() => {
+    later(() => {
       playSound('land');
     }, 1760);
 
     // Stick 0 첫 지면 충돌 (1920ms) & 모서리 흔들림
-    setTimeout(() => {
+    later(() => {
       playSound('land');
       playSound('teeter');
     }, 1920);
 
-    setTimeout(() => {
+    later(() => {
       playSound('teeter');
     }, 2080);
 
-    setTimeout(() => {
+    later(() => {
       playSound('teeter');
     }, 2240);
 
-    setTimeout(() => {
+    later(() => {
       playSound('teeter');
     }, 2400);
 
     // Stick 0 최종 정지 (2600ms)
-    setTimeout(() => {
+    later(() => {
       playSound('land');
     }, 2600);
 
     // 6. 모든 윷가락이 멍석에 완전히 멈춘 후 (2680ms) -> 결과 정확히 판정 & 배지 공개!
-    setTimeout(() => {
+    later(() => {
       // 윷가락 클래스를 최종 고정 상태로 완벽 일치화 (플리커 없음)
       result.flips.forEach((isBelly, i) => {
         dom.stickElements[i].classList.remove('flying-0', 'flying-1', 'flying-2', 'flying-3', 'spin-belly', 'spin-back');
@@ -583,7 +593,7 @@
       }
 
       // 7. 배지 충분히 감상 후 (~870ms 뒤인 3550ms 시점) 이동 또는 추가 턴 진행
-      setTimeout(() => {
+      later(() => {
         hideResultBadge();
         isThrowing = false;
 
@@ -591,14 +601,14 @@
           phase = 'throw';
           updateUI();
           if (vsAI && turn === 1) {
-            setTimeout(aiTurn, 650);
+            later(aiTurn, 650);
           }
         } else {
           phase = 'move';
           selectedHandIdx = 0;
           updateUI();
           if (vsAI && turn === 1) {
-            setTimeout(aiMove, 600);
+            later(aiMove, 600);
           }
         }
       }, 870);
@@ -673,7 +683,7 @@
         playSound('step');
         drawBoard();
         stepIdx++;
-        setTimeout(walkStep, 130);
+        later(walkStep, 130);
       } else {
         // 최종 착지 처리
         finishMove(group, target, handIdx);
@@ -761,7 +771,7 @@
       renderHandChips();
       drawBoard();
       if (vsAI && turn === 1) {
-        setTimeout(aiTurn, 750);
+        later(aiTurn, 750);
       }
       return;
     }
@@ -773,7 +783,7 @@
       renderHandChips();
       drawBoard();
       if (vsAI && turn === 1) {
-        setTimeout(aiMove, 650);
+        later(aiMove, 650);
       }
     } else {
       // 턴 종료 -> 다음 플레이어
@@ -788,7 +798,7 @@
       renderHandChips();
       drawBoard();
       if (vsAI && turn === 1) {
-        setTimeout(aiTurn, 750);
+        later(aiTurn, 750);
       }
     }
   }
@@ -1415,6 +1425,7 @@
   // 게임 초기화 (새 게임)
   // -------------------------------------------------------------
   function startNewGame() {
+    cancelPendingTimers();
     turn = 0;
     phase = 'throw';
     isThrowing = false;
@@ -1438,7 +1449,7 @@
 
     // 윷가락 초기화 (배가 보이게)
     hideResultBadge();
-    dom.stickElements.forEach(el => el.classList.remove('flipped', 'flying-0', 'flying-1', 'flying-2', 'flying-3'));
+    dom.stickElements.forEach(el => el.classList.remove('flipped', 'flying-0', 'flying-1', 'flying-2', 'flying-3', 'spin-belly', 'spin-back'));
 
     if (dom.p1BadgeTitle) dom.p1BadgeTitle.textContent = vsAI ? '청팀 (나)' : '청팀 (1P)';
     if (dom.p2BadgeTitle) dom.p2BadgeTitle.textContent = vsAI ? '홍팀 (AI)' : '홍팀 (2P)';

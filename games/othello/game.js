@@ -148,7 +148,16 @@
   }
 
   /* ---------- 흐름 ---------- */
+  var moveTimer = null, aiTimer = null; // 새 게임·무르기 때 취소
+
+  function cancelPending() {
+    clearTimeout(moveTimer);
+    clearTimeout(aiTimer);
+    thinking = false;
+  }
+
   function init() {
+    cancelPending();
     board = new Array(64).fill(EMPTY);
     board[27] = WHITE; board[36] = WHITE;
     board[28] = BLACK; board[35] = BLACK;
@@ -218,7 +227,7 @@
 
     if (!over && vsAI && turn === WHITE) {
       thinking = true;
-      setTimeout(function () {
+      aiTimer = setTimeout(function () {
         var mv = bestMove(board, WHITE);
         thinking = false;
         if (mv) doMove(mv, WHITE);
@@ -240,7 +249,7 @@
     dirty = true;
     requestAnimationFrame(tick);
 
-    setTimeout(afterMove, 60);
+    moveTimer = setTimeout(afterMove, 60);
   }
 
   /* ---------- 그리기 ---------- */
@@ -428,11 +437,16 @@
 
   document.getElementById('btnUndo').addEventListener('click', function () {
     if (!history.length || thinking) return;
-    var steps = (vsAI && history.length >= 2) ? 2 : 1;
-    for (var k = 0; k < steps && history.length; k++) {
-      var h = history.pop();
-      board = h.b; turn = h.t;
+    var h;
+    if (vsAI) {
+      // 패스로 AI가 연달아 둘 수 있으므로, 내(흑) 마지막 수 직전까지 되돌림
+      if (!history.some(function (x) { return x.t === BLACK; })) return;
+      do { h = history.pop(); } while (h.t !== BLACK);
+    } else {
+      h = history.pop();
     }
+    cancelPending();
+    board = h.b; turn = h.t;
     over = false; lastMove = -1; anim = null; hintMove = -1;
     legal = moves(board, turn);
     msg(''); dirty = true; update();

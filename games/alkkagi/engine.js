@@ -73,7 +73,16 @@ class AlkkagiEngine {
   }
 
   // 새로운 알까기 경기 시작
+  // 새로 시작·배치 변경 때, 예약된 AI 발사와 이동 중이던 돌의 계산을 취소
+  cancelPendingShot() {
+    clearTimeout(this.aiTimer);
+    if (this.animId) cancelAnimationFrame(this.animId);
+    this.animId = null;
+    this.aiAimPreview = null;
+  }
+
   initGame() {
+    this.cancelPendingShot();
     const cellSize = this.app.cellSize;
     const boardGridSize = this.app.size; // 19줄 바둑판 기본
     const r = cellSize * 0.44; // 바둑돌 반지름
@@ -218,12 +227,13 @@ class AlkkagiEngine {
 
     // AI 모드이고 플레이어가 백돌이면 AI(흑돌)가 첫 턴 발사
     if (this.mode === 'ai' && this.playerColor === 2 && this.currentTurn === 1) {
-      setTimeout(() => this.triggerAiShot(), 800);
+      this.aiTimer = setTimeout(() => this.triggerAiShot(), 800);
     }
   }
 
   // 🎨 2인 자유 작전 배치 모드 진입
   enterCustomPlacement() {
+    this.cancelPendingShot();
     this.formation = 'custom';
     this.mode = 'pvp'; // 2인 전용 모드
     this.isPlacingCustom = true;
@@ -800,7 +810,7 @@ class AlkkagiEngine {
     this.updateUI();
 
     // 1. AI 수읽기 대기 (1초)
-    setTimeout(() => {
+    this.aiTimer = setTimeout(() => {
       if (this.gameOver || !this.app.isAlkkagiMode) {
         this.isAiThinking = false;
         return;
@@ -886,7 +896,7 @@ class AlkkagiEngine {
         this.render();
 
         // 3. 조준선 보여준 뒤 600ms 후 실제 발사
-        setTimeout(() => {
+        this.aiTimer = setTimeout(() => {
           this.aiAimPreview = null;
           const speed = Math.min(powerRatio * this.maxPower, this.maxPower);
           shooter.vx = Math.cos(angle) * speed;

@@ -578,7 +578,10 @@
       // If stone passed hogline and is slowing down near house
       if (s.y < engine.rink.hogLineY && s.y > engine.rink.teeY) {
         var spd = Math.sqrt(s.vx * s.vx + s.vy * s.vy);
-        if (spd < 2.0 && spd > 0.4 && state.aiLevel >= 2) {
+        // 이대로 두면 하우스 중앙에 못 미칠 때만 문지름 (충분한 돌은 지나쳐 버림)
+        var stopY = s.y - (spd - 0.05) / (1 - engine.rink.defaultFriction);
+        var isShort = stopY > engine.rink.teeY + engine.rink.houseRadius4;
+        if (isShort && spd < 2.0 && spd > 0.4 && state.aiLevel >= 2) {
           triggerSweepingAction(s.x, s.y - 30);
         }
       }
@@ -680,6 +683,7 @@
     endModal.hidden = true;
     engine.currentEnd++;
     engine.startNewEnd();
+    updateTeamLabels();
     prepareNextTurn();
   });
 
@@ -745,8 +749,9 @@
     var p1Label = isBaduk ? '흑돌 (Black)' : '레드 (Red)';
     var p2Label = isBaduk ? '백돌 (White)' : '옐로우 (Yellow)';
 
-    p1Badge.textContent = '선공: ' + p1Label;
-    p2Badge.textContent = '후공: ' + p2Label;
+    var redFirst = (engine.firstTeam !== 'yellow');
+    p1Badge.textContent = (redFirst ? '선공: ' : '후공: ') + p1Label;
+    p2Badge.textContent = (redFirst ? '후공: ' : '선공: ') + p2Label;
 
     tblP1Name.textContent = p1Label;
     tblP2Name.textContent = p2Label;
