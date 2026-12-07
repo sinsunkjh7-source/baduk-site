@@ -21748,10 +21748,10 @@
         "file": "book_std30_pure_stage_02.json",
         "title": "2단계",
         "name": "제2단계 : 연결과 끊음의 원리 · 단수 몰기 기초",
-        "_buildVer": "std30-s16-v14-pure-3series-u10p13",
+        "_buildVer": "std30-s16-v15-pure-3series-u11",
         "chapterCount": 16,
-        "totalProblems": 350,
-        "problemCount": 350,
+        "totalProblems": 360,
+        "problemCount": 360,
         "chapters": [
           {
             "code": "std30_pure_unit_02_01",
@@ -21836,10 +21836,10 @@
           {
             "code": "std30_pure_unit_02_11",
             "chapterCode": "std30_pure_unit_02_11",
-            "title": "11. [행마] 접촉 행마의 시작 — 젖혀서 기세 잡기 (22제)",
-            "chapter": "11. [행마] 접촉 행마의 시작 — 젖혀서 기세 잡기 (22제)",
-            "problemCount": 22,
-            "count": 22
+            "title": "11. 행마 - 젖히기(젖힘)",
+            "chapter": "11. 행마 - 젖히기(젖힘)",
+            "problemCount": 32,
+            "count": 32
           },
           {
             "code": "std30_pure_unit_02_12",
@@ -21882,7 +21882,7 @@
             "count": 24
           }
         ],
-        "problem_count": 350,
+        "problem_count": 360,
         "book": "2단계"
       },
       {
