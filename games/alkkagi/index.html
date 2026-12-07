@@ -10,7 +10,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'">
 <link rel="stylesheet" href="style.css?v=big-3">
 <link rel="stylesheet" href="/unified-nav.css?v=nav-v12d">
-<script src="/unified-nav.js?v=20261208-alkmenu" defer></script>
+<script src="/unified-nav.js?v=20261208-palette" defer></script>
 <link rel="stylesheet" href="/games/player-arena.css?v=avatar-square-1793276832428">
 <script src="/games/player-arena.js?v=20261208-alkmenu" defer></script>
 <link rel="stylesheet" href="reactions.css?v=alkkagi-hamster-1793283267367">
@@ -48,6 +48,43 @@ body[data-bks-page="alkkagi"] .bks-alk-menu .bks-arena-actions { position:static
 body[data-bks-page="alkkagi"] .bks-alk-menu .bks-arena-actions button { flex:0 0 auto; min-width:0; min-height:36px !important; padding:6px 14px !important; font:800 13px/1.3 'Malgun Gothic',sans-serif !important; border:2px solid #8db67d !important; border-radius:10px !important; white-space:nowrap; }
 body[data-bks-page="alkkagi"] .bks-alk-menu #btnAlkkagiRestart { background:#4a8a3a !important; border-color:#4a8a3a !important; color:#fff !important; }
 body[data-bks-page="alkkagi"] [data-arena-compact] .bks-character-switch { white-space:nowrap; }
+/* 자유 배치 도구함: 옆 공간이 있으면 바둑판 바로 오른쪽, 없으면 바둑판 위쪽 */
+body[data-bks-page="alkkagi"] .bks-placement-tools { padding:18px !important; box-sizing:border-box; font-family:'Malgun Gothic',sans-serif; }
+body[data-bks-page="alkkagi"] .bks-placement-tools .card-header-icon { font-size:19px !important; margin-bottom:8px !important; }
+body[data-bks-page="alkkagi"] .bks-placement-tools p { font-size:14px !important; word-break:keep-all; margin-bottom:12px !important; }
+body[data-bks-page="alkkagi"] .bks-placement-tools button { white-space:nowrap; }
+body[data-bks-page="alkkagi"] .bks-placement-tools .custom-tool-btn { font-size:15px; min-height:52px; padding:8px 4px; }
+body[data-bks-page="alkkagi"] .bks-placement-tools .custom-tool-grid + div { font-size:16px !important; padding:10px !important; margin:10px 0 !important; }
+body[data-bks-page="alkkagi"] .bks-placement-tools .custom-tool-grid + div + div { flex-wrap:wrap; gap:6px !important; margin-bottom:12px !important; }
+body[data-bks-page="alkkagi"] .bks-placement-tools .custom-tool-grid + div + div > span { flex:0 0 100%; font-size:13px !important; }
+body[data-bks-page="alkkagi"] .bks-placement-tools .custom-preset-btn { flex:1 1 0; min-height:42px; font-size:14px; padding:6px 4px; }
+body[data-bks-page="alkkagi"] .bks-placement-tools .custom-start-match-btn { font-size:16px !important; min-height:50px; }
+body[data-bks-page="alkkagi"] > .bks-placement-tools { right:auto !important; bottom:auto !important; left:var(--alk-left) !important; top:calc(50% + var(--bks-nav-h) / 2) !important; transform:translateY(-50%); width:var(--alk-width) !important; }
+body[data-bks-page="alkkagi"].bks-alk-beside .bks-arena-player[data-color="black"] { visibility:hidden; }
+body[data-bks-page="alkkagi"] > .bks-placement-tools { container-type:inline-size; }
+@container (max-width:340px){
+  .custom-tool-grid .custom-tool-btn { white-space:normal !important; word-break:keep-all; line-height:1.3; font-size:14px !important; }
+  .custom-preset-btn { font-size:12px !important; }
+  .custom-start-match-btn { white-space:normal !important; word-break:keep-all; font-size:15px !important; }
+}
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools { position:static !important; align-self:center; flex:0 0 auto; width:min(940px,100%) !important; max-width:100%; max-height:none !important; padding:8px 10px !important; text-align:center; }
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools > .card-header-icon,
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools > p { display:none; }
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools > * { display:inline-flex; vertical-align:middle; margin:3px 4px !important; }
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools .custom-tool-grid { display:inline-grid; grid-template-columns:repeat(3,auto); }
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools > div:not(.card-header-icon):not(.custom-tool-grid) { display:inline-flex !important; justify-content:center !important; }
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools .custom-tool-btn { min-height:42px; padding:6px 12px; }
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools .custom-tool-grid + div { gap:14px; min-height:42px; box-sizing:border-box; padding:6px 12px !important; }
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools .custom-tool-grid + div + div > span { display:none; }
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools .custom-preset-btn { flex:0 0 auto; padding:6px 12px; }
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools .custom-start-match-btn { width:auto !important; min-height:42px; padding:8px 18px !important; justify-content:center; }
+body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools .bks-palette-foot { width:auto; border:0; padding:0; }
+@media(max-width:600px){
+  body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools > * { margin:2px !important; }
+  body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools > div.bks-palette-foot:not(.card-header-icon):not(.custom-tool-grid) { display:none !important; }
+  body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools button { font-size:12px !important; min-height:34px; padding:4px 8px !important; }
+  body[data-bks-page="alkkagi"] .bks-alk-main > .bks-placement-tools .custom-tool-grid + div { font-size:12px !important; min-height:30px; }
+}
 /* 아래 캐릭터 칸을 낮춰 판에 높이를 돌려줌 */
 body[data-bks-page="alkkagi"][data-bks-arena="ready"] [data-arena-compact] > .bks-alk-main { padding-bottom:88px !important; }
 body[data-bks-page="alkkagi"][data-bks-arena="ready"] [data-arena-compact] > .bks-arena-player { height:80px; grid-template-rows:24px minmax(0,1fr); bottom:6px; }
