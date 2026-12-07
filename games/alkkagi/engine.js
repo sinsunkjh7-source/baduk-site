@@ -34,7 +34,8 @@ class AlkkagiEngine {
     // 물리 파라미터
     this.friction = 0.982; // 매 프레임 감속 계수 (원목 바둑판 마찰력)
     this.minSpeed = 0.08; // 이 속도 이하가 되면 정지
-    this.maxPower = 28; // 최대 발사 속도
+    this.maxPower = 28; // AI 최대 발사 속도
+    this.fullPull = 150; // 최대 힘이 되는 당김 거리(px)
     this.elasticity = 0.94; // 돌 간 반발 계수
 
     // 돌 데이터 목록: [{ id, color, x, y, vx, vy, radius, alive, falling, fallScale }]
@@ -590,6 +591,22 @@ class AlkkagiEngine {
     }
   }
 
+  // 사람이 튕길 때의 최대 속도: 판이 클수록 세게 (큰 판에서 약하게 느껴지지 않도록)
+  playerMaxSpeed() {
+    return Math.max(32, this.app.displaySize * 0.039);
+  }
+
+  // 돌이 화면 끝 가까이에 있으면 당길 자리만큼만 당겨도 최대 힘이 나게 함
+  pullNeeded() {
+    if (!this.pullRoom || !this.dragStart || !this.dragCurrent) return this.fullPull;
+    const dx = this.dragCurrent.x - this.dragStart.x;
+    const dy = this.dragCurrent.y - this.dragStart.y;
+    const len = Math.hypot(dx, dy);
+    if (len < 1) return this.fullPull;
+    const room = this.pullRoom(this.dragStart.x, this.dragStart.y, dx / len, dy / len);
+    return Math.max(45, Math.min(this.fullPull, room - 10));
+  }
+
   // 마우스/터치 놓기: 알 발사!
   handlePointerUp() {
     if (this.isPlacingCustom) {
@@ -617,9 +634,8 @@ class AlkkagiEngine {
       return;
     }
 
-    // 파워 계산 (최대 160px 당김을 maxPower로 스케일링)
-    const powerRatio = Math.min(pullDist / 150, 1.0);
-    const speed = powerRatio * this.maxPower;
+    const powerRatio = Math.min(pullDist / this.pullNeeded(), 1.0);
+    const speed = powerRatio * this.playerMaxSpeed();
     const angle = Math.atan2(dy, dx);
 
     this.dragStone.vx = Math.cos(angle) * speed;
@@ -656,8 +672,19 @@ class AlkkagiEngine {
     this.animId = requestAnimationFrame(simulateStep);
   }
 
-  // 1 프레임 물리 엔진 갱신
+  // 1 프레임 물리 엔진 갱신 (빠를 때는 나눠 계산해 돌끼리 통과하지 않게 함)
   updatePhysics() {
+    let steps = 1;
+    for (const s of this.stones) {
+      if (s.alive && !s.falling) steps = Math.max(steps, Math.ceil(Math.hypot(s.vx, s.vy) / (s.radius * 1.2)));
+    }
+    let moving = false;
+    for (let i = 0; i < steps; i++) moving = this.stepPhysics(steps);
+    return moving;
+  }
+
+  stepPhysics(steps) {
+    const friction = Math.pow(this.friction, 1 / steps);
     const bounds = this.getArenaBounds();
     let hasMotion = false;
 
@@ -667,7 +694,7 @@ class AlkkagiEngine {
 
       if (stone.falling) {
         // 판 밖으로 떨어지는 애니메이션 (크기 축소 및 투명화)
-        stone.fallScale -= 0.055;
+        stone.fallScale -= 0.055 / steps;
         hasMotion = true;
         if (stone.fallScale <= 0.1) {
           stone.alive = false;
@@ -678,10 +705,10 @@ class AlkkagiEngine {
 
       // 속도가 있으면 이동
       if (Math.abs(stone.vx) > 0.001 || Math.abs(stone.vy) > 0.001) {
-        stone.x += stone.vx;
-        stone.y += stone.vy;
-        stone.vx *= this.friction;
-        stone.vy *= this.friction;
+        stone.x += stone.vx / steps;
+        stone.y += stone.vy / steps;
+        stone.vx *= friction;
+        stone.vy *= friction;
 
         if (Math.hypot(stone.vx, stone.vy) < this.minSpeed) {
           stone.vx = 0;
@@ -1001,7 +1028,7 @@ class AlkkagiEngine {
       const pullDist = Math.hypot(dx, dy);
 
       if (pullDist > 6) {
-        const powerRatio = Math.min(pullDist / 150, 1.0);
+        const powerRatio = Math.min(pullDist / this.pullNeeded(), 1.0);
         const aimAngle = Math.atan2(dy, dx);
         const aimLength = 25 + powerRatio * 110;
 

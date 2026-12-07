@@ -214,11 +214,32 @@
     return { x: (e.clientX - rect.left) * sx, y: (e.clientY - rect.top) * sy };
   }
 
+  /* 당기는 방향으로 화면 끝까지 남은 거리 */
+  engine.pullRoom = function (x, y, ux, uy) {
+    var rect = canvas.getBoundingClientRect();
+    var sx = rect.left + x * rect.width / app.displaySize;
+    var sy = rect.top + y * rect.height / app.displaySize;
+    var room = Infinity;
+    if (ux > 0) room = Math.min(room, (window.innerWidth - sx) / ux);
+    if (ux < 0) room = Math.min(room, -sx / ux);
+    if (uy > 0) room = Math.min(room, (window.innerHeight - sy) / uy);
+    if (uy < 0) room = Math.min(room, -sy / uy);
+    return room;
+  };
+
   canvas.addEventListener('mousedown', function (e) {
     var p = point(e);
     engine.handlePointerDown(p.x, p.y);
+    if (engine.dragStone) e.preventDefault();
   });
   canvas.addEventListener('mousemove', function (e) {
+    if (engine.dragStone) return;
+    var p = point(e);
+    engine.handlePointerMove(p.x, p.y);
+  });
+  /* 조준 중에는 바둑판 밖까지 마우스를 따라감 */
+  window.addEventListener('mousemove', function (e) {
+    if (!engine.dragStone) return;
     var p = point(e);
     engine.handlePointerMove(p.x, p.y);
   });
