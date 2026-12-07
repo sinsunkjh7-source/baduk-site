@@ -21749,10 +21749,10 @@
         "file": "book_std30_pure_stage_02.json",
         "title": "2단계",
         "name": "제2단계 : 연결과 끊음의 원리 · 단수 몰기 기초",
-        "_buildVer": "std30-s16-v17-pure-3series-u12",
-        "chapterCount": 16,
-        "totalProblems": 358,
-        "problemCount": 358,
+        "_buildVer": "std30-s16-v18-pure-3series-rm16",
+        "chapterCount": 15,
+        "totalProblems": 334,
+        "problemCount": 334,
         "chapters": [
           {
             "code": "std30_pure_unit_02_01",
@@ -21873,17 +21873,9 @@
             "chapter": "15. [끝내기] 열린 집 경계를 닫고 집 차이 계산하기 (22제)",
             "problemCount": 22,
             "count": 22
-          },
-          {
-            "code": "std30_pure_unit_02_16",
-            "chapterCode": "std30_pure_unit_02_16",
-            "title": "16. [판별] 단수 모는 방향과 연결·끊음 실전 판별 (24제)",
-            "chapter": "16. [판별] 단수 모는 방향과 연결·끊음 실전 판별 (24제)",
-            "problemCount": 24,
-            "count": 24
           }
         ],
-        "problem_count": 358,
+        "problem_count": 334,
         "book": "2단계"
       },
       {
