@@ -7,7 +7,7 @@
   "chapterCount": 15,
   "totalProblems": 334,
   "problemCount": 334,
-  "_buildVer": "std30-s16-v20-pure-3series-u13",
+  "_buildVer": "std30-s16-v21-pure-3series-u14",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -10827,8 +10827,8 @@
       "bookCode": "std30_stage_02",
       "code": "std30_pure_unit_02_14",
       "chapterCode": "std30_pure_unit_02_14",
-      "title": "14. [포석] 뭉친 줄바둑을 피하고 넓게 포진하기 (22제)",
-      "chapter": "14. [포석] 뭉친 줄바둑을 피하고 넓게 포진하기 (22제)",
+      "title": "14. 포석 - 줄바둑과 띄어두기",
+      "chapter": "14. 포석 - 줄바둑과 띄어두기",
       "goal": "돌을 한 줄로 붙이지 않고 시원하게 간격을 띄워 집터 잡기",
       "problemCount": 22,
       "problemsCount": 22,
@@ -10893,7 +10893,7 @@
           "type": "5",
           "question": "흑△로 두었습니다. 이 수가 좋은 수면 ○, 나쁜 수면 Χ 하세요.",
           "hint": "",
-          "data": ";B[pp];B[pr];T[pr]",
+          "data": ";B[po];B[pp];T[po]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -10904,7 +10904,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_14_03",
@@ -10929,18 +10930,19 @@
           "type": "5",
           "question": "흑△로 두었습니다. 이 수가 좋은 수면 ○, 나쁜 수면 Χ 하세요.",
           "hint": "",
-          "data": ";B[pp];B[on];T[on]",
+          "data": ";B[po];B[pq];T[po]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
           "answer4": "",
           "answer5": "",
           "sample": "○|Χ",
-          "answer": "2",
+          "answer": "1",
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_14_04",
@@ -10965,7 +10967,7 @@
           "type": "5",
           "question": "흑△로 두었습니다. 이 수가 좋은 수면 ○, 나쁜 수면 Χ 하세요.",
           "hint": "",
-          "data": ";B[pp];B[pq];T[pq]",
+          "data": ";B[pp];B[pq];T[pp]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -10976,7 +10978,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_14_05",
@@ -11001,7 +11004,7 @@
           "type": "5",
           "question": "흑△로 두었습니다. 이 수가 좋은 수면 ○, 나쁜 수면 Χ 하세요.",
           "hint": "",
-          "data": ";B[pq];B[po];T[po]",
+          "data": ";B[op];B[qp];T[op]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -11012,7 +11015,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_14_06",
@@ -11037,7 +11041,7 @@
           "type": "5",
           "question": "흑△로 두었습니다. 이 수가 좋은 수면 ○, 나쁜 수면 Χ 하세요.",
           "hint": "",
-          "data": ";B[qp];B[qr];T[qr]",
+          "data": ";B[pp];B[qp];T[pp]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -11048,7 +11052,8 @@
           "auto": "false",
           "size": "4",
           "start": "NO",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_02_14_07",
@@ -11073,7 +11078,7 @@
           "type": "5",
           "question": "흑△로 두었습니다. 이 수가 좋은 수면 ○, 나쁜 수면 Χ 하세요.",
           "hint": "",
-          "data": ";W[dd];W[dp];B[pp];B[pd];B[jj];T[jj]",
+          "data": ";W[dd];B[jd];B[pd];W[dj];B[pj];W[dp];W[jp];B[op];B[pp];T[op]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -11084,7 +11089,8 @@
           "auto": "false",
           "size": "1",
           "start": "NO",
-          "quadrant": ""
+          "quadrant": "",
+          "is_modified": true
         },
         {
           "code": "std16_02_14_08",
@@ -11109,7 +11115,7 @@
           "type": "5",
           "question": "흑△로 두었습니다. 이 수가 좋은 수면 ○, 나쁜 수면 Χ 하세요.",
           "hint": "",
-          "data": ";B[pp];B[pj];B[pd];B[jd];B[np];W[jp];W[dp];W[dj];W[dd];T[np]",
+          "data": ";W[dd];B[jd];B[pd];W[dj];B[pj];W[dp];W[jp];B[mp];B[pp];T[mp]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -11120,7 +11126,8 @@
           "auto": "false",
           "size": "1",
           "start": "NO",
-          "quadrant": ""
+          "quadrant": "",
+          "is_modified": true
         },
         {
           "code": "std16_02_14_09",
@@ -11145,7 +11152,7 @@
           "type": "5",
           "question": "흑△로 두었습니다. 이 수가 좋은 수면 ○, 나쁜 수면 Χ 하세요.",
           "hint": "",
-          "data": ";W[dd];W[jc];W[dp];W[jq];B[pq];B[qo];B[oc];B[pd];B[qd];T[pd]",
+          "data": ";W[jc];B[oc];W[dd];B[qd];W[dj];B[pj];B[qo];W[dp];W[jq];B[oq];B[pq];T[oq]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
@@ -11156,7 +11163,8 @@
           "auto": "false",
           "size": "1",
           "start": "NO",
-          "quadrant": ""
+          "quadrant": "",
+          "is_modified": true
         },
         {
           "code": "std16_02_14_10",
@@ -11179,7 +11187,7 @@
             "quadrant": ""
           },
           "type": "4",
-          "question": "흑과 백 중 누가 잘 둔 포석일까요? 골라보세요.",
+          "question": "흑과 백 중 누가 잘 둔 포석일까요?",
           "hint": "줄바둑은 집을 튼튼하게 만들 수 있지만, 집도 작고 상대방에게 집 짓기 좋은 곳을 모두 빼앗기게 됩니다. 따라서 줄바둑을 두면 안 됩니다.",
           "data": ";W[hb];W[gc];W[dd];W[ed];W[fd];B[pd];W[ce];W[bf];B[dj];B[pj];B[dm];B[dp];B[jp];B[pp]",
           "answer1": "",
@@ -11216,7 +11224,7 @@
             "quadrant": ""
           },
           "type": "4",
-          "question": "흑, 백 중 좋은 포석을 골라 보세요.",
+          "question": "흑과 백 중 누가 잘 둔 포석일까요?",
           "hint": "",
           "data": ";B[nc];B[pd];W[fe];B[qe];W[jf];W[dj];W[fj];W[jj];B[pj];W[fl];W[eo];B[jp];B[pp];B[nq]",
           "answer1": "",
@@ -11253,7 +11261,7 @@
             "quadrant": ""
           },
           "type": "4",
-          "question": "흑과 백 중 누가 잘 둔 포석일까요? 골라보세요.",
+          "question": "흑과 백 중 누가 잘 둔 포석일까요?",
           "hint": "줄바둑은 집을 튼튼하게 만들 수 있지만, 집도 작고 상대방에게 집 짓기 좋은 곳을 모두 빼앗기게 됩니다. 따라서 줄바둑을 두면 안 됩니다.",
           "data": ";B[pd];B[pg];B[pj];B[pp];B[jp];B[gp];B[dp];W[dd];W[ce];W[be];W[ae];W[ec];W[eb];W[ea]",
           "answer1": "",
@@ -11297,7 +11305,7 @@
           "answer3": "",
           "answer4": "",
           "answer5": "",
-          "sample": "흑이 잘 둔 포석이다.|백이 잘 둔 포석이다.",
+          "sample": "흑|백",
           "answer": "2",
           "auto": "false",
           "size": "1",
@@ -11334,7 +11342,7 @@
           "answer3": "",
           "answer4": "",
           "answer5": "",
-          "sample": "흑이 잘 둔 포석이다.|백이 잘 둔 포석이다.",
+          "sample": "흑|백",
           "answer": "2",
           "auto": "false",
           "size": "1",
@@ -11371,7 +11379,7 @@
           "answer3": "",
           "answer4": "",
           "answer5": "",
-          "sample": "흑이 잘 둔 포석이다.|백이 잘 둔 포석이다.",
+          "sample": "흑|백",
           "answer": "1",
           "auto": "false",
           "size": "1",
@@ -11408,7 +11416,7 @@
           "answer3": "",
           "answer4": "",
           "answer5": "",
-          "sample": "흑이 잘 둔 포석이다.|백이 잘 둔 포석이다.",
+          "sample": "흑|백",
           "answer": "2",
           "auto": "false",
           "size": "1",
@@ -11445,7 +11453,7 @@
           "answer3": "",
           "answer4": "",
           "answer5": "",
-          "sample": "흑이 잘 둔 포석이다.|백이 잘 둔 포석이다.",
+          "sample": "흑|백",
           "answer": "1",
           "auto": "false",
           "size": "1",
@@ -11474,7 +11482,7 @@
             "quadrant": ""
           },
           "type": "4",
-          "question": "흑과 백 중 누가 잘 둔 포석일까요? 골라보세요.",
+          "question": "흑과 백 중 누가 잘 둔 포석일까요?",
           "hint": "줄바둑은 집을 튼튼하게 만들 수 있지만, 집도 작고 상대방에게 집 짓기 좋은 곳을 모두 빼앗기게 됩니다. 따라서 줄바둑을 두면 안 됩니다.",
           "data": ";B[dc];B[eb];B[cd];B[be];B[pp];B[qp];B[oq];B[or];W[dp];W[gp];W[kq];W[cj];W[jc];W[pd];W[pg];W[qk]",
           "answer1": "",
@@ -11510,7 +11518,7 @@
             "quadrant": ""
           },
           "type": "4",
-          "question": "흑과 백 중 누가 잘 둔 포석일까요? 골라보세요.",
+          "question": "흑과 백 중 누가 잘 둔 포석일까요?",
           "hint": "줄바둑은 집을 튼튼하게 만들 수 있지만, 집도 작고 상대방에게 집 짓기 좋은 곳을 모두 빼앗기게 됩니다. 따라서 줄바둑을 두면 안 됩니다.",
           "data": ";W[gc];W[jc];B[dd];W[md];W[pd];B[de];B[df];B[dg];W[pg];B[dh];B[di];B[dj];W[pj];B[dk];B[dl];B[dm];W[pm];B[dn];W[mp];W[pp];W[gq];W[jq]",
           "answer1": "",
@@ -11547,7 +11555,7 @@
             "quadrant": ""
           },
           "type": "4",
-          "question": "흑과 백 중 누가 잘 둔 포석일까요? 골라보세요.",
+          "question": "흑과 백 중 누가 잘 둔 포석일까요?",
           "hint": "줄바둑은 집을 튼튼하게 만들 수 있지만, 집도 작고 상대방에게 집 짓기 좋은 곳을 모두 빼앗기게 됩니다. 따라서 줄바둑을 두면 안 됩니다.",
           "data": ";W[db];W[dc];W[dd];B[md];B[pd];W[de];W[df];W[dg];B[pg];W[dh];W[di];W[bj];W[cj];B[pj];B[pm];B[dp];B[gp];B[jp];B[mp];B[pp]",
           "answer1": "",
@@ -11584,7 +11592,7 @@
             "quadrant": ""
           },
           "type": "4",
-          "question": "흑과 백 중 누가 잘 둔 포석일까요? 골라보세요.",
+          "question": "흑과 백 중 누가 잘 둔 포석일까요?",
           "hint": "줄바둑은 집을 튼튼하게 만들 수 있지만, 집도 작고 상대방에게 집 짓기 좋은 곳을 모두 빼앗기게 됩니다. 따라서 줄바둑을 두면 안 됩니다.",
           "data": ";W[hc];W[pc];W[cd];W[ed];W[ld];W[qe];W[dg];W[cj];B[qk];B[pl];W[dm];B[pm];B[pn];B[po];W[dp];B[lp];B[mp];B[np];B[op];B[pp];W[fq];B[kq]",
           "answer1": "",
@@ -11621,7 +11629,7 @@
             "quadrant": ""
           },
           "type": "4",
-          "question": "흑, 백 중 좋은 포석을 골라 보세요.",
+          "question": "흑과 백 중 누가 잘 둔 포석일까요?",
           "hint": "",
           "data": ";W[jb];W[kb];W[lb];W[mb];W[nb];W[ob];W[dc];B[ic];B[jc];B[kc];B[lc];B[mc];B[nc];B[oc];W[pc];W[qc];W[rc];W[dd];B[pd];B[qd];W[rd];B[re];B[qf];B[hj];B[pj];B[qn];B[ro];W[dp];B[pp];B[qp];W[rp];W[dq];B[iq];B[jq];B[kq];B[lq];B[mq];B[nq];B[oq];W[pq];W[qq];W[rq];W[jr];W[kr];W[lr];W[mr];W[nr];W[or]",
           "answer1": "",
