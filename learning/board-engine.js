@@ -434,10 +434,11 @@
       .then(function (res) { return res.json(); })
       .then(function (cat) {
         var releasedBook = null;
+        var stageNo = new URLSearchParams(location.search).get('stage') === '2' ? '2' : '1';
         cat.forEach(function (series) { (series.books || []).forEach(function (book) {
-          if (book.code === 'std30_pure_stage_01') releasedBook = book;
+          if (book.code === 'std30_pure_stage_0' + stageNo) releasedBook = book;
         }); });
-        if (!releasedBook) throw new Error('공개된 1단계 자료를 찾지 못했습니다.');
+        if (!releasedBook) throw new Error('공개된 ' + stageNo + '단계 자료를 찾지 못했습니다.');
         state.catalog = [{title:'바둑스쿨 30단계 학습',books:[releasedBook]}];
         populateSeries();
       })
@@ -898,7 +899,9 @@
   function checkChoiceAnswer(choiceIdx, choiceText, p) {
     if (!p) return false;
     var rawAns = String(p.answer !== undefined && p.answer !== null ? p.answer : '').trim();
-    
+        var answerNo = /^\d+$/.test(rawAns) ? Number(rawAns) : 0;
+    if (answerNo >= 1 && answerNo <= getChoiceParts(p).length) return answerNo === choiceIdx + 1;
+
     // 1) 1-based index 일치 (가장 정형화된 DB 규격: '1', '2', '3')
     if (rawAns === String(choiceIdx + 1)) return true;
 

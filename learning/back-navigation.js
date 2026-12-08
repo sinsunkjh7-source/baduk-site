@@ -6,7 +6,7 @@
       const previous=params.get('back');
       if(previous){try{const target=new URL(previous,location.origin);if(target.origin===location.origin&&target.pathname.startsWith('/learning/')&&!target.pathname.endsWith('/board.html'))return {href:target.pathname+target.search+target.hash,label:'이전에 보던 메뉴'};}catch(e){}}
       const unit=window.teacherState?.currentBook?window.teacherState.currentChapterIndex+1:Number(params.get('unit'))||1;
-      return {href:'/learning/?course=30#stage=1&unit='+unit+'&view=choose',label:'이 단원의 공부 방법 선택'};
+      return {href:'/learning/?course=30#stage='+(Number(params.get('stage'))||1)+'&unit='+unit+'&view=choose',label:'이 단원의 공부 방법 선택'};
     }
     const course=params.get('course')||(hash.has('stage')?'30':'');
     if(course==='30'){
