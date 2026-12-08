@@ -7,7 +7,7 @@
   "chapterCount": 16,
   "totalProblems": 373,
   "problemCount": 373,
-  "_buildVer": "std30-s16-v12-pure-3series-u08",
+  "_buildVer": "std30-s16-v13-pure-3series-u08b",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -6301,7 +6301,7 @@
       "bookCode": "std30_stage_03",
       "code": "std30_pure_unit_03_08",
       "chapterCode": "std30_pure_unit_03_08",
-      "title": "08. [연결] 호구 모양으로 탄력 있게 연결하기 (24제)",
+      "title": "08. 호구로 연결",
       "chapter": "08. [연결] 호구 모양으로 탄력 있게 연결하기 (24제)",
       "goal": "상대가 들어오면 즉시 단수가 되는 호랑이 입 모양 만들기",
       "problemCount": 24,
@@ -6328,9 +6328,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[on];B[oo];B[pp];B[nr];B[or];W[pn];W[qo];W[rp];W[nq];W[pq];W[qq];W[mr];T[on];T[oo];T[pp];C[nr];C[or]",
+          "data": ";B[on];W[pn];B[oo];W[qo];B[pp];W[rp];W[mq];W[nq];W[pq];W[qq];W[mr];B[nr];B[or];T[on];T[oo];T[pp];C[nr];C[or]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -6341,7 +6341,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_02",
@@ -6364,10 +6365,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[qn];B[qo];B[np];B[op];B[qq];B[qr];W[pm];W[pn];W[po];W[oq];W[pq];W[pr];T[np];T[op];C[qn];C[qo];C[qq];C[qr]",
-          "answer1": ";B[pp]",
+          "data": ";W[om];W[pm];W[on];B[pn];W[qn];W[rn];W[oo];B[po];B[qo];B[mp];B[np];W[lq];W[nq];W[oq];B[pq];W[or];B[pr];T[mp];T[np];C[pn];C[po];C[pq];C[pr];C[qo]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -6377,7 +6378,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_03",
@@ -6400,9 +6402,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[oo];B[op];B[nq];B[qq];B[rq];W[po];W[pp];W[qp];W[rp];W[qr];W[rr];T[oo];T[op];T[nq];C[qq];C[rq]",
+          "data": ";W[pn];B[oo];W[po];B[op];W[pp];W[qp];B[nq];B[qq];B[rq];W[qr];W[rr];T[oo];T[op];T[nq];C[qq];C[rq]",
           "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
@@ -6413,7 +6415,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_04",
@@ -6436,9 +6439,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[mo];B[oo];B[mp];B[op];B[nr];B[or];W[pp];W[lq];W[mq];W[oq];W[pq];T[mo];T[oo];T[mp];T[op];C[nr];C[or]",
+          "data": ";W[qn];B[mo];B[oo];W[kp];B[mp];B[op];W[pp];W[lq];W[mq];W[oq];W[pq];B[nr];B[or];W[pr];T[mo];T[oo];T[mp];T[op];C[nr];C[or]",
           "answer1": ";B[nq]",
           "answer2": "",
           "answer3": "",
@@ -6449,7 +6452,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_05",
@@ -6472,9 +6476,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[mo];B[no];B[qo];B[pp];B[qp];B[mq];B[nq];W[on];W[qn];W[oo];W[ro];W[rp];W[oq];W[pq];W[qq];T[mo];T[no];T[mq];T[nq];C[qo];C[pp];C[qp]",
+          "data": ";W[pm];W[on];B[mo];B[no];W[oo];B[qo];W[ro];B[pp];B[qp];W[rp];B[nq];W[oq];W[pq];W[qq];B[nr];T[mo];T[no];T[nq];C[qo];C[pp];C[qp];T[nr]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -6485,7 +6489,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_06",
@@ -6508,9 +6513,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[qp];B[qn];B[oo];B[op];B[qm];B[on];W[qq];W[pq];W[pp];W[pn];W[pm];W[om];T[qn];T[qp];T[qm];C[oo];C[op];C[on]",
+          "data": ";W[pk];W[ql];W[om];W[pm];B[qm];B[on];W[pn];B[qn];B[lo];B[oo];B[op];W[pp];B[qp];B[rp];W[pq];W[qq];W[rq];W[nr];T[qn];T[qp];T[qm];C[oo];C[op];C[on];T[rp];C[lo]",
           "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
@@ -6521,7 +6526,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_07",
@@ -6544,9 +6550,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[rq];B[rp];B[qo];B[op];B[qn];B[oo];W[pq];W[qr];W[rr];W[po];W[pn];W[qm];W[on];T[op];T[oo];C[qo];C[rp];C[rq];C[qn]",
+          "data": ";W[qm];W[rm];W[on];W[pn];B[qn];W[rn];B[oo];W[po];B[qo];B[ro];B[mp];B[op];B[rp];W[pq];B[rq];W[nr];W[qr];W[rr];T[op];T[oo];C[qo];C[rp];C[rq];C[qn];T[mp];C[ro]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -6557,7 +6563,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_08",
@@ -6580,9 +6587,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[rp];B[qo];B[oo];B[op];B[ro];B[np];W[qn];W[pn];W[po];W[pq];W[oq];W[rn];W[nq];T[rp];T[qo];T[ro];C[oo];C[op];C[np]",
+          "data": ";W[ql];W[rm];B[mn];W[pn];W[qn];B[rn];B[oo];W[po];B[qo];B[ro];B[mp];B[op];B[rp];W[nq];W[oq];W[pq];T[rp];T[qo];T[ro];C[oo];C[op];C[mp];C[mn];T[rn]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -6593,7 +6600,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_09",
@@ -6616,10 +6624,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[pr];B[oq];B[nq];B[po];B[oo];B[qo];W[op];W[np];W[mp];W[mq];W[qp];W[no];W[ro];T[nq];T[oq];T[pr];C[po];C[oo];C[qo]",
-          "answer1": ";B[pp]",
+          "data": ";B[qn];B[no];B[oo];B[po];W[qo];W[ro];W[kp];W[mp];W[np];W[pp];W[lq];B[mq];B[nq];W[qq];B[or];T[mq];T[nq];T[or];C[oo];C[no];C[po];C[qn]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -6629,7 +6637,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_10",
@@ -6652,9 +6661,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[qp];B[oq];B[oo];B[on];B[rp];B[or];W[qq];W[pq];W[po];W[pn];W[pm];W[rq];W[pr];T[on];T[oo];T[oq];T[or];C[qp];C[rp]",
+          "data": ";W[om];W[pm];B[on];W[pn];B[oo];W[po];B[qp];B[rp];B[oq];W[pq];W[qq];W[rq];B[or];W[pr];W[rs];T[on];T[oo];T[oq];T[or];C[qp];C[rp]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -6665,7 +6674,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_11",
@@ -6688,9 +6698,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[rq];B[ro];B[pp];B[op];B[rn];B[oo];W[pq];W[qq];W[rr];W[qo];W[qn];W[rm];W[po];T[op];T[pp];T[oo];C[rq];C[ro];C[rn]",
+          "data": ";W[ql];W[rm];W[qn];B[rn];B[oo];W[po];W[qo];B[ro];B[op];B[pp];W[pq];W[qq];B[rq];B[sq];W[nr];W[rr];T[op];T[pp];T[oo];C[rq];C[ro];C[rn];C[sq]",
           "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
@@ -6701,7 +6711,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_12",
@@ -6724,9 +6735,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[pq];B[qp];B[pn];B[on];B[rp];B[om];W[oo];W[no];W[qo];W[qn];W[qm];W[ro];W[pm];T[pq];T[qp];T[rp];C[pn];C[on];C[om]",
+          "data": ";B[ol];B[om];W[pm];W[qm];B[on];B[pn];W[qn];W[no];W[oo];W[qo];W[ro];B[qp];B[rp];W[nq];B[pq];T[pq];T[qp];T[rp];C[pn];C[on];C[om];C[ol]",
           "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
@@ -6737,7 +6748,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_13",
@@ -6760,7 +6772,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
           "data": ";B[qq];B[or];B[op];B[np];B[qp];B[no];W[pr];W[qr];W[rq];W[pp];W[po];W[qo];W[oo];T[np];T[op];T[or];T[no];C[qq];C[qp]",
           "answer1": ";B[pq]",
@@ -6796,9 +6808,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "입구자(마늘모) 연결과 호구 연결은 매우 튼튼한 연결로 상대가 두 번 두지 않는 이상 끊어지지 않습니다.",
-          "data": ";B[qq];B[pp];B[pn];B[qn];B[pq];B[on];W[ro];W[po];W[oo];W[np];W[nr];W[oq];W[nn];T[qq];T[pp];T[pq];C[qn];C[pn];C[on]",
+          "data": ";W[nn];B[on];B[pn];B[qn];W[oo];W[po];W[ro];W[np];B[pp];W[oq];B[pq];B[qq];W[or];T[qq];T[pp];T[pq];C[qn];C[pn];C[on]",
           "answer1": ";B[qo]",
           "answer2": "",
           "answer3": "",
@@ -6809,7 +6821,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_15",
@@ -6832,9 +6845,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "입구자(마늘모) 연결과 호구 연결은 매우 튼튼한 연결로 상대가 두 번 두지 않는 이상 끊어지지 않습니다.",
-          "data": ";B[rr];B[qq];B[pp];B[nq];B[mq];B[po];B[mp];W[or];W[op];W[oo];W[pn];W[rn];W[qo];W[np];T[mq];T[nq];T[mp];C[pp];C[qq];C[rr];C[po]",
+          "data": ";W[on];W[pn];W[rn];W[oo];B[po];W[qo];B[mp];W[np];W[op];B[pp];B[mq];B[nq];B[qq];B[rq];W[or];B[qr];T[mq];T[nq];T[mp];C[pp];C[qq];C[po];C[rq];C[qr]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -6845,7 +6858,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_16",
@@ -6868,9 +6882,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[rq];B[rp];B[ro];B[pn];B[pp];B[pm];B[pq];W[qp];W[qq];W[qr];W[rr];W[qn];W[qm];W[pl];W[pr];T[pn];T[pp];T[pm];T[pq];C[ro];C[rp];C[rq]",
+          "data": ";W[ol];W[pl];B[pm];W[qm];W[rm];B[pn];W[qn];B[rn];B[ro];B[np];B[pp];W[qp];B[rp];B[pq];W[qq];B[rq];W[nr];W[pr];W[qr];W[rr];T[pn];T[pp];T[pm];T[pq];C[ro];C[rp];C[rq];C[rn];T[np]",
           "answer1": ";B[qo]",
           "answer2": "",
           "answer3": "",
@@ -6881,7 +6895,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_17",
@@ -6904,9 +6919,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "갈라진 흑 돌을 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[qq];B[pq];B[nq];B[mq];B[oo];B[no];B[po];W[pp];W[qp];W[np];W[mp];W[lp];W[lq];W[mo];W[qo]",
+          "data": ";B[om];W[mo];B[no];B[oo];B[po];W[qo];W[ro];W[lp];W[mp];W[np];W[pp];W[qp];B[rp];W[lq];B[mq];B[nq];B[pq];B[qq];B[rq];W[lr];W[mr];B[nr];T[om];T[oo];T[no];T[po];C[nr];C[pq];C[rq];C[rp];C[qq];C[mq];C[nq]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -6917,7 +6932,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_18",
@@ -6940,9 +6956,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[ro];B[pn];B[oo];B[oq];B[op];B[rn];B[pm];W[qm];W[qn];W[rp];W[qp];W[pq];W[pr];W[rm];W[pl];T[pn];T[oo];T[op];T[oq];T[pm];C[ro];C[rn]",
+          "data": ";W[ol];W[pl];B[pm];W[qm];W[rm];B[pn];W[qn];B[rn];B[oo];B[ro];B[op];W[qp];B[rp];B[oq];W[pq];W[rq];B[or];W[pr];W[rs];T[pn];T[oo];T[op];T[oq];T[pm];C[ro];C[rn];T[or];C[rp]",
           "answer1": ";B[qo]",
           "answer2": "",
           "answer3": "",
@@ -6953,7 +6969,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_19",
@@ -6976,9 +6993,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "입구자(마늘모) 연결과 호구 연결은 매우 튼튼한 연결로 상대가 두 번 두지 않는 이상 끊어지지 않습니다.",
-          "data": ";B[rr];B[qq];B[pr];B[nq];B[mq];B[mp];B[mr];W[os];W[or];W[op];W[oo];W[qo];W[rp];W[np];W[nr];T[mq];T[nq];T[mp];T[mr];C[pr];C[qq];C[rr]",
+          "data": ";W[oo];W[qo];B[mp];W[np];W[op];W[rp];B[mq];B[nq];B[qq];W[rq];B[mr];W[nr];W[or];B[pr];B[rr];W[sr];W[ps];B[rs];T[mq];T[nq];T[mp];T[mr];C[pr];C[qq];C[rr];C[rs]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -6989,7 +7006,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_20",
@@ -7012,9 +7030,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[qr];B[rq];B[qo];B[po];B[pn];B[on];B[pm];W[rp];W[ro];W[qn];W[qm];W[pp];W[op];W[oo];W[nn];W[pl];T[pn];T[po];T[qo];T[on];T[pm];C[rq];C[qr]",
+          "data": ";W[pk];B[ol];W[pl];B[nm];B[pm];W[qm];W[mn];W[nn];B[on];B[pn];W[qn];W[oo];B[po];B[qo];W[ro];W[op];W[pp];W[rp];B[rq];W[or];B[qr];T[pn];T[po];T[qo];T[on];T[pm];C[rq];C[qr];T[nm];T[ol]",
           "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
@@ -7025,7 +7043,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_21",
@@ -7048,9 +7067,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "입구자(마늘모) 연결과 호구 연결은 매우 튼튼한 연결로 상대가 두 번 두지 않는 이상 끊어지지 않습니다.",
-          "data": ";B[rq];B[qp];B[pp];B[nq];B[nr];B[mp];B[qq];B[po];W[qr];W[or];W[oq];W[oo];W[pn];W[qn];W[pq];W[qo];T[pp];T[qp];T[rq];T[qq];T[po];C[nr];C[nq];C[mp]",
+          "data": ";W[pn];W[qn];W[rn];W[oo];B[po];W[qo];B[ro];B[mp];B[pp];B[qp];B[nq];W[oq];W[pq];B[qq];B[rq];B[nr];W[or];W[qr];W[rr];T[pp];T[qp];T[rq];T[qq];T[po];C[nr];C[nq];C[mp];T[ro]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -7061,7 +7080,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_22",
@@ -7084,9 +7104,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "갈라진 흑 돌을 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[qq];B[pp];B[qn];B[pn];B[on];B[nn];B[qr];W[po];W[oo];W[op];W[oq];W[ro];W[rn];W[qm];W[pm];W[no];W[pr]",
+          "data": ";B[nl];W[pm];W[qm];B[nn];B[on];B[pn];B[qn];W[rn];W[no];W[oo];W[po];W[ro];W[op];B[pp];W[oq];B[qq];W[pr];B[qr];T[pp];T[qq];T[qr];C[nl];C[nn];C[on];C[pn];C[qn]",
           "answer1": ";B[qo]",
           "answer2": "",
           "answer3": "",
@@ -7097,7 +7117,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_23",
@@ -7120,9 +7141,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "흑△와 흑○를 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[rr];B[qr];B[or];B[pp];B[qp];B[po];B[pn];B[op];W[qo];W[qn];W[rp];W[rq];W[qq];W[oq];W[nq];W[nr];W[pm];W[np];T[po];T[pp];T[qp];T[pn];T[op];C[or];C[qr];C[rr]",
+          "data": ";W[pm];B[nn];B[pn];W[qn];W[mo];B[no];B[po];W[qo];W[np];B[op];B[pp];B[qp];W[rp];W[nq];W[oq];W[qq];W[rq];W[mr];B[nr];B[or];B[qr];B[rr];B[sr];T[po];T[pp];T[qp];T[pn];T[op];C[or];C[qr];C[rr];C[nr];C[sr];T[nn];T[no]",
           "answer1": ";B[pq]",
           "answer2": "",
           "answer3": "",
@@ -7133,7 +7154,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_08_24",
@@ -7156,9 +7178,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "갈라진 흑 돌을 탄력 있는 호구 모양으로 연결해 보세요.",
+          "question": "흑△와 흑○를 호구로 연결하세요.",
           "hint": "호구를 이용하여 내 돌을 연결합니다.",
-          "data": ";B[oq];B[pr];B[qr];B[rq];B[rp];B[po];B[pn];B[on];B[qn];W[pm];W[qm];W[ro];W[qo];W[qp];W[op];W[np];W[nq];W[oo];W[rn]",
+          "data": ";W[ol];B[mm];B[om];W[pm];W[qm];B[on];B[pn];B[qn];W[rn];W[oo];B[po];W[qo];W[ro];W[np];W[op];W[qp];B[rp];W[nq];B[oq];B[rq];B[pr];B[qr];T[mm];T[om];T[on];T[pn];T[qn];T[po];C[oq];C[rp];C[rq];C[qr];C[pr]",
           "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
@@ -7169,7 +7191,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         }
       ]
     },

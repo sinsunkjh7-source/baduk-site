@@ -21884,7 +21884,7 @@
         "file": "book_std30_pure_stage_03.json",
         "title": "3단계",
         "name": "제3단계 : 양단수와 촉촉수 · 기초 접촉 행마",
-        "_buildVer": "std30-s16-v12-pure-3series-u08",
+        "_buildVer": "std30-s16-v13-pure-3series-u08b",
         "chapterCount": 16,
         "totalProblems": 373,
         "problemCount": 373,
@@ -21948,8 +21948,8 @@
           {
             "code": "std30_pure_unit_03_08",
             "chapterCode": "std30_pure_unit_03_08",
-            "title": "08. [연결] 호구 모양으로 탄력 있게 연결하기 (24제)",
-            "chapter": "08. [연결] 호구 모양으로 탄력 있게 연결하기 (24제)",
+            "title": "08. 호구로 연결",
+            "chapter": "08. 호구로 연결",
             "problemCount": 24,
             "count": 24
           },
