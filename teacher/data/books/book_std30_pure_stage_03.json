@@ -7,7 +7,7 @@
   "chapterCount": 16,
   "totalProblems": 373,
   "problemCount": 373,
-  "_buildVer": "std30-s16-v14-pure-3series-u09",
+  "_buildVer": "std30-s16-v15-pure-3series-u09b",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -7202,7 +7202,7 @@
       "bookCode": "std30_stage_03",
       "code": "std30_pure_unit_03_09",
       "chapterCode": "std30_pure_unit_03_09",
-      "title": "09. [행마] 호구 젖히기로 공방을 겸해 자세 잡기 (24제)",
+      "title": "09. 호구 젖힘",
       "chapter": "09. [행마] 호구 젖히기로 공방을 겸해 자세 잡기 (24제)",
       "goal": "접촉전에서 호구 탄력을 유지하며 상대 돌을 눌러 가기",
       "problemCount": 24,
@@ -7229,10 +7229,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[oo];B[pn];B[pp];B[qn];B[oq];W[no];W[np];W[qp];W[qo];W[pq];T[no];L[on:가];L[nn:나]",
-          "answer1": ";B[nn]",
+          "data": ";W[qm];B[qo];B[np];W[mq];W[nq];W[pq];B[qq];W[qr];T[qr];L[rq:가];L[pp:나]",
+          "answer1": ";B[pp]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -7242,7 +7242,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_09_02",
@@ -7265,10 +7267,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "호구 모양을 만들며 상대 돌을 누르는 ‘호구 젖히기’ 급소에 두어 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[pn];B[oo];B[no];B[pl];B[pp];W[qm];W[pm];W[np];W[ol];W[op];T[pm]",
-          "answer1": ";B[om]",
+          "data": ";W[pn];W[qn];W[rn];B[po];B[qo];W[ro];B[np];B[op];B[rp];W[kq];W[mq];W[nq];W[oq];B[pq];B[pr];T[pn];L[on:가];L[oo:나]",
+          "answer1": ";B[on]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -7278,7 +7280,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_03",
@@ -7301,7 +7304,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
           "data": ";B[po];B[oo];B[np];B[nq];B[pm];W[pn];W[on];W[oq];W[qm];T[on];L[nn:가];L[no:나]",
           "answer1": ";B[nn]",
@@ -7337,9 +7340,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "호구 모양을 만들며 상대 돌을 누르는 ‘호구 젖히기’ 급소에 두어 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[nq];B[np];B[oo];B[lp];B[on];B[pp];W[mq];W[mp];W[lo];W[pn];W[po];T[mp]",
+          "data": ";B[on];W[pn];B[oo];W[po];W[mp];B[np];B[pp];W[qp];W[mq];B[nq];B[pq];W[qq];T[mp];L[no:가];L[mo:나]",
           "answer1": ";B[mo]",
           "answer2": "",
           "answer3": "",
@@ -7350,7 +7353,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_09_05",
@@ -7373,9 +7378,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[pp];B[oo];B[qo];B[qn];B[on];B[no];W[pq];W[qq];W[qp];W[ro];W[pn];W[nn];T[pq];L[oq:가];L[op:나]",
+          "data": ";W[nm];W[om];W[nn];B[on];W[pn];B[qn];B[rn];B[no];B[oo];B[qo];W[ro];B[pp];W[qp];W[pq];W[qq];T[pq];L[oq:가];L[op:나]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -7386,7 +7391,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_06",
@@ -7409,9 +7415,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[pp];B[oq];B[po];B[oo];B[nq];W[qp];W[qo];W[qn];W[no];W[np];T[qp];L[pq:가];L[qq:나]",
+          "data": ";B[on];W[qn];W[no];B[oo];W[qo];W[lp];W[np];B[pp];W[qp];W[mq];B[nq];B[oq];T[qp];L[pq:가];L[qq:나]",
           "answer1": ";B[qq]",
           "answer2": "",
           "answer3": "",
@@ -7422,7 +7428,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_07",
@@ -7445,9 +7452,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[op];B[no];B[mp];B[mq];B[nm];B[kp];W[nn];W[oo];W[po];W[qp];W[lq];W[om];W[kq];T[nn];L[mn:가];L[mo:나]",
+          "data": ";W[om];W[nn];B[no];W[oo];W[po];B[kp];B[lp];B[mp];B[op];W[qp];W[kq];W[lq];B[mq];B[pq];W[qq];T[nn];L[mn:가];L[mo:나]",
           "answer1": ";B[mn]",
           "answer2": "",
           "answer3": "",
@@ -7458,7 +7465,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_08",
@@ -7481,9 +7489,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "호구 모양을 만들며 상대 돌을 누르는 ‘호구 젖히기’ 급소에 두어 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[pp];B[po];B[oq];B[ro];B[np];B[rp];W[qp];W[qo];W[qn];W[rn];W[no];W[rq];T[qp]",
+          "data": ";W[qk];W[qn];B[po];W[qo];B[pp];W[qp];B[oq];T[qp];L[pq:가];L[qq:나]",
           "answer1": ";B[qq]",
           "answer2": "",
           "answer3": "",
@@ -7494,7 +7502,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_09",
@@ -7517,9 +7526,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[op];B[no];B[mp];B[oq];B[lp];W[oo];W[po];W[qp];W[nn];W[pq];W[kp];T[nn];L[mn:가];L[mo:나]",
+          "data": ";W[nn];B[no];W[oo];W[po];W[kp];B[lp];B[mp];B[op];W[qp];W[kq];B[oq];W[pq];W[pr];T[nn];L[mn:가];L[mo:나]",
           "answer1": ";B[mn]",
           "answer2": "",
           "answer3": "",
@@ -7530,7 +7539,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_10",
@@ -7553,10 +7563,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[qp];B[po];B[op];B[oq];B[mp];B[qq];W[qo];W[qn];W[pn];W[nq];W[mq];W[pq];T[pn];L[oo:가];L[on:나]",
-          "answer1": ";B[on]",
+          "data": ";B[ro];W[pp];B[qp];W[pq];W[qq];B[rq];W[rr];B[sr];W[rs];T[pp];L[po:가];L[qo:나]",
+          "answer1": ";B[po]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -7566,7 +7576,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_09_11",
@@ -7589,10 +7601,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[pp];B[oq];B[po];B[ro];B[np];B[rp];W[qp];W[qo];W[qn];W[rn];W[nq];W[rq];T[qp];L[pq:가];L[qq:나]",
-          "answer1": ";B[qq]",
+          "data": ";B[no];B[po];W[mp];B[np];B[pp];W[mq];W[nq];B[oq];W[or];T[or];L[pr:가];L[pq:나]",
+          "answer1": ";B[pr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -7602,7 +7614,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_09_12",
@@ -7625,9 +7639,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[op];B[no];B[mp];B[pp];B[nq];W[nn];W[oo];W[po];W[qp];W[pq];W[mq];T[nn];L[mo:가];L[mn:나]",
+          "data": ";W[nn];B[no];W[oo];W[po];B[mp];B[op];B[pp];W[qp];W[lq];W[mq];B[nq];B[oq];W[pq];W[qq];T[nn];L[mo:가];L[mn:나]",
           "answer1": ";B[mn]",
           "answer2": "",
           "answer3": "",
@@ -7638,7 +7652,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_13",
@@ -7661,9 +7676,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "호구 모양을 만들며 상대 돌을 누르는 ‘호구 젖히기’ 급소에 두어 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[op];B[no];B[mp];B[pp];B[nm];B[lp];W[nn];W[oo];W[po];W[qp];W[pq];W[nl];W[kp];T[nn]",
+          "data": ";W[nn];B[no];W[oo];W[po];W[kp];B[lp];B[mp];B[op];B[pp];W[qp];B[oq];W[pq];W[qq];T[nn];L[mn:가];L[mo:나]",
           "answer1": ";B[mn]",
           "answer2": "",
           "answer3": "",
@@ -7674,7 +7689,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_14",
@@ -7697,9 +7713,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "호구 모양을 만들며 상대 돌을 누르는 ‘호구 젖히기’ 급소에 두어 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[or];B[nq];B[mr];B[no];B[pq];W[oq];W[op];W[np];W[nn];W[pp];T[np]",
+          "data": ";W[np];W[op];W[pp];B[nq];W[oq];B[pq];W[qq];B[mr];B[or];B[pr];W[qr];T[np];L[mp:가];L[mq:나]",
           "answer1": ";B[mp]",
           "answer2": "",
           "answer3": "",
@@ -7710,7 +7726,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_15",
@@ -7733,9 +7750,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[qr];B[qq];B[pp];B[oq];B[pn];B[mq];W[rq];W[qp];W[qo];W[po];W[on];W[lq];T[po];L[oo:가];L[op:나]",
+          "data": ";W[po];W[qo];B[pp];W[qp];B[lq];B[oq];B[qq];W[rq];B[qr];W[rr];T[po];L[oo:가];L[op:나]",
           "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",
@@ -7746,7 +7763,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_16",
@@ -7769,9 +7787,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[qr];B[qq];B[pp];B[oq];B[nq];B[mq];W[po];W[qo];W[qp];W[rq];W[nr];W[mr];T[po];L[op:가];L[oo:나]",
+          "data": ";W[po];W[qo];B[lp];B[pp];W[qp];W[kq];W[lq];B[mq];B[nq];B[oq];B[qq];W[rq];W[mr];W[nr];B[qr];T[po];L[op:가];L[oo:나]",
           "answer1": ";B[oo]",
           "answer2": "",
           "answer3": "",
@@ -7782,7 +7800,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_09_17",
@@ -7805,9 +7825,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[pp];B[oo];B[qo];B[qn];B[on];B[mo];W[ro];W[qp];W[qq];W[pq];W[pn];W[lo];T[pq];L[op:가];L[oq:나]",
+          "data": ";B[on];W[pn];B[qn];B[rn];W[lo];B[mo];B[oo];B[qo];W[ro];B[pp];W[qp];W[pq];W[qq];T[pq];L[op:가];L[oq:나]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -7818,7 +7838,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_18",
@@ -7841,9 +7862,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[pp];B[oo];B[qo];B[qn];B[pn];B[no];W[pq];W[qq];W[qp];W[ro];W[on];W[nn];T[pq];L[oq:가];L[op:나]",
+          "data": ";W[nn];W[on];B[pn];B[qn];B[rn];B[no];B[oo];B[qo];W[ro];B[pp];W[qp];W[sp];W[pq];W[qq];T[pq];L[oq:가];L[op:나]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -7854,7 +7875,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_19",
@@ -7877,10 +7899,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "호구 모양을 만들며 상대 돌을 누르는 ‘호구 젖히기’ 급소에 두어 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[qr];B[qq];B[pp];B[oq];B[nq];B[mq];W[qp];W[qo];W[po];W[rq];W[nr];W[lq];T[po]",
-          "answer1": ";B[oo]",
+          "data": ";W[qm];W[pn];B[no];B[po];W[qo];W[lp];B[pp];W[qp];W[lq];B[mq];B[nq];B[oq];B[qq];W[rq];W[mr];W[nr];B[or];B[qr];W[rr];T[pn];L[on:가];L[oo:나]",
+          "answer1": ";B[on]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -7890,7 +7912,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_09_20",
@@ -7913,9 +7937,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "호구 모양을 만들며 상대 돌을 누르는 ‘호구 젖히기’ 급소에 두어 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[pp];B[oq];B[nq];B[oo];B[on];B[op];W[or];W[pq];W[qq];W[qp];W[om];W[np];T[qp]",
+          "data": ";W[om];W[pm];B[on];B[oo];B[pp];W[qp];B[mq];B[nq];B[oq];W[pq];W[qq];W[nr];W[or];T[qp];L[po:가];L[qo:나]",
           "answer1": ";B[qo]",
           "answer2": "",
           "answer3": "",
@@ -7926,7 +7950,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_21",
@@ -7949,9 +7974,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[pq];B[op];B[nq];B[no];B[mp];B[lp];B[lq];W[oo];W[nn];W[pn];W[pp];W[kp];W[kq];T[nn];L[mn:가];L[mo:나]",
+          "data": ";W[nn];W[pn];B[no];W[oo];W[kp];B[lp];B[mp];B[op];W[pp];W[qp];W[kq];B[lq];B[nq];B[oq];B[pq];W[qq];W[pr];T[nn];L[mn:가];L[mo:나]",
           "answer1": ";B[mn]",
           "answer2": "",
           "answer3": "",
@@ -7962,7 +7987,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_22",
@@ -7985,10 +8011,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "호구 모양을 만들며 상대 돌을 누르는 ‘호구 젖히기’ 급소에 두어 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[qp];B[po];B[qn];B[on];B[pm];B[ql];B[mn];B[pl];W[oo];W[np];W[pp];W[nn];W[qk];W[mo];W[pk];T[nn]",
-          "answer1": ";B[nm]",
+          "data": ";W[pl];W[ql];B[pm];B[qm];B[pn];W[no];B[oo];B[qo];W[mp];W[op];B[pp];B[qp];W[nq];W[pq];B[qq];W[rq];W[pr];W[qr];T[no];L[on:가];L[nn:나]",
+          "answer1": ";B[nn]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -7998,7 +8024,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_23",
@@ -8021,9 +8048,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "가, 나 중 호구 탄력을 유지하며 누르는 ‘호구 젖히기’ 자리를 골라 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[pr];B[pq];B[pp];B[oo];B[np];B[om];B[lp];B[nq];W[on];W[pn];W[po];W[qp];W[qq];W[pm];W[kp];W[oq];T[on];L[nn:가];L[no:나]",
+          "data": ";W[on];W[pn];W[ko];B[oo];W[po];W[kp];B[lp];B[np];B[pp];W[qp];B[nq];W[oq];B[pq];W[qq];B[pr];W[qr];T[on];L[nn:가];L[no:나]",
           "answer1": ";B[nn]",
           "answer2": "",
           "answer3": "",
@@ -8034,7 +8061,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_09_24",
@@ -8057,9 +8085,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "호구 모양을 만들며 상대 돌을 누르는 ‘호구 젖히기’ 급소에 두어 보세요.",
+          "question": "백△로 둔 장면입니다. 호구 젖히기를 해 보세요.",
           "hint": "",
-          "data": ";B[rp];B[qp];B[pp];B[oo];B[pn];B[qn];B[pl];W[no];W[np];W[op];W[pq];W[qq];W[qm];W[ql];T[no]",
+          "data": ";B[pn];B[qn];W[no];B[oo];W[np];W[op];B[pp];B[qp];B[rp];W[pq];W[qq];W[rq];T[no];L[on:가];L[nn:나]",
           "answer1": ";B[nn]",
           "answer2": "",
           "answer3": "",
@@ -8070,7 +8098,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         }
       ]
     },
