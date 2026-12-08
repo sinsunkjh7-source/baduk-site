@@ -7,7 +7,7 @@
   "chapterCount": 16,
   "totalProblems": 373,
   "problemCount": 373,
-  "_buildVer": "std30-s16-v7-pure-3series-u03b",
+  "_buildVer": "std30-s16-v8-pure-3series-u06",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -4403,8 +4403,8 @@
       "bookCode": "std30_stage_03",
       "code": "std30_pure_unit_03_06",
       "chapterCode": "std30_pure_unit_03_06",
-      "title": "06. [기법] 1선 촉촉수의 원리 체득하기 (24제)",
-      "chapter": "06. [기법] 1선 촉촉수의 원리 체득하기 (24제)",
+      "title": "06. 1선 촉촉수(연단수)",
+      "chapter": "06. 1선 촉촉수(연단수)",
       "goal": "상대가 1선에 이어도 연달아 단수가 되어 잡히는 구조 이해",
       "problemCount": 24,
       "problemsCount": 24,
@@ -4431,11 +4431,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[ss];W[rr];W[qs];W[pr];W[pq];B[qr];B[qq];B[rq];B[sq];T[rr];T[ss]",
+          "data": ";B[oo];W[np];B[op];W[oq];B[pq];B[qq];B[rq];B[sq];W[nr];W[pr];B[qr];W[rr];W[qs];W[ss];T[rr];T[ss]",
           "answer1": ";B[sr];W[rs];B[ps]",
-          "answer2": "",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -4445,7 +4444,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_02",
@@ -4469,9 +4469,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수는 상대방의 돌을 단수쳤을 때 이어도 계속 단수가 되는 모양을 말합니다.",
-          "data": ";W[qr];W[qq];W[qp];W[ps];W[or];W[nr];B[pq];B[oq];B[nq];B[mr];B[ns];T[nr];T[or]",
+          "data": ";B[op];B[pp];W[qp];W[lq];B[mq];B[nq];W[oq];B[pq];W[qq];B[lr];W[mr];W[nr];W[or];W[qr];B[ms];B[ns];W[ps];T[nr];T[or];T[mr];T[oq]",
           "answer1": ";B[pr];W[os];B[qs]",
           "answer2": "",
           "answer3": "",
@@ -4483,7 +4483,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_03",
@@ -4507,9 +4508,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수는 상대방의 돌을 단수쳤을 때 이어도 계속 단수가 되는 모양을 말합니다.",
-          "data": ";W[rs];W[qs];W[ps];W[sr];W[rq];W[qp];B[qr];B[pr];B[or];B[os];B[op];T[ps];T[qs];T[rs]",
+          "data": ";W[qn];W[po];B[op];B[pp];W[qp];W[rp];W[pq];B[qq];W[rq];B[nr];B[or];B[pr];B[qr];W[sr];B[ns];W[os];W[ps];W[qs];W[rs];T[ps];T[qs];T[rs];T[os]",
           "answer1": ";B[rr];W[ss];B[sq]",
           "answer2": "",
           "answer3": "",
@@ -4521,7 +4522,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_04",
@@ -4545,10 +4547,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[ss];W[rs];W[rr];W[sq];W[rp];W[qp];W[pp];B[qr];B[qq];B[rq];B[oq];B[nr];T[rr];T[rs];T[ss]",
-          "answer1": ";B[qs];W[sr];B[sp]",
+          "data": ";W[qo];W[ro];B[np];W[op];W[pp];B[qp];B[rp];W[sp];B[oq];B[qq];W[rq];B[nr];B[qr];W[rr];B[rs]",
+          "answer1": ";B[sr];W[sq];B[so]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4559,7 +4561,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_05",
@@ -4583,10 +4586,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수는 상대방의 돌을 단수쳤을 때 이어도 계속 단수가 되는 모양을 말합니다.",
-          "data": ";W[ss];W[rs];W[rr];W[sq];W[rp];W[qp];W[pp];B[qr];B[pq];B[qq];B[rq];B[nq];T[rr];T[rs];T[ss]",
-          "answer1": ";B[qs];W[sr];B[sp]",
+          "data": ";W[qn];W[ro];W[np];W[op];W[pp];W[qp];B[rp];W[sp];B[nq];W[oq];B[pq];B[qq];B[rq];W[sq];B[mr];B[or];B[pr];B[qr];W[rr];W[qs];W[rs];W[ss];T[rr];T[rs];T[ss];T[qs]",
+          "answer1": ";B[ps];W[sr];B[so]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4597,7 +4600,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_06",
@@ -4621,10 +4625,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[ss];W[rr];W[rq];W[qs];W[pr];W[pq];W[pp];B[qq];B[qr];B[qp];B[rp];B[sp];B[sq];T[ss];T[rr];T[rq]",
-          "answer1": ";B[sr];W[rs];B[ps]",
+          "data": ";B[on];B[qn];W[no];W[oo];B[po];W[pp];B[qp];B[rp];B[sp];W[nq];W[pq];B[qq];W[rq];B[sq];W[or];B[pr];B[qr];W[rr];W[ps];W[qs];W[ss];T[ss];T[rr];T[rq]",
+          "answer1": ";B[sr];W[rs];B[os]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4635,7 +4639,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_07",
@@ -4659,10 +4664,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[qs];W[pr];W[or];W[os];W[rr];W[rq];W[qp];W[ro];B[qr];B[qq];B[pq];B[oq];B[nq];B[nr];T[os];T[or];T[pr]",
-          "answer1": ";B[ns];W[ps];B[rs]",
+          "data": ";B[om];W[qn];W[lo];B[oo];W[ro];B[np];W[qp];W[mq];W[nq];B[oq];B[pq];B[qq];W[rq];W[sq];W[lr];B[nr];W[or];W[pr];B[qr];B[rr];W[sr];W[os];W[qs];W[rs];T[os];T[or];T[pr]",
+          "answer1": ";B[ns];W[ps];B[ss]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4673,7 +4678,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_08",
@@ -4697,10 +4703,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[ss];W[sr];W[rr];W[qs];W[pr];W[pq];W[qp];W[qo];B[nq];B[op];B[pp];B[qr];B[qq];B[rq];T[rr];T[sr];T[ss]",
-          "answer1": ";B[sq];W[rs];B[ps]",
+          "data": ";W[po];W[ro];B[np];B[op];W[pp];W[rp];B[kq];B[mq];W[oq];B[pq];B[qq];B[rq];B[sq];B[lr];W[mr];W[nr];W[or];B[pr];W[qr];W[rr];B[sr];W[ps];W[rs];T[qr];T[rr];T[rs]",
+          "answer1": ";B[ss];W[qs];B[os]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4711,7 +4717,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_09",
@@ -4735,11 +4742,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[sr];W[ss];W[rs];W[rr];W[rq];W[sp];W[ro];W[qo];W[po];B[qr];B[qq];B[qp];B[rp];B[nq];T[rs];T[ss];T[sr];T[rr];T[rq]",
-          "answer1": ";B[qs];W[sq];B[so]",
-          "answer2": "",
+          "data": ";B[ol];W[pl];W[rl];B[om];W[pm];B[pn];W[qn];W[rn];B[po];B[qo];B[ro];W[so];B[np];B[pp];W[qp];W[rp];W[mq];W[pq];B[qq];W[rq];W[sq];W[or];B[qr];W[rr];W[sr];B[qs];B[rs];T[rr];T[sr];T[sq];T[rq];T[rp];T[qp]",
+          "answer1": ";B[ss];W[sp];B[sn]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -4749,7 +4755,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_10",
@@ -4773,9 +4780,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[qs];W[qr];W[pr];W[pq];W[os];W[nr];W[nq];W[np];B[or];B[oq];B[op];B[pp];B[qq];B[rq];B[rr];T[qs];T[qr];T[pr];T[pq]",
+          "data": ";B[oo];B[po];B[ro];W[np];B[op];W[pp];B[qp];W[nq];B[oq];W[pq];B[qq];W[nr];B[or];W[pr];W[qr];B[rr];W[os];W[qs];T[qs];T[qr];T[pr];T[pq];T[pp]",
           "answer1": ";B[rs];W[ps];B[ns]",
           "answer2": "",
           "answer3": "",
@@ -4787,7 +4794,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_11",
@@ -4811,10 +4819,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[qs];W[rq];W[rr];W[qp];W[ro];W[pr];W[or];W[nr];W[os];B[mr];B[ms];B[nq];B[oq];B[qq];B[pq];B[qr];T[nr];T[or];T[pr];T[os]",
-          "answer1": ";B[ns];W[ps];B[rs]",
+          "data": ";W[ro];W[mp];W[np];W[qp];B[lq];W[mq];B[nq];B[oq];B[pq];B[qq];W[rq];B[kr];B[mr];W[nr];W[or];W[pr];B[qr];W[rr];B[ms];W[os];W[qs];T[nr];T[or];T[pr];T[os]",
+          "answer1": ";B[ns];W[pp];B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4825,7 +4833,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_12",
@@ -4849,9 +4858,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[pq];W[qp];W[op];W[po];W[on];W[no];W[mo];B[np];B[nq];B[oq];B[pr];B[rq];B[rp];B[qo];B[qn];B[pn];T[pq];T[qp]",
+          "data": ";W[pl];W[om];B[pm];B[qm];W[on];B[pn];W[qn];W[mo];W[no];W[po];B[qo];B[ro];W[mp];B[np];W[op];W[qp];B[rp];W[mq];B[nq];B[oq];W[pq];B[rq];W[mr];B[pr];T[pq];T[qp]",
           "answer1": ";B[qq];W[pp];B[oo]",
           "answer2": "",
           "answer3": "",
@@ -4863,7 +4872,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_13",
@@ -4887,9 +4897,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[pp];W[po];W[oq];W[np];W[nr];W[mq];W[lq];B[or];B[pr];B[pq];B[qp];B[qo];B[pn];B[no];B[mo];B[mp];T[pp];T[po]",
+          "data": ";W[pl];W[om];W[on];B[pn];B[mo];B[no];W[po];B[qo];B[mp];W[np];W[pp];B[qp];W[lq];W[mq];W[oq];B[pq];W[qq];W[rq];W[nr];B[or];B[pr];W[qr];T[pp];T[po]",
           "answer1": ";B[oo];W[op];B[nq]",
           "answer2": "",
           "answer3": "",
@@ -4901,7 +4911,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_14",
@@ -4925,10 +4936,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[qq];W[qp];W[po];W[op];W[no];W[on];W[om];B[pn];B[qn];B[qo];B[rp];B[rq];B[qr];B[oq];B[np];B[mp];T[qq];T[qp]",
-          "answer1": ";B[pq];W[pp];B[oo]",
+          "data": ";W[nm];W[nn];B[on];B[pn];W[mo];W[oo];B[po];B[lp];B[mp];W[np];W[pp];B[qp];W[mq];B[nq];W[pq];B[qq];B[pr];B[qr];T[pq];T[pp]",
+          "answer1": ";B[oq];W[op];B[no]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4939,7 +4950,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_15",
@@ -4963,10 +4975,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[qs];W[rr];W[rq];W[rp];W[pr];W[or];W[os];W[nq];W[np];W[op];B[oq];B[pq];B[qq];B[qr];B[nr];B[mr];B[lq];T[os];T[or];T[pr]",
-          "answer1": ";B[ns];W[ps];B[rs]",
+          "data": ";W[ro];W[np];W[qp];B[lq];W[nq];B[oq];B[pq];B[qq];W[rq];W[sq];B[mr];B[nr];W[or];W[pr];B[qr];B[rr];W[sr];W[ns];W[os];W[qs];W[rs];T[os];T[or];T[pr];T[ns]",
+          "answer1": ";B[ms];W[pp];B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -4977,7 +4989,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_16",
@@ -5001,11 +5014,11 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수는 상대방의 돌을 단수쳤을 때 이어도 계속 단수가 되는 모양을 말합니다.",
-          "data": ";W[rs];W[qs];W[ps];W[os];W[sr];W[sq];W[rq];W[qp];W[pp];W[ro];B[rp];B[qq];B[rr];B[qr];B[pr];B[or];B[nr];T[os];T[ps];T[qs];T[rs]",
-          "answer1": ";B[ns];W[ss];B[sp]",
-          "answer2": ";B[ns];W[ss];B[so]",
+          "data": ";W[qo];W[ro];W[op];W[pp];B[qp];B[rp];B[pq];W[qq];W[rq];B[sq];B[mr];B[nr];B[or];B[pr];B[qr];W[rr];W[ms];W[ns];W[os];W[ps];W[qs];W[ss];T[ns];T[os];T[ps];T[qs];T[ms]",
+          "answer1": ";B[ls];W[rs];B[sr]",
+          "answer2": ";B[ms];W[rs];B[ro]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -5015,7 +5028,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_17",
@@ -5039,10 +5053,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수는 상대방의 돌을 단수쳤을 때 이어도 계속 단수가 되는 모양을 말합니다.",
-          "data": ";W[qr];W[qq];W[qo];W[ps];W[or];W[nr];W[mr];W[ns];W[lq];W[kq];B[lr];B[ls];B[ms];B[mq];B[nq];B[oq];B[pq];T[mr];T[nr];T[or];T[ns]",
-          "answer1": ";B[pr];W[os];B[qs]",
+          "data": ";W[lo];W[mp];W[pp];W[qp];W[kq];W[lq];B[mq];B[nq];B[oq];B[pq];B[qq];W[rq];B[lr];W[mr];W[nr];W[pr];B[qr];W[rr];B[ls];B[ms];W[ns];W[os];W[qs];T[mr];T[nr];T[ns];T[pr];T[os]",
+          "answer1": ";B[or];W[rs];B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5053,7 +5067,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_18",
@@ -5077,10 +5092,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[qs];W[rr];W[rq];W[qp];W[oo];W[np];W[nq];W[or];W[pr];W[ns];W[os];B[mq];B[mr];B[nr];B[oq];B[pq];B[qq];B[qr];T[ns];T[os];T[or];T[pr]",
-          "answer1": ";B[ms];W[ps];B[rs]",
+          "data": ";W[oo];W[ro];W[np];W[qp];B[mq];W[nq];B[oq];B[pq];B[qq];W[rq];B[mr];B[nr];W[or];W[pr];B[qr];W[rr];W[ms];W[ns];W[os];W[qs];W[ss];T[ns];T[os];T[or];T[pr];T[ms]",
+          "answer1": ";B[ls];W[ps];B[rs]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5091,7 +5106,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_19",
@@ -5115,10 +5131,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수는 상대방의 돌을 단수쳤을 때 이어도 계속 단수가 되는 모양을 말합니다.",
-          "data": ";W[rr];W[qq];W[qp];W[pr];W[or];W[nr];W[os];W[ms];W[ls];W[lr];B[kr];B[lq];B[mr];B[mq];B[nq];B[oq];B[pq];B[qr];T[lr];T[ls];T[ms]",
-          "answer1": ";B[ks];W[ns];B[ps]",
+          "data": ";W[qo];W[pp];W[kq];B[lq];B[mq];B[nq];B[oq];B[pq];W[qq];W[rq];B[kr];W[lr];W[nr];W[or];W[pr];B[qr];B[rr];W[sr];B[ks];W[ls];W[ms];W[os];W[qs];T[lr];T[ls];T[ms]",
+          "answer1": ";B[mr];W[ns];B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5129,7 +5145,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_20",
@@ -5153,10 +5170,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수는 상대방의 돌을 단수쳤을 때 이어도 계속 단수가 되는 모양을 말합니다.",
-          "data": ";B[qr];B[pr];B[oq];B[nq];B[mq];B[lr];B[ls];W[mr];W[nr];W[or];W[ns];W[ps];W[lq];W[kq];W[mp];W[oo];W[pq];W[qq];T[mr];T[nr];T[or];T[ns]",
-          "answer1": ";B[ms];W[rr];B[os]",
+          "data": ";W[oo];W[mp];W[pp];W[rp];B[jq];W[kq];W[lq];B[mq];B[nq];B[oq];W[pq];B[qq];B[jr];B[kr];B[lr];W[mr];W[nr];W[or];B[pr];B[qr];W[rr];B[ls];W[ns];W[ps];W[qs];T[mr];T[nr];T[or];T[ns]",
+          "answer1": ";B[ms];W[os];B[rs]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5167,7 +5184,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_21",
@@ -5191,10 +5209,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수(이어도 단수), 상대가 단수된 곳을 이어도 단수가 되어 있는 모양",
-          "data": ";W[ss];W[rr];W[rs];W[sq];W[rp];W[qp];W[pp];W[op];W[np];W[mq];W[lq];W[lr];B[mr];B[nr];B[nq];B[oq];B[pq];B[qq];B[rq];B[qr];T[rr];T[rs];T[ss]",
-          "answer1": ";B[qs];W[sr];B[sp]",
+          "data": ";W[lp];W[np];W[op];W[pp];W[qp];W[rp];W[mq];B[nq];B[oq];B[pq];B[qq];B[rq];W[sq];W[lr];B[mr];B[nr];B[qr];W[rr];W[ms];B[os];W[ps];W[qs];W[rs];W[ss];T[rr];T[rs];T[ss];T[ps];T[qs]",
+          "answer1": ";B[pr];W[sp];B[sr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5205,7 +5223,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_22",
@@ -5229,9 +5248,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수는 상대방의 돌을 단수쳤을 때 이어도 계속 단수가 되는 모양을 말합니다.",
-          "data": ";B[qs];B[qr];B[qq];B[pp];B[op];B[oq];B[nq];B[mq];B[lr];W[rq];W[qp];W[qo];W[pq];W[pr];W[ps];W[os];W[nr];W[mr];W[ms];W[lq];W[lp];W[kr];T[os];T[ps];T[pr];T[pq]",
+          "data": ";B[mo];W[qo];W[lp];B[mp];B[op];B[pp];W[qp];W[kq];B[lq];W[mq];B[nq];B[oq];W[pq];B[qq];W[rq];W[kr];B[lr];W[mr];W[nr];W[pr];B[qr];W[ms];W[os];W[ps];B[qs];T[os];T[ps];T[pr];T[pq]",
           "answer1": ";B[or];W[ns];B[ls]",
           "answer2": "",
           "answer3": "",
@@ -5243,7 +5262,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_23",
@@ -5267,10 +5287,10 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수는 상대방의 돌을 단수쳤을 때 이어도 계속 단수가 되는 모양을 말합니다.",
-          "data": ";W[sr];W[rr];W[rs];W[qr];W[qq];W[ps];W[os];W[or];W[oq];W[np];W[mp];W[mq];B[nq];B[nr];B[op];B[pp];B[qp];B[pq];B[pr];B[rp];B[rq];B[sq];T[oq];T[or];T[os];T[ps]",
-          "answer1": ";B[ns];W[mr];B[qs]",
+          "data": ";B[rn];W[no];W[oo];B[po];B[qo];W[np];B[op];B[pp];W[qp];B[rp];W[kq];W[lq];W[mq];B[nq];W[oq];B[pq];W[qq];B[rq];B[sq];W[kr];B[lr];B[mr];B[nr];W[or];B[pr];W[qr];W[rr];W[sr];W[os];W[ps];W[rs];T[oq];T[or];T[os];T[ps]",
+          "answer1": ";B[ns];W[ls];B[qs]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -5281,7 +5301,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         },
         {
           "code": "std16_03_06_24",
@@ -5305,9 +5326,9 @@
             "answerMode": "sequence"
           },
           "type": "3",
-          "question": "백이 1선에 이어도 연달아 단수가 되는 ‘1선 촉촉수’로 백△를 잡아 보세요. (3수 수순)",
+          "question": "촉촉수(연단수)를 이용하여 백△를 잡아보세요.",
           "hint": "촉촉수는 상대방의 돌을 단수쳤을 때 이어도 계속 단수가 되는 모양을 말합니다.",
-          "data": ";B[rs];B[rr];B[rq];B[qq];B[pp];B[op];B[oq];B[np];B[mp];B[mq];B[mr];W[nq];W[nr];W[ns];W[os];W[pq];W[pr];W[qr];W[qs];W[qp];W[rp];W[sq];W[qn];T[pq];T[pr];T[qr];T[qs]",
+          "data": ";W[mo];W[no];W[qo];W[ro];W[mp];B[np];B[op];B[pp];W[qp];B[rp];W[sp];W[lq];B[mq];W[nq];B[oq];W[pq];B[qq];B[rq];W[sq];W[lr];B[mr];W[nr];W[pr];W[qr];B[rr];W[ns];W[os];W[qs];B[rs];T[pq];T[pr];T[qr];T[qs]",
           "answer1": ";B[or];W[sr];B[ps]",
           "answer2": "",
           "answer3": "",
@@ -5319,7 +5340,8 @@
           "size": "4",
           "start": "B",
           "quadrant": "BR",
-          "answerMode": "sequence"
+          "answerMode": "sequence",
+          "is_modified": true
         }
       ]
     },
