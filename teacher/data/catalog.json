@@ -21748,7 +21748,7 @@
         "file": "book_std30_pure_stage_02.json",
         "title": "2단계",
         "name": "제2단계 : 연결과 끊음의 원리 · 단수 몰기 기초",
-        "_buildVer": "std30-s16-v19-pure-3series-u15",
+        "_buildVer": "std30-s16-v20-pure-3series-u13",
         "chapterCount": 15,
         "totalProblems": 334,
         "problemCount": 334,
@@ -21852,8 +21852,8 @@
           {
             "code": "std30_pure_unit_02_13",
             "chapterCode": "std30_pure_unit_02_13",
-            "title": "13. [포석] 귀·변·중앙의 집 짓기 효율 비교 (22제)",
-            "chapter": "13. [포석] 귀·변·중앙의 집 짓기 효율 비교 (22제)",
+            "title": "13. 포석 - 귀, 변, 중앙",
+            "chapter": "13. 포석 - 귀, 변, 중앙",
             "problemCount": 22,
             "count": 22
           },
