@@ -21883,7 +21883,7 @@
         "file": "book_std30_pure_stage_03.json",
         "title": "3단계",
         "name": "제3단계 : 양단수와 촉촉수 · 기초 접촉 행마",
-        "_buildVer": "std30-s16-v9-pure-3series-u06b",
+        "_buildVer": "std30-s16-v10-pure-3series-u07",
         "chapterCount": 16,
         "totalProblems": 373,
         "problemCount": 373,
@@ -21939,8 +21939,8 @@
           {
             "code": "std30_pure_unit_03_07",
             "chapterCode": "std30_pure_unit_03_07",
-            "title": "07. [기법] 중앙 촉촉수로 뭉친 돌 포획하기 (24제)",
-            "chapter": "07. [기법] 중앙 촉촉수로 뭉친 돌 포획하기 (24제)",
+            "title": "07. 중앙 촉촉수(연단수)",
+            "chapter": "07. 중앙 촉촉수(연단수)",
             "problemCount": 24,
             "count": 24
           },
