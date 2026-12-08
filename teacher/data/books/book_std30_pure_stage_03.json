@@ -7,7 +7,7 @@
   "chapterCount": 16,
   "totalProblems": 374,
   "problemCount": 374,
-  "_buildVer": "std30-s16-v5-pure-3series-u02b",
+  "_buildVer": "std30-s16-v6-pure-3series-u03",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -1828,8 +1828,8 @@
       "bookCode": "std30_stage_03",
       "code": "std30_pure_unit_03_03",
       "chapterCode": "std30_pure_unit_03_03",
-      "title": "03. [수비] 양단수 노림을 미리 읽고 약점 지키기 (24제)",
-      "chapter": "03. [수비] 양단수 노림을 미리 읽고 약점 지키기 (24제)",
+      "title": "03. 양단수 약점 지키기",
+      "chapter": "03. 양단수 약점 지키기",
       "goal": "상대에게 치명적인 양단수를 허용하기 전에 보강하기",
       "problemCount": 24,
       "problemsCount": 24,
@@ -1855,9 +1855,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
-          "data": ";B[pq];B[op];W[oo];W[pp];W[qp];W[qq];T[op];C[pq]",
+          "data": ";W[oo];W[qo];B[op];W[pp];B[pq];W[qq];T[op];C[pq]",
           "answer1": ";B[oq]",
           "answer2": "",
           "answer3": "",
@@ -1868,7 +1868,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_03_02",
@@ -1891,9 +1892,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
-          "data": ";B[pp];B[oq];B[nr];W[ps];W[or];W[pq];W[qq];W[qp];T[oq];C[pp]",
+          "data": ";B[qo];B[ro];B[pp];W[qp];B[oq];W[pq];W[qq];W[or];T[oq];C[pp]",
           "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
@@ -1904,7 +1905,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_03_03",
@@ -1927,10 +1929,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
-          "data": ";B[or];B[pq];B[qp];B[qo];W[mq];W[nr];W[oq];W[op];W[pp];T[or];C[pq]",
-          "answer1": ";B[pr]",
+          "data": ";B[qn];W[lo];B[ro];W[op];W[pp];W[qp];B[rp];W[mq];B[nq];B[oq];W[pq];B[qq];W[nr];W[or];B[pr];T[pr];C[qq]",
+          "answer1": ";B[qr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1940,7 +1942,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_03_04",
@@ -1963,10 +1966,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
-          "data": ";B[qr];B[pq];B[op];B[mq];W[qq];W[qp];W[pp];W[oo];W[pn];T[pq];C[op]",
-          "answer1": ";B[oq]",
+          "data": ";B[qn];W[op];B[pp];B[lq];W[nq];W[pq];B[qq];W[pr];W[qr];B[rr];T[pp];C[qq]",
+          "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -1976,7 +1979,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_03_05",
@@ -1999,9 +2004,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
-          "data": ";B[or];B[pq];B[qp];B[qo];W[po];W[pp];W[np];W[oq];W[nr];T[or];C[pq]",
+          "data": ";B[om];B[qm];W[nn];W[on];B[pn];W[po];B[qo];W[np];W[pp];B[qp];W[oq];B[pq];W[nr];B[or];T[or];C[pq]",
           "answer1": ";B[pr]",
           "answer2": "",
           "answer3": "",
@@ -2012,7 +2017,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_03_06",
@@ -2035,10 +2041,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
-          "data": ";B[qp];B[pq];B[or];B[nq];W[pr];W[qr];W[qq];W[rp];W[ro];T[pq];C[qp]",
-          "answer1": ";B[pp]",
+          "data": ";W[pm];W[qo];B[pp];W[qp];B[mq];B[oq];W[pq];B[qq];B[nr];W[or];W[pr];B[rr];T[oq];C[pp]",
+          "answer1": ";B[op]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2048,7 +2054,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_03_07",
@@ -2071,9 +2078,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
-          "data": ";B[qq];B[pp];B[oo];B[no];B[np];W[nq];W[op];W[oq];W[pq];W[qr];T[pp];C[qq]",
+          "data": ";B[no];B[oo];B[np];W[op];B[pp];B[mq];W[nq];W[oq];W[pq];B[qq];W[qr];B[rr];T[pp];C[qq]",
           "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
@@ -2084,7 +2091,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_03_08",
@@ -2107,11 +2115,11 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
-          "data": ";B[pr];B[qq];B[rp];B[ro];B[oq];W[pq];W[pp];W[qp];W[or];W[nr];T[qq];C[pr]",
+          "data": ";W[pn];B[ro];W[pp];W[qp];B[rp];B[nq];B[oq];W[pq];B[qq];B[mr];W[nr];W[or];B[pr];T[qq];C[pr]",
           "answer1": ";B[qr]",
-          "answer2": "",
+          "answer2": ";B[rr]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -2120,7 +2128,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_03_09",
@@ -2143,10 +2153,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
-          "data": ";B[sr];B[rq];B[qq];B[pr];B[oq];W[rr];W[qr];W[pq];W[pp];W[op];T[oq];C[pr];B[qo]",
-          "answer1": ";B[or]",
+          "data": ";B[om];W[on];B[pn];W[po];B[qo];W[np];W[op];W[pp];W[qp];B[rp];W[nq];B[oq];W[pq];B[qq];B[rq];W[nr];B[or];B[pr];W[qr];W[rr];B[sr];B[rs];T[pn];C[qo]",
+          "answer1": ";B[qn]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -2156,7 +2166,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_03_10",
@@ -2179,7 +2191,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
           "data": ";B[ss];B[qs];B[qr];B[rq];B[sq];W[ps];W[pr];W[pp];W[qq];W[rp];W[sp];T[qs];T[qr];C[rq];C[sq]",
           "answer1": ";B[rr]",
@@ -2192,7 +2204,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_03_11",
@@ -2215,7 +2228,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
           "data": ";B[pq];B[oq];B[np];B[mq];B[oo];B[pn];W[op];W[po];W[pp];W[qn];W[qm];W[qq];W[qr];C[oo];T[pn]",
           "answer1": ";B[on]",
@@ -2251,7 +2264,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
           "data": ";B[qr];B[pq];B[oq];B[nr];B[mq];B[lr];W[nq];W[np];W[op];W[pp];W[qq];W[rp];W[rr];T[qr];C[oq];C[pq]",
           "answer1": ";B[pr]",
@@ -2287,7 +2300,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
           "data": ";B[rr];B[qr];B[pq];B[op];B[np];B[mq];B[lq];W[mp];W[no];W[oo];W[pp];W[qp];W[qq];T[pq];C[op];C[np]",
           "answer1": ";B[oq]",
@@ -2323,7 +2336,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
           "data": ";B[pr];B[oq];B[op];B[np];B[mq];B[lq];W[mp];W[no];W[oo];W[pp];W[pq];W[qr];W[rq];T[np];T[op];T[oq];C[pr]",
           "answer1": ";B[or]",
@@ -2359,7 +2372,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
           "data": ";B[sr];B[rq];B[qr];B[pq];B[or];B[nq];B[np];W[oq];W[op];W[pp];W[qp];W[rp];W[sp];W[sq];T[pq];C[rq]",
           "answer1": ";B[qq]",
@@ -2395,7 +2408,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
           "data": ";B[rr];B[qq];B[pq];B[or];B[nq];B[np];B[no];W[oq];W[op];W[pp];W[qp];W[rq];W[nr];W[mr];W[lq];T[or];C[pq];C[qq]",
           "answer1": ";B[pr]",
@@ -2431,7 +2444,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
           "data": ";B[pr];B[qr];B[oq];B[nq];B[mr];B[lq];B[lp];W[mq];W[mp];W[np];W[op];W[pq];W[qq];W[rp];W[rr];W[qs];T[nq];T[oq];C[pr];C[qr]",
           "answer1": ";B[or]",
@@ -2467,7 +2480,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
           "data": ";B[rq];B[qq];B[pp];B[op];B[oq];B[nr];B[mr];W[ms];W[lr];W[lq];W[mq];W[nq];W[np];W[oo];W[po];W[qo];W[qp];T[mr];T[nr];C[oq];C[op];C[pp]",
           "answer1": ";B[or]",
@@ -2503,7 +2516,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "상대가 두어서 양단수가 되는 곳이 있으면 내가 먼저 두어 양단수를 피하는 것이 좋은 수입니다.",
           "data": ";W[qs];W[rs];W[rr];W[rq];W[qp];W[qo];W[po];W[oo];W[no];W[np];B[op];B[pp];B[qq];B[qr];B[ps];B[or];B[nq];B[mq];T[qr];T[qq];C[pp];C[op]",
           "answer1": ";B[pq]",
@@ -2539,7 +2552,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "단점은 끊어지는 곳에서 많이 생깁니다. 팻감이 생기지 않도록 튼튼하게 지켜주세요.",
           "data": ";B[rr];B[qq];B[qp];B[ro];B[so];B[pr];B[or];B[os];W[ns];W[nr];W[nq];W[oq];W[pq];W[pp];W[qo];W[pn];W[rn];W[sn]",
           "answer1": ";B[rp]",
@@ -2575,7 +2588,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "단점은 끊어지는 곳에서 많이 생깁니다. 팻감이 생기지 않도록 튼튼하게 지켜주세요.",
           "data": ";B[sq];B[rp];B[qp];B[pp];B[op];B[oq];B[or];B[ps];B[qr];W[os];W[ns];W[nr];W[nq];W[np];W[no];W[oo];W[po];W[qo];W[ro];W[so];W[sp]",
           "answer1": ";B[rq]",
@@ -2611,7 +2624,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "단점은 끊어지는 곳에서 많이 생깁니다. 팻감이 생기지 않도록 튼튼하게 지켜주세요.",
           "data": ";B[sq];B[rr];B[rp];B[qp];B[pq];B[or];B[nr];B[mr];B[ms];B[ps];B[qs];W[ls];W[lr];W[lq];W[mq];W[nq];W[oq];W[pp];W[po];W[qo];W[ro];W[so];W[sp]",
           "answer1": ";B[qq]",
@@ -2647,7 +2660,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "단점은 끊어지는 곳에서 많이 생깁니다. 팻감이 생기지 않도록 튼튼하게 지켜주세요.",
           "data": ";B[sq];B[rq];B[rp];B[qp];B[pp];B[op];B[np];B[mp];B[mq];B[mr];B[ns];W[ms];W[ls];W[lr];W[lq];W[lp];W[lo];W[mo];W[no];W[oo];W[po];W[qo];W[ro];W[so];W[sp]",
           "answer1": ";B[nr]",
@@ -2683,7 +2696,7 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대에게 양단수를 허용하지 않도록 흑의 약점을 안전하게 지켜 보세요.",
+          "question": "양단수 약점을 지켜보세요.",
           "hint": "단점은 끊어지는 곳에서 많이 생깁니다. 팻감이 생기지 않도록 튼튼하게 지켜주세요.",
           "data": ";B[qs];B[qr];B[pq];B[pp];B[op];B[np];B[mp];B[mq];B[nr];B[lr];B[ls];B[ms];W[ks];W[kr];W[lq];W[lp];W[lo];W[mo];W[no];W[oo];W[po];W[qo];W[qp];W[qq];W[rr];W[rs]",
           "answer1": ";B[pr]",
