@@ -7,7 +7,7 @@
   "chapterCount": 15,
   "totalProblems": 334,
   "problemCount": 334,
-  "_buildVer": "std30-s16-v21-pure-3series-u14",
+  "_buildVer": "std30-s16-v22-pure-3series-u14b",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -11226,7 +11226,7 @@
           "type": "4",
           "question": "흑과 백 중 누가 잘 둔 포석일까요?",
           "hint": "",
-          "data": ";B[nc];B[pd];W[fe];B[qe];W[jf];W[dj];W[fj];W[jj];B[pj];W[fl];W[eo];B[jp];B[pp];B[nq]",
+          "data": ";B[nc];W[cd];W[dd];W[ed];B[pd];B[qe];B[pj];W[dn];W[do];W[dp];B[jp];B[pp];W[dq];B[nq]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
