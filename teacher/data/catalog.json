@@ -21748,10 +21748,10 @@
         "file": "book_std30_pure_stage_02.json",
         "title": "2단계",
         "name": "제2단계 : 연결과 끊음의 원리 · 단수 몰기 기초",
-        "_buildVer": "std30-s16-v22-pure-3series-u14b",
+        "_buildVer": "std30-s16-v23-pure-3series-u14c",
         "chapterCount": 15,
-        "totalProblems": 334,
-        "problemCount": 334,
+        "totalProblems": 333,
+        "problemCount": 333,
         "chapters": [
           {
             "code": "std30_pure_unit_02_01",
@@ -21862,8 +21862,8 @@
             "chapterCode": "std30_pure_unit_02_14",
             "title": "14. 포석 - 줄바둑과 띄어두기",
             "chapter": "14. 포석 - 줄바둑과 띄어두기",
-            "problemCount": 22,
-            "count": 22
+            "problemCount": 21,
+            "count": 21
           },
           {
             "code": "std30_pure_unit_02_15",
