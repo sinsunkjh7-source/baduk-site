@@ -7,7 +7,7 @@
   "chapterCount": 15,
   "totalProblems": 346,
   "problemCount": 346,
-  "_buildVer": "std30-s16-v17-pure-3series-u11",
+  "_buildVer": "std30-s16-v18-pure-3series-u11b",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -9483,7 +9483,7 @@
           "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
           "data": ";W[po];W[ro];B[op];B[pp];W[qp];B[oq];W[pq];B[qq];W[rq];W[sq];B[lr];B[nr];W[pr];B[qr];B[rr];B[sr];W[ns];W[os];W[ps];B[qs];T[qq];T[qr];T[rr];T[qs];C[os];C[ps];C[pr];C[pq];T[sr];C[ns]",
-          "answer1": ";B[ns]",
+          "answer1": ";B[or]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -9494,8 +9494,7 @@
           "start": "B",
           "quadrant": "BR",
           "is_modified": true,
-          "answerMode": "sequence",
-          "answer2": ";B[ms]"
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_12_20",
