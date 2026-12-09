@@ -21883,10 +21883,10 @@
         "file": "book_std30_pure_stage_03.json",
         "title": "3단계",
         "name": "제3단계 : 양단수와 촉촉수 · 기초 접촉 행마",
-        "_buildVer": "std30-s16-v15-pure-3series-u09b",
-        "chapterCount": 16,
-        "totalProblems": 373,
-        "problemCount": 373,
+        "_buildVer": "std30-s16-v16-pure-3series-del10",
+        "chapterCount": 15,
+        "totalProblems": 346,
+        "problemCount": 346,
         "chapters": [
           {
             "code": "std30_pure_unit_03_01",
@@ -21961,63 +21961,55 @@
             "count": 24
           },
           {
-            "code": "std30_pure_unit_03_10",
-            "chapterCode": "std30_pure_unit_03_10",
-            "title": "10. [행마] 접촉전 기본 원리 — 붙여 오면 젖혀 응수하기 (24제)",
-            "chapter": "10. [행마] 접촉전 기본 원리 — 붙여 오면 젖혀 응수하기 (24제)",
-            "problemCount": 24,
-            "count": 24
-          },
-          {
             "code": "std30_pure_unit_03_11",
             "chapterCode": "std30_pure_unit_03_11",
-            "title": "11. [행마] 접촉전 기본 원리 — 나란히 선 두 점 머리 막기 (21제)",
-            "chapter": "11. [행마] 접촉전 기본 원리 — 나란히 선 두 점 머리 막기 (21제)",
-            "problemCount": 21,
-            "count": 21
+            "title": "10. 행마 - 두 점 머리 두드리기",
+            "chapter": "10. 행마 - 두 점 머리 두드리기",
+            "problemCount": 18,
+            "count": 18
           },
           {
             "code": "std30_pure_unit_03_12",
             "chapterCode": "std30_pure_unit_03_12",
-            "title": "12. [수상전] 같은 활로 수일 때 선수로 수 줄여 이기기 (22제)",
-            "chapter": "12. [수상전] 같은 활로 수일 때 선수로 수 줄여 이기기 (22제)",
+            "title": "11. [수상전] 같은 활로 수일 때 선수로 수 줄여 이기기 (22제)",
+            "chapter": "11. [수상전] 같은 활로 수일 때 선수로 수 줄여 이기기 (22제)",
             "problemCount": 22,
             "count": 22
           },
           {
             "code": "std30_pure_unit_03_13",
             "chapterCode": "std30_pure_unit_03_13",
-            "title": "13. [수상전] 바깥 활로부터 안전하게 메우는 순서 (24제)",
-            "chapter": "13. [수상전] 바깥 활로부터 안전하게 메우는 순서 (24제)",
+            "title": "12. [수상전] 바깥 활로부터 안전하게 메우는 순서 (24제)",
+            "chapter": "12. [수상전] 바깥 활로부터 안전하게 메우는 순서 (24제)",
             "problemCount": 24,
             "count": 24
           },
           {
             "code": "std30_pure_unit_03_14",
             "chapterCode": "std30_pure_unit_03_14",
-            "title": "14. [사활] 절대 잡히지 않는 ‘나누어진 두 집’의 원리 (24제)",
-            "chapter": "14. [사활] 절대 잡히지 않는 ‘나누어진 두 집’의 원리 (24제)",
+            "title": "13. [사활] 절대 잡히지 않는 ‘나누어진 두 집’의 원리 (24제)",
+            "chapter": "13. [사활] 절대 잡히지 않는 ‘나누어진 두 집’의 원리 (24제)",
             "problemCount": 24,
             "count": 24
           },
           {
             "code": "std30_pure_unit_03_15",
             "chapterCode": "std30_pure_unit_03_15",
-            "title": "15. [포석] 3선(실리선)과 4선(세력선)의 역할 이해하기 (22제)",
-            "chapter": "15. [포석] 3선(실리선)과 4선(세력선)의 역할 이해하기 (22제)",
+            "title": "14. [포석] 3선(실리선)과 4선(세력선)의 역할 이해하기 (22제)",
+            "chapter": "14. [포석] 3선(실리선)과 4선(세력선)의 역할 이해하기 (22제)",
             "problemCount": 22,
             "count": 22
           },
           {
             "code": "std30_pure_unit_03_16",
             "chapterCode": "std30_pure_unit_03_16",
-            "title": "16. [판별] 양단수·촉촉수와 기초 접촉 행마 실전 판별 (22제)",
-            "chapter": "16. [판별] 양단수·촉촉수와 기초 접촉 행마 실전 판별 (22제)",
+            "title": "15. [판별] 양단수·촉촉수와 기초 접촉 행마 실전 판별 (22제)",
+            "chapter": "15. [판별] 양단수·촉촉수와 기초 접촉 행마 실전 판별 (22제)",
             "problemCount": 22,
             "count": 22
           }
         ],
-        "problem_count": 373,
+        "problem_count": 346,
         "book": "3단계"
       },
       {
