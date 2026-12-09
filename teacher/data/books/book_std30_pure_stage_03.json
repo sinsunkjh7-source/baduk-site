@@ -7,7 +7,7 @@
   "chapterCount": 15,
   "totalProblems": 346,
   "problemCount": 346,
-  "_buildVer": "std30-s16-v16-pure-3series-del10",
+  "_buildVer": "std30-s16-v17-pure-3series-u11",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -8781,8 +8781,8 @@
       "bookCode": "std30_stage_03",
       "code": "std30_pure_unit_03_12",
       "chapterCode": "std30_pure_unit_03_12",
-      "title": "11. [수상전] 같은 활로 수일 때 선수로 수 줄여 이기기 (22제)",
-      "chapter": "11. [수상전] 같은 활로 수일 때 선수로 수 줄여 이기기 (22제)",
+      "title": "11. 수상전 - 활로 줄이기",
+      "chapter": "11. 수상전 - 활로 줄이기",
       "goal": "활로 개수가 동일할 때 먼저 상대 활로를 메워 승리하기",
       "problemCount": 22,
       "problemsCount": 22,
@@ -8807,12 +8807,12 @@
             "start": "B",
             "quadrant": "BR"
           },
-          "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "type": "3",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";W[qq];W[oq];W[pq];W[nr];W[ns];B[mq];B[nq];B[or];B[os];T[or];T[os];C[nr];C[ns]",
-          "answer1": ";B[mr]",
-          "answer2": ";B[ms]",
+          "data": ";W[qp];B[kq];B[mq];B[nq];W[oq];W[pq];W[nr];B[or];W[ns];B[os];T[or];T[os];C[nr];C[ns]",
+          "answer1": ";B[mr];W[pr];B[ms]",
+          "answer2": ";B[ms];W[pr];B[mr]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -8821,7 +8821,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_12_02",
@@ -8843,11 +8845,11 @@
             "start": "B",
             "quadrant": "BR"
           },
-          "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "type": "3",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[rq];B[qq];B[pq];B[or];B[os];W[qr];W[pr];W[ps];W[oq];W[nq];T[or];T[os];C[ps];C[pr];C[qr]",
-          "answer1": ";B[rr]",
+          "data": ";B[qp];W[kq];W[mq];W[nq];B[oq];B[pq];B[nr];W[or];W[pr];B[ns];W[os];T[nr];T[ns];C[os];C[or];C[pr]",
+          "answer1": ";B[qr];W[mr];B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8857,7 +8859,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_12_03",
@@ -8879,12 +8883,11 @@
             "start": "B",
             "quadrant": "BR"
           },
-          "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "type": "3",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[qq];B[pq];B[oq];B[nr];B[ns];B[os];W[or];W[pr];W[ps];W[nq];W[mq];T[nr];T[ns];T[os];C[or];C[pr];C[ps]",
-          "answer1": ";B[qr]",
-          "answer2": ";B[qs]",
+          "data": ";B[qp];W[lq];W[mq];W[nq];B[oq];B[pq];W[kr];B[mr];B[nr];W[or];W[pr];B[ns];B[os];W[ps];T[nr];T[ns];T[os];C[or];C[pr];C[ps];T[mr]",
+          "answer1": ";B[qr];W[lr];B[qs]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -8893,7 +8896,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_12_04",
@@ -8915,12 +8920,12 @@
             "start": "B",
             "quadrant": "BR"
           },
-          "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "type": "3",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[rs];B[qs];B[ps];B[pr];B[oq];B[nq];W[pq];W[qq];W[rr];W[or];W[os];T[pr];T[ps];T[qs];T[rs];C[or];C[os]",
-          "answer1": ";B[nr]",
-          "answer2": ";B[ns]",
+          "data": ";B[kq];B[mq];B[nq];W[oq];W[pq];W[mr];W[nr];B[or];W[qr];W[ns];B[os];B[ps];B[qs];T[or];T[os];T[ps];T[qs];C[nr];C[ns];C[mr]",
+          "answer1": ";B[lr];W[rs];B[ms]",
+          "answer2": ";B[ms]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -8929,7 +8934,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_12_05",
@@ -8952,9 +8959,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";W[qp];W[qo];W[pq];W[oq];W[np];W[no];B[nr];B[nq];B[op];B[pp];B[qq];B[qr];T[op];T[pp];C[oq];C[pq]",
+          "data": ";W[mo];W[oo];W[qo];W[mp];B[np];B[op];B[pp];W[qp];B[lq];B[mq];W[nq];W[oq];W[pq];B[qq];B[nr];B[qr];T[op];T[pp];C[oq];C[pq];C[nq];T[np]",
           "answer1": ";B[pr]",
           "answer2": ";B[or]",
           "answer3": "",
@@ -8965,7 +8972,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_12_06",
@@ -8987,12 +8995,11 @@
             "start": "B",
             "quadrant": "BR"
           },
-          "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "type": "3",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[qs];B[ps];B[pr];B[oq];B[nq];B[mr];W[pq];W[qq];W[rr];W[or];W[os];W[ns];T[pr];T[ps];T[qs];C[ns];C[os];C[or]",
-          "answer1": ";B[ms]",
-          "answer2": ";B[nr]",
+          "data": ";B[mp];B[np];W[op];W[pp];B[lq];W[nq];B[oq];W[qq];B[lr];W[mr];W[nr];B[or];B[pr];W[qr];W[ns];B[os];T[oq];T[or];T[pr];C[mr];C[nr];C[nq];T[os];C[ns]",
+          "answer1": ";B[mq];W[pq];B[ms]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -9001,7 +9008,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_12_07",
@@ -9024,9 +9033,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백 돌을 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "",
-          "data": ";B[pq];B[qq];B[rq];B[rr];B[or];B[nr];W[qr];W[pr];W[oq];W[nq];W[mq];W[mr];T[nr];T[or]",
+          "data": ";W[kq];W[mq];W[nq];W[oq];B[pq];B[qq];B[rq];W[lr];B[mr];B[nr];B[or];W[pr];W[qr];B[rr];W[ms];T[nr];T[or];T[mr];C[pr];C[qr]",
           "answer1": ";B[ps]",
           "answer2": ";B[qs]",
           "answer3": "",
@@ -9037,7 +9046,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_12_08",
@@ -9060,11 +9070,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[qr];B[pq];B[pp];B[op];B[nq];B[nr];B[ns];W[os];W[or];W[oq];W[np];W[mp];W[mq];W[lr];T[ns];T[nr];T[nq];C[oq];C[or];C[os]",
+          "data": ";W[mp];W[np];B[op];B[pp];W[mq];B[nq];W[oq];B[pq];W[lr];B[nr];W[or];B[qr];B[ms];B[ns];W[os];W[ps];T[ns];T[nr];T[nq];C[oq];C[or];C[os];T[ms];C[ps]",
           "answer1": ";B[pr]",
-          "answer2": ";B[ps]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -9073,7 +9082,10 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[qs]"
         },
         {
           "code": "std16_03_12_09",
@@ -9096,9 +9108,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백 돌을 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "",
-          "data": ";B[ro];B[rp];B[rq];B[qn];B[qm];B[ql];B[rl];W[rm];W[rn];W[qo];W[qp];W[qq];W[rr];W[sq];T[rq];T[rp];T[ro]",
+          "data": ";B[pk];B[qk];B[rk];B[pl];W[ql];W[rl];B[sl];B[qm];W[rm];B[qn];W[rn];W[qo];B[ro];W[pp];W[qp];B[rp];W[pq];B[qq];B[rq];W[sq];W[qr];W[rr];T[rq];T[rp];T[ro];C[ql];C[rl];C[rm];C[rn];T[qq]",
           "answer1": ";B[sm]",
           "answer2": ";B[sn]",
           "answer3": "",
@@ -9109,7 +9121,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_12_10",
@@ -9132,9 +9145,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백 돌을 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "",
-          "data": ";B[qs];B[qr];B[qq];B[rp];B[sp];B[qo];B[rn];W[sq];W[rq];W[rr];W[rs];W[qp];W[pp];W[pq];T[qq];T[qr];T[qs]",
+          "data": ";B[po];B[qo];B[ro];W[pp];W[qp];B[rp];B[sp];W[mq];W[oq];W[pq];B[qq];W[rq];W[sq];W[nr];B[or];B[pr];B[qr];W[rr];B[qs];W[rs];T[qq];T[qr];T[qs];C[rq];C[sq];C[rr];C[rs];T[or];T[pr]",
           "answer1": ";B[sr]",
           "answer2": ";B[ss]",
           "answer3": "",
@@ -9145,7 +9158,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_12_11",
@@ -9168,11 +9182,11 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[rq];B[qq];B[pq];B[or];B[nr];B[os];B[ps];W[pr];W[qr];W[qs];W[rs];W[oq];W[nq];W[mq];W[lr];T[nr];T[or];T[os];T[ps];C[pr];C[qr];C[qs];C[rs]",
-          "answer1": ";B[rr]",
-          "answer2": "",
+          "data": ";W[lq];W[mq];W[nq];B[oq];B[pq];B[qq];W[kr];B[mr];B[nr];W[or];W[pr];B[ls];B[ms];B[ns];W[os];W[ps];W[qs];T[mr];T[nr];T[ns];C[or];C[pr];C[ps];C[qs];T[ls];T[ms];C[os]",
+          "answer1": ";B[qr]",
+          "answer2": ";B[rs]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -9181,7 +9195,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_12_12",
@@ -9204,11 +9220,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백 돌을 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[rq];B[qq];B[pp];B[po];B[oq];B[or];B[os];B[ps];W[pq];W[pr];W[qr];W[qs];W[op];W[np];W[nq]",
-          "answer1": ";B[rr]",
-          "answer2": ";B[rs]",
+          "data": ";B[po];W[np];W[op];B[pp];W[nq];B[oq];W[pq];B[qq];B[rq];B[or];W[pr];W[qr];W[rr];B[os];B[ps];W[qs];T[oq];T[or];T[os];T[ps];C[pq];C[pr];C[qr];C[rr];C[qs]",
+          "answer1": ";B[sr]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -9217,7 +9232,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_03_12_13",
@@ -9240,9 +9257,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[rq];B[rr];B[qr];B[qp];B[pp];B[op];B[nq];B[nr];W[oq];W[pq];W[qq];W[rp];W[ro];W[np];W[no];W[oo];T[op];T[pp];T[qp];C[oq];C[pq];C[qq]",
+          "data": ";W[no];W[oo];W[ro];W[lp];W[mp];B[np];B[op];B[pp];B[qp];W[rp];B[mq];W[nq];W[oq];W[pq];W[qq];B[rq];W[sq];B[mr];B[nr];B[qr];B[rr];T[op];T[pp];T[qp];C[oq];C[pq];C[qq];T[np];C[nq]",
           "answer1": ";B[or]",
           "answer2": ";B[pr]",
           "answer3": "",
@@ -9253,7 +9270,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_12_14",
@@ -9276,11 +9294,11 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";W[rr];W[rq];W[qp];W[pp];W[oq];W[nq];W[or];W[os];B[qq];B[pq];B[pr];B[ps];B[op];B[np];B[mq];B[mr];C[nq];C[oq];C[or];C[os];T[qq];T[pq];T[pr];T[ps]",
-          "answer1": ";B[nr]",
-          "answer2": ";B[ns]",
+          "data": ";B[lp];B[mp];B[np];W[op];W[pp];B[kq];W[lq];W[mq];W[nq];B[oq];B[pq];W[qq];B[lr];W[nr];B[or];W[qr];W[ns];B[os];C[mq];C[nq];C[nr];C[ns];T[pq];T[oq];T[or];T[os];C[lq]",
+          "answer1": ";B[mr]",
+          "answer2": ";B[ms]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -9289,7 +9307,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_12_15",
@@ -9312,9 +9331,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[qp];B[pp];B[oo];B[lo];B[lp];B[mq];B[nq];B[oq];W[mp];W[np];W[op];W[lq];W[lr];W[or];W[pr];W[pq];T[mq];T[nq];T[oq];C[mp];C[np];C[op]",
+          "data": ";B[on];B[lo];W[oo];B[po];B[lp];W[mp];W[np];W[op];B[pp];B[qp];B[rp];W[lq];B[mq];B[nq];B[oq];W[pq];W[qq];B[rq];W[lr];W[or];W[qr];W[rr];T[mq];T[nq];T[oq];C[mp];C[np];C[op];C[oo]",
           "answer1": ";B[no]",
           "answer2": ";B[mo]",
           "answer3": "",
@@ -9325,7 +9344,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_12_16",
@@ -9348,12 +9368,12 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";W[rs];W[rr];W[rq];W[qp];W[pp];W[oq];W[or];W[os];B[ps];B[pr];B[pq];B[op];B[np];B[mq];B[mr];B[ms];T[ps];T[pr];T[pq];C[os];C[or];C[oq]",
-          "answer1": ";B[nq]",
-          "answer2": ";B[nr]",
-          "answer3": ";B[ns]",
+          "data": ";W[qs];W[qr];W[qq];W[pp];W[op];W[nq];W[nr];W[ns];B[os];B[or];B[oq];B[np];B[mp];B[lq];B[lr];B[ls];T[os];T[or];T[oq];C[ns];C[nr];C[nq]",
+          "answer1": ";B[mq]",
+          "answer2": ";B[mr]",
+          "answer3": ";B[ms]",
           "answer4": "",
           "answer5": "",
           "sample": "",
@@ -9361,7 +9381,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_12_17",
@@ -9384,12 +9405,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[pr];B[pq];B[pp];B[oo];B[no];B[os];B[ns];B[mr];W[ps];W[qs];W[rr];W[po];W[qo];W[op];W[oq];W[or];T[pr];T[pq];T[pp];C[op];C[oq];C[or]",
-          "answer1": ";B[np]",
-          "answer2": ";B[nq]",
-          "answer3": ";B[nr]",
+          "data": ";B[mo];B[no];W[oo];W[po];B[lp];W[np];B[op];W[nq];B[oq];W[qq];B[kr];W[lr];W[mr];W[nr];B[or];W[qr];B[ks];B[ls];B[ms];B[ns];W[os];W[ps];T[or];T[oq];T[op];C[np];C[nq];C[nr];C[lr];C[mr]",
+          "answer1": ";B[mp]",
           "answer4": "",
           "answer5": "",
           "sample": "",
@@ -9397,7 +9416,11 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[lq]",
+          "answer3": ";B[mq]"
         },
         {
           "code": "std16_03_12_18",
@@ -9420,9 +9443,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";W[qr];W[qq];W[pp];W[op];W[np];W[mq];W[mr];B[nq];B[oq];B[pq];B[mp];B[mo];B[on];B[qn];B[qp];B[rp];T[nq];T[oq];T[pq];C[np];C[op];C[pp]",
+          "data": ";B[on];B[qn];B[mo];B[mp];W[np];W[op];W[pp];B[qp];B[rp];W[lq];W[mq];B[nq];B[oq];B[pq];W[qq];W[lr];B[mr];B[nr];W[pr];W[qr];T[nq];T[oq];T[pq];C[np];C[op];C[pp];T[mr];T[nr]",
           "answer1": ";B[no]",
           "answer2": ";B[oo]",
           "answer3": ";B[po]",
@@ -9433,7 +9456,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_12_19",
@@ -9456,11 +9480,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[rr];B[qs];B[qr];B[qq];B[pp];B[op];B[oq];B[nr];W[pr];W[ps];W[os];W[pq];W[qp];W[ro];W[po];W[rq];W[sq];T[qq];T[qr];T[rr];T[qs];C[os];C[ps];C[pr];C[pq]",
+          "data": ";W[po];W[ro];B[op];B[pp];W[qp];B[oq];W[pq];B[qq];W[rq];W[sq];B[lr];B[nr];W[pr];B[qr];B[rr];B[sr];W[ns];W[os];W[ps];B[qs];T[qq];T[qr];T[rr];T[qs];C[os];C[ps];C[pr];C[pq];T[sr];C[ns]",
           "answer1": ";B[ns]",
-          "answer2": ";B[or]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -9469,7 +9492,10 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence",
+          "answer2": ";B[ms]"
         },
         {
           "code": "std16_03_12_20",
@@ -9492,9 +9518,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백○를 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "수상전에서 활로가 같을 때에는 먼저 활로를 줄이는 것이 유리합니다.",
-          "data": ";B[qp];B[qo];B[pq];B[oq];B[nq];B[mq];B[lp];B[lo];B[mo];W[qq];W[qr];W[pr];W[lq];W[lr];W[mp];W[np];W[op];W[pp];T[mq];T[nq];T[oq];T[pq];C[mp];C[np];C[op];C[pp]",
+          "data": ";B[lo];B[mo];B[qo];B[lp];W[mp];W[np];W[op];W[pp];B[qp];W[kq];W[lq];B[mq];B[nq];B[oq];B[pq];W[qq];W[kr];B[lr];B[mr];W[or];W[pr];W[qr];T[mq];T[nq];T[oq];T[pq];C[mp];C[np];C[op];C[pp];T[lr];T[mr]",
           "answer1": ";B[po]",
           "answer2": ";B[oo]",
           "answer3": ";B[no]",
@@ -9505,7 +9531,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_12_21",
@@ -9528,9 +9555,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백 돌을 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "",
-          "data": ";B[pp];B[qp];B[qq];B[rr];B[oq];B[nq];B[np];B[nr];W[pq];W[pr];W[or];W[qr];W[op];W[oo];W[no];W[mo];W[mp];W[lq];W[lr];T[oq];T[oq];T[np];T[nq];T[nr]",
+          "data": ";W[no];W[oo];W[mp];B[np];W[op];B[pp];B[qp];B[rp];W[lq];B[nq];B[oq];W[pq];W[qq];B[rq];W[lr];B[nr];W[or];W[pr];W[qr];B[rr];T[oq];T[oq];T[np];T[nq];T[nr];C[or];C[pr];C[pq];C[qq];C[qr]",
           "answer1": ";B[os]",
           "answer2": ";B[ps]",
           "answer3": ";B[qs]",
@@ -9541,7 +9568,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_03_12_22",
@@ -9564,9 +9592,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "활로 수가 같은 수상전입니다. 선수로 먼저 수를 줄여 백 돌을 잡아 보세요.",
+          "question": "수상전에서 백 돌을 먼저 잡아보세요.",
           "hint": "",
-          "data": ";B[rs];B[rr];B[rq];B[qq];B[pp];B[po];B[oq];B[nq];B[mq];B[mr];B[ms];W[ns];W[nr];W[or];W[pr];W[pq];W[qr];W[qs];W[qn];W[qo];W[qp];W[rp];W[sq];T[qq];T[rq];T[rr];T[rs]",
+          "data": ";W[pn];W[qn];B[po];W[qo];W[so];B[pp];W[qp];W[rp];B[sp];B[mq];B[nq];B[oq];W[pq];B[qq];B[rq];B[sq];B[lr];W[mr];W[nr];W[or];W[pr];W[qr];B[rr];B[ls];B[ms];W[ns];W[qs];B[rs];T[qq];T[rq];T[rr];T[rs];T[sp];T[sq];C[pq];C[pr];C[or];C[nr];C[mr];C[ns];C[qr];C[qs]",
           "answer1": ";B[os]",
           "answer2": ";B[ps]",
           "answer3": "",
@@ -9577,7 +9605,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         }
       ]
     },
