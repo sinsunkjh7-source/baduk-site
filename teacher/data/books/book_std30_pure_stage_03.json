@@ -7,7 +7,7 @@
   "chapterCount": 15,
   "totalProblems": 346,
   "problemCount": 346,
-  "_buildVer": "std30-s16-v19-pure-3series-u12",
+  "_buildVer": "std30-s16-v20-pure-3series-u13",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -10553,8 +10553,8 @@
       "bookCode": "std30_stage_03",
       "code": "std30_pure_unit_03_14",
       "chapterCode": "std30_pure_unit_03_14",
-      "title": "13. [사활] 절대 잡히지 않는 ‘나누어진 두 집’의 원리 (24제)",
-      "chapter": "13. [사활] 절대 잡히지 않는 ‘나누어진 두 집’의 원리 (24제)",
+      "title": "13. 사활 - 독립된 두 집",
+      "chapter": "13. 사활 - 독립된 두 집",
       "goal": "착수금지 규칙 덕분에 영구히 생존하는 두 집 구조 이해",
       "problemCount": 24,
       "problemsCount": 24,
@@ -10580,7 +10580,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[rq];W[sq];W[qr];B[rr];B[sr];W[qs];B[rs]",
           "answer1": "",
@@ -10617,7 +10617,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[pp];W[rp];W[sp];W[qq];B[rq];W[sq];W[pr];B[qr];B[rr];B[sr];W[ps];W[qs];B[rs]",
           "answer1": "",
@@ -10654,7 +10654,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[pp];W[rp];W[sp];W[qq];B[rq];B[sq];W[pr];B[qr];B[rr];W[ps];B[qs];B[ss]",
           "answer1": "",
@@ -10691,7 +10691,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "독립된 두 집이 있으면 살아있는 모양입니다.",
           "data": ";W[op];W[qp];W[rp];W[pq];B[qq];W[rq];W[sq];W[pr];B[qr];B[rr];B[sr];W[ps];B[qs]",
           "answer1": "",
@@ -10728,7 +10728,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[pp];W[po];W[pn];W[om];W[nm];W[mm];W[ln];W[lo];W[lp];W[mq];W[nq];W[oq];B[op];B[np];B[mp];B[mo];B[mn];B[nn];B[on];B[oo]",
           "answer1": "",
@@ -10765,7 +10765,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[mp];W[np];W[qp];W[mq];B[nq];W[oq];W[pq];W[mr];B[nr];B[or];B[pr];W[qr];W[ms];B[ns];B[ps];W[qs]",
           "answer1": "",
@@ -10802,7 +10802,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[qm];W[rn];W[sn];W[qo];B[ro];B[so];W[qp];B[rp];W[qq];B[rq];W[pr];W[qr];B[rr];B[sr];W[ps];B[qs];B[rs]",
           "answer1": "",
@@ -10839,7 +10839,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "독립된 두 집이 있으면 살아있는 모양입니다.",
           "data": ";W[op];W[rp];W[sp];W[pq];W[qq];B[rq];B[sq];W[or];B[pr];B[qr];W[os];W[ps];B[qs];B[rs];B[ss]",
           "answer1": "",
@@ -10876,7 +10876,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "독립된 두 집이 있으면 살아있는 모양입니다.",
           "data": ";W[np];W[rp];W[sp];W[oq];W[pq];W[qq];B[rq];B[sq];W[nr];B[or];B[pr];B[qr];B[sr];W[ns];W[os];B[ps];B[rs];B[ss]",
           "answer1": "",
@@ -10913,7 +10913,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "독립된 두 집이 있으면 살아있는 모양입니다.",
           "data": ";W[oo];W[po];W[ro];W[op];B[pp];W[qp];W[oq];B[pq];B[qq];W[rq];W[sq];W[or];B[pr];B[rr];B[sr];W[os];B[ps];B[qs]",
           "answer1": "",
@@ -10950,7 +10950,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[on];W[pn];W[qn];W[mo];W[no];B[oo];B[po];B[qo];W[ro];W[lp];B[mp];W[np];B[op];B[qp];W[rp];W[lq];B[mq];B[nq];B[oq];B[pq];W[qq];W[lr];B[mr];B[or];W[pr];W[qr];W[ls];W[ms];B[ns];B[os];W[ps]",
           "answer1": "",
@@ -10987,7 +10987,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[mp];W[np];W[op];W[rp];W[lq];B[mq];B[nq];B[oq];W[pq];W[qq];W[lr];B[mr];B[or];B[pr];B[qr];W[rr];W[ls];B[ms];B[os];W[ps];W[qs];W[rs]",
           "answer1": "",
@@ -11024,7 +11024,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "독립된 두 집이 있으면 살아있는 모양입니다.",
           "data": ";W[np];W[pp];W[qp];W[rp];W[sp];W[oq];B[pq];B[qq];B[rq];B[sq];W[or];B[pr];B[rr];W[os];W[ps];B[qs];B[ss]",
           "answer1": "",
@@ -11061,7 +11061,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[lp];W[np];W[op];W[pp];W[rp];W[mq];B[nq];B[oq];B[pq];W[qq];W[lr];B[mr];B[nr];B[pr];B[qr];W[rr];W[ls];B[ms];B[os];B[qs];W[rs]",
           "answer1": "",
@@ -11098,7 +11098,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[kp];W[lq];W[mq];W[nq];W[oq];W[pq];W[qq];W[rq];W[sq];W[kr];B[lr];B[mr];B[nr];B[or];B[pr];B[qr];B[rr];W[sr];W[ks];B[ls];B[ns];B[ps];B[rs];W[ss]",
           "answer1": "",
@@ -11135,7 +11135,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "독립된 두 집이 있으면 살아있는 모양입니다.",
           "data": ";W[mp];W[np];W[op];W[pp];W[qp];W[lq];B[mq];B[nq];B[oq];B[pq];W[qq];W[lr];B[mr];B[pr];W[qr];W[ls];W[ms];B[ns];B[os];B[ps];W[qs]",
           "answer1": "",
@@ -11172,7 +11172,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[rm];W[mn];W[nn];W[on];W[pn];W[qn];W[ko];W[lo];B[mo];B[no];B[oo];B[po];B[qo];W[ro];W[kp];B[lp];B[op];B[rp];W[sp];W[kq];B[lq];B[mq];B[nq];B[oq];B[pq];B[qq];B[rq];W[sq];W[lr];W[mr];W[nr];W[or];W[pr];W[qr];W[rr]",
           "answer1": "",
@@ -11209,7 +11209,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "독립된 두 집이 있으면 살아있는 모양입니다.",
           "data": ";W[no];W[po];W[op];B[pp];W[qp];W[rp];W[mq];W[nq];B[oq];B[pq];B[qq];W[rq];W[nr];B[or];B[qr];W[rr];W[ms];B[ns];B[os];B[qs];W[rs]",
           "answer1": "",
@@ -11246,7 +11246,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[lp];W[np];W[mq];B[nq];W[oq];W[pq];W[qq];W[lr];B[mr];B[nr];B[or];B[pr];W[qr];W[ls];B[ms];B[ps];W[qs]",
           "answer1": "",
@@ -11283,7 +11283,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "독립된 두 집이 있으면 살아있는 모양입니다.",
           "data": ";W[on];W[pn];W[qn];W[no];B[oo];B[po];W[qo];W[np];B[op];B[qp];W[rp];W[nq];B[oq];B[qq];W[rq];W[nr];B[or];B[pr];B[qr];W[rr];W[ns];B[os];B[qs];W[rs]",
           "answer1": "",
@@ -11320,7 +11320,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[mp];W[np];W[op];W[pp];W[qp];W[kq];W[mq];B[nq];B[oq];W[pq];B[qq];W[rq];W[lr];B[mr];B[or];B[pr];B[qr];W[rr];W[ls];B[ms];B[os];B[qs];W[rs]",
           "answer1": "",
@@ -11357,7 +11357,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[mn];W[nn];W[on];W[pn];W[rn];W[mo];B[no];B[oo];B[po];W[qo];W[lp];B[mp];B[pp];B[qp];W[rp];W[lq];B[mq];B[nq];B[oq];B[pq];W[qq];W[lr];B[mr];W[nr];W[or];W[pr];W[qr];W[ms]",
           "answer1": "",
@@ -11394,7 +11394,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[mn];W[nn];W[on];W[pn];W[lo];B[mo];W[no];B[oo];B[po];W[qo];W[lp];B[mp];B[np];B[pp];W[qp];W[mq];B[nq];B[oq];B[qq];W[rq];W[mr];W[nr];B[or];B[pr];B[qr];W[rr];W[os];W[ps];W[qs]",
           "answer1": "",
@@ -11431,7 +11431,7 @@
             "quadrant": "BR"
           },
           "type": "5",
-          "question": "흑 모양에 ‘나누어진 두 집’이 있어 살아 있으면 ○, 아니면 Χ를 선택하세요.",
+          "question": "흑 돌이 독립된 두집이 있으면 ○표, 없으면 ×표를 선택하세요.",
           "hint": "상대에게 포위를 당해도 독립된 두 집이 나면 살게 됩니다.",
           "data": ";W[nl];W[ol];W[mm];B[nm];B[om];W[pm];W[qm];W[mn];B[nn];B[pn];W[qn];W[mo];B[no];B[po];W[qo];W[mp];B[np];B[op];B[pp];W[qp];W[mq];B[nq];B[pq];W[qq];W[mr];B[nr];B[pr];W[qr];W[ms];B[ns];B[ps];W[qs]",
           "answer1": "",

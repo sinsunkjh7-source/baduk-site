@@ -21883,7 +21883,7 @@
         "file": "book_std30_pure_stage_03.json",
         "title": "3단계",
         "name": "제3단계 : 양단수와 촉촉수 · 기초 접촉 행마",
-        "_buildVer": "std30-s16-v19-pure-3series-u12",
+        "_buildVer": "std30-s16-v20-pure-3series-u13",
         "chapterCount": 15,
         "totalProblems": 346,
         "problemCount": 346,
@@ -21987,8 +21987,8 @@
           {
             "code": "std30_pure_unit_03_14",
             "chapterCode": "std30_pure_unit_03_14",
-            "title": "13. [사활] 절대 잡히지 않는 ‘나누어진 두 집’의 원리 (24제)",
-            "chapter": "13. [사활] 절대 잡히지 않는 ‘나누어진 두 집’의 원리 (24제)",
+            "title": "13. 사활 - 독립된 두 집",
+            "chapter": "13. 사활 - 독립된 두 집",
             "problemCount": 24,
             "count": 24
           },
