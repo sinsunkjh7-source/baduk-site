@@ -21883,10 +21883,10 @@
         "file": "book_std30_pure_stage_03.json",
         "title": "3단계",
         "name": "제3단계 : 양단수와 촉촉수 · 기초 접촉 행마",
-        "_buildVer": "std30-s16-v23-pure-3series-u14c",
+        "_buildVer": "std30-s16-v24-pure-3series-u5",
         "chapterCount": 15,
-        "totalProblems": 344,
-        "problemCount": 344,
+        "totalProblems": 340,
+        "problemCount": 340,
         "chapters": [
           {
             "code": "std30_pure_unit_03_01",
@@ -21915,18 +21915,18 @@
           {
             "code": "std30_pure_unit_03_04",
             "chapterCode": "std30_pure_unit_03_04",
-            "title": "04. [포획] 약점을 끊은 뒤 단수쳐 제압하기 (24제)",
-            "chapter": "04. [포획] 약점을 끊은 뒤 단수쳐 제압하기 (24제)",
-            "problemCount": 24,
-            "count": 24
+            "title": "04. [포획] 약점을 끊은 뒤 단수쳐 제압하기 (21제)",
+            "chapter": "04. [포획] 약점을 끊은 뒤 단수쳐 제압하기 (21제)",
+            "problemCount": 21,
+            "count": 21
           },
           {
             "code": "std30_pure_unit_03_05",
             "chapterCode": "std30_pure_unit_03_05",
-            "title": "05. [포획] 변과 귀의 2선에서 끊어 잡기 (22제)",
-            "chapter": "05. [포획] 변과 귀의 2선에서 끊어 잡기 (22제)",
-            "problemCount": 22,
-            "count": 22
+            "title": "05. 끊어서 잡기",
+            "chapter": "05. 끊어서 잡기",
+            "problemCount": 21,
+            "count": 21
           },
           {
             "code": "std30_pure_unit_03_06",
@@ -22009,7 +22009,7 @@
             "count": 22
           }
         ],
-        "problem_count": 344,
+        "problem_count": 340,
         "book": "3단계"
       },
       {
