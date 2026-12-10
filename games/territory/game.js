@@ -448,7 +448,7 @@
     }
 
     // Start corners
-    ctx.font = 'bold 18px sans-serif';
+    ctx.font = 'bold ' + Math.round(CELL * 0.44) + 'px sans-serif';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     if (state.board[0][0] === 0) {

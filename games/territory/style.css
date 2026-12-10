@@ -19,9 +19,9 @@ body {
 }
 
 .land-shell {
-  max-width: 1240px;
+  max-width: 1540px;
   margin: 0 auto;
-  padding: 74px 16px 28px;
+  padding: 72px 24px 24px;
 }
 
 .land-topbar {
@@ -113,8 +113,8 @@ body {
 .land-grid {
   margin-top: 14px;
   display: grid;
-  grid-template-columns: 270px 1fr 290px;
-  gap: 14px;
+  grid-template-columns: 300px 1fr 320px;
+  gap: 20px;
   align-items: start;
 }
 
@@ -195,8 +195,9 @@ body {
 }
 #landCanvas {
   display: block;
-  width: 528px;
+  width: min(calc(100vh - 205px), calc(100vw - 690px), 780px);
   max-width: 94vw;
+  aspect-ratio: 1 / 1;
   height: auto;
   cursor: pointer;
 }
