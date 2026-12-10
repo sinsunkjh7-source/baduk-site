@@ -1303,6 +1303,7 @@
       if (state.counting !== counting || countEngine !== engine) return;
       counting.ownership = ownership;
       counting.autoDead = countEngine.findDeadStones(ownership);
+      counting.unsettled = countEngine.unsettledStones > 0;
       counting.dead = new Set(counting.autoDead);
     } catch (error) {
       if (state.counting !== counting || countEngine !== engine) return;
@@ -1351,7 +1352,9 @@
     } else {
       guide.textContent = counting.failed
         ? '자동 판정을 못 했어요. 죽은 돌을 직접 눌러 주세요.'
-        : '흐린 돌이 죽은 돌이에요. 틀리면 돌을 눌러 바꾸세요.';
+        : counting.unsettled
+          ? '아직 승부가 안 난 곳이 있어요. 이어 두거나, 죽은 돌은 눌러 주세요.'
+          : '흐린 돌이 죽은 돌이에요. 틀리면 돌을 눌러 바꾸세요.';
       scoreText.textContent = '흑 ' + engine.lastScore.blackTotal + ' : 백 ' + engine.lastScore.whiteTotal + ' → ' + engine.lastScore.winnerText;
     }
     document.getElementById('btnCountConfirm').disabled = counting.loading;

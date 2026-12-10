@@ -290,11 +290,16 @@ class BadukEngine {
 // ownership: 카타고가 보는 각 점의 주인 (+1 흑 ~ -1 백, 길이 size*size). 없어도 계산은 된다.
 // ===================================================
 
-// 판 위의 돌 덩어리 중 죽은 것으로 보이는 돌들 ("x,y" 집합)
+// 판 위의 돌 덩어리 중 죽은 것이 분명한 돌들 ("x,y" 집합)
+// AI가 잡힐 것으로 보더라도, 살아 있는 자기편으로 나갈 길이 있거나 넓은 곳에 있는 큰 말이면
+// 아직 죽은 돌이 아니다. 그런 돌의 개수는 this.unsettledStones에 남긴다.
 BadukEngine.prototype.findDeadStones = function(ownership) {
   const dead = new Set();
+  this.unsettledStones = 0;
   if (!ownership) return dead;
   const seen = new Set();
+  const alive = new Set(); // 뚜렷이 산 돌
+  const doomed = [];       // AI가 죽을 것으로 보는 덩어리
   for (let y = 0; y < this.size; y++) {
     for (let x = 0; x < this.size; x++) {
       if (this.board[y][x] === 0 || seen.has(x + ',' + y)) continue;
@@ -305,9 +310,43 @@ BadukEngine.prototype.findDeadStones = function(ownership) {
         seen.add(s.x + ',' + s.y);
         sum += ownership[s.y * this.size + s.x] * sign;
       }
-      // 덩어리 전체가 확실히 상대 땅으로 보일 때만 죽은 돌로 본다 (빅·애매한 돌은 산 돌)
-      if (sum / stones.length < -0.5) stones.forEach(s => dead.add(s.x + ',' + s.y));
+      // 덩어리 전체가 확실히 상대 땅으로 보일 때만 후보 (빅·애매한 돌은 산 돌)
+      if (sum / stones.length < -0.5) doomed.push(stones);
+      else if (sum / stones.length > 0.5) stones.forEach(s => alive.add(s.x + ',' + s.y));
     }
+  }
+
+  // 빈 점과 자기편 돌을 따라 갈 수 있는 곳 전체를 본다 (상대 돌 두 개 이상에 닿은 빈 점은 막힌 길)
+  const judged = new Set();
+  for (const first of doomed) {
+    if (judged.has(first[0].x + ',' + first[0].y)) continue;
+    const color = this.board[first[0].y][first[0].x];
+    const visited = new Set(first.map(s => s.x + ',' + s.y));
+    const queue = first.slice();
+    let space = 0;
+    let escapes = false;
+    for (let i = 0; i < queue.length; i++) {
+      for (const n of this.getNeighbors(queue[i].x, queue[i].y)) {
+        const key = n.x + ',' + n.y;
+        const v = this.board[n.y][n.x];
+        if (visited.has(key) || (v !== 0 && v !== color)) continue;
+        if (v === 0) {
+          if (this.getNeighbors(n.x, n.y).filter(m => this.board[m.y][m.x] === 3 - color).length >= 2) continue;
+          space++;
+        } else if (alive.has(key)) {
+          escapes = true;
+        }
+        visited.add(key);
+        queue.push(n);
+      }
+    }
+    const group = doomed.filter(stones => visited.has(stones[0].x + ',' + stones[0].y));
+    group.forEach(stones => stones.forEach(s => judged.add(s.x + ',' + s.y)));
+    const count = group.reduce((sum, stones) => sum + stones.length, 0);
+    // 작은 침입 돌들은 넓은 상대 집 안에서도 죽은 돌이다
+    const bigAndRoomy = group.some(stones => stones.length > 6) && space > count * 1.5;
+    if (escapes || bigAndRoomy) this.unsettledStones += count;
+    else group.forEach(stones => stones.forEach(s => dead.add(s.x + ',' + s.y)));
   }
   return dead;
 };
