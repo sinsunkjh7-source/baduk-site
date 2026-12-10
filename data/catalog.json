@@ -21884,10 +21884,10 @@
         "file": "book_std30_pure_stage_03.json",
         "title": "3단계",
         "name": "제3단계 : 양단수와 촉촉수 · 기초 접촉 행마",
-        "_buildVer": "std30-s16-v24-pure-3series-u5",
-        "chapterCount": 15,
-        "totalProblems": 340,
-        "problemCount": 340,
+        "_buildVer": "std30-s16-v25-pure-3series-del04-15",
+        "chapterCount": 13,
+        "totalProblems": 297,
+        "problemCount": 297,
         "chapters": [
           {
             "code": "std30_pure_unit_03_01",
@@ -21914,103 +21914,87 @@
             "count": 23
           },
           {
-            "code": "std30_pure_unit_03_04",
-            "chapterCode": "std30_pure_unit_03_04",
-            "title": "04. [포획] 약점을 끊은 뒤 단수쳐 제압하기 (21제)",
-            "chapter": "04. [포획] 약점을 끊은 뒤 단수쳐 제압하기 (21제)",
-            "problemCount": 21,
-            "count": 21
-          },
-          {
             "code": "std30_pure_unit_03_05",
             "chapterCode": "std30_pure_unit_03_05",
-            "title": "05. 끊어서 잡기",
-            "chapter": "05. 끊어서 잡기",
+            "title": "04. 끊어서 잡기",
+            "chapter": "04. 끊어서 잡기",
             "problemCount": 21,
             "count": 21
           },
           {
             "code": "std30_pure_unit_03_06",
             "chapterCode": "std30_pure_unit_03_06",
-            "title": "06. 1선 촉촉수(연단수)",
-            "chapter": "06. 1선 촉촉수(연단수)",
+            "title": "05. 1선 촉촉수(연단수)",
+            "chapter": "05. 1선 촉촉수(연단수)",
             "problemCount": 24,
             "count": 24
           },
           {
             "code": "std30_pure_unit_03_07",
             "chapterCode": "std30_pure_unit_03_07",
-            "title": "07. 중앙 촉촉수(연단수)",
-            "chapter": "07. 중앙 촉촉수(연단수)",
+            "title": "06. 중앙 촉촉수(연단수)",
+            "chapter": "06. 중앙 촉촉수(연단수)",
             "problemCount": 24,
             "count": 24
           },
           {
             "code": "std30_pure_unit_03_08",
             "chapterCode": "std30_pure_unit_03_08",
-            "title": "08. 호구로 연결",
-            "chapter": "08. 호구로 연결",
+            "title": "07. 호구로 연결",
+            "chapter": "07. 호구로 연결",
             "problemCount": 24,
             "count": 24
           },
           {
             "code": "std30_pure_unit_03_09",
             "chapterCode": "std30_pure_unit_03_09",
-            "title": "09. 호구 젖힘",
-            "chapter": "09. 호구 젖힘",
+            "title": "08. 호구 젖힘",
+            "chapter": "08. 호구 젖힘",
             "problemCount": 24,
             "count": 24
           },
           {
             "code": "std30_pure_unit_03_11",
             "chapterCode": "std30_pure_unit_03_11",
-            "title": "10. 행마 - 두 점 머리 두드리기",
-            "chapter": "10. 행마 - 두 점 머리 두드리기",
+            "title": "09. 행마 - 두 점 머리 두드리기",
+            "chapter": "09. 행마 - 두 점 머리 두드리기",
             "problemCount": 18,
             "count": 18
           },
           {
             "code": "std30_pure_unit_03_12",
             "chapterCode": "std30_pure_unit_03_12",
-            "title": "11. 수상전 - 활로 줄이기",
-            "chapter": "11. 수상전 - 활로 줄이기",
+            "title": "10. 수상전 - 활로 줄이기",
+            "chapter": "10. 수상전 - 활로 줄이기",
             "problemCount": 22,
             "count": 22
           },
           {
             "code": "std30_pure_unit_03_13",
             "chapterCode": "std30_pure_unit_03_13",
-            "title": "12. 수상전 - 바깥 활로 줄이기",
-            "chapter": "12. 수상전 - 바깥 활로 줄이기",
+            "title": "11. 수상전 - 바깥 활로 줄이기",
+            "chapter": "11. 수상전 - 바깥 활로 줄이기",
             "problemCount": 24,
             "count": 24
           },
           {
             "code": "std30_pure_unit_03_14",
             "chapterCode": "std30_pure_unit_03_14",
-            "title": "13. 사활 - 독립된 두 집",
-            "chapter": "13. 사활 - 독립된 두 집",
+            "title": "12. 사활 - 독립된 두 집",
+            "chapter": "12. 사활 - 독립된 두 집",
             "problemCount": 24,
             "count": 24
           },
           {
             "code": "std30_pure_unit_03_15",
             "chapterCode": "std30_pure_unit_03_15",
-            "title": "14. 포석 - 바둑판의 선과 집 모양",
-            "chapter": "14. 포석 - 바둑판의 선과 집 모양",
+            "title": "13. 포석 - 바둑판의 선과 집 모양",
+            "chapter": "13. 포석 - 바둑판의 선과 집 모양",
             "problemCount": 20,
             "count": 20
-          },
-          {
-            "code": "std30_pure_unit_03_16",
-            "chapterCode": "std30_pure_unit_03_16",
-            "title": "15. [판별] 양단수·촉촉수와 기초 접촉 행마 실전 판별 (22제)",
-            "chapter": "15. [판별] 양단수·촉촉수와 기초 접촉 행마 실전 판별 (22제)",
-            "problemCount": 22,
-            "count": 22
           }
         ],
-        "problem_count": 340,
+        "problem_count": 297,
         "book": "3단계"
       },
       {
