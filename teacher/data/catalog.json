@@ -22002,18 +22002,18 @@
         "file": "book_std30_pure_stage_04.json",
         "title": "4단계",
         "name": "제4단계 : 축과 장문 포획술 · 두 집 사활 입문",
-        "_buildVer": "std30-s16-v1-pure-3series",
+        "_buildVer": "std30-s16-v29-pure-3series-s4u1",
         "chapterCount": 16,
-        "totalProblems": 377,
-        "problemCount": 377,
+        "totalProblems": 373,
+        "problemCount": 373,
         "chapters": [
           {
             "code": "std30_pure_unit_04_01",
             "chapterCode": "std30_pure_unit_04_01",
-            "title": "01. [포획] 축의 원리와 지그재그 추격 수순 (24제)",
-            "chapter": "01. [포획] 축의 원리와 지그재그 추격 수순 (24제)",
-            "problemCount": 24,
-            "count": 24
+            "title": "01. 축의 원리",
+            "chapter": "01. 축의 원리",
+            "problemCount": 20,
+            "count": 20
           },
           {
             "code": "std30_pure_unit_04_02",
@@ -22137,7 +22137,7 @@
           }
         ],
         "book": "4단계",
-        "problem_count": 377
+        "problem_count": 373
       },
       {
         "code": "std30_pure_stage_05",
