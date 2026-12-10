@@ -14,7 +14,7 @@
   --bks-border: #e2e8f0;
   --bks-text: #1e293b;
   --bks-text-muted: #64748b;
-  --chess-board-size: min(calc(100vh - 134px), calc(100vw - 600px));
+  --chess-board-size: min(calc(100vh - 170px), calc(100vw - 640px));
 }
 
 * {
@@ -707,7 +707,7 @@ body {
 
   .board-wrapper {
     /* 모바일에서는 좌우 여백 없이 화면 폭 98vw를 꽉 채움! */
-    width: min(96vw, calc(100vh - 180px));
+    width: min(94vw, calc(100vh - 200px));
     border-width: 4px;
     border-radius: 10px;
   }
