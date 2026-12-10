@@ -34,3 +34,18 @@ body{background:#f3f7eb}.bks-nav [data-bks-route="#learn"]{background:#ffffff26;
 @keyframes road-arrive{from{opacity:0;transform:translateY(-50px)}}
 @media (prefers-reduced-motion:reduce){.road-mascot{animation:none;transition:none}}
 @media (max-width:760px){.road-land{padding:16px 10px 20px}.road{height:290px}.road .spot0{left:8%;top:99px}.road .spot1{left:29%;top:116px}.road .spot2{left:50%;top:99px}.road .spot3{left:71%;top:116px}.road .spot4{left:92%;top:99px}.road .spot5{left:92%;top:228px}.road .spot6{left:71%;top:245px}.road .spot7{left:50%;top:228px}.road .spot8{left:29%;top:245px}.road .spot9{left:8%;top:228px}.road-stone{width:60px;height:60px;margin:-30px 0 0 -30px}.road-stone b{font-size:18px}.road-stone b i{font-size:11px}.road-stone small{display:none}.road-stone.is-open{box-shadow:0 6px 0 #00000026,0 0 0 4px #ffe066}.road-stone.is-open small{display:block;font-size:9.5px;margin-top:1px}.road-mascot{width:52px;margin:-82px 0 0 -26px}}
+
+/* 단원 카드: 연한 무지개 파스텔 */
+.unit-pick-grid .unit-pick:nth-child(7n+1){--bg:#ffeeee;--line2:#f6d5d5;--mid:#f9caca;--ink2:#8a3d3d}
+.unit-pick-grid .unit-pick:nth-child(7n+2){--bg:#fff1e4;--line2:#f5dbc2;--mid:#fbd3ac;--ink2:#85501f}
+.unit-pick-grid .unit-pick:nth-child(7n+3){--bg:#fff9dd;--line2:#f0e5ae;--mid:#fbe796;--ink2:#6f5b0d}
+.unit-pick-grid .unit-pick:nth-child(7n+4){--bg:#eef9e6;--line2:#d3e9c5;--mid:#c8e8b2;--ink2:#37612a}
+.unit-pick-grid .unit-pick:nth-child(7n+5){--bg:#e8f5fd;--line2:#c9e3f3;--mid:#b9def6;--ink2:#245878}
+.unit-pick-grid .unit-pick:nth-child(7n+6){--bg:#ecefff;--line2:#d2d8f6;--mid:#c9d1f8;--ink2:#3a477f}
+.unit-pick-grid .unit-pick:nth-child(7n+7){--bg:#f5eefd;--line2:#e2d3f2;--mid:#dfcbf6;--ink2:#5d3a80}
+.unit-pick-grid .unit-pick{background:var(--bg);border-color:var(--line2);box-shadow:6px 7px 0 var(--mid)}.unit-pick-grid .unit-pick:hover{border-color:var(--mid);box-shadow:6px 7px 0 var(--mid)}
+.unit-pick-grid .unit-pick-number{color:var(--ink2)}
+.unit-pick-grid .unit-pick-btn{background:#fff;border-color:var(--line2);color:var(--ink2)}.unit-pick-grid .unit-pick-btn.practice{background:var(--mid);border-color:var(--mid);color:var(--ink2)}
+.unit-pick-grid{gap:28px 30px;padding:0 14px 8px}
+.unit-pick-grid .unit-pick{min-height:0;padding:17px 18px;gap:8px}.unit-pick-grid .unit-pick-btn{min-height:38px}
+@media (max-width:760px){.unit-pick-grid{gap:20px;padding:0 8px 8px}}
