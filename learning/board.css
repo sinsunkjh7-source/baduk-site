@@ -1,6 +1,14 @@
 /* Board, sidebar and controls use Teaching Zone layout without size overrides. */
-#btnToggleProbEdit,#btnShowOrig,#probEditPanel,#probEditModal,#problemEditModal,#btnGridAddProb,#btnGridSelectMode,#btnGridUndoOrder{display:none!important}.learning-return-links{display:flex;gap:16px;padding:10px 16px;border-bottom:1px solid #dcebd1;background:#f5f9ee;font:700 12px system-ui}.learning-return-links a{color:#427535;text-decoration:none}.learning-return-links a:hover{text-decoration:underline}.bks-nav [data-bks-route="#learn"]{background:#ffffff26;border-radius:9px;font-weight:850}
+#btnToggleProbEdit,#btnShowOrig,#probEditPanel,#probEditModal,#problemEditModal,#btnGridAddProb,#btnGridSelectMode,#btnGridUndoOrder{display:none!important}/* 학생 화면에서는 선생님용 표시(순서편집·문제 코드·출처)를 숨긴다 */
+#btnOpenGridView,#btnHeaderGridView,#qSeriesBadge,#qMetaRow .badge-code,#qMetaRow .badge-source,#qMetaRow .badge-modified{display:none!important}
+.learning-return-links{display:flex;gap:16px;padding:10px 16px;border-bottom:1px solid #dcebd1;background:#f5f9ee;font:700 12px system-ui}.learning-return-links a{color:#427535;text-decoration:none}.learning-return-links a:hover{text-decoration:underline}.bks-nav [data-bks-route="#learn"]{background:#ffffff26;border-radius:9px;font-weight:850}
 
 .learning-return-links{gap:12px;align-items:center;flex-wrap:wrap}.learning-return-links #learningBack{font-weight:850;color:#315c28}
 
 .learning-return-links #learningBack{background:#e7f0dd;border:1px solid #bfd1b3;border-radius:6px;padding:4px 6px}
+
+/* 화면이 낮아도 지문과 선택 버튼이 놓아보기 칸에 가려지지 않게: 문제 영역은 줄이지 않고 메뉴판을 스크롤한다 */
+.teacher-sidebar .problem-list-section{flex:1 0 auto;min-height:auto}
+.teacher-sidebar .problem-grid{flex:0 0 auto}
+@media (max-height:1000px){.teacher-sidebar .problem-grid{max-height:100px}}
+@media (max-height:850px){.teacher-sidebar .problem-grid{max-height:52px}.teacher-sidebar{gap:8px}}

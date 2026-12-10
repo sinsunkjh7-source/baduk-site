@@ -434,7 +434,8 @@
       .then(function (res) { return res.json(); })
       .then(function (cat) {
         var releasedBook = null;
-        var stageNo = new URLSearchParams(location.search).get('stage') === '2' ? '2' : '1';
+        var wanted = new URLSearchParams(location.search).get('stage');
+        var stageNo = (wanted === '2' || wanted === '3') ? wanted : '1';
         cat.forEach(function (series) { (series.books || []).forEach(function (book) {
           if (book.code === 'std30_pure_stage_0' + stageNo) releasedBook = book;
         }); });

@@ -1,5 +1,6 @@
 (() => {
-  const stage=new URLSearchParams(location.search).get('stage')==='2'?'2':'1';
+  const wanted=new URLSearchParams(location.search).get('stage');
+  const stage=['2','3'].includes(wanted)?wanted:'1';
   const overviewLink=document.querySelector('.learning-return-links a[href$="view=overview"]');
   if(overviewLink)overviewLink.href='/learning/?course=30#stage='+stage+'&unit=1&view=overview';
   const initialLink=document.getElementById('learningUnitLecture');

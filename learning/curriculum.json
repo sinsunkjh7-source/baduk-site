@@ -204,7 +204,7 @@
     {
       "stage": 3,
       "title": "3단계",
-      "ready": false,
+      "ready": true,
       "units": [
         {
           "id": "1",
