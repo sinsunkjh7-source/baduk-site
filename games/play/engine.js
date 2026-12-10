@@ -285,57 +285,153 @@ class BadukEngine {
 }
 
 
-BadukEngine.prototype.calculateScore = function(komi = 6.5) {
+// ===================================================
+// 계가 (한국 규칙: 집 + 잡은 돌(사석 포함), 빅은 집계산에서 제외)
+// ownership: 카타고가 보는 각 점의 주인 (+1 흑 ~ -1 백, 길이 size*size). 없어도 계산은 된다.
+// ===================================================
+
+// 판 위의 돌 덩어리 중 죽은 것으로 보이는 돌들 ("x,y" 집합)
+BadukEngine.prototype.findDeadStones = function(ownership) {
+  const dead = new Set();
+  if (!ownership) return dead;
+  const seen = new Set();
+  for (let y = 0; y < this.size; y++) {
+    for (let x = 0; x < this.size; x++) {
+      if (this.board[y][x] === 0 || seen.has(x + ',' + y)) continue;
+      const { stones } = this.getGroupAndLiberties(x, y);
+      const sign = this.board[y][x] === 1 ? 1 : -1;
+      let sum = 0;
+      for (const s of stones) {
+        seen.add(s.x + ',' + s.y);
+        sum += ownership[s.y * this.size + s.x] * sign;
+      }
+      // 덩어리 전체가 확실히 상대 땅으로 보일 때만 죽은 돌로 본다 (빅·애매한 돌은 산 돌)
+      if (sum / stones.length < -0.5) stones.forEach(s => dead.add(s.x + ',' + s.y));
+    }
+  }
+  return dead;
+};
+
+BadukEngine.prototype.calculateScore = function(komi = 6.5, options = {}) {
   const size = this.size;
-  const board = this.board;
-  const visited = Array(size).fill(null).map(() => Array(size).fill(false));
-  let blackTerritory = 0;
-  let whiteTerritory = 0;
-  let neutralPoints = 0;
-  const territoryMap = Array(size).fill(null).map(() => Array(size).fill(0));
+  const dead = options.dead || new Set();
+  const own = options.ownership || null;
 
-  for (let y = 0; y < size; y++) {
-    for (let x = 0; x < size; x++) {
-      if (board[y][x] === 0 && !visited[y][x]) {
-        const region = [];
-        const queue = [[x, y]];
-        visited[y][x] = true;
-        let touchesBlack = false;
-        let touchesWhite = false;
+  // 1. 사석을 들어낸 판
+  let deadBlack = 0;
+  let deadWhite = 0;
+  const board = this.board.map((row, y) => row.map((v, x) => {
+    if (v !== 0 && dead.has(x + ',' + y)) {
+      if (v === 1) deadBlack++; else deadWhite++;
+      return 0;
+    }
+    return v;
+  }));
 
-        while (queue.length > 0) {
-          const [cx, cy] = queue.shift();
-          region.push([cx, cy]);
-          const dirs = [[0, -1], [0, 1], [-1, 0], [1, 0]];
-          for (const [dx, dy] of dirs) {
-            const nx = cx + dx;
-            const ny = cy + dy;
-            if (nx >= 0 && nx < size && ny >= 0 && ny < size) {
-              if (board[ny][nx] === 1) touchesBlack = true;
-              else if (board[ny][nx] === 2) touchesWhite = true;
-              else if (board[ny][nx] === 0 && !visited[ny][nx]) {
-                visited[ny][nx] = true;
-                queue.push([nx, ny]);
-              }
-            }
-          }
-        }
+  const touches = (x, y) => {
+    let black = false, white = false;
+    for (const n of this.getNeighbors(x, y)) {
+      if (board[n.y][n.x] === 1) black = true;
+      else if (board[n.y][n.x] === 2) white = true;
+    }
+    return { black, white };
+  };
 
-        if (touchesBlack && !touchesWhite) {
-          blackTerritory += region.length;
-          region.forEach(([rx, ry]) => territoryMap[ry][rx] = 1);
-        } else if (touchesWhite && !touchesBlack) {
-          whiteTerritory += region.length;
-          region.forEach(([rx, ry]) => territoryMap[ry][rx] = 2);
-        } else {
-          neutralPoints += region.length;
+  // start에서 이어지는, ok(x,y)인 빈 점 묶음과 그 둘레의 돌
+  const floodEmpty = (x, y, visited, ok) => {
+    const region = [];
+    const border = [];
+    const queue = [{ x, y }];
+    visited[y][x] = true;
+    while (queue.length > 0) {
+      const c = queue.shift();
+      region.push(c);
+      for (const n of this.getNeighbors(c.x, c.y)) {
+        if (board[n.y][n.x] !== 0) border.push(n);
+        else if (!visited[n.y][n.x] && ok(n.x, n.y)) {
+          visited[n.y][n.x] = true;
+          queue.push(n);
         }
       }
     }
+    return { region, border };
+  };
+  const grid = () => Array(size).fill(null).map(() => Array(size).fill(false));
+
+  // 2. 공배 찾기: 흑돌과 백돌에 함께 닿은 점 + (경계가 덜 막힌 곳에서) 주인이 불분명한 점
+  const dame = grid();
+  const seenAll = grid();
+  for (let y = 0; y < size; y++) {
+    for (let x = 0; x < size; x++) {
+      if (board[y][x] !== 0) continue;
+      const t = touches(x, y);
+      if (t.black && t.white) dame[y][x] = true;
+      if (!own || seenAll[y][x]) continue;
+      const { region, border } = floodEmpty(x, y, seenAll, () => true);
+      const colors = new Set(border.map(s => board[s.y][s.x]));
+      if (colors.size < 2) continue; // 한 색으로만 둘러싼 곳은 규칙 그대로 집
+      region.forEach(p => {
+        if (Math.abs(own[p.y * size + p.x]) < 0.5) dame[p.y][p.x] = true;
+      });
+    }
   }
 
-  const blackTotal = blackTerritory + this.blackCaptures;
-  const whiteTotal = whiteTerritory + this.whiteCaptures + komi;
+  // 3. 빅 찾기: 흑이 메워도 백이 메워도 단수가 되는 공배에 닿은 돌은 빅
+  const original = this.board;
+  const seki = new Set();
+  this.board = board;
+  try {
+    const selfAtari = (x, y, color) => {
+      board[y][x] = color;
+      const captures = this.getNeighbors(x, y).some(n =>
+        board[n.y][n.x] === 3 - color && this.getGroupAndLiberties(n.x, n.y).liberties.size === 0);
+      const bad = !captures && this.getGroupAndLiberties(x, y).liberties.size <= 1;
+      board[y][x] = 0;
+      return bad;
+    };
+    for (let y = 0; y < size; y++) {
+      for (let x = 0; x < size; x++) {
+        if (board[y][x] !== 0) continue;
+        const t = touches(x, y);
+        if (!t.black || !t.white) continue;
+        if (own && Math.abs(own[y * size + x]) >= 0.6) continue;
+        if (!selfAtari(x, y, 1) || !selfAtari(x, y, 2)) continue;
+        for (const n of this.getNeighbors(x, y)) {
+          if (board[n.y][n.x] === 0) continue;
+          this.getGroupAndLiberties(n.x, n.y).stones.forEach(s => seki.add(s.x + ',' + s.y));
+        }
+      }
+    }
+  } finally {
+    this.board = original;
+  }
+
+  // 4. 집 세기
+  let blackTerritory = 0;
+  let whiteTerritory = 0;
+  const territoryMap = Array(size).fill(null).map(() => Array(size).fill(0));
+  const visited = grid();
+  for (let y = 0; y < size; y++) {
+    for (let x = 0; x < size; x++) {
+      if (board[y][x] !== 0 || dame[y][x] || visited[y][x]) continue;
+      const { region, border } = floodEmpty(x, y, visited, (nx, ny) => !dame[ny][nx]);
+      const colors = new Set(border.map(s => board[s.y][s.x]));
+      if (colors.size !== 1 || border.some(s => seki.has(s.x + ',' + s.y))) continue;
+      const color = colors.values().next().value;
+      region.forEach(p => { territoryMap[p.y][p.x] = color; });
+      if (color === 1) blackTerritory += region.length;
+      else whiteTerritory += region.length;
+    }
+  }
+  let neutralPoints = 0;
+  for (let y = 0; y < size; y++) {
+    for (let x = 0; x < size; x++) {
+      if (board[y][x] === 0 && territoryMap[y][x] === 0) neutralPoints++;
+    }
+  }
+
+  const blackTotal = blackTerritory + this.blackCaptures + deadWhite;
+  const whiteTotal = whiteTerritory + this.whiteCaptures + deadBlack + komi;
   const diff = Math.abs(blackTotal - whiteTotal);
   const winner = blackTotal > whiteTotal ? 'black' : 'white';
   const winnerText = winner === 'black' ? ('흑 ' + diff.toFixed(1) + '집 승') : ('백 ' + diff.toFixed(1) + '집 승');
@@ -346,6 +442,8 @@ BadukEngine.prototype.calculateScore = function(komi = 6.5) {
     neutralPoints,
     blackCaptures: this.blackCaptures,
     whiteCaptures: this.whiteCaptures,
+    deadBlack,
+    deadWhite,
     blackTotal,
     whiteTotal,
     komi,

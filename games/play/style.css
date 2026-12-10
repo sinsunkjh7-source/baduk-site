@@ -2172,3 +2172,14 @@ body {
   .board-container { flex: 0 0 auto !important; height: 100% !important; }
   .arena-menu-card { position: static; transform: none; width: 100% !important; max-width: none !important; margin-top: 8px; }
 }
+
+/* 계가 안내 상자 (사석 확인) */
+.counting-panel .counting-guide { margin: 0; font-size: 13px; line-height: 1.45; text-align: center; word-break: keep-all; color: #334155; }
+.counting-panel .counting-score { display: block; font-size: 14px; text-align: center; word-break: keep-all; color: #047857; }
+.counting-panel button:disabled { opacity: 0.5; cursor: default; }
+.counting-panel button[hidden] { display: none !important; }
+@media (max-width: 860px) {
+  /* 휴대폰: 계가 상자를 화면 아래에 고정해 판을 보면서 바로 누를 수 있게 */
+  .play-stage { scroll-margin-top: 72px; }
+  .arena-menu-card.counting-panel:not([hidden]) { position: fixed; left: 8px; right: 8px; bottom: 8px; width: auto !important; z-index: 60; }
+}

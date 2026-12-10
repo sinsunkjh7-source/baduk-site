@@ -20,7 +20,7 @@
   <title>🤖 AI 바둑 대국 — 바둑스쿨</title>
   <link rel="preload" as="image" href="images/board_wood_grain.png">
 
-  <link rel="stylesheet" href="style.css?v=lv1795652890">
+  <link rel="stylesheet" href="style.css?v=count1796917000">
   <link rel="stylesheet" href="/unified-nav.css?v=20261119-settings-sync-v1">
   <script src="/unified-nav.js?v=20261119-settings-sync-v1"></script>
   <link rel="stylesheet" href="kata-engine.v1.css?v=engine-select-v1">
@@ -146,6 +146,17 @@
           <strong id="arenaMoveCount">0수</strong>
         </div>
         <div class="arena-rule-badge" id="arenaRuleBadge">19줄 호선 (선공)</div>
+      </div>
+    </div>
+
+    <!-- 🧮 계가 안내: 사석 확인·지정 (계가하는 동안 메뉴 상자 자리에 표시) -->
+    <div class="arena-menu-card counting-panel" id="countingBanner" hidden>
+      <p class="counting-guide" id="countingGuide" aria-live="polite"></p>
+      <strong class="counting-score" id="countingScore" aria-live="polite"></strong>
+      <button type="button" class="tool-btn primary-btn" id="btnCountConfirm">✅ 계가 확정</button>
+      <div class="menu-btn-row">
+        <button type="button" class="tool-btn" id="btnCountReset">↺ 처음 판정</button>
+        <button type="button" class="tool-btn" id="btnCountResume">▶ 이어 두기</button>
       </div>
     </div>
 
@@ -419,11 +430,11 @@
 </div>
 
 <!-- 엔진 & AI & 오디오 & 앱 스크립트 -->
-<script src="engine.js?v=20261126-engine-v2"></script>
+<script src="engine.js?v=count1796917000"></script>
 <script src="ai.js?v=sb1795648046"></script>
 <script src="audio.js?v=20261029-play-ai-v6"></script>
-<script src="kata-lite-bridge.v1.js?v=sb1795648046"></script>
-<script src="app.js?v=pref1795702000"></script>
+<script src="kata-lite-bridge.v1.js?v=count1796917000"></script>
+<script src="app.js?v=count1796917000"></script>
 <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
 <script src="live-p2p.js?v=20261105-live-v1"></script>
 </body>

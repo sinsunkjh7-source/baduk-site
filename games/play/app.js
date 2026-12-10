@@ -31,6 +31,7 @@
     isGameStarted: false,
     isGameOver: false,
     showingTerritory: false,
+    counting: null, // 계가 중: { dead, autoDead, ownership, ... }
     lastMove: null,
 
     // 시각 보조 도구 (놓아보기 연동)
@@ -327,11 +328,6 @@
     // 4. 좌표 표시 (사용자 요청: 좌표 영구 제거)
     // if (state.showCoords) { drawCoordinates(); }
 
-    // 5. 계가 영역 표시
-    if (state.showingTerritory && engine.lastScore) {
-      drawTerritory(engine.lastScore.territoryMap);
-    }
-
     // 6. 바둑돌 그리기
     var radius = (cs * 0.47);
     for (var r = 0; r < size; r++) {
@@ -342,9 +338,17 @@
           if (state.showStepNumbers) {
             stepNum = getStepNumAt(c, r);
           }
+          ctx.save();
+          if (state.counting && state.counting.dead.has(c + ',' + r)) ctx.globalAlpha = 0.4;
           drawStone(c, r, color, radius, stepNum);
+          ctx.restore();
         }
       }
+    }
+
+    // 6-2. 계가 영역 표시 (죽은 돌 위에도 상대 집 표시가 보이도록 돌 다음에 그린다)
+    if (state.showingTerritory && engine.lastScore) {
+      drawTerritory(engine.lastScore.territoryMap);
     }
 
     // 7. 단수(Atari) 경고 링 및 땀방울
@@ -1066,6 +1070,7 @@
       openMatchModal();
       return;
     }
+    if (state.counting) { toggleDeadStone(c, r); return; }
     if (state.isGameOver || state.isThinking) return;
 
     // 🎨 프리 접바둑 자유 배치 모드일 때
@@ -1273,13 +1278,123 @@
     doCountTerritory(true);
   }
 
-  /* ---------- 계가(집 계산) 실행 ---------- */
-  function doCountTerritory(fromPass) {
+  /* ---------- 계가(집 계산) : 사석 판정 → 눌러서 고치기 → 확정 ---------- */
+  var countingGeneration = 0;
+
+  async function doCountTerritory(fromPass) {
+    if (state.counting) { if (!state.counting.loading) showCountResult(); return; }
+    if (!state.isGameStarted || state.isFreePlacementActive) { toast('대국을 시작한 뒤에 계가할 수 있어요.'); return; }
+    if (state.isThinking) { toast('AI가 두고 나면 계가해 주세요.'); return; }
     pauseTimerInterval();
-    var score = engine.calculateScore(engine.komi !== undefined ? engine.komi : 6.5);
-    engine.lastScore = score;
-    state.showingTerritory = true;
+
+    var id = ++countingGeneration;
+    var counting = { id: id, fromPass: !!fromPass, wasOver: state.isGameOver && !fromPass, loading: true, failed: false, ownership: null, dead: new Set(), autoDead: new Set() };
+    state.counting = counting;
+    state.showingTerritory = false;
+    updateCountingBanner();
     drawBoard();
+    updateStatus();
+    // 휴대폰: 아래에 뜨는 계가 상자에 판이 가리지 않도록 판을 화면 위로 올린다
+    if (window.innerWidth <= 860 && playStage) playStage.scrollIntoView({ block: 'start' });
+
+    var countEngine = engine;
+    try {
+      var ownership = await window.KataLiteBridge.findOwnership(countEngine);
+      if (state.counting !== counting || countEngine !== engine) return;
+      counting.ownership = ownership;
+      counting.autoDead = countEngine.findDeadStones(ownership);
+      counting.dead = new Set(counting.autoDead);
+    } catch (error) {
+      if (state.counting !== counting || countEngine !== engine) return;
+      console.error('[Counting Error]', error);
+      counting.failed = true;
+    }
+    counting.loading = false;
+    refreshCounting();
+  }
+
+  function refreshCounting() {
+    var counting = state.counting;
+    if (!counting) return;
+    engine.lastScore = engine.calculateScore(engine.komi !== undefined ? engine.komi : 6.5, { dead: counting.dead, ownership: counting.ownership });
+    state.showingTerritory = true;
+    updateCountingBanner();
+    drawBoard();
+  }
+
+  function toggleDeadStone(c, r) {
+    var counting = state.counting;
+    if (!counting || counting.loading || engine.board[r][c] === 0) return;
+    // 이어진 돌은 한 덩어리로 함께 바뀐다
+    var stones = engine.getGroupAndLiberties(c, r).stones;
+    var makeAlive = counting.dead.has(c + ',' + r);
+    stones.forEach(function (s) {
+      if (makeAlive) counting.dead.delete(s.x + ',' + s.y);
+      else counting.dead.add(s.x + ',' + s.y);
+    });
+    refreshCounting();
+  }
+
+  function updateCountingBanner() {
+    var banner = document.getElementById('countingBanner');
+    if (!banner) return;
+    var counting = state.counting;
+    banner.hidden = !counting;
+    var menu = document.getElementById('arenaMenuBar');
+    if (menu) menu.hidden = !!counting;
+    if (!counting) return;
+    var guide = document.getElementById('countingGuide');
+    var scoreText = document.getElementById('countingScore');
+    if (counting.loading) {
+      guide.textContent = '죽은 돌(사석)을 살펴보고 있어요…';
+      scoreText.textContent = '';
+    } else {
+      guide.textContent = counting.failed
+        ? '자동 판정을 못 했어요. 죽은 돌을 직접 눌러 주세요.'
+        : '흐린 돌이 죽은 돌이에요. 틀리면 돌을 눌러 바꾸세요.';
+      scoreText.textContent = '흑 ' + engine.lastScore.blackTotal + ' : 백 ' + engine.lastScore.whiteTotal + ' → ' + engine.lastScore.winnerText;
+    }
+    document.getElementById('btnCountConfirm').disabled = counting.loading;
+    document.getElementById('btnCountReset').hidden = counting.loading || counting.failed;
+    var resume = document.getElementById('btnCountResume');
+    // 실시간 대국은 두 사람 화면이 함께 이어지지 않으므로 연속 패스 뒤에는 이어 두기를 막는다
+    resume.hidden = state.mode === 'live' && counting.fromPass;
+    resume.textContent = counting.wasOver ? '✕ 닫기' : '▶ 이어 두기';
+  }
+
+  function endCounting() {
+    countingGeneration++;
+    state.counting = null;
+    updateCountingBanner();
+  }
+
+  /* 사활에 의견이 다르거나 덜 둔 곳이 있으면 대국을 이어서 둔다 */
+  function resumeFromCounting() {
+    var counting = state.counting;
+    if (!counting) return;
+    var fromPass = counting.fromPass;
+    endCounting();
+    state.showingTerritory = false;
+    if (counting.wasOver) { layoutBoard(); return; }
+    if (fromPass) {
+      // 연속 패스 두 수를 지워야 다음 패스 한 번에 곧바로 끝나지 않는다
+      var removed = engine.moves.splice(-2);
+      engine.currentStep = engine.moves.length;
+      state.isGameOver = false;
+      state.currentTurn = state.mode === 'ai' ? state.humanColor : removed[0].color;
+    }
+    layoutBoard();
+    updateStatus();
+    if (timerData.active && !state.isGameOver) startTimerInterval();
+    toast('이어서 두세요.');
+    if (state.mode === 'ai' && state.currentTurn !== state.humanColor) triggerAiMove();
+  }
+
+  /* ---------- 계가 결과 창 ---------- */
+  function showCountResult() {
+    var score = engine.lastScore;
+    if (!state.counting || !score) return;
+    var fromPass = state.counting.fromPass;
 
     var title = document.getElementById('resultTitle');
     var desc = document.getElementById('resultDesc');
@@ -1310,9 +1425,11 @@
       statsTable.innerHTML = `
         <div class="result-stat-row"><span>⚫ 흑 집 (영역)</span><span>${score.blackTerritory}집</span></div>
         <div class="result-stat-row"><span>⚫ 흑이 따낸 돌</span><span>${score.blackCaptures}개</span></div>
+        <div class="result-stat-row"><span>⚫ 흑이 얻은 사석</span><span>${score.deadWhite}개</span></div>
         <div class="result-stat-row" style="border-top:1px dashed rgba(0,0,0,0.15);padding-top:4px;"><strong>⚫ 흑 총점</strong><strong>${score.blackTotal}집</strong></div>
         <div class="result-stat-row" style="margin-top:6px;"><span>⚪ 백 집 (영역)</span><span>${score.whiteTerritory}집</span></div>
         <div class="result-stat-row"><span>⚪ 백이 따낸 돌</span><span>${score.whiteCaptures}개</span></div>
+        <div class="result-stat-row"><span>⚪ 백이 얻은 사석</span><span>${score.deadBlack}개</span></div>
         <div class="result-stat-row"><span>⚪ 백 덤 (반상 공제)</span><span>${score.komi}집</span></div>
         <div class="result-stat-row" style="border-top:1px dashed rgba(0,0,0,0.15);padding-top:4px;"><strong>⚪ 백 총점</strong><strong>${score.whiteTotal}집</strong></div>
         <div class="result-stat-row" style="margin-top:8px;font-size:16px;color:#047857;"><strong>🏆 최종 판정</strong><strong>${score.winnerText}</strong></div>
@@ -1326,6 +1443,7 @@
 
   /* ---------- 한 수 쉬기 (Pass) ---------- */
   function onPassClick() {
+    if (state.counting && !state.isGameOver) { toast('계가 중이에요. [이어 두기]를 먼저 눌러 주세요.'); return; }
     if (state.isGameOver || state.isThinking) return;
 
     var pRes = engine.pass(state.currentTurn);
@@ -1354,6 +1472,7 @@
 
   /* ---------- 무르기 (Undo) ---------- */
   function onUndoClick() {
+    if (state.counting && !state.isGameOver) { toast('계가 중이에요. [이어 두기]를 먼저 눌러 주세요.'); return; }
     if (state.isGameOver || state.isThinking) return;
 
     var moves = engine.moves;
@@ -1387,6 +1506,7 @@
 
   /* ---------- 기권 (Resign) ---------- */
   function onResignClick() {
+    if (state.counting && !state.isGameOver) { toast('계가 중이에요. [이어 두기]를 먼저 눌러 주세요.'); return; }
     if (state.isGameOver || state.isThinking) return;
 
     if (!confirm('정말 기권하시겠습니까?')) return;
@@ -1527,6 +1647,7 @@
     state.lastMove = null;
     state.freeStones = [];
     state.isFreePlacementActive = false;
+    endCounting();
 
     pauseTimerInterval();
     timerData.active = false;
@@ -1627,6 +1748,7 @@
     state.lastMove = null;
     state.freeStones = [];
     state.isFreePlacementActive = freePlacementMode;
+    endCounting();
 
     if (resultModal) { resultModal.setAttribute('hidden', ''); resultModal.style.display = 'none'; }
     if (aiThinkingBadge) aiThinkingBadge.hidden = true;
@@ -2086,7 +2208,9 @@
         var exactY = startY + row * cs;
         var dist = Math.hypot(clickX - exactX, clickY - exactY);
 
-        if (dist <= cs * 0.48 && engine.board[row][col] === 0) {
+        if (state.counting) {
+          pointer = !state.counting.loading && dist <= cs * 0.48 && engine.board[row][col] !== 0;
+        } else if (dist <= cs * 0.48 && engine.board[row][col] === 0) {
           var canHover = true;
           if (state.isGameOver || state.showingTerritory) {
             canHover = false;
@@ -2168,6 +2292,14 @@
     document.getElementById('btnCount')?.addEventListener('click', function () {
       doCountTerritory(false);
     });
+
+    document.getElementById('btnCountConfirm')?.addEventListener('click', showCountResult);
+    document.getElementById('btnCountReset')?.addEventListener('click', function () {
+      if (!state.counting) return;
+      state.counting.dead = new Set(state.counting.autoDead);
+      refreshCounting();
+    });
+    document.getElementById('btnCountResume')?.addEventListener('click', resumeFromCounting);
 
     // 7. 시각 보조 도구 토글
     var toggleAtari = document.getElementById('btnToggleAtari');
@@ -2438,6 +2570,7 @@
     applyRemoteMove: function (c, r, color) {
       var res = engine.playMove(c, r, color);
       if (res.success) {
+        endCounting();
         audio.playPlaceSound(color);
         if (res.captures.length > 0) {
           audio.playCaptureSound();

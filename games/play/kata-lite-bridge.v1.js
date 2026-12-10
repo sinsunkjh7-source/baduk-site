@@ -67,5 +67,19 @@
     for (var i = 0; i < legal.length; i++) { r -= weights[i]; if (r <= 0) return { x: legal[i].x, y: legal[i].y }; }
     return best;
   }
-  window.KataLiteBridge = { load: load, findBestMove: findBestMove, getInfo: function () { return Object.assign({}, info); }, snapshotPosition: snapshotPosition, dispose: function () { if (worker) worker.terminate(); worker = null; readyPromise = null; pending.forEach(function (p) { clearTimeout(p.timer); p.reject(new Error('카타고 요청이 취소되었습니다.')); }); pending.clear(); notify('idle'); } };
+  /* 계가용: 각 점이 누구 땅으로 보이는지(+1 흑 ~ -1 백). 흑 차례·백 차례로 두 번 읽어 평균을 낸다. */
+  async function findOwnership(engine) {
+    await load();
+    var n = engine.size, board = toColors(engine.board), sum = new Array(n * n).fill(0), players = ['black', 'white'];
+    for (var i = 0; i < players.length; i++) {
+      var id = nextId++;
+      // 수순(마지막의 연속 패스)은 넘기지 않는다: 넘기면 죽은 돌도 산 것처럼 볼 수 있다
+      var response = await request({ type: 'katago:analyze', id: id, modelUrl: new URL('kata-b10-v1.bin.gz', base).href, backend: 'webgpu', board: board, previousBoard: board, previousPreviousBoard: board, currentPlayer: players[i], moveHistory: [], komi: typeof engine.komi === 'number' ? engine.komi : 6.5, rules: 'japanese', visits: 64, maxTimeMs: 5000, ownershipMode: 'root', nnRandomize: false }, id, 60000);
+      var own = response.analysis && response.analysis.ownership;
+      if (!own || own.length < n * n) throw new Error('사석 판정 결과를 받지 못했습니다.');
+      for (var p = 0; p < n * n; p++) sum[p] += own[p] / players.length;
+    }
+    return sum;
+  }
+  window.KataLiteBridge = { load: load, findBestMove: findBestMove, findOwnership: findOwnership, getInfo: function () { return Object.assign({}, info); }, snapshotPosition: snapshotPosition, dispose: function () { if (worker) worker.terminate(); worker = null; readyPromise = null; pending.forEach(function (p) { clearTimeout(p.timer); p.reject(new Error('카타고 요청이 취소되었습니다.')); }); pending.clear(); notify('idle'); } };
 })();
