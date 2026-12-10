@@ -34,14 +34,3 @@ body{background:#f3f7eb}.bks-nav [data-bks-route="#learn"]{background:#ffffff26;
 @keyframes road-arrive{from{opacity:0;transform:translateY(-50px)}}
 @media (prefers-reduced-motion:reduce){.road-mascot{animation:none;transition:none}}
 @media (max-width:760px){.road-land{padding:16px 10px 20px}.road{height:290px}.road .spot0{left:8%;top:99px}.road .spot1{left:29%;top:116px}.road .spot2{left:50%;top:99px}.road .spot3{left:71%;top:116px}.road .spot4{left:92%;top:99px}.road .spot5{left:92%;top:228px}.road .spot6{left:71%;top:245px}.road .spot7{left:50%;top:228px}.road .spot8{left:29%;top:245px}.road .spot9{left:8%;top:228px}.road-stone{width:60px;height:60px;margin:-30px 0 0 -30px}.road-stone b{font-size:18px}.road-stone b i{font-size:11px}.road-stone small{display:none}.road-stone.is-open{box-shadow:0 6px 0 #00000026,0 0 0 4px #ffe066}.road-stone.is-open small{display:block;font-size:9.5px;margin-top:1px}.road-mascot{width:52px;margin:-82px 0 0 -26px}}
-
-/* 단원 선택: 문제 그림 카드 */
-.unit-head{display:flex;align-items:center;gap:16px;margin:18px 0 22px}.unit-head img{width:84px}.unit-head h1{margin:0;font-size:30px;word-break:keep-all}.unit-head p{margin:4px 0 0;color:#5d7455;font-weight:700}
-.ucard.field-basic{--c:#47753a;--soft:#e9f2e1}.ucard.field-double{--c:#3f8f3a;--soft:#e6f4dc}.ucard.field-catch{--c:#d86f14;--soft:#ffeedb}.ucard.field-hogu{--c:#8a56c2;--soft:#f1e8fb}.ucard.field-move{--c:#127d7d;--soft:#dcf3f1}.ucard.field-race{--c:#c93f35;--soft:#fde7e4}.ucard.field-life{--c:#2f6fbf;--soft:#e2eefc}.ucard.field-open{--c:#946712;--soft:#faf0d6}
-.ucard{display:flex;flex-direction:column;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 8px 22px #2f4a2417;transition:transform .15s,box-shadow .15s}.ucard:hover{transform:translateY(-5px);box-shadow:0 16px 30px #2f4a2426}
-.ucard-top{position:relative;display:flex;justify-content:center;background:var(--soft);padding:16px 16px 12px;border-bottom:5px solid var(--c)}.ucard-top svg{width:168px;height:168px;border-radius:12px;box-shadow:0 5px 12px #7c481e33}
-.ucard-num{position:absolute;left:14px;top:12px;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 34% 28%,#6b6b6b,#171717 60%,#000);color:#fff;font-weight:900;font-size:18px}
-.ucard-tag{position:absolute;right:12px;top:14px;background:var(--c);color:#fff;font-size:12px;font-weight:900;padding:5px 10px;border-radius:999px}
-.ucard-body{flex:1;display:flex;flex-direction:column;padding:14px 16px 16px}.ucard-body h3{margin:0 0 4px;font-size:18px;line-height:1.45;word-break:keep-all}.ucard-body p{margin:0 0 12px;color:#7a8b73;font-size:13px;font-weight:700}
-.ucard .unit-pick-btn{border:2px solid var(--c);background:#fff;color:var(--c)}.ucard .unit-pick-btn.practice{background:var(--c);color:#fff}
-@media (max-width:760px){.unit-head img{width:60px}.unit-head h1{font-size:22px}.ucard-tag{font-size:11px}}
