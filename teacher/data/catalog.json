@@ -22002,7 +22002,7 @@
         "file": "book_std30_pure_stage_04.json",
         "title": "4단계",
         "name": "제4단계 : 축과 장문 포획술 · 두 집 사활 입문",
-        "_buildVer": "std30-s16-v29-pure-3series-s4u1",
+        "_buildVer": "std30-s16-v30-pure-3series-s4u5",
         "chapterCount": 16,
         "totalProblems": 373,
         "problemCount": 373,
@@ -22042,8 +22042,8 @@
           {
             "code": "std30_pure_unit_04_05",
             "chapterCode": "std30_pure_unit_04_05",
-            "title": "05. [포획] 장문의 원리 — 활로 2개인 돌 그물 씌우기 (24제)",
-            "chapter": "05. [포획] 장문의 원리 — 활로 2개인 돌 그물 씌우기 (24제)",
+            "title": "05. 장문 - 활로 두 개인 돌",
+            "chapter": "05. 장문 - 활로 두 개인 돌",
             "problemCount": 24,
             "count": 24
           },
