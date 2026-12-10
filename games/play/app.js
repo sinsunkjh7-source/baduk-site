@@ -338,15 +338,13 @@
           if (state.showStepNumbers) {
             stepNum = getStepNumAt(c, r);
           }
-          ctx.save();
-          if (state.counting && state.counting.dead.has(c + ',' + r)) ctx.globalAlpha = 0.4;
           drawStone(c, r, color, radius, stepNum);
-          ctx.restore();
+          if (state.counting && state.counting.dead.has(c + ',' + r)) drawDeadMark(c, r, radius);
         }
       }
     }
 
-    // 6-2. 계가 영역 표시 (죽은 돌 위에도 상대 집 표시가 보이도록 돌 다음에 그린다)
+    // 6-2. 계가 영역 표시
     if (state.showingTerritory && engine.lastScore) {
       drawTerritory(engine.lastScore.territoryMap);
     }
@@ -579,6 +577,28 @@
     ctx.restore();
   }
 
+  /* ---------- 죽은 돌 X 표시 ---------- */
+  function drawDeadMark(c, r, radius) {
+    var cx = metrics.startX + c * metrics.cellSize;
+    var cy = metrics.startY + r * metrics.cellSize;
+    var arm = radius * 0.3;
+
+    ctx.save();
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(cx - arm, cy - arm);
+    ctx.lineTo(cx + arm, cy + arm);
+    ctx.moveTo(cx + arm, cy - arm);
+    ctx.lineTo(cx - arm, cy + arm);
+    ctx.strokeStyle = '#ffffff';
+    ctx.lineWidth = radius * 0.24;
+    ctx.stroke();
+    ctx.strokeStyle = '#dc2626';
+    ctx.lineWidth = radius * 0.13;
+    ctx.stroke();
+    ctx.restore();
+  }
+
   /* ---------- 계가(집) 오버레이 ---------- */
   function drawTerritory(territoryMap) {
     if (!territoryMap) return;
@@ -590,6 +610,8 @@
 
     for (var r = 0; r < size; r++) {
       for (var c = 0; c < size; c++) {
+        // 죽은 돌 자리는 X 표시가 가려지지 않게 집 표시를 그리지 않는다
+        if (state.counting && state.counting.dead.has(c + ',' + r)) continue;
         var t = territoryMap[r][c];
         if (t === 1) { // 흑집
           var cx = startX + c * cs;
@@ -1354,7 +1376,7 @@
         ? '자동 판정을 못 했어요. 죽은 돌을 직접 눌러 주세요.'
         : counting.unsettled
           ? '아직 승부가 안 난 곳이 있어요. 이어 두거나, 죽은 돌은 눌러 주세요.'
-          : '흐린 돌이 죽은 돌이에요. 틀리면 돌을 눌러 바꾸세요.';
+          : 'X 표시가 죽은 돌이에요. 틀리면 돌을 눌러 바꾸세요.';
       scoreText.textContent = '흑 ' + engine.lastScore.blackTotal + ' : 백 ' + engine.lastScore.whiteTotal + ' → ' + engine.lastScore.winnerText;
     }
     document.getElementById('btnCountConfirm').disabled = counting.loading;
