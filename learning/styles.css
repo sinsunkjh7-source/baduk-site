@@ -49,3 +49,19 @@ body{background:#f3f7eb}.bks-nav [data-bks-route="#learn"]{background:#ffffff26;
 .unit-pick-grid{gap:28px 30px;padding:0 14px 8px}
 .unit-pick-grid .unit-pick{min-height:0;padding:17px 18px;gap:8px}.unit-pick-grid .unit-pick-btn{min-height:38px}
 @media (max-width:760px){.unit-pick-grid{gap:20px;padding:0 8px 8px}}
+
+/* 과정 선택: 파스텔 색·입체감·그림 */
+.course-options .course-option.intro{--bg:#fff1e4;--line2:#f5dbc2;--mid:#fbd3ac;--ink2:#85501f}.course-options .course-option.intro::before{content:"🌱"}
+.course-options .course-option.comprehensive{--bg:#e8f5fd;--line2:#c9e3f3;--mid:#b3dbf6;--ink2:#245878}.course-options .course-option.comprehensive::before{content:"⛰️"}
+.course-options .course-option.master{--bg:#f5eefd;--line2:#e2d3f2;--mid:#dcc6f5;--ink2:#5d3a80}.course-options .course-option.master::before{content:"🏆"}
+.course-options{gap:30px;padding:0 10px 12px 0}
+.course-options .course-option.intro,.course-options .course-option.comprehensive,.course-options .course-option.master{background:var(--bg);border:1.5px solid var(--line2);box-shadow:8px 9px 0 var(--mid)}
+.course-options .course-option.intro:hover,.course-options .course-option.comprehensive:hover,.course-options .course-option.master:hover{box-shadow:8px 12px 0 var(--mid)}
+.course-options .course-option.intro::before,.course-options .course-option.comprehensive::before,.course-options .course-option.master::before{display:flex;align-items:center;justify-content:center;flex:0 0 auto;width:78px;height:78px;margin:0 0 14px;border-radius:50%;background:#fff;box-shadow:0 5px 0 var(--mid);font-size:40px;line-height:1}
+.course-options .course-option.intro .course-number,.course-options .course-option.comprehensive .course-number,.course-options .course-option.master .course-number{color:var(--ink2)}
+.course-options .course-option.intro .course-action,.course-options .course-option.comprehensive .course-action,.course-options .course-option.master .course-action{margin-top:14px;padding:12px 10px;border-radius:12px;background:var(--mid);color:var(--ink2);font-weight:800;text-align:center}
+@media (max-width:760px){.course-options{gap:24px}.course-options .course-option.intro::before,.course-options .course-option.comprehensive::before,.course-options .course-option.master::before{width:62px;height:62px;font-size:31px}}
+.course-options .course-option h2{margin-top:14px}
+.course-shortcuts a:nth-child(1){background:#fff1e4;border-color:#fbd3ac;color:#85501f;font-weight:800}
+.course-shortcuts a:nth-child(2){background:#e8f5fd;border-color:#b3dbf6;color:#245878;font-weight:800}
+.course-shortcuts a:nth-child(3){background:#f5eefd;border-color:#dcc6f5;color:#5d3a80;font-weight:800}
