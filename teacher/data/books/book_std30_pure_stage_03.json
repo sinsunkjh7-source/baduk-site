@@ -7,7 +7,7 @@
   "chapterCount": 13,
   "totalProblems": 297,
   "problemCount": 297,
-  "_buildVer": "std30-s16-v26-pure-3series-u12b",
+  "_buildVer": "std30-s16-v27-pure-3series-u12c",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -10143,7 +10143,7 @@
           "answer4": "",
           "answer5": "",
           "sample": "○|Χ",
-          "answer": "1",
+          "answer": "2",
           "auto": "false",
           "size": "4",
           "start": "NO",
