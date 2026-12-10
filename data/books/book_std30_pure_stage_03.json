@@ -7,7 +7,7 @@
   "chapterCount": 15,
   "totalProblems": 345,
   "problemCount": 345,
-  "_buildVer": "std30-s16-v21-pure-3series-u14",
+  "_buildVer": "std30-s16-v22-pure-3series-u14b",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -11776,20 +11776,21 @@
             "quadrant": ""
           },
           "type": "4",
-          "question": "흑1, 3, 5가 놓인 선은? 맞는 것을 선택하세요.",
+          "question": "포석선(3선, 4선)에 두지 않은 수를 찾아보세요.",
           "hint": "3선과 4선을 포석선이라고 합니다.",
-          "data": ";B[pd];W[dp];B[pp];W[cd];B[pj];W[ec];B[jc];W[jq];L[pd:1];L[dp:2];L[pp:3];L[cd:4];L[pj:5];L[ec:6];L[jc:7];L[jq:8]",
+          "data": ";B[jb];W[ec];W[cd];B[pd];B[cj];B[pj];W[el];W[dp];B[pp];W[jq];L[pd:1];L[dp:2];L[pp:3];L[cd:4];L[pj:5];L[ec:6];L[jq:8];L[jb:7];L[cj:9];L[el:10]",
           "answer1": "",
           "answer2": "",
           "answer3": "",
           "answer4": "",
           "answer5": "",
-          "sample": "실리선|세력선",
-          "answer": "2",
+          "sample": "7, 10|8, 9",
+          "answer": "1",
           "auto": "false",
           "size": "1",
           "start": "NO",
-          "quadrant": ""
+          "quadrant": "",
+          "is_modified": true
         },
         {
           "code": "std16_03_15_11",
