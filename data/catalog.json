@@ -21884,10 +21884,10 @@
         "file": "book_std30_pure_stage_03.json",
         "title": "3단계",
         "name": "제3단계 : 양단수와 촉촉수 · 기초 접촉 행마",
-        "_buildVer": "std30-s16-v22-pure-3series-u14b",
+        "_buildVer": "std30-s16-v23-pure-3series-u14c",
         "chapterCount": 15,
-        "totalProblems": 345,
-        "problemCount": 345,
+        "totalProblems": 344,
+        "problemCount": 344,
         "chapters": [
           {
             "code": "std30_pure_unit_03_01",
@@ -21998,8 +21998,8 @@
             "chapterCode": "std30_pure_unit_03_15",
             "title": "14. 포석 - 바둑판의 선과 집 모양",
             "chapter": "14. 포석 - 바둑판의 선과 집 모양",
-            "problemCount": 21,
-            "count": 21
+            "problemCount": 20,
+            "count": 20
           },
           {
             "code": "std30_pure_unit_03_16",
@@ -22010,7 +22010,7 @@
             "count": 22
           }
         ],
-        "problem_count": 345,
+        "problem_count": 344,
         "book": "3단계"
       },
       {
