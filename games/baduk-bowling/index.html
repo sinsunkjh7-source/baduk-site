@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>바둑알 볼링 - JH 바둑스쿨 에듀펀</title>
+  <meta name="description" content="나무 바둑판 레인 위에서 흑돌·백돌을 튕겨 10개의 핀을 쓰러뜨리는 짜릿한 바둑알 볼링 게임">
+  <link rel="stylesheet" href="/unified-nav.css?v=20261103-nav-v11">
+  <link rel="stylesheet" href="style.css?v=1">
+  <script src="/unified-nav.js?v=20261103-nav-v11" defer></script>
+</head>
+<body>
+  <div class="bowling-shell">
+    <header class="bowling-topbar">
+      <div class="topbar-left">
+        <span class="game-pill">🎳 바둑알 볼링</span>
+        <span class="frame-pill" id="frameBadge">1 프레임 · 1구</span>
+      </div>
+      <div class="topbar-status" id="statusBanner">
+        바둑알을 좌우로 움직인 뒤, 뒤로 당겨서 힘차게 굴려 보세요!
+      </div>
+      <div class="topbar-actions">
+        <button type="button" class="btn-ghost" id="btnSound" title="효과음 켜기/끄기">🔊 소리 켜짐</button>
+        <button type="button" class="btn-primary" id="btnRestart">🔄 새 게임</button>
+      </div>
+    </header>
+
+    <!-- 10프레임 점수판 -->
+    <section class="scoreboard-wrap" id="scoreboardWrap">
+      <div class="score-row" id="p1ScoreRow">
+        <div class="player-tag"><span class="stone-icon black"></span><span id="p1Name">흑돌</span><strong class="total-num" id="p1Total">0</strong></div>
+        <div class="frames-grid" id="p1Frames"></div>
+      </div>
+      <div class="score-row" id="p2ScoreRow" hidden>
+        <div class="player-tag"><span class="stone-icon white"></span><span id="p2Name">백돌</span><strong class="total-num" id="p2Total">0</strong></div>
+        <div class="frames-grid" id="p2Frames"></div>
+      </div>
+    </section>
+
+    <main class="arena-grid">
+      <!-- 왼쪽 컨트롤 패널 -->
+      <aside class="side-panel">
+        <div class="panel-card">
+          <h3>🎮 게임 모드</h3>
+          <div class="seg-group" id="modeGroup">
+            <button type="button" class="seg-btn active" data-mode="solo">1인 볼링</button>
+            <button type="button" class="seg-btn" data-mode="versus">2인 대전</button>
+            <button type="button" class="seg-btn" data-mode="challenge">장애물 챌린지</button>
+          </div>
+        </div>
+
+        <div class="panel-card" id="stoneCard">
+          <h3>⚫⚪ 내 바둑알</h3>
+          <div class="seg-group" id="stoneGroup">
+            <button type="button" class="seg-btn active" data-stone="black">⚫ 흑돌</button>
+            <button type="button" class="seg-btn" data-stone="white">⚪ 백돌</button>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <h3>🌀 스핀(커브) & 가드</h3>
+          <div class="spin-row">
+            <label for="spinSlider">커브: <strong id="spinLabel">직진 (0)</strong></label>
+            <input type="range" id="spinSlider" min="-10" max="10" value="0" step="1">
+            <div class="spin-hints"><span>⬅️ 왼쪽 커브</span><span>오른쪽 커브 ➡️</span></div>
+          </div>
+          <label class="toggle-row">
+            <input type="checkbox" id="guardToggle">
+            <span>🛡️ 레인 가드(도랑 방지 범퍼) 켜기</span>
+          </label>
+        </div>
+
+        <div class="panel-card guide-card">
+          <h3>📖 조작 방법</h3>
+          <ul>
+            <li><strong>위치 잡기</strong>: 쏘기 전에 레인 아래 바둑알 옆 좌우 버튼 또는 드래그로 출발 위치를 정해요.</li>
+            <li><strong>발사하기</strong>: 바둑알을 <strong>아래로 당긴 뒤 놓으면</strong> 조준선 방향으로 슝~ 굴러가요!</li>
+            <li><strong>스트라이크</strong>: 첫 구에 10핀을 모두 쓰러뜨리면 <strong>X</strong> (보너스 점수!)</li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- 중앙 바둑판 볼링 레인 -->
+      <section class="lane-stage">
+        <div class="canvas-frame">
+          <canvas id="bowlingCanvas" width="440" height="720"></canvas>
+          <div class="fx-toast" id="fxToast" hidden>STRIKE!</div>
+        </div>
+        <div class="lane-quick-controls">
+          <button type="button" class="nudge-btn" id="btnLeft">⬅️ 왼쪽으로</button>
+          <div class="power-meter">
+            <span>파워</span>
+            <div class="power-bar"><div class="power-fill" id="powerFill"></div></div>
+            <strong id="powerText">0%</strong>
+          </div>
+          <button type="button" class="nudge-btn" id="btnRight">오른쪽으로 ➡️</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 결과 모달 -->
+  <div class="modal-backdrop" id="resultModal" hidden>
+    <div class="modal-box">
+      <div class="modal-emoji" id="modalEmoji">🏆</div>
+      <h2 id="modalTitle">게임 종료!</h2>
+      <p id="modalDesc">최종 점수를 확인해 보세요.</p>
+      <div class="modal-stats" id="modalStats"></div>
+      <button type="button" class="btn-primary modal-btn" id="btnModalRestart">한 판 더 하기!</button>
+    </div>
+  </div>
+
+  <script src="game.js?v=1"></script>
+</body>
+</html>
