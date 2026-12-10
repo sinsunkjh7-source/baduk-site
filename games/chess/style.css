@@ -70,7 +70,7 @@ body {
 /* 상단 미니 턴 & 체크 알림 바 */
 .board-top-status-bar {
   width: 100%;
-  max-width: min(calc(100vh - 134px), calc(100vw - 680px), 840px);
+  max-width: min(calc(100vh - 160px), calc(100vw - 700px), 740px);
   background: var(--bks-card-bg);
   border-radius: 10px;
   padding: 6px 14px;
@@ -146,7 +146,7 @@ body {
 /* 실시간 형세 바 (Eval Bar) */
 .eval-bar-wrapper {
   width: 100%;
-  max-width: min(calc(100vh - 134px), calc(100vw - 680px), 840px);
+  max-width: min(calc(100vh - 160px), calc(100vw - 700px), 740px);
   display: flex;
   align-items: center;
   background: #cbd5e1;
@@ -185,7 +185,7 @@ body {
 /* 🌟 초대형 체스판 캔버스 래퍼 (화면 세로 꽉 채움) 🌟 */
 .board-wrapper {
   position: relative;
-  width: min(calc(100vh - 134px), calc(100vw - 680px), 840px);
+  width: min(calc(100vh - 160px), calc(100vw - 700px), 740px);
   aspect-ratio: 1 / 1;
   border-radius: 14px;
   overflow: hidden;
