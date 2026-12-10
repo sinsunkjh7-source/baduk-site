@@ -14,7 +14,6 @@
   --bks-border: #e2e8f0;
   --bks-text: #1e293b;
   --bks-text-muted: #64748b;
-  --chess-board-size: min(calc(100vh - 134px), calc(100vw - 600px));
 }
 
 * {
@@ -34,10 +33,10 @@ body {
 
 .chess-layout {
   flex: 1;
-  max-width: calc(var(--chess-board-size) + 620px);
+  max-width: 1600px;
   margin: 0 auto;
   width: 100%;
-  padding: 4px 16px 8px;
+  padding: 8px 16px 20px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -46,7 +45,7 @@ body {
 /* 🌟 [핵심 그리드] 좌측 240px | 중앙 가변 대형(Main) | 우측 240px (완벽한 좌우 대칭 & 상단 정렬) 🌟 */
 .chess-arena-grid {
   display: grid;
-  grid-template-columns: 270px minmax(360px, 1fr) 270px;
+  grid-template-columns: 310px minmax(360px, 1fr) 310px;
   gap: 20px;
   align-items: start;
   justify-content: center;
@@ -71,7 +70,7 @@ body {
 /* 상단 미니 턴 & 체크 알림 바 */
 .board-top-status-bar {
   width: 100%;
-  max-width: var(--chess-board-size);
+  max-width: min(calc(100vh - 200px), calc(100vw - 720px), 680px);
   background: var(--bks-card-bg);
   border-radius: 10px;
   padding: 6px 14px;
@@ -147,7 +146,7 @@ body {
 /* 실시간 형세 바 (Eval Bar) */
 .eval-bar-wrapper {
   width: 100%;
-  max-width: var(--chess-board-size);
+  max-width: min(calc(100vh - 200px), calc(100vw - 720px), 680px);
   display: flex;
   align-items: center;
   background: #cbd5e1;
@@ -186,7 +185,7 @@ body {
 /* 🌟 초대형 체스판 캔버스 래퍼 (화면 세로 꽉 채움) 🌟 */
 .board-wrapper {
   position: relative;
-  width: var(--chess-board-size);
+  width: min(calc(100vh - 200px), calc(100vw - 720px), 680px);
   aspect-ratio: 1 / 1;
   border-radius: 14px;
   overflow: hidden;
@@ -682,7 +681,7 @@ body {
 /* ========================================================
    📱 [모바일 & 태블릿 최적화]
    ======================================================== */
-@media (max-width: 1100px) {
+@media (max-width: 900px) {
   .chess-layout {
     padding: 6px 8px 24px;
   }
@@ -707,7 +706,7 @@ body {
 
   .board-wrapper {
     /* 모바일에서는 좌우 여백 없이 화면 폭 98vw를 꽉 채움! */
-    width: min(96vw, calc(100vh - 180px));
+    width: min(94vw, calc(100vh - 220px), 520px);
     border-width: 4px;
     border-radius: 10px;
   }
