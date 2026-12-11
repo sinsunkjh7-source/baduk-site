@@ -22002,7 +22002,7 @@
         "file": "book_std30_pure_stage_04.json",
         "title": "4단계",
         "name": "제4단계 : 축과 장문 포획술 · 두 집 사활 입문",
-        "_buildVer": "std30-s16-v30-pure-3series-s4u5",
+        "_buildVer": "std30-s16-v31-pure-3series-s4u6",
         "chapterCount": 16,
         "totalProblems": 373,
         "problemCount": 373,
@@ -22050,8 +22050,8 @@
           {
             "code": "std30_pure_unit_04_06",
             "chapterCode": "std30_pure_unit_04_06",
-            "title": "06. [포획] 활로가 3개인 돌을 가두는 응용 장문 (24제)",
-            "chapter": "06. [포획] 활로가 3개인 돌을 가두는 응용 장문 (24제)",
+            "title": "06. 장문 - 활로 세 개인 돌",
+            "chapter": "06. 장문 - 활로 세 개인 돌",
             "problemCount": 24,
             "count": 24
           },
