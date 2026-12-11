@@ -11,10 +11,12 @@
 
   var CAT_LABELS = {
     baduk: '⚫ 바둑 용어',
-    proverb: '📜 속담 · 사자성어',
-    animal: '🐾 동물 · 자연',
+    animal: '🐾 동물',
+    science: '🚀 자연 · 과학 · 우주',
     food: '🍓 음식 · 간식',
-    korea: '🏫 우리나라 · 상식'
+    korea: '🇰🇷 한국 · 역사',
+    life: '🏫 학교 · 생활',
+    proverb: '📜 속담 · 사자성어'
   };
 
   var BEST_KEY = 'bks_chosung_best_v1';
