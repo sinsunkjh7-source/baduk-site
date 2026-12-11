@@ -22002,10 +22002,10 @@
         "file": "book_std30_pure_stage_04.json",
         "title": "4단계",
         "name": "제4단계 : 축과 장문 포획술 · 두 집 사활 입문",
-        "_buildVer": "std30-s16-v36-pure-3series-s4u12",
+        "_buildVer": "std30-s16-v37-pure-3series-s4u13",
         "chapterCount": 16,
-        "totalProblems": 373,
-        "problemCount": 373,
+        "totalProblems": 369,
+        "problemCount": 369,
         "chapters": [
           {
             "code": "std30_pure_unit_04_01",
@@ -22106,10 +22106,10 @@
           {
             "code": "std30_pure_unit_04_13",
             "chapterCode": "std30_pure_unit_04_13",
-            "title": "13. [수상전] 2궁·3궁 작은 집 모양의 활로 메우기 (24제)",
-            "chapter": "13. [수상전] 2궁·3궁 작은 집 모양의 활로 메우기 (24제)",
-            "problemCount": 24,
-            "count": 24
+            "title": "13. 수상전 - 2궁, 3궁 수상전",
+            "chapter": "13. 수상전 - 2궁, 3궁 수상전",
+            "problemCount": 20,
+            "count": 20
           },
           {
             "code": "std30_pure_unit_04_14",
@@ -22137,7 +22137,7 @@
           }
         ],
         "book": "4단계",
-        "problem_count": 373
+        "problem_count": 369
       },
       {
         "code": "std30_pure_stage_05",
