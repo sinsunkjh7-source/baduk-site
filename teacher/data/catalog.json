@@ -22002,7 +22002,7 @@
         "file": "book_std30_pure_stage_04.json",
         "title": "4단계",
         "name": "제4단계 : 축과 장문 포획술 · 두 집 사활 입문",
-        "_buildVer": "std30-s16-v35-pure-3series-s4u11",
+        "_buildVer": "std30-s16-v36-pure-3series-s4u12",
         "chapterCount": 16,
         "totalProblems": 373,
         "problemCount": 373,
@@ -22098,8 +22098,8 @@
           {
             "code": "std30_pure_unit_04_12",
             "chapterCode": "std30_pure_unit_04_12",
-            "title": "12. [사활] 잡는 수 2 — 급소 치중으로 두 집 분리 막기 (24제)",
-            "chapter": "12. [사활] 잡는 수 2 — 급소 치중으로 두 집 분리 막기 (24제)",
+            "title": "12. 사활 - 한 집 없애는 급소",
+            "chapter": "12. 사활 - 한 집 없애는 급소",
             "problemCount": 24,
             "count": 24
           },
