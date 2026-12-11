@@ -7,6 +7,7 @@
   'use strict';
 
   var BLACK = 1, WHITE = 2;
+  var aiRequestGeneration = 0, kataLoadGeneration = 0, kataChoiceLoading = false;
 
   /* ---------- 대국 및 환경 상태 ---------- */
   var urlParams = new URLSearchParams(window.location.search);
@@ -17,19 +18,20 @@
   var state = {
     mode: isLiveParam ? 'live' : (modeFromUrl || localStorage.getItem('play_mode') || 'ai'),
     boardSize: parseInt(urlParams.get('boardSize') || localStorage.getItem('play_board_size') || '19', 10), // 19 | 13 | 9
-    difficulty: localStorage.getItem('play_ai_difficulty') || 'dan', // 'beginner' | 'intermediate' | 'advanced' | 'dan' | 'master'
+    aiEngine: 'katago-lite',
+    difficulty: ['beginner', 'master', 'kata'].indexOf(localStorage.getItem('play_ai_difficulty')) >= 0 ? localStorage.getItem('play_ai_difficulty') : 'master',
     humanColor: parseInt(localStorage.getItem('play_human_color') || '1', 10), // 1: BLACK, 2: WHITE
     colorChoice: localStorage.getItem('play_color_choice') || 'random', // '1' | '2' | 'random'
-    handicap: parseInt(urlParams.get('handicap') || localStorage.getItem('play_handicap') || '0', 10), // 0: 호선, 1: 정선, 2~9: 접바둑
+    handicap: (function () { var h = urlParams.get('handicap') || localStorage.getItem('play_handicap') || '0'; return h === 'free' ? 'free' : (parseInt(h, 10) || 0); })(), // 0: 호선, 1: 정선, 2~9: 접바둑, 'free'/10~: 프리
     timeLimit: urlParams.get('timeLimit') || urlParams.get('time') || localStorage.getItem('play_time_limit') || 'none',
     freeStones: [],
     isFreePlacementActive: false,
-    hoverPos: null,
     currentTurn: BLACK,
     isThinking: false,
     isGameStarted: false,
     isGameOver: false,
     showingTerritory: false,
+    counting: null, // 계가 중: { dead, autoDead, ownership, ... }
     lastMove: null,
 
     // 시각 보조 도구 (놓아보기 연동)
@@ -75,11 +77,10 @@
   };
 
   var BOTS = {
-    beginner: { name: 'AI 삐약이', title: '🌱 입문 (18급)', avatar: '🐥', img: '../../images/characters/char_chick_beginner.png', desc: '바둑의 첫걸음! 따내기와 단수를 배우는 귀여운 병아리 봇' },
-    intermediate: { name: 'AI 바둑이', title: '🌿 초급 (12급)', avatar: '🐶', img: '../../images/characters/char_pup_think.png', desc: '돌의 연결과 활로를 살피며 씩씩하게 두는 강아지 봇' },
-    advanced: { name: 'AI 영리한 여우', title: '🌲 중급 (5급)', avatar: '🦊', img: '../../images/characters/char_fox_victory.jpg', desc: '호구와 집 모양의 급소를 노리는 지혜로운 여우 봇' },
-    dan: { name: 'AI 지혜로운 판다', title: '⭐ 상급 (1~2급)', avatar: '🐼', img: '../../images/characters/char_panda_victory.jpg', desc: '두터운 정석과 대국적 안목을 지닌 상급자 판다 봇' },
-    master: { name: 'AI 용맹한 호랑이', title: '🔥 유단자 (기원 1단 / 타이젬 2~3단)', avatar: '🐯', img: '../../images/characters/char_tiger_cheer.png', desc: '강력한 전투력과 정확한 사활 수읽기를 펼치는 맹호 유단자 봇' }
+    /* temperature: 카타고가 가장 좋은 수 말고 다른 수를 고르는 정도 (0 = 항상 가장 좋은 수, 클수록 약해짐) */
+    beginner: { name: '스쿨봇 LV1', title: 'LV1', avatar: '', img: '../../images/characters/char_chick_beginner.png', desc: '가볍게 연습하는 상대', temperature: 1.5 },
+    master: { name: '스쿨봇 LV2', title: 'LV2', avatar: '', img: '../../images/characters/char_panda_victory.jpg', desc: '한 단계 높은 도전', temperature: 0.6 },
+    kata: { name: '스쿨봇 LV3', title: 'LV3', avatar: '', img: '../../images/characters/char_tiger_cheer.png', desc: '가장 강한 상대', temperature: 0 }
   };
 
   /* 엔진 & 오디오 */
@@ -327,11 +328,6 @@
     // 4. 좌표 표시 (사용자 요청: 좌표 영구 제거)
     // if (state.showCoords) { drawCoordinates(); }
 
-    // 5. 계가 영역 표시
-    if (state.showingTerritory && engine.lastScore) {
-      drawTerritory(engine.lastScore.territoryMap);
-    }
-
     // 6. 바둑돌 그리기
     var radius = (cs * 0.47);
     for (var r = 0; r < size; r++) {
@@ -343,18 +339,14 @@
             stepNum = getStepNumAt(c, r);
           }
           drawStone(c, r, color, radius, stepNum);
+          if (state.counting && state.counting.dead.has(c + ',' + r)) drawDeadMark(c, r, radius);
         }
       }
     }
 
-    // 🌟 6.5. 마우스 호버 시 착수 임시 돌 가이드 (Ghost Stone Preview)
-    if (state.hoverPos && !state.showingTerritory) {
-      var hoverColor = state.isFreePlacementActive ? BLACK :
-                       (state.mode === 'ai' ? state.humanColor : state.currentTurn);
-      ctx.save();
-      ctx.globalAlpha = 0.52; // 반투명 임시 돌 모양
-      drawStone(state.hoverPos.x, state.hoverPos.y, hoverColor, radius, null);
-      ctx.restore();
+    // 6-2. 계가 영역 표시
+    if (state.showingTerritory && engine.lastScore) {
+      drawTerritory(engine.lastScore.territoryMap);
     }
 
     // 7. 단수(Atari) 경고 링 및 땀방울
@@ -585,6 +577,28 @@
     ctx.restore();
   }
 
+  /* ---------- 죽은 돌 X 표시 ---------- */
+  function drawDeadMark(c, r, radius) {
+    var cx = metrics.startX + c * metrics.cellSize;
+    var cy = metrics.startY + r * metrics.cellSize;
+    var arm = radius * 0.3;
+
+    ctx.save();
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(cx - arm, cy - arm);
+    ctx.lineTo(cx + arm, cy + arm);
+    ctx.moveTo(cx + arm, cy - arm);
+    ctx.lineTo(cx - arm, cy + arm);
+    ctx.strokeStyle = '#ffffff';
+    ctx.lineWidth = radius * 0.24;
+    ctx.stroke();
+    ctx.strokeStyle = '#dc2626';
+    ctx.lineWidth = radius * 0.13;
+    ctx.stroke();
+    ctx.restore();
+  }
+
   /* ---------- 계가(집) 오버레이 ---------- */
   function drawTerritory(territoryMap) {
     if (!territoryMap) return;
@@ -596,6 +610,8 @@
 
     for (var r = 0; r < size; r++) {
       for (var c = 0; c < size; c++) {
+        // 죽은 돌 자리는 X 표시가 가려지지 않게 집 표시를 그리지 않는다
+        if (state.counting && state.counting.dead.has(c + ',' + r)) continue;
         var t = territoryMap[r][c];
         if (t === 1) { // 흑집
           var cx = startX + c * cs;
@@ -631,7 +647,7 @@
       if (state.currentTurn === state.humanColor) {
         turnText = (state.humanColor === BLACK ? '⚫ 내 차례 (흑)' : '⚪ 내 차례 (백)');
       } else {
-        var botName = BOTS[state.difficulty].name;
+        var botName = getAiBotName();
         turnText = '⏳ ' + botName + ' 생각 중...';
       }
     } else {
@@ -644,7 +660,7 @@
     else ruleText = '호선';
 
     var myStoneText = (state.mode === 'ai') ? (state.humanColor === BLACK ? '내 돌: 흑⚫' : '내 돌: 백⚪') : '';
-    var oppText = state.mode === 'ai' ? (BOTS[state.difficulty].avatar + ' ' + BOTS[state.difficulty].name) : '👥 2인';
+    var oppText = state.mode === 'ai' ? (BOTS[state.difficulty].avatar + ' ' + getAiBotName()) : '👥 2인';
 
     if (moveInfoBadge) {
       var extra = ' [' + oppText + (myStoneText ? ' · ' + myStoneText : '') + ' · ' + state.boardSize + '줄 ' + ruleText + ']';
@@ -714,7 +730,7 @@
     var oppNameEl = document.getElementById('timerWhiteName');
     if (oppNameEl) {
       if (state.mode === 'ai' && BOTS[state.difficulty]) {
-        oppNameEl.textContent = BOTS[state.difficulty].name;
+        oppNameEl.textContent = getAiBotName();
       } else {
         oppNameEl.textContent = '2P (백)';
       }
@@ -733,7 +749,11 @@
 
     var engineCard = document.getElementById('arenaEngineCard');
     if (engineCard) {
-      engineCard.style.display = (state.mode === 'ai') ? 'flex' : 'none';
+      engineCard.style.display = (state.mode === 'ai' && state.isGameStarted) ? 'flex' : 'none';
+      var engineTitle = engineCard.querySelector('.engine-badge-title'), engineSub = engineCard.querySelector('.engine-badge-sub');
+      if (engineTitle) engineTitle.textContent = getAiBotName();
+      if (engineSub) engineSub.textContent = '바둑스쿨 AI 대국 상대';
+
     }
 
     // 캐릭터 이미지 동기화
@@ -754,6 +774,8 @@
     // 턴 하이라이트 및 상태 문구
     var userCard = document.getElementById('arenaBlackCard');
     var oppCard = document.getElementById('arenaWhiteCard');
+    if (userCard) userCard.style.display = state.isGameStarted ? '' : 'none';
+    if (oppCard) oppCard.style.display = state.isGameStarted ? '' : 'none';
     var isMyTurn = (state.currentTurn === myColor);
 
     var userStatus = document.getElementById('arenaBlackStatus');
@@ -927,7 +949,7 @@
 
     var turnText = document.getElementById('timerTurnText');
     if (turnText) {
-      var botName = (state.mode === 'ai') ? BOTS[state.difficulty].name : '상대';
+      var botName = (state.mode === 'ai') ? getAiBotName() : '상대';
       turnText.textContent = isMyTurn
         ? (myColor === BLACK ? '⚫ 내 시간' : '⚪ 내 시간')
         : ((oppColor === BLACK ? '⚫ ' : '⚪ ') + botName + '의 시간');
@@ -1070,6 +1092,7 @@
       openMatchModal();
       return;
     }
+    if (state.counting) { toggleDeadStone(c, r); return; }
     if (state.isGameOver || state.isThinking) return;
 
     // 🎨 프리 접바둑 자유 배치 모드일 때
@@ -1103,7 +1126,7 @@
     var res = engine.playMove(c, r, state.currentTurn);
     if (!res.success) {
       if (res.reason === 'SUICIDE') {
-        toast('착수 금지점(자충수)에는 둘 수 없습니다!');
+        toast('착수금지 자리입니다! 활로가 하나도 없어서 둘 수 없어요.');
       } else if (res.reason === 'KO') {
         toast('패(Ko) 형태이므로 다른 곳에 먼저 두어야 합니다!');
       } else {
@@ -1116,6 +1139,7 @@
     audio.playPlaceSound(state.currentTurn);
     if (res.captures.length > 0) {
       audio.playCaptureSound();
+      toast(res.captures.length + '개의 돌을 따냈습니다!');
     }
 
     state.lastMove = { x: c, y: r };
@@ -1137,8 +1161,32 @@
     }
   }
 
+  function isKataEngine() { return state.mode === 'ai' && state.aiEngine === 'katago-lite'; }
+  function getAiBotName() { return BOTS[state.difficulty].name; }
+  function setKataLoadUI(busy, message, isError) {
+    kataChoiceLoading = busy;
+    var button = document.getElementById('btnStartCustomMatch');
+    if (button) button.disabled = busy;
+    var status = document.getElementById('matchEngineStatus');
+    if (status) { status.textContent = message || ''; status.dataset.error = isError ? 'true' : 'false'; }
+  }
+  function syncAiEngineOptions() {
+    var isAi = pendingMatchOpts.mode === 'ai';
+    pendingMatchOpts.aiEngine = 'katago-lite';
+    var difficulty = document.getElementById('matchAiDifficultySection');
+    if (difficulty) difficulty.style.display = isAi ? 'flex' : 'none';
+    document.querySelectorAll('#matchBotGrid .match-bot-card').forEach(function (card) {
+      var active = card.dataset.bot === pendingMatchOpts.difficulty;
+      card.classList.toggle('active', active);
+      card.setAttribute('aria-pressed', String(active));
+    });
+  }
+
   /* ---------- AI 착수 트리거 ---------- */
   function triggerAiMove() {
+    if (state.isThinking || state.isGameOver || state.mode !== 'ai' || state.currentTurn === state.humanColor) return;
+    var requestId = ++aiRequestGeneration, requestEngine = engine, requestStep = engine.currentStep, requestedAiEngine = state.aiEngine;
+    function currentRequest() { return requestId === aiRequestGeneration && requestEngine === engine && requestStep === engine.currentStep && requestedAiEngine === state.aiEngine && state.mode === 'ai' && !state.isGameOver && state.currentTurn !== state.humanColor; }
     state.isThinking = true;
     var bot = BOTS[state.difficulty];
     if (timerData.active) {
@@ -1157,7 +1205,8 @@
     // 자연스러운 대국을 위한 짧은 딜레이
     var delay = Math.floor(Math.random() * 200) + 350;
 
-    setTimeout(function () {
+    setTimeout(async function () {
+      if (!currentRequest()) return;
       if (state.isGameOver) {
         state.isThinking = false;
         if (aiThinkingBadge) aiThinkingBadge.hidden = true;
@@ -1167,13 +1216,23 @@
       var aiColor = state.currentTurn;
       var move = null;
       try {
-        move = ai.findBestMove(engine, aiColor, state.difficulty);
+        move = requestedAiEngine === 'katago-lite' ? await window.KataLiteBridge.findBestMove(engine, aiColor, { temperature: bot.temperature }) : ai.findBestMove(engine, aiColor, state.difficulty === 'kata' ? 'master' : state.difficulty);
       } catch (aiErr) {
+        if (!currentRequest()) return;
         console.error('[AI Move Error]', aiErr);
+        if (requestedAiEngine === 'katago-lite') {
+          state.isThinking = false; if (aiThinkingBadge) aiThinkingBadge.hidden = true; pauseTimerInterval(); updateStatus();
+          toast('스쿨봇 실행 실패: 상대를 자동 변경하지 않았습니다. 다시 시도해 주세요.');
+          openMatchModal();
+          setKataLoadUI(false, '스쿨봇 실행에 실패했습니다. 다시 시도해 주세요.', true); return;
+        }
       }
 
+      if (!currentRequest()) return;
       state.isThinking = false;
       if (aiThinkingBadge) aiThinkingBadge.hidden = true;
+      if (move && move.isPass) { handleAiPass(aiColor); return; }
+      if (requestedAiEngine === 'katago-lite' && !move) { pauseTimerInterval(); toast('스쿨봇 응답이 없어 대국을 멈췄습니다. 새 대국 설정에서 다시 시도해 주세요.'); return; }
 
       if (!move) {
         var legal = [];
@@ -1217,7 +1276,7 @@
   /* ---------- AI 패스 처리 ---------- */
   function handleAiPass(aiColor) {
     var pRes = engine.pass(aiColor);
-    var botName = BOTS[state.difficulty].name;
+    var botName = getAiBotName();
     toast(botName + '이(가) 한 수 쉬었습니다 (패스).');
 
     // 양쪽 연속 패스 검사
@@ -1241,13 +1300,126 @@
     doCountTerritory(true);
   }
 
-  /* ---------- 계가(집 계산) 실행 ---------- */
-  function doCountTerritory(fromPass) {
+  /* ---------- 계가(집 계산) : 사석 판정 → 눌러서 고치기 → 확정 ---------- */
+  var countingGeneration = 0;
+
+  async function doCountTerritory(fromPass) {
+    if (state.counting) { if (!state.counting.loading) showCountResult(); return; }
+    if (!state.isGameStarted || state.isFreePlacementActive) { toast('대국을 시작한 뒤에 계가할 수 있어요.'); return; }
+    if (state.isThinking) { toast('AI가 두고 나면 계가해 주세요.'); return; }
     pauseTimerInterval();
-    var score = engine.calculateScore(engine.komi !== undefined ? engine.komi : 6.5);
-    engine.lastScore = score;
-    state.showingTerritory = true;
+
+    var id = ++countingGeneration;
+    var counting = { id: id, fromPass: !!fromPass, wasOver: state.isGameOver && !fromPass, loading: true, failed: false, ownership: null, dead: new Set(), autoDead: new Set() };
+    state.counting = counting;
+    state.showingTerritory = false;
+    updateCountingBanner();
     drawBoard();
+    updateStatus();
+    // 휴대폰: 아래에 뜨는 계가 상자에 판이 가리지 않도록 판을 화면 위로 올린다
+    if (window.innerWidth <= 860 && playStage) playStage.scrollIntoView({ block: 'start' });
+
+    var countEngine = engine;
+    try {
+      var ownership = await window.KataLiteBridge.findOwnership(countEngine);
+      if (state.counting !== counting || countEngine !== engine) return;
+      counting.ownership = ownership;
+      counting.autoDead = countEngine.findDeadStones(ownership);
+      counting.unsettled = countEngine.unsettledStones > 0;
+      counting.dead = new Set(counting.autoDead);
+    } catch (error) {
+      if (state.counting !== counting || countEngine !== engine) return;
+      console.error('[Counting Error]', error);
+      counting.failed = true;
+    }
+    counting.loading = false;
+    refreshCounting();
+  }
+
+  function refreshCounting() {
+    var counting = state.counting;
+    if (!counting) return;
+    engine.lastScore = engine.calculateScore(engine.komi !== undefined ? engine.komi : 6.5, { dead: counting.dead, ownership: counting.ownership });
+    state.showingTerritory = true;
+    updateCountingBanner();
+    drawBoard();
+  }
+
+  function toggleDeadStone(c, r) {
+    var counting = state.counting;
+    if (!counting || counting.loading || engine.board[r][c] === 0) return;
+    // 이어진 돌은 한 덩어리로 함께 바뀐다
+    var stones = engine.getGroupAndLiberties(c, r).stones;
+    var makeAlive = counting.dead.has(c + ',' + r);
+    stones.forEach(function (s) {
+      if (makeAlive) counting.dead.delete(s.x + ',' + s.y);
+      else counting.dead.add(s.x + ',' + s.y);
+    });
+    refreshCounting();
+  }
+
+  function updateCountingBanner() {
+    var banner = document.getElementById('countingBanner');
+    if (!banner) return;
+    var counting = state.counting;
+    banner.hidden = !counting;
+    var menu = document.getElementById('arenaMenuBar');
+    if (menu) menu.hidden = !!counting;
+    if (!counting) return;
+    var guide = document.getElementById('countingGuide');
+    var scoreText = document.getElementById('countingScore');
+    if (counting.loading) {
+      guide.textContent = '죽은 돌(사석)을 살펴보고 있어요…';
+      scoreText.textContent = '';
+    } else {
+      guide.textContent = counting.failed
+        ? '자동 판정을 못 했어요. 죽은 돌을 직접 눌러 주세요.'
+        : counting.unsettled
+          ? '아직 승부가 안 난 곳이 있어요. 이어 두거나, 죽은 돌은 눌러 주세요.'
+          : 'X 표시가 죽은 돌이에요. 틀리면 돌을 눌러 바꾸세요.';
+      scoreText.textContent = '흑 ' + engine.lastScore.blackTotal + ' : 백 ' + engine.lastScore.whiteTotal + ' → ' + engine.lastScore.winnerText;
+    }
+    document.getElementById('btnCountConfirm').disabled = counting.loading;
+    document.getElementById('btnCountReset').hidden = counting.loading || counting.failed;
+    var resume = document.getElementById('btnCountResume');
+    // 실시간 대국은 두 사람 화면이 함께 이어지지 않으므로 연속 패스 뒤에는 이어 두기를 막는다
+    resume.hidden = state.mode === 'live' && counting.fromPass;
+    resume.textContent = counting.wasOver ? '✕ 닫기' : '▶ 이어 두기';
+  }
+
+  function endCounting() {
+    countingGeneration++;
+    state.counting = null;
+    updateCountingBanner();
+  }
+
+  /* 사활에 의견이 다르거나 덜 둔 곳이 있으면 대국을 이어서 둔다 */
+  function resumeFromCounting() {
+    var counting = state.counting;
+    if (!counting) return;
+    var fromPass = counting.fromPass;
+    endCounting();
+    state.showingTerritory = false;
+    if (counting.wasOver) { layoutBoard(); return; }
+    if (fromPass) {
+      // 연속 패스 두 수를 지워야 다음 패스 한 번에 곧바로 끝나지 않는다
+      var removed = engine.moves.splice(-2);
+      engine.currentStep = engine.moves.length;
+      state.isGameOver = false;
+      state.currentTurn = state.mode === 'ai' ? state.humanColor : removed[0].color;
+    }
+    layoutBoard();
+    updateStatus();
+    if (timerData.active && !state.isGameOver) startTimerInterval();
+    toast('이어서 두세요.');
+    if (state.mode === 'ai' && state.currentTurn !== state.humanColor) triggerAiMove();
+  }
+
+  /* ---------- 계가 결과 창 ---------- */
+  function showCountResult() {
+    var score = engine.lastScore;
+    if (!state.counting || !score) return;
+    var fromPass = state.counting.fromPass;
 
     var title = document.getElementById('resultTitle');
     var desc = document.getElementById('resultDesc');
@@ -1268,7 +1440,7 @@
     }
 
     if (desc) {
-      var botName = state.mode === 'ai' ? BOTS[state.difficulty].name : '상대';
+      var botName = state.mode === 'ai' ? getAiBotName() : '상대';
       desc.textContent = fromPass
         ? '양 대국자가 연속 패스하여 공식 집 계산(계가)을 마쳤습니다.'
         : '계가하기를 실행하여 현재 판의 집을 계산했습니다.';
@@ -1278,9 +1450,11 @@
       statsTable.innerHTML = `
         <div class="result-stat-row"><span>⚫ 흑 집 (영역)</span><span>${score.blackTerritory}집</span></div>
         <div class="result-stat-row"><span>⚫ 흑이 따낸 돌</span><span>${score.blackCaptures}개</span></div>
+        <div class="result-stat-row"><span>⚫ 흑이 얻은 사석</span><span>${score.deadWhite}개</span></div>
         <div class="result-stat-row" style="border-top:1px dashed rgba(0,0,0,0.15);padding-top:4px;"><strong>⚫ 흑 총점</strong><strong>${score.blackTotal}집</strong></div>
         <div class="result-stat-row" style="margin-top:6px;"><span>⚪ 백 집 (영역)</span><span>${score.whiteTerritory}집</span></div>
         <div class="result-stat-row"><span>⚪ 백이 따낸 돌</span><span>${score.whiteCaptures}개</span></div>
+        <div class="result-stat-row"><span>⚪ 백이 얻은 사석</span><span>${score.deadBlack}개</span></div>
         <div class="result-stat-row"><span>⚪ 백 덤 (반상 공제)</span><span>${score.komi}집</span></div>
         <div class="result-stat-row" style="border-top:1px dashed rgba(0,0,0,0.15);padding-top:4px;"><strong>⚪ 백 총점</strong><strong>${score.whiteTotal}집</strong></div>
         <div class="result-stat-row" style="margin-top:8px;font-size:16px;color:#047857;"><strong>🏆 최종 판정</strong><strong>${score.winnerText}</strong></div>
@@ -1294,6 +1468,7 @@
 
   /* ---------- 한 수 쉬기 (Pass) ---------- */
   function onPassClick() {
+    if (state.counting && !state.isGameOver) { toast('계가 중이에요. [이어 두기]를 먼저 눌러 주세요.'); return; }
     if (state.isGameOver || state.isThinking) return;
 
     var pRes = engine.pass(state.currentTurn);
@@ -1322,6 +1497,7 @@
 
   /* ---------- 무르기 (Undo) ---------- */
   function onUndoClick() {
+    if (state.counting && !state.isGameOver) { toast('계가 중이에요. [이어 두기]를 먼저 눌러 주세요.'); return; }
     if (state.isGameOver || state.isThinking) return;
 
     var moves = engine.moves;
@@ -1355,6 +1531,7 @@
 
   /* ---------- 기권 (Resign) ---------- */
   function onResignClick() {
+    if (state.counting && !state.isGameOver) { toast('계가 중이에요. [이어 두기]를 먼저 눌러 주세요.'); return; }
     if (state.isGameOver || state.isThinking) return;
 
     if (!confirm('정말 기권하시겠습니까?')) return;
@@ -1364,7 +1541,7 @@
     if (state.mode === 'live' && window.LiveP2P) {
       window.LiveP2P.broadcastResign(state.currentTurn);
     }
-    var botName = state.mode === 'ai' ? BOTS[state.difficulty].name : '상대';
+    var botName = state.mode === 'ai' ? getAiBotName() : '상대';
     toast('기권하여 대국이 종료되었습니다.');
 
     var title = document.getElementById('resultTitle');
@@ -1487,6 +1664,7 @@
 
   /* ---------- 대국 완전 대기(리셋) 상태로 초기화 ---------- */
   function resetToStandby() {
+    ++aiRequestGeneration; ++kataLoadGeneration; setKataLoadUI(false, '');
     state.isGameStarted = false;
     state.isGameOver = false;
     state.isThinking = false;
@@ -1494,6 +1672,7 @@
     state.lastMove = null;
     state.freeStones = [];
     state.isFreePlacementActive = false;
+    endCounting();
 
     pauseTimerInterval();
     timerData.active = false;
@@ -1514,7 +1693,36 @@
   }
 
   /* ---------- 새 대국 시작 (초기화) ---------- */
-  function startNewGame(customOpts) {
+  async function startNewGame(customOpts) {
+    customOpts = customOpts ? Object.assign({}, customOpts) : customOpts;
+    var launchId = ++kataLoadGeneration;
+    ++aiRequestGeneration;
+    var nextMode = customOpts && customOpts.mode || state.mode;
+    var nextDifficulty = customOpts && customOpts.difficulty || state.difficulty;
+    if (!BOTS[nextDifficulty]) nextDifficulty = 'master';
+    // 모든 레벨이 카타고 경량판을 쓴다(WebGPU가 없으면 작업자가 자동으로 CPU 방식으로 바꿔 더 느리다).
+    // 불러오기가 끝내 실패하면 이번 판만 사이트 자체 AI(간단한 상대)로 진행하고 알려 준다.
+    var nextEngine = 'katago-lite';
+    if (nextMode === 'ai') {
+      state.isThinking = false; if (aiThinkingBadge) aiThinkingBadge.hidden = true;
+      var hasGpu = !!(window.navigator && navigator.gpu);
+      setKataLoadUI(true, '스쿨봇을 준비하고 있습니다. 처음에는 약 11MB를 내려받습니다.' + (hasGpu ? '' : ' 이 기기에서는 조금 느릴 수 있어요.'));
+      try { await window.KataLiteBridge.load(); }
+      catch (error) {
+        if (launchId !== kataLoadGeneration) return;
+        nextEngine = 'rules';
+        toast('스쿨봇을 불러오지 못해 이번 판은 간단한 상대로 진행합니다. 인터넷 연결을 확인해 주세요.');
+      }
+      if (launchId !== kataLoadGeneration) return;
+      setKataLoadUI(false, nextEngine === 'rules' ? '' : '스쿨봇 준비 완료');
+    }
+    if (launchId !== kataLoadGeneration) return;
+    var matchModal = document.getElementById('matchModal');
+    if (matchModal) { matchModal.setAttribute('hidden', ''); matchModal.style.display = 'none'; }
+    matchTouched = {}; // 대국에 반영되는 순간부터는 state가 기준
+    state.difficulty = nextDifficulty;
+    localStorage.setItem('play_ai_difficulty', state.difficulty);
+    state.aiEngine = nextEngine;
     state.isGameStarted = true;
     var freePlacementMode = false;
     var wasRandomNigiri = false;
@@ -1565,6 +1773,7 @@
     state.lastMove = null;
     state.freeStones = [];
     state.isFreePlacementActive = freePlacementMode;
+    endCounting();
 
     if (resultModal) { resultModal.setAttribute('hidden', ''); resultModal.style.display = 'none'; }
     if (aiThinkingBadge) aiThinkingBadge.hidden = true;
@@ -1625,7 +1834,7 @@
     initArenaAvatar();
 
     var ruleName = hCount >= 2 ? (hCount + '점 접바둑') : (state.handicap === 1 ? '정선(덤 0.5집)' : '호선(덤 6.5집)');
-    var oppName = state.mode === 'ai' ? (BOTS[state.difficulty].avatar + ' ' + BOTS[state.difficulty].name) : '👥 2인 대국';
+    var oppName = state.mode === 'ai' ? (BOTS[state.difficulty].avatar + ' ' + getAiBotName()) : '👥 2인 대국';
     var myColText = (state.humanColor === BLACK ? '내 돌: 흑⚫' : '내 돌: 백⚪');
 
     if (wasRandomNigiri) {
@@ -1647,24 +1856,32 @@
   }
 
   /* ---------- 새 대국 설정 모달 제어 ---------- */
+  // 설정창에서 고른 값은 누르는 즉시 저장해 두었다가, 다음에 열 때 기본값으로 보여 준다.
+  function savePref(key, value) {
+    try { localStorage.setItem(key, String(value)); } catch (e) { /* 저장 못 해도 대국에는 지장 없음 */ }
+  }
+  var matchTouched = {}; // 이번 접속에서 설정창에서 직접 고른 항목 (고른 값이 우선)
+  var savedFreeCount = parseInt(localStorage.getItem('play_free_count') || '10', 10);
   var pendingMatchOpts = {
     mode: state.mode,
+    aiEngine: state.aiEngine,
     difficulty: state.difficulty,
     boardSize: state.boardSize,
     colorChoice: state.colorChoice,
     handicap: state.handicap,
-    freeMode: 'preset',
-    freeCount: 10,
+    freeMode: localStorage.getItem('play_free_mode') === 'custom' ? 'custom' : 'preset',
+    freeCount: savedFreeCount >= 2 && savedFreeCount <= 25 ? savedFreeCount : 10,
     timeLimit: state.timeLimit
   };
 
   function syncMatchModalUI() {
     pendingMatchOpts.mode = state.mode;
-    pendingMatchOpts.difficulty = state.difficulty;
-    pendingMatchOpts.boardSize = state.boardSize;
-    pendingMatchOpts.colorChoice = state.colorChoice;
-    pendingMatchOpts.handicap = state.handicap;
-    pendingMatchOpts.timeLimit = state.timeLimit;
+    pendingMatchOpts.aiEngine = state.aiEngine;
+    if (!matchTouched.difficulty) pendingMatchOpts.difficulty = state.difficulty;
+    if (!matchTouched.boardSize) pendingMatchOpts.boardSize = state.boardSize;
+    if (!matchTouched.colorChoice) pendingMatchOpts.colorChoice = state.colorChoice;
+    if (!matchTouched.handicap) pendingMatchOpts.handicap = state.handicap;
+    if (!matchTouched.timeLimit) pendingMatchOpts.timeLimit = state.timeLimit;
 
     // 모드: AI 대국은 AI만, 일반 대국(PVP)은 일반 대국만 표시
     var chipAi = document.querySelector('#matchModeChips [data-mode="ai"]');
@@ -1678,6 +1895,8 @@
     }
     var aiDiffSec = document.getElementById('matchAiDifficultySection');
     if (aiDiffSec) aiDiffSec.style.display = (pendingMatchOpts.mode === 'ai') ? 'flex' : 'none';
+
+    syncAiEngineOptions();
 
     // 내 돌 선택 DOM 순서 보장 (돌가리기 랜덤이 항상 맨 앞)
     var colorChipsContainer = document.getElementById('matchColorChips');
@@ -1713,11 +1932,17 @@
       }
     });
 
-    // 프리 접바둑 세부 패널
+    // 프리 접바둑 세부 패널 (마지막에 고른 점수/방식도 되살린다)
     var freeSub = document.getElementById('freeHandicapSub');
     if (freeSub) {
       freeSub.style.display = isFreeActive ? 'block' : 'none';
     }
+    var freeCountInput = document.getElementById('inputFreeCount');
+    if (freeCountInput) freeCountInput.value = pendingMatchOpts.freeCount;
+    document.querySelectorAll('#freePresetChips .free-preset-chip').forEach(function (c) {
+      var key = c.dataset.freePreset || c.dataset.count;
+      c.classList.toggle('active', pendingMatchOpts.freeMode === 'custom' ? key === 'custom' : key === String(pendingMatchOpts.freeCount));
+    });
 
     // 제한 시간 칩
     document.querySelectorAll('#matchTimeChips .match-chip').forEach(function (btn) {
@@ -1749,6 +1974,9 @@
   }
 
   function bindMatchModalEvents() {
+    document.querySelectorAll('#matchEngineChips [data-ai-engine]').forEach(function (button) {
+      button.addEventListener('click', function () { ++kataLoadGeneration; pendingMatchOpts.aiEngine = button.dataset.aiEngine; setKataLoadUI(false, ''); syncAiEngineOptions(); });
+    });
     // 툴바의 새 대국 (옵션) 버튼
     var btnOpen = document.getElementById('btnOpenMatchModal');
     if (btnOpen) {
@@ -1767,6 +1995,7 @@
         document.querySelectorAll('#matchModeChips .match-chip').forEach(function (b) { b.classList.remove('active'); });
         btn.classList.add('active');
         pendingMatchOpts.mode = btn.dataset.mode;
+        syncAiEngineOptions();
         var aiDiffSec = document.getElementById('matchAiDifficultySection');
         if (aiDiffSec) aiDiffSec.style.display = (pendingMatchOpts.mode === 'ai') ? 'flex' : 'none';
       });
@@ -1777,7 +2006,11 @@
       card.addEventListener('click', function () {
         document.querySelectorAll('#matchBotGrid .match-bot-card').forEach(function (c) { c.classList.remove('active'); });
         card.classList.add('active');
+        ++kataLoadGeneration;
         pendingMatchOpts.difficulty = card.dataset.bot;
+        matchTouched.difficulty = true; savePref('play_ai_difficulty', card.dataset.bot);
+        setKataLoadUI(false, '');
+        syncAiEngineOptions();
       });
     });
 
@@ -1787,6 +2020,7 @@
         document.querySelectorAll('#matchSizeChips .match-chip').forEach(function (b) { b.classList.remove('active'); });
         btn.classList.add('active');
         pendingMatchOpts.boardSize = parseInt(btn.dataset.size, 10);
+        matchTouched.boardSize = true; savePref('play_board_size', pendingMatchOpts.boardSize);
       });
     });
 
@@ -1796,6 +2030,7 @@
         document.querySelectorAll('#matchColorChips .match-chip').forEach(function (b) { b.classList.remove('active'); });
         btn.classList.add('active');
         pendingMatchOpts.colorChoice = btn.dataset.color;
+        matchTouched.colorChoice = true; savePref('play_color_choice', btn.dataset.color);
       });
     });
 
@@ -1812,6 +2047,7 @@
           pendingMatchOpts.handicap = parseInt(btn.dataset.handicap, 10);
           if (freeSub) freeSub.style.display = 'none';
         }
+        matchTouched.handicap = true; savePref('play_handicap', pendingMatchOpts.handicap);
       });
     });
 
@@ -1830,6 +2066,7 @@
           var inp = document.getElementById('inputFreeCount');
           if (inp) inp.value = count;
         }
+        savePref('play_free_mode', pendingMatchOpts.freeMode); savePref('play_free_count', pendingMatchOpts.freeCount);
       });
     });
 
@@ -1877,6 +2114,7 @@
         document.querySelectorAll('#matchTimeChips .match-chip').forEach(function (b) { b.classList.remove('active'); });
         btn.classList.add('active');
         pendingMatchOpts.timeLimit = btn.dataset.time;
+        matchTouched.timeLimit = true; savePref('play_time_limit', btn.dataset.time);
       });
     });
 
@@ -1934,11 +2172,6 @@
     var btnStart = document.getElementById('btnStartCustomMatch');
     if (btnStart) {
       btnStart.addEventListener('click', function () {
-        var modal = document.getElementById('matchModal');
-        if (modal) {
-          modal.setAttribute('hidden', '');
-          modal.style.display = 'none';
-        }
         startNewGame(pendingMatchOpts);
       });
     }
@@ -1956,7 +2189,6 @@
   function bindEvents() {
     // 1. 바둑판 캔버스 클릭
     boardCanvas.addEventListener('click', function (e) {
-      state.hoverPos = null;
       audio.init(); // 사용자 인터랙션 시 오디오 활성화
       var rect = boardCanvas.getBoundingClientRect();
       var dpr = metrics.dpr;
@@ -1982,7 +2214,7 @@
       }
     });
 
-    // 🌟 1-2. 바둑판 마우스 이동 시 임시 돌 모양 가이드 (Hover Ghost Stone)
+    // 🌟 1-2. 둘 수 있는 자리 위에서는 손가락 커서만 보여 준다 (반투명 임시 돌은 표시하지 않음)
     boardCanvas.addEventListener('mousemove', function (e) {
       var rect = boardCanvas.getBoundingClientRect();
       var clickX = e.clientX - rect.left;
@@ -1994,13 +2226,16 @@
       var col = Math.round((clickX - startX) / cs);
       var row = Math.round((clickY - startY) / cs);
       var size = state.boardSize;
+      var pointer = false;
 
       if (col >= 0 && col < size && row >= 0 && row < size) {
         var exactX = startX + col * cs;
         var exactY = startY + row * cs;
         var dist = Math.hypot(clickX - exactX, clickY - exactY);
 
-        if (dist <= cs * 0.48 && engine.board[row][col] === 0) {
+        if (state.counting) {
+          pointer = !state.counting.loading && dist <= cs * 0.48 && engine.board[row][col] !== 0;
+        } else if (dist <= cs * 0.48 && engine.board[row][col] === 0) {
           var canHover = true;
           if (state.isGameOver || state.showingTerritory) {
             canHover = false;
@@ -2012,31 +2247,14 @@
           } else if (state.mode === 'live') {
             if (window.LiveP2P && !window.LiveP2P.canMove(state.currentTurn)) canHover = false;
           }
-
-          if (canHover) {
-            if (!state.hoverPos || state.hoverPos.x !== col || state.hoverPos.y !== row) {
-              state.hoverPos = { x: col, y: row };
-              boardCanvas.style.cursor = 'pointer';
-              drawBoard();
-            }
-            return;
-          }
+          pointer = canHover;
         }
       }
-
-      if (state.hoverPos !== null) {
-        state.hoverPos = null;
-        boardCanvas.style.cursor = 'default';
-        drawBoard();
-      }
+      boardCanvas.style.cursor = pointer ? 'pointer' : 'default';
     });
 
     boardCanvas.addEventListener('mouseleave', function () {
-      if (state.hoverPos !== null) {
-        state.hoverPos = null;
-        boardCanvas.style.cursor = 'default';
-        drawBoard();
-      }
+      boardCanvas.style.cursor = 'default';
     });
 
     // 2. 바둑판 크기 버튼 (19줄 / 13줄 / 9줄)
@@ -2100,6 +2318,14 @@
       doCountTerritory(false);
     });
 
+    document.getElementById('btnCountConfirm')?.addEventListener('click', showCountResult);
+    document.getElementById('btnCountReset')?.addEventListener('click', function () {
+      if (!state.counting) return;
+      state.counting.dead = new Set(state.counting.autoDead);
+      refreshCounting();
+    });
+    document.getElementById('btnCountResume')?.addEventListener('click', resumeFromCounting);
+
     // 7. 시각 보조 도구 토글
     var toggleAtari = document.getElementById('btnToggleAtari');
     toggleAtari?.addEventListener('click', function () {
@@ -2138,8 +2364,11 @@
       resultModal.setAttribute('hidden', ''); resultModal.style.display = 'none';
       startNewGame();
     });
-    document.getElementById('btnResultClose')?.addEventListener('click', function () {
+    document.getElementById('btnResultReview')?.addEventListener('click', function () {
       resultModal.setAttribute('hidden', ''); resultModal.style.display = 'none';
+    });
+    document.getElementById('btnResultClose')?.addEventListener('click', function () {
+      resetToStandby();
     });
 
     // 9. 리사이즈 대응
@@ -2366,9 +2595,11 @@
     applyRemoteMove: function (c, r, color) {
       var res = engine.playMove(c, r, color);
       if (res.success) {
+        endCounting();
         audio.playPlaceSound(color);
         if (res.captures.length > 0) {
           audio.playCaptureSound();
+          toast(res.captures.length + '개의 돌을 따냈습니다!');
         }
         state.lastMove = { x: c, y: r };
         var movedPlayer = color;
