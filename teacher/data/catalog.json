@@ -22002,7 +22002,7 @@
         "file": "book_std30_pure_stage_04.json",
         "title": "4단계",
         "name": "제4단계 : 축과 장문 포획술 · 두 집 사활 입문",
-        "_buildVer": "std30-s16-v34-pure-3series-s4u10",
+        "_buildVer": "std30-s16-v35-pure-3series-s4u11",
         "chapterCount": 16,
         "totalProblems": 373,
         "problemCount": 373,
@@ -22090,8 +22090,8 @@
           {
             "code": "std30_pure_unit_04_11",
             "chapterCode": "std30_pure_unit_04_11",
-            "title": "11. [사활] 잡는 수 1 — 경계를 밀고 들어가 궁도 좁히기 (23제)",
-            "chapter": "11. [사활] 잡는 수 1 — 경계를 밀고 들어가 궁도 좁히기 (23제)",
+            "title": "11. 사활 - 한 집 없애기",
+            "chapter": "11. 사활 - 한 집 없애기",
             "problemCount": 23,
             "count": 23
           },

@@ -7,7 +7,7 @@
   "chapterCount": 16,
   "totalProblems": 373,
   "problemCount": 373,
-  "_buildVer": "std30-s16-v34-pure-3series-s4u10",
+  "_buildVer": "std30-s16-v35-pure-3series-s4u11",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -8706,8 +8706,8 @@
       "bookCode": "std30_stage_04",
       "code": "std30_pure_unit_04_11",
       "chapterCode": "std30_pure_unit_04_11",
-      "title": "11. [사활] 잡는 수 1 — 경계를 밀고 들어가 궁도 좁히기 (23제)",
-      "chapter": "11. [사활] 잡는 수 1 — 경계를 밀고 들어가 궁도 좁히기 (23제)",
+      "title": "11. 사활 - 한 집 없애기",
+      "chapter": "11. 사활 - 한 집 없애기",
       "goal": "상대가 막으려는 입구를 먼저 밀고 들어가 한 집으로 만들기",
       "problemCount": 23,
       "problemsCount": 23,
@@ -8733,9 +8733,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[rq];B[qq];B[pq];B[or];B[nq];W[pr];W[qr];W[rr];W[rs];W[sr]",
+          "data": ";B[ro];B[nq];B[oq];B[pq];B[qq];B[rq];B[nr];W[or];W[pr];W[qr];W[rr];W[sr];B[os];W[rs]",
           "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
@@ -8746,7 +8746,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_02",
@@ -8769,9 +8770,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[rp];B[qo];B[qq];B[pq];B[pr];W[qs];W[qr];W[rr];W[rq];W[ss]",
+          "data": ";B[qo];B[rp];B[nq];B[pq];B[qq];W[rq];B[or];W[pr];W[qr];W[rr];B[os];W[ps];W[ss]",
           "answer1": ";B[sq]",
           "answer2": "",
           "answer3": "",
@@ -8782,7 +8783,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_03",
@@ -8805,9 +8807,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[ps];B[pr];B[pp];B[qq];B[rp];B[sp];W[qr];W[rr];W[rq];W[sq];W[ss]",
+          "data": ";B[po];B[ro];B[so];B[qp];W[rp];B[sp];B[qq];W[rq];W[sq];B[pr];W[qr];W[rr];B[ps];W[ss]",
           "answer1": ";B[qs]",
           "answer2": "",
           "answer3": "",
@@ -8818,7 +8820,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_04",
@@ -8841,9 +8844,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "밀어서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[sr];W[rr];W[rs];W[pr];W[ps];B[sq];B[rq];B[qq];B[pq];B[oq];B[or]",
+          "data": ";B[nq];B[pq];B[qq];B[rq];B[sq];B[or];W[pr];W[rr];W[sr];W[ps];W[rs]",
           "answer1": ";B[qr]",
           "answer2": "",
           "answer3": "",
@@ -8854,7 +8857,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_05",
@@ -8877,9 +8881,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";W[sr];W[rr];W[qr];W[pr];W[rs];B[os];B[or];B[oq];B[pq];B[qq];B[rq];B[sq]",
+          "data": ";B[nq];B[pq];B[qq];B[rq];B[sq];B[or];W[pr];W[qr];W[rr];W[sr];B[os];W[rs]",
           "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
@@ -8890,7 +8894,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_06",
@@ -8913,10 +8918,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[os];B[or];B[oq];B[pq];B[qq];B[rp];B[sp];W[sq];W[rq];W[rr];W[rs];W[qr];W[pr]",
-          "answer1": ";B[ps]",
+          "data": ";B[op];B[rp];B[sp];B[pq];B[qq];W[rq];B[sq];B[or];W[pr];W[qr];W[rr];B[os];W[ps];W[rs]",
+          "answer1": ";B[sr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -8926,7 +8931,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_04_11_07",
@@ -8949,9 +8956,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "밀어서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[rs];W[rq];W[rr];W[sq];W[pr];W[ps];B[or];B[oq];B[pq];B[qq];B[rp];B[sp];B[qo]",
+          "data": ";B[op];B[rp];B[sp];B[nq];B[pq];B[qq];W[rq];B[sq];B[or];W[pr];W[rr];W[sr];W[ps];W[rs]",
           "answer1": ";B[qr]",
           "answer2": "",
           "answer3": "",
@@ -8962,7 +8969,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_08",
@@ -8985,9 +8993,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "밀어서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[rs];W[rr];W[sr];W[ps];W[pr];W[or];B[nr];B[nq];B[oq];B[pq];B[qq];B[rq];B[sq]",
+          "data": ";B[lq];B[nq];B[oq];B[pq];B[qq];B[rq];B[sq];B[mr];W[nr];W[or];W[pr];W[rr];B[sr];W[ns];W[ps];W[rs]",
           "answer1": ";B[qr]",
           "answer2": "",
           "answer3": "",
@@ -8998,7 +9006,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_09",
@@ -9021,10 +9030,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[rp];B[qp];B[pp];B[pq];B[or];B[nq];W[pr];W[qr];W[qq];W[rq];W[sq];W[sr];W[ss];W[rs]",
-          "answer1": ";B[ps]",
+          "data": ";B[op];B[qp];B[rp];B[nq];B[pq];W[qq];W[rq];B[sq];B[or];W[pr];W[qr];W[ps];W[rs];W[ss]",
+          "answer1": ";B[sr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -9034,7 +9043,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_04_11_10",
@@ -9057,9 +9068,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "밀어서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[rs];W[rr];W[sr];W[qr];W[pr];W[or];B[os];B[ns];B[nr];B[nq];B[oq];B[pq];B[qq];B[rq];B[sq]",
+          "data": ";B[ro];B[mq];B[oq];B[pq];B[qq];B[rq];B[nr];W[or];W[pr];W[qr];W[rr];W[sr];B[ns];B[os];W[rs]",
           "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
@@ -9070,7 +9081,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_11",
@@ -9093,10 +9105,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[rr];B[rq];B[qq];B[pq];B[oq];B[nq];B[mq];B[lq];B[lr];W[mr];W[ms];W[os];W[or];W[pr];W[qr];W[qs]",
-          "answer1": ";B[nr]",
+          "data": ";B[kq];B[mq];B[nq];B[oq];B[pq];B[qq];B[rq];B[lr];W[mr];W[nr];W[or];W[qr];B[rr];W[ms];W[os];W[qs];W[rs]",
+          "answer1": ";B[pr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -9106,7 +9118,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_04_11_12",
@@ -9129,10 +9143,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[rs];B[rr];B[qq];B[pq];B[oq];B[nq];B[mq];B[lq];B[lr];B[ls];W[mr];W[nr];W[or];W[pr];W[qr];W[qs];W[os]",
-          "answer1": ";B[ms]",
+          "data": ";B[lo];B[mp];B[pp];B[qp];B[lq];W[mq];B[nq];B[oq];W[qq];B[rq];B[lr];W[mr];W[nr];W[or];W[pr];W[qr];B[rr];B[ls];W[ms];W[os];B[rs]",
+          "answer1": ";B[qs]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -9142,7 +9156,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_04_11_13",
@@ -9165,9 +9181,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[rs];B[rr];B[rp];B[qq];B[pp];B[op];B[nq];B[mq];B[mr];B[ms];W[nr];W[or];W[oq];W[pq];W[ps];W[qs];W[qr]",
+          "data": ";B[mp];B[op];B[pp];B[rp];B[nq];W[oq];W[pq];B[qq];B[mr];W[nr];W[or];W[qr];B[rr];B[ms];W[ps]",
           "answer1": ";B[ns]",
           "answer2": "",
           "answer3": "",
@@ -9178,7 +9194,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_14",
@@ -9201,10 +9218,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[rs];B[rr];B[rq];B[qp];B[pp];B[oq];B[nq];B[mq];B[mr];B[ms];W[ns];W[or];W[nr];W[pq];W[qq];W[ps];W[qs]",
-          "answer1": ";B[qr]",
+          "data": ";B[lp];B[op];B[pp];B[qp];B[rp];B[mq];B[nq];W[oq];W[pq];W[qq];B[rq];B[lr];W[mr];W[nr];B[qr];B[ls];W[ms];W[os];W[ps];W[qs];B[rs]",
+          "answer1": ";B[pr]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -9214,7 +9231,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_15",
@@ -9237,9 +9255,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "밀어서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[rs];W[rr];W[rq];W[qq];W[pq];W[pr];W[sr];B[sq];B[sp];B[rp];B[qp];B[pp];B[op];B[oq];B[or];B[os];B[ps]",
+          "data": ";B[pp];B[qp];B[rp];B[sp];B[nq];B[oq];W[pq];W[qq];W[rq];B[sq];B[nr];W[or];W[pr];W[rr];W[sr];B[os];B[ps];W[rs]",
           "answer1": ";B[qs]",
           "answer2": "",
           "answer3": "",
@@ -9250,43 +9268,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
-        },
-        {
-          "code": "std16_04_11_16",
-          "_orig_code": "1373",
-          "reference": "씽크탱크 2 | 9. 잡기-한 집 없애기 | #1373",
-          "_orig": {
-            "code": "1373",
-            "source": "씽크탱크 2 | 9. 잡기-한 집 없애기 | #1373",
-            "question": "한 집을 없애 백을 잡아보세요.",
-            "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-            "type": "1",
-            "data": ";B[rs];B[rr];B[rq];B[rp];B[qo];B[po];B[oo];B[np];B[nq];B[nr];B[ns];W[oq];W[or];W[os];W[pr];W[qq];W[qr];W[qs]",
-            "answer1": ";B[pp]",
-            "answer2": "",
-            "answer3": "",
-            "sample": "",
-            "answer": "",
-            "size": "4",
-            "start": "B",
-            "quadrant": "BR"
-          },
-          "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
-          "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[rs];B[rr];B[rq];B[rp];B[qo];B[po];B[oo];B[np];B[nq];B[nr];B[ns];W[oq];W[or];W[os];W[pr];W[qq];W[qr];W[qs]",
-          "answer1": ";B[pp]",
-          "answer2": "",
-          "answer3": "",
-          "answer4": "",
-          "answer5": "",
-          "sample": "",
-          "answer": "",
-          "auto": "false",
-          "size": "4",
-          "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_17",
@@ -9309,9 +9292,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[rs];B[rr];B[rq];B[rp];B[qp];B[pp];B[op];B[np];B[nq];B[mr];B[lq];W[nr];W[or];W[oq];W[pq];W[qq];W[qr];W[ps]",
+          "data": ";B[kp];B[np];B[op];B[pp];B[qp];B[rp];B[lq];W[oq];W[pq];B[rq];B[lr];W[mr];W[nr];W[or];W[qr];B[rr];B[ms];W[ps];B[rs]",
           "answer1": ";B[ns]",
           "answer2": "",
           "answer3": "",
@@ -9322,7 +9305,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_18",
@@ -9345,10 +9329,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[rs];B[rr];B[qq];B[pq];B[oq];B[nq];B[mq];B[lq];B[kq];B[kr];B[ks];W[ls];W[lr];W[mr];W[nr];W[or];W[pr];W[qr];W[os]",
-          "answer1": ";B[qs]",
+          "data": ";B[jq];B[lq];B[mq];B[nq];B[oq];B[pq];B[qq];B[kr];W[lr];W[mr];W[nr];W[or];W[pr];W[qr];B[rr];B[ls];W[os];W[qs];B[rs]",
+          "answer1": ";B[ms]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -9358,7 +9342,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_04_11_19",
@@ -9381,10 +9367,10 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "밀어서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[qq];W[qr];W[qs];W[ps];W[or];W[oq];W[nr];W[ns];B[ms];B[mr];B[mq];B[nq];B[op];B[pp];B[qp];B[rp];B[rq];B[rr];B[rs]",
-          "answer1": ";B[pq]",
+          "data": ";B[kp];B[op];B[pp];B[qp];B[rp];B[lq];B[mq];B[nq];W[oq];W[pq];W[qq];B[rq];B[kr];W[lr];W[mr];W[nr];W[or];W[qr];B[rr];B[ks];W[ls];W[ns];B[qs];B[rs]",
+          "answer1": ";B[ps]",
           "answer2": "",
           "answer3": "",
           "answer4": "",
@@ -9394,7 +9380,9 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true,
+          "answerMode": "sequence"
         },
         {
           "code": "std16_04_11_20",
@@ -9417,9 +9405,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "밀어서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[qr];W[pr];W[os];W[or];W[oq];W[pp];W[qp];W[qq];B[rs];B[rr];B[rq];B[rp];B[ro];B[qo];B[po];B[op];B[np];B[nq];B[nr];B[ns]",
+          "data": ";B[oo];B[po];B[qo];B[np];W[op];W[pp];B[rp];B[nq];W[oq];W[qq];B[rq];B[nr];W[or];W[pr];W[qr];B[rr];B[ns];W[os];B[rs]",
           "answer1": ";B[qs]",
           "answer2": "",
           "answer3": "",
@@ -9430,7 +9418,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_21",
@@ -9453,9 +9442,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "밀어서 상대방이 독립된 두 집을 못 만들게 합니다.",
-          "data": ";W[qr];W[pr];W[os];W[or];W[oq];W[nq];W[mq];W[mr];W[ms];B[ls];B[lr];B[lq];B[lp];B[mp];B[np];B[op];B[pq];B[qq];B[rq];B[rr];B[rs]",
+          "data": ";B[lo];B[no];B[mp];W[np];B[op];B[mq];W[nq];W[oq];B[pq];B[qq];B[rq];B[lr];W[mr];W[or];W[pr];W[qr];B[rr];B[ls];W[ms];W[os];B[rs]",
           "answer1": ";B[qs]",
           "answer2": "",
           "answer3": "",
@@ -9466,7 +9455,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_22",
@@ -9489,9 +9479,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[rs];B[rr];B[rq];B[qq];B[pp];B[op];B[np];B[mp];B[lp];B[lq];B[lr];B[ls];B[ms];W[mr];W[mq];W[nq];W[oq];W[pq];W[or];W[os];W[qr];W[qs]",
+          "data": ";B[po];B[qo];B[mp];B[np];B[op];W[pp];B[lq];W[mq];W[nq];W[oq];W[pq];B[qq];B[rq];B[lr];W[mr];W[or];W[qr];B[rr];B[ls];B[ms];W[os];W[qs];B[rs]",
           "answer1": ";B[ns]",
           "answer2": "",
           "answer3": "",
@@ -9502,7 +9492,8 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
         },
         {
           "code": "std16_04_11_23",
@@ -9525,9 +9516,9 @@
             "quadrant": "BR"
           },
           "type": "1",
-          "question": "상대가 막기 전에 경계를 밀고 들어가 백의 두 집을 없애고 잡아 보세요.",
+          "question": "한 집을 없애서 백을 잡아보세요.",
           "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
-          "data": ";B[qr];B[pr];B[or];B[nr];B[mr];B[lq];B[lo];B[lp];B[mn];B[nn];B[on];B[pn];B[qn];B[ro];B[rp];B[rq];W[po];W[oo];W[no];W[mo];W[mp];W[mq];W[nq];W[oq];W[pq];W[qq];W[op]",
+          "data": ";B[ln];B[mn];B[nn];B[on];B[pn];B[qn];B[ko];W[lo];W[mo];W[no];W[oo];W[po];W[qo];B[ro];B[kp];W[lp];W[op];B[rp];B[lq];W[mq];W[nq];W[oq];W[pq];W[qq];B[rq];B[mr];B[nr];B[or];B[pr];B[qr]",
           "answer1": ";B[qp]",
           "answer2": "",
           "answer3": "",
@@ -9538,7 +9529,45 @@
           "auto": "false",
           "size": "4",
           "start": "B",
-          "quadrant": "BR"
+          "quadrant": "BR",
+          "is_modified": true
+        },
+        {
+          "code": "std16_04_11_16",
+          "_orig_code": "1373",
+          "reference": "씽크탱크 2 | 9. 잡기-한 집 없애기 | #1373",
+          "_orig": {
+            "code": "1373",
+            "source": "씽크탱크 2 | 9. 잡기-한 집 없애기 | #1373",
+            "question": "한 집을 없애 백을 잡아보세요.",
+            "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
+            "type": "1",
+            "data": ";B[rs];B[rr];B[rq];B[rp];B[qo];B[po];B[oo];B[np];B[nq];B[nr];B[ns];W[oq];W[or];W[os];W[pr];W[qq];W[qr];W[qs]",
+            "answer1": ";B[pp]",
+            "answer2": "",
+            "answer3": "",
+            "sample": "",
+            "answer": "",
+            "size": "4",
+            "start": "B",
+            "quadrant": "BR"
+          },
+          "type": "1",
+          "question": "한 집을 없애서 백을 잡아보세요.",
+          "hint": "상대의 돌을 잡으려면 독립된 두 집을 못 만들게 해야 합니다.",
+          "data": ";B[pn];B[qn];B[oo];W[po];W[qo];B[ro];B[op];W[qp];B[rp];B[nq];W[oq];W[qq];B[rq];B[lr];B[nr];W[or];W[pr];W[qr];B[rr];W[os];W[qs]",
+          "answer1": ";B[pp]",
+          "answer2": "",
+          "answer3": "",
+          "answer4": "",
+          "answer5": "",
+          "sample": "",
+          "answer": "",
+          "auto": "false",
+          "size": "4",
+          "start": "B",
+          "quadrant": "BR",
+          "is_modified": true
         }
       ]
     },
