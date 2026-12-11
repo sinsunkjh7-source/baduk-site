@@ -60,15 +60,21 @@
 
       <!-- 중앙: 퍼즐 보드 -->
       <section class="board-col">
-        <div class="board-card">
+        <div class="board-card" id="boardCard">
           <div class="puzzle-wrap">
-            <canvas id="puzzleCanvas" width="600" height="600"></canvas>
+            <canvas id="puzzleCanvas" width="800" height="800"></canvas>
           </div>
         </div>
       </section>
 
-      <!-- 오른쪽: 완성 원본 미리보기 -->
+      <!-- 오른쪽: 완성 원본 미리보기 & 비가림 완성 축하 카드 -->
       <aside class="ref-col">
+        <div class="card win-banner-card" id="winCard" hidden>
+          <div class="win-badge">🎉 퍼즐 완성!</div>
+          <p class="win-desc" id="winDesc">멋진 바둑 그림을 완성했어요!</p>
+          <div class="win-stats" id="winStats"></div>
+          <button type="button" class="btn-primary modal-btn" id="btnNextPuzzle">다음 그림 도전하기 ➔</button>
+        </div>
         <div class="card ref-card">
           <h3>✨ 완성 모습</h3>
           <img id="refImage" src="images/puzzle_01.jpg" alt="퍼즐 완성 그림">
@@ -79,18 +85,6 @@
     </main>
   </div>
 
-  <!-- 완성 축하 모달 -->
-  <div class="modal-backdrop" id="winModal" hidden>
-    <div class="modal-box">
-      <div class="modal-emoji">🎉</div>
-      <h2>퍼즐 완성!</h2>
-      <p id="winDesc">멋진 바둑 그림을 완성했어요!</p>
-      <img id="winImg" src="images/puzzle_01.jpg" alt="완성 그림" class="win-thumb">
-      <div class="win-stats" id="winStats"></div>
-      <button type="button" class="btn-primary modal-btn" id="btnNextPuzzle">다음 그림 도전하기 ➔</button>
-    </div>
-  </div>
-
-  <script src="game.js?v=1"></script>
+  <script src="game.js?v=2"></script>
 </body>
 </html>

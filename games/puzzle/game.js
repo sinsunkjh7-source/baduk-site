@@ -21,7 +21,8 @@
   var statusMsg = document.getElementById('statusMsg');
   var btnPreview = document.getElementById('btnPreview');
   var btnSound = document.getElementById('btnSound');
-  var winModal = document.getElementById('winModal');
+  var winCard = document.getElementById('winCard');
+  var boardCard = document.getElementById('boardCard');
 
   var audioCtx = null;
   var soundOn = true;
@@ -108,7 +109,8 @@
   }
 
   function startPuzzle() {
-    winModal.hidden = true;
+    winCard.hidden = true;
+    boardCard.classList.remove('solved');
     state.solved = false;
     state.selected = -1;
     state.moves = 0;
@@ -184,23 +186,29 @@
     if (!isAllSolved()) return;
     state.solved = true;
     clearInterval(state.timerId);
+    boardCard.classList.add('solved');
     draw();
     playTone(523, 0.12, 'sine');
     setTimeout(function () { playTone(659, 0.12, 'sine'); }, 110);
     setTimeout(function () { playTone(784, 0.24, 'sine'); }, 220);
 
     var pz = PUZZLES[state.puzzleIdx];
-    document.getElementById('winImg').src = pz.src;
+    var timeStr = timerBadge.textContent.replace('⏱️ ', '');
+    statusMsg.textContent = '🎉 "' + pz.title + '" 완성! (' + timeStr + ' · ' + state.moves + '회)';
     document.getElementById('winDesc').textContent = pz.title + ' 완성!';
     document.getElementById('winStats').innerHTML =
-      '걸린 시간: <strong>' + timerBadge.textContent.replace('⏱️ ', '') + '</strong><br>' +
+      '걸린 시간: <strong>' + timeStr + '</strong><br>' +
       '이동 횟수: <strong>' + state.moves + '회</strong>';
-    winModal.hidden = false;
+    winCard.hidden = false;
   }
 
   function draw() {
     ctx.clearRect(0, 0, SIZE, SIZE);
     if (!state.img) return;
+    if (state.solved) {
+      ctx.drawImage(state.img, 0, 0, SIZE, SIZE);
+      return;
+    }
     var n = state.gridSize;
     var cell = SIZE / n;
     var srcCell = state.img.width / n;

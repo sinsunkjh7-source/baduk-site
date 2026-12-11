@@ -19,9 +19,9 @@ body {
 }
 
 .pz-shell {
-  max-width: 1520px;
+  max-width: 1600px;
   margin: 0 auto;
-  padding: 72px 20px 26px;
+  padding: 66px 20px 20px;
 }
 
 .pz-topbar {
@@ -72,9 +72,9 @@ body {
 .btn-primary:hover { background: #059669; }
 
 .pz-grid {
-  margin-top: 14px;
+  margin-top: 12px;
   display: grid;
-  grid-template-columns: 310px 1fr 270px;
+  grid-template-columns: 268px 1fr 240px;
   gap: 18px;
   align-items: start;
 }
@@ -165,14 +165,23 @@ body {
 }
 #puzzleCanvas {
   display: block;
-  width: min(calc(100vh - 190px), calc(100vw - 660px), 660px);
-  max-width: 92vw;
+  width: min(calc(100vh - 165px), calc(100vw - 570px), 780px);
+  max-width: 94vw;
   aspect-ratio: 1 / 1;
   height: auto;
   cursor: pointer;
 }
 
-/* Right preview */
+.board-card.solved {
+  border-color: #f59e0b;
+  box-shadow: 0 12px 36px rgba(245, 158, 11, 0.28);
+}
+.board-card.solved .puzzle-wrap {
+  border-color: #10b981;
+}
+
+/* Right preview & non-blocking win banner */
+.ref-col { display: flex; flex-direction: column; gap: 12px; }
 .ref-card { text-align: center; }
 .ref-card img {
   width: 100%;
@@ -184,26 +193,30 @@ body {
 .ref-title { margin: 8px 0 4px; font-weight: 800; font-size: 14px; color: var(--brand); }
 .ref-progress { margin: 0; font-size: 13px; font-weight: 700; color: #059669; }
 
-/* Modal */
-.modal-backdrop {
-  position: fixed; inset: 0; background: rgba(15, 23, 42, 0.56);
-  display: flex; align-items: center; justify-content: center; z-index: 9999;
+.win-banner-card {
+  text-align: center;
+  background: linear-gradient(135deg, #ecfdf5 0%, #fefce8 100%);
+  border: 2px solid #10b981;
+  animation: winPop 0.35s ease-out;
 }
-.modal-box {
-  background: #fff; border-radius: 20px; padding: 24px 26px; width: 370px; max-width: 90vw;
-  text-align: center; box-shadow: 0 20px 44px rgba(0, 0, 0, 0.25);
+@keyframes winPop {
+  from { opacity: 0; transform: translateY(-8px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }
-.modal-emoji { font-size: 46px; margin-bottom: 4px; }
-.modal-box h2 { margin: 0 0 6px; color: var(--brand); }
-.modal-box p { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
-.win-thumb { width: 170px; height: 170px; object-fit: cover; border-radius: 12px; margin-bottom: 12px; border: 2px solid #10b981; }
-.win-stats { font-size: 15px; font-weight: 800; margin-bottom: 16px; line-height: 1.6; }
-.modal-btn { width: 100%; padding: 11px; font-size: 15px; }
+.win-badge {
+  font-size: 18px;
+  font-weight: 900;
+  color: #065f46;
+  margin-bottom: 4px;
+}
+.win-desc { margin: 0 0 10px; color: #334155; font-size: 13px; font-weight: 700; }
+.win-stats { font-size: 14px; font-weight: 700; margin-bottom: 12px; line-height: 1.55; color: #0f172a; }
+.modal-btn { width: 100%; padding: 10px; font-size: 14px; }
 
 @media (max-width: 1060px) {
   .pz-grid { grid-template-columns: 1fr; }
   .board-col { order: 1; }
   .ref-col { order: 2; }
   .side-col { order: 3; }
-  #puzzleCanvas { width: min(92vw, 520px); }
+  #puzzleCanvas { width: min(94vw, 600px); }
 }
