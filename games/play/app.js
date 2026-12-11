@@ -1139,7 +1139,6 @@
     audio.playPlaceSound(state.currentTurn);
     if (res.captures.length > 0) {
       audio.playCaptureSound();
-      toast(res.captures.length + '개의 돌을 따냈습니다!');
     }
 
     state.lastMove = { x: c, y: r };
@@ -2599,7 +2598,6 @@
         audio.playPlaceSound(color);
         if (res.captures.length > 0) {
           audio.playCaptureSound();
-          toast(res.captures.length + '개의 돌을 따냈습니다!');
         }
         state.lastMove = { x: c, y: r };
         var movedPlayer = color;
