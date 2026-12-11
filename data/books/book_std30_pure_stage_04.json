@@ -7,7 +7,7 @@
   "chapterCount": 16,
   "totalProblems": 369,
   "problemCount": 369,
-  "_buildVer": "std30-s16-v37-pure-3series-s4u13",
+  "_buildVer": "std30-s16-v38-pure-3series-s4u13b",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -10668,7 +10668,7 @@
           "question": "백○를 잡아보세요.",
           "hint": "2궁은 2수로 그냥 메우면 되지만 3궁은 3수로 급소에 먼저 두어야 합니다.",
           "data": ";B[oo];W[po];W[qo];W[ro];W[so];B[op];W[pp];B[qp];B[rp];B[sp];B[oq];B[pq];W[qq];B[rq];W[pr];W[qr];B[rr];W[sr];W[qs];B[rs];T[rs];T[rr];T[rq];T[qp];T[rp];T[sp];C[qq];C[qr];C[qs];C[pr]",
-          "answer1": ";B[pr]",
+          "answer1": ";B[or]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
@@ -10679,8 +10679,7 @@
           "start": "B",
           "quadrant": "BR",
           "is_modified": true,
-          "answerMode": "sequence",
-          "answer2": ";B[or]"
+          "answerMode": "sequence"
         },
         {
           "code": "std16_04_13_06",
