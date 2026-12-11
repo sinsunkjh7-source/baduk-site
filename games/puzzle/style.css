@@ -124,6 +124,7 @@ body {
 }
 
 .seg-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
+.mode-row { grid-template-columns: repeat(3, 1fr); }
 .size-row { grid-template-columns: repeat(3, 1fr); margin-top: 8px; }
 .seg {
   border: 1px solid var(--border);
@@ -165,11 +166,15 @@ body {
 }
 #puzzleCanvas {
   display: block;
-  width: min(calc(100vh - 165px), calc(100vw - 570px), 780px);
+  width: min(calc((100vh - 165px) * 1.44), calc(100vw - 560px), 1040px);
   max-width: 94vw;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 1040 / 720;
   height: auto;
   cursor: pointer;
+}
+#puzzleCanvas.square-mode {
+  width: min(calc(100vh - 165px), calc(100vw - 560px), 780px);
+  aspect-ratio: 1 / 1;
 }
 
 .board-card.solved {
@@ -218,5 +223,6 @@ body {
   .board-col { order: 1; }
   .ref-col { order: 2; }
   .side-col { order: 3; }
-  #puzzleCanvas { width: min(94vw, 600px); }
+  #puzzleCanvas { width: min(94vw, 760px); }
+  #puzzleCanvas.square-mode { width: min(94vw, 600px); }
 }

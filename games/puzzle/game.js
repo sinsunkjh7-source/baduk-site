@@ -8,9 +8,15 @@
     { id: 3, title: '4. 우주선 바둑 모험', src: 'images/puzzle_04.jpg' },
   ];
 
+  var JIGSAW_W = 1040;
+  var JIGSAW_H = 720;
+  var BOARD_X = 36;
+  var BOARD_Y = 48;
+  var BOARD_SIZE = 624;
+  var SQUARE_SIZE = 800;
+
   var canvas = document.getElementById('puzzleCanvas');
   var ctx = canvas.getContext('2d');
-  var SIZE = canvas.width;
 
   var thumbGrid = document.getElementById('thumbGrid');
   var refImage = document.getElementById('refImage');
@@ -45,76 +51,177 @@
     osc.connect(g);
     g.connect(audioCtx.destination);
     osc.start(now);
-    osc.stop(now + dur + 0.02);
+    osc.stop(now + dur);
   }
 
   var state = {
     puzzleIdx: 0,
-    mode: 'swap', // 'swap' | 'slide'
+    mode: 'jigsaw', // 'jigsaw' | 'swap' | 'slide'
     gridSize: 3,
-    tiles: [], // array of length N*N, value is original piece index (or -1 for blank in slide mode)
+    tiles: [],
+    jigsawPieces: [], // { id, r, c, x, y, targetX, targetY, top, right, bottom, left, locked }
+    dragPiece: null,
+    dragOffsetX: 0,
+    dragOffsetY: 0,
     selected: -1,
     moves: 0,
     seconds: 0,
     timerId: null,
     previewOn: false,
-    img: null,
     solved: false,
+    img: null,
   };
 
-  function buildThumbs() {
+  function buildThumbnails() {
     thumbGrid.innerHTML = '';
-    PUZZLES.forEach(function (pz, idx) {
+    PUZZLES.forEach(function (pz) {
       var btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'thumb-btn' + (state.puzzleIdx === idx ? ' active' : '');
+      btn.className = 'thumb-btn' + (pz.id === state.puzzleIdx ? ' active' : '');
       btn.innerHTML = '<img src="' + pz.src + '" alt="' + pz.title + '"><span>' + pz.title + '</span>';
       btn.addEventListener('click', function () {
-        state.puzzleIdx = idx;
-        buildThumbs();
-        loadPuzzleImage();
+        selectPuzzle(pz.id);
       });
       thumbGrid.appendChild(btn);
     });
   }
 
-  function loadPuzzleImage() {
-    var pz = PUZZLES[state.puzzleIdx];
+  function selectPuzzle(idx) {
+    state.puzzleIdx = idx;
+    var pz = PUZZLES[idx];
     refImage.src = pz.src;
     refTitle.textContent = pz.title;
+    document.querySelectorAll('.thumb-btn').forEach(function (b, i) {
+      b.classList.toggle('active', i === idx);
+    });
+    loadCurrentImage();
+  }
+
+  function loadCurrentImage() {
     var img = new Image();
     img.onload = function () {
       state.img = img;
       startPuzzle();
     };
-    img.src = pz.src;
+    img.src = PUZZLES[state.puzzleIdx].src;
   }
 
   function startTimer() {
     clearInterval(state.timerId);
     state.seconds = 0;
-    updateTimerUI();
+    updateTimerText();
     state.timerId = setInterval(function () {
-      if (!state.solved) {
-        state.seconds += 1;
-        updateTimerUI();
-      }
+      state.seconds += 1;
+      updateTimerText();
     }, 1000);
   }
 
-  function updateTimerUI() {
+  function updateTimerText() {
     var m = String(Math.floor(state.seconds / 60)).padStart(2, '0');
     var s = String(state.seconds % 60).padStart(2, '0');
     timerBadge.textContent = '⏱️ ' + m + ':' + s;
   }
 
+  function configureCanvasForMode() {
+    if (state.mode === 'jigsaw') {
+      canvas.width = JIGSAW_W;
+      canvas.height = JIGSAW_H;
+      canvas.classList.remove('square-mode');
+    } else {
+      canvas.width = SQUARE_SIZE;
+      canvas.height = SQUARE_SIZE;
+      canvas.classList.add('square-mode');
+    }
+  }
+
+  function initJigsawPieces() {
+    var n = state.gridSize;
+    var cell = BOARD_SIZE / n;
+
+    // Random horizontal & vertical interlocking tabs (+1 out, -1 in)
+    var hTabs = []; // (n - 1) rows x n cols
+    for (var r = 0; r < n - 1; r++) {
+      var row = [];
+      for (var c = 0; c < n; c++) row.push(Math.random() < 0.5 ? 1 : -1);
+      hTabs.push(row);
+    }
+    var vTabs = []; // n rows x (n - 1) cols
+    for (var r2 = 0; r2 < n; r2++) {
+      var row2 = [];
+      for (var c2 = 0; c2 < n - 1; c2++) row2.push(Math.random() < 0.5 ? 1 : -1);
+      vTabs.push(row2);
+    }
+
+    var pieces = [];
+    for (var pr = 0; pr < n; pr++) {
+      for (var pc = 0; pc < n; pc++) {
+        pieces.push({
+          id: pr * n + pc,
+          r: pr,
+          c: pc,
+          targetX: BOARD_X + pc * cell,
+          targetY: BOARD_Y + pr * cell,
+          x: 0,
+          y: 0,
+          top: pr === 0 ? 0 : -hTabs[pr - 1][pc],
+          bottom: pr === n - 1 ? 0 : hTabs[pr][pc],
+          left: pc === 0 ? 0 : -vTabs[pr][pc - 1],
+          right: pc === n - 1 ? 0 : vTabs[pr][pc],
+          locked: false,
+        });
+      }
+    }
+
+    // Scatter pieces into the right-side tray area with slight jitter
+    var order = pieces.slice();
+    for (var k = order.length - 1; k > 0; k--) {
+      var rnd = Math.floor(Math.random() * (k + 1));
+      var tmp = order[k];
+      order[k] = order[rnd];
+      order[rnd] = tmp;
+    }
+
+    var trayX = BOARD_X + BOARD_SIZE + 34; // ~694
+    var trayW = JIGSAW_W - trayX - 24;     // ~322
+    var trayY = 34;
+    var trayH = JIGSAW_H - 68;
+    var cols = n <= 3 ? 2 : 3;
+    var rows = Math.ceil(order.length / cols);
+    var slotW = trayW / cols;
+    var slotH = trayH / rows;
+
+    order.forEach(function (p, idx) {
+      var sc = idx % cols;
+      var sr = Math.floor(idx / cols);
+      var cx = trayX + sc * slotW + (slotW - cell) * 0.5;
+      var cy = trayY + sr * slotH + (slotH - cell) * 0.5;
+      var jitterX = (Math.random() - 0.5) * 18;
+      var jitterY = (Math.random() - 0.5) * 18;
+      p.x = Math.max(trayX - 10, Math.min(JIGSAW_W - cell - 24, cx + jitterX));
+      p.y = Math.max(24, Math.min(JIGSAW_H - cell - 24, cy + jitterY));
+    });
+
+    state.jigsawPieces = order;
+  }
+
   function startPuzzle() {
+    configureCanvasForMode();
     winCard.hidden = true;
     boardCard.classList.remove('solved');
     state.solved = false;
     state.selected = -1;
+    state.dragPiece = null;
     state.moves = 0;
     moveBadge.textContent = '🎯 0회';
+
+    if (state.mode === 'jigsaw') {
+      initJigsawPieces();
+      statusMsg.textContent = '흩어진 조각을 마우스로 끌어 빈 판의 제자리에 맞춰 보세요!';
+      startTimer();
+      updateProgress();
+      draw();
+      return;
+    }
 
     var n = state.gridSize;
     var total = n * n;
@@ -122,8 +229,7 @@
     for (var i = 0; i < total; i++) state.tiles.push(i);
 
     if (state.mode === 'slide') {
-      state.tiles[total - 1] = -1; // bottom-right blank
-      // Perform valid random moves from solved state so it's 100% solvable
+      state.tiles[total - 1] = -1;
       var blank = total - 1;
       var prev = -1;
       for (var step = 0; step < n * n * 16; step++) {
@@ -140,9 +246,12 @@
         prev = blank;
         blank = pick;
       }
+      if (isAllSolved()) {
+        state.tiles[total - 1] = state.tiles[total - 2];
+        state.tiles[total - 2] = -1;
+      }
       statusMsg.textContent = '빈칸 옆 조각을 눌러 그림을 완성해 보세요!';
     } else {
-      // Fisher-Yates shuffle ensuring not already solved
       for (var k = total - 1; k > 0; k--) {
         var r = Math.floor(Math.random() * (k + 1));
         var tmp = state.tiles[k];
@@ -161,6 +270,9 @@
   }
 
   function isAllSolved() {
+    if (state.mode === 'jigsaw') {
+      return state.jigsawPieces.length > 0 && state.jigsawPieces.every(function (p) { return p.locked; });
+    }
     var total = state.gridSize * state.gridSize;
     for (var i = 0; i < total; i++) {
       if (state.mode === 'slide' && i === total - 1) {
@@ -176,8 +288,12 @@
     var total = state.gridSize * state.gridSize;
     var ok = 0;
     var targetTotal = state.mode === 'slide' ? total - 1 : total;
-    for (var i = 0; i < total; i++) {
-      if (state.tiles[i] === i) ok++;
+    if (state.mode === 'jigsaw') {
+      ok = state.jigsawPieces.filter(function (p) { return p.locked; }).length;
+    } else {
+      for (var i = 0; i < total; i++) {
+        if (state.tiles[i] === i) ok++;
+      }
     }
     progressText.textContent = '맞춘 조각: ' + ok + ' / ' + targetTotal;
   }
@@ -202,18 +318,163 @@
     winCard.hidden = false;
   }
 
+  // Classic jigsaw edge path along a segment from (x1, y1) to (x2, y2)
+  function drawJigsawEdge(c, x1, y1, x2, y2, dir) {
+    if (dir === 0) {
+      c.lineTo(x2, y2);
+      return;
+    }
+    var dx = x2 - x1;
+    var dy = y2 - y1;
+    var len = Math.hypot(dx, dy);
+    var ux = dx / len;
+    var uy = dy / len;
+    // Outward normal (for clockwise perimeter: right-hand outward is (uy, -ux))
+    var nx = uy * dir;
+    var ny = -ux * dir;
+
+    var tabH = len * 0.21;
+    function pt(t, n) {
+      return [x1 + ux * (len * t) + nx * (tabH * n), y1 + uy * (len * t) + ny * (tabH * n)];
+    }
+
+    var p1 = pt(0.36, 0);
+    var p2 = pt(0.39, 0.18);
+    var p3 = pt(0.30, 0.55);
+    var p4 = pt(0.35, 0.85);
+    var p5 = pt(0.50, 1.0);
+    var p6 = pt(0.65, 0.85);
+    var p7 = pt(0.70, 0.55);
+    var p8 = pt(0.61, 0.18);
+    var p9 = pt(0.64, 0);
+
+    c.lineTo(p1[0], p1[1]);
+    c.bezierCurveTo(p2[0], p2[1], p3[0], p3[1], p4[0], p4[1]);
+    c.bezierCurveTo(p4[0], p4[1], p5[0] - ux * len * 0.04, p5[1], p5[0], p5[1]);
+    c.bezierCurveTo(p5[0] + ux * len * 0.04, p5[1], p6[0], p6[1], p6[0], p6[1]);
+    c.bezierCurveTo(p7[0], p7[1], p8[0], p8[1], p9[0], p9[1]);
+    c.lineTo(x2, y2);
+  }
+
+  function traceJigsawPiece(c, x, y, cell, p) {
+    c.beginPath();
+    c.moveTo(x, y);
+    drawJigsawEdge(c, x, y, x + cell, y, p.top);
+    drawJigsawEdge(c, x + cell, y, x + cell, y + cell, p.right);
+    drawJigsawEdge(c, x + cell, y + cell, x, y + cell, p.bottom);
+    drawJigsawEdge(c, x, y + cell, x, y, p.left);
+    c.closePath();
+  }
+
+  function drawJigsawBoard() {
+    ctx.clearRect(0, 0, JIGSAW_W, JIGSAW_H);
+
+    // Subtle workbench background
+    ctx.fillStyle = '#f3e5c8';
+    ctx.fillRect(0, 0, JIGSAW_W, JIGSAW_H);
+
+    // Tray area on the right
+    var trayX = BOARD_X + BOARD_SIZE + 22;
+    ctx.fillStyle = '#ead5ac';
+    ctx.fillRect(trayX, 16, JIGSAW_W - trayX - 16, JIGSAW_H - 32);
+    ctx.strokeStyle = 'rgba(154, 107, 53, 0.35)';
+    ctx.lineWidth = 2;
+    ctx.strokeRect(trayX, 16, JIGSAW_W - trayX - 16, JIGSAW_H - 32);
+
+    // Empty puzzle board recess
+    ctx.fillStyle = '#e2c590';
+    ctx.fillRect(BOARD_X, BOARD_Y, BOARD_SIZE, BOARD_SIZE);
+    ctx.strokeStyle = '#8b5a2b';
+    ctx.lineWidth = 3;
+    ctx.strokeRect(BOARD_X, BOARD_Y, BOARD_SIZE, BOARD_SIZE);
+
+    if (state.solved) {
+      ctx.drawImage(state.img, BOARD_X, BOARD_Y, BOARD_SIZE, BOARD_SIZE);
+      return;
+    }
+
+    // Optional preview image inside the empty board
+    if (state.previewOn) {
+      ctx.save();
+      ctx.globalAlpha = 0.24;
+      ctx.drawImage(state.img, BOARD_X, BOARD_Y, BOARD_SIZE, BOARD_SIZE);
+      ctx.restore();
+    }
+
+    // Faint jigsaw slot outlines on the board so kids see where shapes fit
+    var n = state.gridSize;
+    var cell = BOARD_SIZE / n;
+    ctx.save();
+    ctx.strokeStyle = state.previewOn ? 'rgba(19, 60, 46, 0.24)' : 'rgba(139, 90, 43, 0.28)';
+    ctx.lineWidth = 1.4;
+    state.jigsawPieces.forEach(function (p) {
+      traceJigsawPiece(ctx, p.targetX, p.targetY, cell, p);
+      ctx.stroke();
+    });
+    ctx.restore();
+
+    // Draw pieces (locked pieces first, then loose pieces, then dragged piece on top)
+    var srcCell = state.img.width / n;
+    var scale = cell / srcCell;
+    var imgOriginOffset = 0; // piece's image origin relative to piece (x, y)
+
+    state.jigsawPieces.forEach(function (p) {
+      ctx.save();
+      if (p === state.dragPiece) {
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.32)';
+        ctx.shadowBlur = 16;
+        ctx.shadowOffsetY = 6;
+      } else if (!p.locked) {
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.16)';
+        ctx.shadowBlur = 6;
+        ctx.shadowOffsetY = 2;
+      }
+
+      traceJigsawPiece(ctx, p.x, p.y, cell, p);
+      ctx.clip();
+
+      // Draw full scaled image offset so (p.c, p.r) aligns at (p.x, p.y)
+      imgOriginOffset = p.x - p.c * cell;
+      var imgOriginY = p.y - p.r * cell;
+      ctx.drawImage(state.img, imgOriginOffset, imgOriginY, state.img.width * scale, state.img.height * scale);
+      ctx.restore();
+
+      // Piece outline
+      ctx.save();
+      traceJigsawPiece(ctx, p.x, p.y, cell, p);
+      if (p === state.dragPiece) {
+        ctx.strokeStyle = '#fde047';
+        ctx.lineWidth = 3.5;
+      } else if (p.locked) {
+        ctx.strokeStyle = 'rgba(16, 185, 129, 0.65)';
+        ctx.lineWidth = 1.6;
+      } else {
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.88)';
+        ctx.lineWidth = 2.2;
+      }
+      ctx.stroke();
+      ctx.restore();
+    });
+  }
+
   function draw() {
-    ctx.clearRect(0, 0, SIZE, SIZE);
     if (!state.img) return;
+    if (state.mode === 'jigsaw') {
+      drawJigsawBoard();
+      return;
+    }
+
+    var SIZE = SQUARE_SIZE;
+    ctx.clearRect(0, 0, SIZE, SIZE);
     if (state.solved) {
       ctx.drawImage(state.img, 0, 0, SIZE, SIZE);
       return;
     }
+
     var n = state.gridSize;
     var cell = SIZE / n;
     var srcCell = state.img.width / n;
 
-    // Background guide if preview is on
     if (state.previewOn) {
       ctx.save();
       ctx.globalAlpha = 0.25;
@@ -240,7 +501,6 @@
       ctx.drawImage(state.img, sx, sy, srcCell, srcCell, dx, dy, cell, cell);
       ctx.restore();
 
-      // Tile border
       var isCorrect = (pieceIdx === i);
       ctx.strokeStyle = isCorrect ? 'rgba(16, 185, 129, 0.7)' : 'rgba(255, 255, 255, 0.85)';
       ctx.lineWidth = isCorrect ? 2 : 3;
@@ -254,12 +514,87 @@
     }
   }
 
+  function getCanvasCoords(e) {
+    var r = canvas.getBoundingClientRect();
+    return {
+      x: (e.clientX - r.left) * (canvas.width / r.width),
+      y: (e.clientY - r.top) * (canvas.height / r.height),
+    };
+  }
+
+  // Jigsaw pointer drag & magnetic snap
+  canvas.addEventListener('pointerdown', function (e) {
+    if (state.solved || !state.img || state.mode !== 'jigsaw') return;
+    var pt = getCanvasCoords(e);
+    var cell = BOARD_SIZE / state.gridSize;
+    var pad = cell * 0.15;
+
+    for (var i = state.jigsawPieces.length - 1; i >= 0; i--) {
+      var p = state.jigsawPieces[i];
+      if (p.locked) continue;
+      if (pt.x >= p.x - pad && pt.x <= p.x + cell + pad && pt.y >= p.y - pad && pt.y <= p.y + cell + pad) {
+        state.dragPiece = p;
+        state.dragOffsetX = pt.x - p.x;
+        state.dragOffsetY = pt.y - p.y;
+        // Bring dragged piece to top
+        state.jigsawPieces.splice(i, 1);
+        state.jigsawPieces.push(p);
+        canvas.setPointerCapture(e.pointerId);
+        playTone(500, 0.04, 'sine');
+        draw();
+        return;
+      }
+    }
+  });
+
+  canvas.addEventListener('pointermove', function (e) {
+    if (!state.dragPiece || state.mode !== 'jigsaw') return;
+    var pt = getCanvasCoords(e);
+    var cell = BOARD_SIZE / state.gridSize;
+    state.dragPiece.x = Math.max(8, Math.min(JIGSAW_W - cell - 8, pt.x - state.dragOffsetX));
+    state.dragPiece.y = Math.max(8, Math.min(JIGSAW_H - cell - 8, pt.y - state.dragOffsetY));
+    draw();
+  });
+
+  function releaseDrag() {
+    if (!state.dragPiece) return;
+    var p = state.dragPiece;
+    state.dragPiece = null;
+    state.moves += 1;
+    moveBadge.textContent = '🎯 ' + state.moves + '회';
+
+    var cell = BOARD_SIZE / state.gridSize;
+    var dist = Math.hypot(p.x - p.targetX, p.y - p.targetY);
+    if (dist <= cell * 0.36) {
+      p.x = p.targetX;
+      p.y = p.targetY;
+      p.locked = true;
+      // Move locked piece to bottom of z-order so loose pieces stay visible above it
+      var idx = state.jigsawPieces.indexOf(p);
+      if (idx > -1) {
+        state.jigsawPieces.splice(idx, 1);
+        state.jigsawPieces.unshift(p);
+      }
+      playTone(680, 0.09, 'triangle');
+      updateProgress();
+      draw();
+      checkWin();
+    } else {
+      playTone(340, 0.05, 'sine');
+      draw();
+    }
+  }
+
+  canvas.addEventListener('pointerup', releaseDrag);
+  canvas.addEventListener('pointercancel', releaseDrag);
+
+  // Click handler for swap & slide modes
   canvas.addEventListener('click', function (e) {
-    if (state.solved || !state.img) return;
+    if (state.solved || !state.img || state.mode === 'jigsaw') return;
     var r = canvas.getBoundingClientRect();
     var n = state.gridSize;
-    var gx = Math.floor(((e.clientX - r.left) * (SIZE / r.width)) / (SIZE / n));
-    var gy = Math.floor(((e.clientY - r.top) * (SIZE / r.height)) / (SIZE / n));
+    var gx = Math.floor(((e.clientX - r.left) * (SQUARE_SIZE / r.width)) / (SQUARE_SIZE / n));
+    var gy = Math.floor(((e.clientY - r.top) * (SQUARE_SIZE / r.height)) / (SQUARE_SIZE / n));
     if (gx < 0 || gx >= n || gy < 0 || gy >= n) return;
     var idx = gy * n + gx;
 
@@ -279,7 +614,6 @@
       return;
     }
 
-    // Swap mode (lock already-correct pieces? allow swapping any or highlight!)
     if (state.selected === -1) {
       state.selected = idx;
       playTone(520, 0.04, 'sine');
@@ -333,11 +667,9 @@
 
   document.getElementById('btnShuffle').addEventListener('click', startPuzzle);
   document.getElementById('btnNextPuzzle').addEventListener('click', function () {
-    state.puzzleIdx = (state.puzzleIdx + 1) % PUZZLES.length;
-    buildThumbs();
-    loadPuzzleImage();
+    selectPuzzle((state.puzzleIdx + 1) % PUZZLES.length);
   });
 
-  buildThumbs();
-  loadPuzzleImage();
+  buildThumbnails();
+  loadCurrentImage();
 })();
