@@ -7,7 +7,7 @@
   "chapterCount": 16,
   "totalProblems": 373,
   "problemCount": 373,
-  "_buildVer": "std30-s16-v31-pure-3series-s4u6",
+  "_buildVer": "std30-s16-v32-pure-3series-s4u6b",
   "chapters": [
     {
       "series": "🌟 JH 표준 마스터 커리큘럼 (30단계)",
@@ -4861,8 +4861,8 @@
           "question": "백△를 장문으로 잡아보세요.",
           "hint": "장문이란 상대의 돌이 달아나지 못하게 포위해서 잡는 방법입니다.",
           "data": ";W[ol];W[ql];W[mm];W[ln];B[po];B[qo];B[ro];W[np];W[op];W[pp];B[qp];W[rp];W[kq];B[mq];B[nq];B[oq];B[pq];W[qq];W[rq];B[nr];W[or];W[pr];B[qr];W[rr];T[np];T[op];T[pp]",
-          "answer1": ";B[mo];W[mp];B[lp];W[lq]",
-          "answer2": "",
+          "answer1": ";B[mo];W[mp];B[lp];W[lq];B[no]",
+          "answer2": ";B[mo];W[mp];B[lp];W[lo];B[oo]",
           "answer3": "",
           "answer4": "",
           "answer5": "",
