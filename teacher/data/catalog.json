@@ -22002,7 +22002,7 @@
         "file": "book_std30_pure_stage_04.json",
         "title": "4단계",
         "name": "제4단계 : 축과 장문 포획술 · 두 집 사활 입문",
-        "_buildVer": "std30-s16-v32-pure-3series-s4u6b",
+        "_buildVer": "std30-s16-v33-pure-3series-s4u9",
         "chapterCount": 16,
         "totalProblems": 373,
         "problemCount": 373,
@@ -22074,8 +22074,8 @@
           {
             "code": "std30_pure_unit_04_09",
             "chapterCode": "std30_pure_unit_04_09",
-            "title": "09. [사활] 사는 수 1 — 열린 입구를 막아 두 집 확보하기 (20제)",
-            "chapter": "09. [사활] 사는 수 1 — 열린 입구를 막아 두 집 확보하기 (20제)",
+            "title": "09. 사활 - 한 집 더 만들기",
+            "chapter": "09. 사활 - 한 집 더 만들기",
             "problemCount": 20,
             "count": 20
           },
