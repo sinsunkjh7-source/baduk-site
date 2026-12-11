@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>바둑 친구들 그림 퍼즐 - JH 바둑스쿨 에듀펀</title>
+  <meta name="description" content="바둑을 즐기는 귀여운 동물 친구들의 그림을 조각조각 맞추는 직소·슬라이딩 퍼즐 게임">
+  <link rel="stylesheet" href="/unified-nav.css?v=20261103-nav-v11">
+  <link rel="stylesheet" href="style.css?v=1">
+  <script src="/unified-nav.js?v=20261103-nav-v11" defer></script>
+</head>
+<body>
+  <div class="pz-shell">
+    <header class="pz-topbar">
+      <div class="top-left">
+        <span class="game-pill">🧩 바둑 친구들 그림 퍼즐</span>
+        <span class="stat-pill" id="timerBadge">⏱️ 00:00</span>
+        <span class="stat-pill" id="moveBadge">🎯 0회</span>
+      </div>
+      <div class="top-status" id="statusMsg">
+        조각을 클릭해 서로 바꾸거나 끌어다 제자리에 맞춰 보세요!
+      </div>
+      <div class="top-actions">
+        <button type="button" class="btn-ghost" id="btnPreview">👁️ 밑그림</button>
+        <button type="button" class="btn-ghost" id="btnSound">🔊 소리</button>
+        <button type="button" class="btn-primary" id="btnShuffle">🔀 다시 섞기</button>
+      </div>
+    </header>
+
+    <main class="pz-grid">
+      <!-- 왼쪽: 그림 선택 & 난이도 -->
+      <aside class="side-col">
+        <div class="card">
+          <h3>🖼️ 바둑 그림 고르기</h3>
+          <div class="thumb-grid" id="thumbGrid"></div>
+        </div>
+
+        <div class="card">
+          <h3>⚙️ 퍼즐 방식 & 크기</h3>
+          <div class="seg-row" id="modeGroup">
+            <button type="button" class="seg active" data-mode="swap">🧩 조각 맞추기</button>
+            <button type="button" class="seg" data-mode="slide">⬜ 슬라이딩</button>
+          </div>
+          <div class="seg-row size-row" id="sizeGroup">
+            <button type="button" class="seg active" data-size="3">3×3 (9조각)</button>
+            <button type="button" class="seg" data-size="4">4×4 (16조각)</button>
+            <button type="button" class="seg" data-size="5">5×5 (25조각)</button>
+          </div>
+        </div>
+
+        <div class="card guide-card">
+          <h3>📖 놀이 방법</h3>
+          <ul>
+            <li><strong>조각 맞추기</strong>: 두 조각을 차례로 클릭(또는 드래그)해 자리를 바꾸면 맞은 조각은 반짝 고정돼요!</li>
+            <li><strong>슬라이딩</strong>: 빈칸 옆 조각을 눌러 밀어 넣으며 그림을 완성해요.</li>
+            <li><strong>👁️ 밑그림</strong>을 켜면 연한 원본 그림을 보며 쉽게 맞출 수 있어요.</li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- 중앙: 퍼즐 보드 -->
+      <section class="board-col">
+        <div class="board-card">
+          <div class="puzzle-wrap">
+            <canvas id="puzzleCanvas" width="600" height="600"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- 오른쪽: 완성 원본 미리보기 -->
+      <aside class="ref-col">
+        <div class="card ref-card">
+          <h3>✨ 완성 모습</h3>
+          <img id="refImage" src="images/puzzle_01.jpg" alt="퍼즐 완성 그림">
+          <p class="ref-title" id="refTitle">1. 햇살 마루 바둑</p>
+          <p class="ref-progress" id="progressText">맞춘 조각: 0 / 9</p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- 완성 축하 모달 -->
+  <div class="modal-backdrop" id="winModal" hidden>
+    <div class="modal-box">
+      <div class="modal-emoji">🎉</div>
+      <h2>퍼즐 완성!</h2>
+      <p id="winDesc">멋진 바둑 그림을 완성했어요!</p>
+      <img id="winImg" src="images/puzzle_01.jpg" alt="완성 그림" class="win-thumb">
+      <div class="win-stats" id="winStats"></div>
+      <button type="button" class="btn-primary modal-btn" id="btnNextPuzzle">다음 그림 도전하기 ➔</button>
+    </div>
+  </div>
+
+  <script src="game.js?v=1"></script>
+</body>
+</html>
