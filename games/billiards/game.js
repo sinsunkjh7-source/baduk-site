@@ -56,6 +56,10 @@
   if (/[?&]spin=right/.test(location.search)) spin.x = 1;
   var best = +(localStorage.getItem('bkBillBest') || 0);
   var over = false;
+  /* 대전 상대: ai(1P=나, 2P=AI) / pvp(2인 교대) */
+  var vsAI = (localStorage.getItem('bkBillOpp') || 'ai') === 'ai';
+  var aiLevel = localStorage.getItem('bkBillLvl') || 'mid';
+  var aiToken = 0, aiBusy = false, simulating = false;
 
   var el = {
     score: document.getElementById('score'),
@@ -129,6 +133,7 @@
   }
 
   function newGame() {
+    aiToken++; aiBusy = false;
     score = 0; shots = 0; p1Score = 0; p2Score = 0; turnP = 0; over = false;
     if (el.panel) el.panel.hidden = true;
     msg('');
@@ -189,8 +194,12 @@
     if (el.turn) {
       el.turn.textContent = moving ? '공이 움직이는 중…'
         : over ? '게임 종료'
-        : (turnP === 0 ? '1P 차례' : '2P 차례');
+        : (vsAI ? (turnP === 0 ? '내 차례' : (aiBusy ? 'AI가 생각 중…' : 'AI 차례'))
+                : (turnP === 0 ? '1P 차례' : '2P 차례'));
     }
+    var l1 = document.querySelector('.b-score.p1 span'), l2 = document.querySelector('.b-score.p2 span');
+    if (l1) l1.textContent = vsAI ? '나' : '1P';
+    if (l2) l2.textContent = vsAI ? 'AI' : '2P';
     var pc = document.querySelectorAll('.b-score');
     for (var i = 0; i < pc.length; i++) {
       pc[i].classList.toggle('active-turn',
@@ -305,6 +314,10 @@
         for (var pi = 0; pi < pockets.length; pi++) {
           if (Math.hypot(bb.x - pockets[pi].x, bb.y - pockets[pi].y) < POCKET_R * 0.8) {
             bb.alive = false; bb.vx = bb.vy = 0;
+            if (simulating) {
+              if (bb.kind === 'cue') foulThisShot = true; else pottedThisShot++;
+              break;
+            }
             if (bb.kind === 'cue') {
               addPoint(-1);
               foulThisShot = true;
@@ -337,14 +350,150 @@
     return { scored: both };
   }
 
+
+  /* ================= AI 상대 ================= */
+  function aiTurnNow() { return vsAI && turnP === 1 && !over; }
+
+  function snapBalls() {
+    return balls.map(function (b) { return { x: b.x, y: b.y, vx: b.vx, vy: b.vy, alive: b.alive, spinF: b.spinF, spinS: b.spinS, masse: b.masse }; });
+  }
+  function restoreBalls(sn) {
+    for (var i = 0; i < balls.length; i++) {
+      var b = balls[i], o = sn[i];
+      b.x = o.x; b.y = o.y; b.vx = o.vx; b.vy = o.vy; b.alive = o.alive; b.spinF = o.spinF; b.spinS = o.spinS; b.masse = o.masse;
+    }
+  }
+
+  /* 후보 샷을 복사된 판에서 끝까지 굴려 점수를 매긴다 */
+  function simulate(ax, ay, power) {
+    var sn = snapBalls();
+    var sv = { t: touches, h: hitList, c: cushionCount, p: pottedThisShot, f: foulThisShot, m: moving };
+    simulating = true; moving = false;
+    touches = {}; hitList = []; cushionCount = 0; pottedThisShot = 0; foulThisShot = false;
+    cue.spinF = 0; cue.spinS = 0; cue.masse = 0;
+    cue.vx = ax * MAX_POWER * power; cue.vy = ay * MAX_POWER * power;
+    for (var i = 0; i < 800; i++) { if (!step()) break; }
+    var res = { touches: touches, cushions: cushionCount, potted: pottedThisShot, foul: foulThisShot };
+    simulating = false;
+    touches = sv.t; hitList = sv.h; cushionCount = sv.c; pottedThisShot = sv.p; foulThisShot = sv.f; moving = sv.m;
+    restoreBalls(sn);
+    return res;
+  }
+
+  function scoreResult(r) {
+    if (mode === 'pocket') {
+      if (r.foul) return -50;
+      return r.potted > 0 ? 100 + r.potted * 10 : (r.touches.object ? 8 : 0);
+    }
+    var need = mode === 'four' ? ['red', 'black'] : ['red', 'yellow'];
+    var n = 0; need.forEach(function (k) { if (r.touches[k]) n++; });
+    if (n === 2) {
+      if (mode === 'three') return r.cushions >= 3 ? 100 : 30 + r.cushions * 6;
+      return 100;
+    }
+    return n === 1 ? 10 : 0;
+  }
+
+  function aiCandidates() {
+    var list = [], cx = cue.x, cy = cue.y, DEG = Math.PI / 180;
+    var tg = balls.filter(function (b) { return b !== cue && b.alive; });
+    tg.forEach(function (b) {
+      var a = Math.atan2(b.y - cy, b.x - cx);
+      for (var d = -6; d <= 6; d += 1.5) { [0.4, 0.65, 0.9].forEach(function (p) { list.push([a + d * DEG, p]); }); }
+      if (mode === 'pocket') {
+        pockets.forEach(function (pk) {
+          var ux = pk.x - b.x, uy = pk.y - b.y, ul = Math.hypot(ux, uy) || 1;
+          var gx = b.x - ux / ul * R * 2, gy = b.y - uy / ul * R * 2;
+          var ga = Math.atan2(gy - cy, gx - cx);
+          [0.35, 0.55, 0.8].forEach(function (p) { list.push([ga, p]); });
+        });
+      }
+    });
+    var n = aiLevel === 'low' ? 40 : aiLevel === 'mid' ? 110 : 260;
+    for (var i = 0; i < n; i++) {
+      list.push([Math.random() * Math.PI * 2, [0.45, 0.65, 0.85, 1][Math.floor(Math.random() * 4)]]);
+    }
+    for (var j = list.length - 1; j > 0; j--) {
+      var k = Math.floor(Math.random() * (j + 1)), t = list[j]; list[j] = list[k]; list[k] = t;
+    }
+    var cap = aiLevel === 'low' ? 70 : aiLevel === 'mid' ? 220 : 520;
+    return list.slice(0, cap);
+  }
+
+  function randn() { return (Math.random() + Math.random() + Math.random() - 1.5) / 1.5; }
+
+  function maybeAI() {
+    if (!aiTurnNow() || moving || aiBusy) return;
+    var tok = ++aiToken;
+    aiBusy = true;
+    updateStats();
+    setTimeout(function () {
+      if (tok !== aiToken) return;
+      if (!cue.alive) { aiBusy = false; setTimeout(maybeAI, 300); return; }
+      var cands = aiCandidates(), idx = 0, best = null, bestScore = -1e9;
+      function chunk() {
+        if (tok !== aiToken) return;
+        var t0 = Date.now();
+        while (idx < cands.length && Date.now() - t0 < 14) {
+          var c = cands[idx++], ax = Math.cos(c[0]), ay = Math.sin(c[0]);
+          var sc = scoreResult(simulate(ax, ay, c[1])) + Math.random() * 0.5;
+          if (sc > bestScore) { bestScore = sc; best = c; }
+        }
+        if (idx < cands.length) { setTimeout(chunk, 0); return; }
+        aiAimAndFire(tok, best);
+      }
+      chunk();
+    }, 800);
+  }
+
+  function aiAimAndFire(tok, best) {
+    if (tok !== aiToken) return;
+    var sg = aiLevel === 'low' ? 0.10 : aiLevel === 'mid' ? 0.035 : 0.008;
+    var pn = aiLevel === 'low' ? 0.12 : aiLevel === 'mid' ? 0.05 : 0.015;
+    var ang = best ? best[0] : Math.atan2(H / 2 - cue.y, W / 2 - cue.x);
+    var pw = best ? best[1] : 0.6;
+    ang += randn() * sg;
+    pw = Math.max(0.15, Math.min(1, pw + randn() * pn));
+    var ax = Math.cos(ang), ay = Math.sin(ang);
+    /* 조준선을 잠깐 보여 준 뒤 발사 */
+    var keep = { x: spin.x, y: spin.y, e: elevDeg };
+    spin.x = 0; spin.y = 0; elevDeg = 0;
+    aim.x = ax; aim.y = ay; aim.power = pw; lastAim = { x: ax, y: ay, power: pw };
+    syncPowerUI(); draw();
+    setTimeout(function () {
+      if (tok !== aiToken) { spin.x = keep.x; spin.y = keep.y; elevDeg = keep.e; return; }
+      spin.x = keep.x; spin.y = keep.y; elevDeg = keep.e;
+      aiBusy = false;
+      shots++;
+      beginShot();
+      cue.spinF = 0; cue.spinS = 0; cue.masse = 0;
+      cue.vx = ax * MAX_POWER * pw; cue.vy = ay * MAX_POWER * pw;
+      moving = true;
+      updateStats();
+      aim.power = 0;
+      syncPowerUI();
+      draw();
+    }, 750);
+  }
+
+  function setOpponent(ai) {
+    vsAI = ai;
+    try { localStorage.setItem('bkBillOpp', ai ? 'ai' : 'pvp'); } catch (e) {}
+    var seg = document.getElementById('oppSeg');
+    if (seg) Array.prototype.forEach.call(seg.children, function (x) { x.classList.toggle('active', (x.dataset.opp === 'ai') === ai); });
+    var lw = document.getElementById('lvlWrap'); if (lw) lw.hidden = !ai;
+    newGame();
+  }
+
   function finishGame(winner) {
     over = true;
     if (el.rTitle) {
       el.rTitle.textContent = winner === 'draw' ? '무승부'
+        : vsAI ? (winner === 0 ? '내가 이겼어요! 🎉' : 'AI 승리!')
         : (winner === 0 ? '1P 승리!' : '2P 승리!');
     }
     if (el.rDesc) {
-      el.rDesc.textContent = '1P ' + p1Score + ' : ' + p2Score + ' 2P · 목표 ' + TARGET + '점';
+      el.rDesc.textContent = (vsAI ? '나 ' : '1P ') + p1Score + ' : ' + p2Score + (vsAI ? ' AI' : ' 2P') + ' · 목표 ' + TARGET + '점';
     }
     if (el.panel) el.panel.hidden = false;
     updateStats();
@@ -398,6 +547,7 @@
 
     touches = {}; hitList = []; cushionCount = 0;
     pottedThisShot = 0; foulThisShot = false;
+    maybeAI();
   }
 
   function drawSpinDot() {
@@ -761,7 +911,7 @@
   }
 
   cv.addEventListener('pointerdown', function (e) {
-    if (moving || !cue.alive || over) return;
+    if (moving || !cue.alive || over || aiTurnNow()) return;
     dragging = true;
     if (spinPad) spinPad.classList.add('is-aiming');
     showSpinFloat();
@@ -778,7 +928,7 @@
 
   /* 조준은 마우스 이동만으로 (누르지 않아도 큐대가 따라옴) */
   cv.addEventListener('pointermove', function (e) {
-    if (dragging || moving || !cue.alive || over) return;
+    if (dragging || moving || !cue.alive || over || aiTurnNow()) return;
     var p = toWorld(e);
     var dx = p.x - cue.x, dy = p.y - cue.y, d = Math.hypot(dx, dy) || 1;
     aim.x = dx / d; aim.y = dy / d;
@@ -965,6 +1115,7 @@
     modeSeg.addEventListener('click', function (e) {
       var b = e.target.closest('[data-mode]');
       if (!b || moving) return;
+      aiToken++; aiBusy = false;
       mode = b.dataset.mode;
       applySpec();
       if (typeof fitCanvas === 'function') fitCanvas();
@@ -979,8 +1130,26 @@
   }
 
   document.getElementById('btnNew').addEventListener('click', newGame);
+  var oppSeg = document.getElementById('oppSeg');
+  if (oppSeg) {
+    Array.prototype.forEach.call(oppSeg.children, function (x) { x.classList.toggle('active', (x.dataset.opp === 'ai') === vsAI); });
+    oppSeg.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-opp]');
+      if (!b || moving) return;
+      setOpponent(b.dataset.opp === 'ai');
+    });
+  }
+  var lvlSel = document.getElementById('aiLevel'), lvlWrap = document.getElementById('lvlWrap');
+  if (lvlWrap) lvlWrap.hidden = !vsAI;
+  if (lvlSel) {
+    lvlSel.value = aiLevel;
+    lvlSel.addEventListener('change', function () {
+      aiLevel = lvlSel.value;
+      try { localStorage.setItem('bkBillLvl', aiLevel); } catch (e) {}
+    });
+  }
   document.getElementById('btnReset').addEventListener('click', function () {
-    if (moving) return;
+    if (moving || aiTurnNow()) return;
     setup(); msg('공 위치를 초기화했습니다');
   });
 
@@ -989,7 +1158,7 @@
   /* 세기 슬라이더 (정밀 조정) */
   if (el.range) {
     el.range.addEventListener('input', function () {
-      if (moving || over) { el.range.value = String(Math.round(aim.power * 100)); return; }
+      if (moving || over || aiTurnNow()) { el.range.value = String(Math.round(aim.power * 100)); return; }
       aim.power = Math.max(0, Math.min(1, (+el.range.value) / 100));
       syncPowerUI();
       draw();
@@ -998,7 +1167,7 @@
 
   /* 키보드 미세 조정: ←→ 방향, ↑↓ 세기 */
   window.addEventListener('keydown', function (e) {
-    if (moving || over) return;
+    if (moving || over || aiTurnNow()) return;
     var k = e.key;
     if (k === 'ArrowUp' || k === 'ArrowDown' || k === '+' || k === '-') {
       e.preventDefault();

@@ -9,7 +9,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>당구 3구 — 바둑스쿨 Fun</title>
 <link rel="stylesheet" href="/unified-nav.css?v=nav-v12d">
-<link rel="stylesheet" href="style.css?v=bill-21">
+<link rel="stylesheet" href="style.css?v=bill-22">
 <script src="/unified-nav.js?v=nav-v12d" defer></script>
 </head>
 <body data-bks-page="billiards">
@@ -27,7 +27,18 @@
         <button type="button" class="b-mode" data-mode="four">4구</button>
         <button type="button" class="b-mode" data-mode="pocket">포켓</button>
       </div>
-      <div class="b-turn" id="turnBar">당신 차례</div>
+      <div class="b-modes" id="oppSeg" role="group" aria-label="대전 상대">
+        <button type="button" class="b-mode active" data-opp="ai">AI 대전</button>
+        <button type="button" class="b-mode" data-opp="pvp">2인 대전</button>
+      </div>
+      <label class="b-lvl" id="lvlWrap">AI 난이도
+        <select id="aiLevel" aria-label="AI 난이도">
+          <option value="low">초급</option>
+          <option value="mid" selected>중급</option>
+          <option value="high">고급</option>
+        </select>
+      </label>
+      <div class="b-turn" id="turnBar">내 차례</div>
     </div>
 
     <div class="b-canvas-box">
@@ -88,7 +99,7 @@
   </div>
 </main>
 
-<script src="game.js?v=bill-27"></script>
+<script src="game.js?v=bill-28"></script>
 
 </body>
 </html>

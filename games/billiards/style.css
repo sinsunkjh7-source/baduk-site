@@ -264,3 +264,7 @@ canvas{display:block;margin:0 auto;border-radius:10px;touch-action:none;width:au
 #elevVal{font-size:11px;font-weight:800;color:#2f4a25;font-variant-numeric:tabular-nums}
 
 .b-head .b-score span{white-space:nowrap}
+
+.b-head .b-lvl{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;color:#4f6f45;white-space:nowrap}
+.b-head .b-lvl[hidden]{display:none}
+.b-head .b-lvl select{padding:5px 8px;border:1px solid #cbdcbd;border-radius:8px;background:#fff;color:#27421e;font:700 12.5px inherit;font-family:inherit;cursor:pointer}
