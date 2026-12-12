@@ -39,3 +39,36 @@ body[data-bks-arena=ready] .bks-arena-avatar{height:calc(var(--arena-player-widt
 @media(max-height:650px) and (min-width:1000px){body[data-bks-arena=ready] .bks-arena-avatar{height:clamp(80px,calc(100dvh - 270px),200px);aspect-ratio:1/1}}
 body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player{grid-template-columns:70px minmax(0,1fr)}
 body[data-bks-arena=ready] [data-arena-compact] .bks-arena-avatar{width:70px;height:70px;aspect-ratio:1/1}
+
+/* arena-cards-20261212: 오목·알까기 캐릭터를 흰 카드형으로 (컬링 카드와 같은 결). */
+body[data-bks-arena=ready]>.wrap>.bks-arena-player,body[data-bks-arena=ready]>.alkkagi-wrap>.bks-arena-player{box-sizing:border-box;padding:14px 14px 16px;gap:10px;background:#fff;border:2px solid #e2ebd8;border-radius:22px;box-shadow:0 6px 18px rgba(52,69,34,.10),0 1px 3px rgba(52,69,34,.06);transition:border-color .2s,box-shadow .2s}
+body[data-bks-arena=ready] .bks-arena-player[data-active=true]{border-color:#5fa04a;box-shadow:0 0 0 4px rgba(95,160,74,.18),0 8px 22px rgba(52,69,34,.14)}
+body[data-bks-arena=ready] .bks-arena-player .bks-arena-player-title{justify-content:flex-start;padding-bottom:9px;border-bottom:1px solid #e9f0e2;gap:9px}
+body[data-bks-arena=ready] .bks-arena-player .bks-arena-player-title .bks-character-switch{margin-left:auto}
+body[data-bks-arena=ready] .bks-arena-player .bks-arena-avatar{width:100%;height:auto;aspect-ratio:1/1.2;border:0;border-radius:16px;background:linear-gradient(180deg,#f4faee 0%,#e3f0d8 100%);overflow:hidden;box-sizing:border-box;padding:6px 6px 0}
+body[data-bks-arena=ready] .bks-arena-player[data-color=white] .bks-arena-avatar{background:linear-gradient(180deg,#f3f8fd 0%,#dde9f6 100%)}
+body[data-bks-arena=ready] .bks-arena-player .bks-arena-caption{align-self:center;max-width:100%;box-sizing:border-box;padding:4px 12px;border-radius:12px;background:#f3f8ee;color:#6c7d60;text-align:center}
+body[data-bks-arena=ready] .bks-arena-player .bks-arena-caption:empty{display:none}
+body[data-bks-arena=ready] .bks-arena-player .bks-arena-meta{min-height:0;gap:7px}
+body[data-bks-arena=ready] .bks-arena-player[data-active=true] .bks-arena-status{background:#5fa04a;color:#fff}
+body[data-bks-arena=ready] .bks-arena-player .bks-arena-count{padding:5px 12px;border-radius:10px;background:#f5f8f1;color:#59694e}
+@media(max-height:650px) and (min-width:1000px){body[data-bks-arena=ready] .bks-arena-player .bks-arena-avatar{height:clamp(70px,calc(100dvh - 300px),190px);aspect-ratio:auto}}
+/* 좁은 화면(아래 가로 띠) */
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player{padding:8px 10px;gap:3px 9px;border-radius:16px;box-shadow:0 3px 10px rgba(52,69,34,.12)}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-player-title{padding-bottom:0;border-bottom:0}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-avatar{width:68px;height:68px;aspect-ratio:1/1;padding:3px 3px 0;border-radius:12px}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-count{padding:0;background:none}
+/* 어두운 테마 */
+body[data-bks-arena=ready]:is(.theme-forest,.theme-slate) .bks-arena-player{background:#34452d;border-color:#53674a;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+body[data-bks-arena=ready]:is(.theme-forest,.theme-slate) .bks-arena-player[data-active=true]{border-color:#8fd278}
+body[data-bks-arena=ready]:is(.theme-forest,.theme-slate) .bks-arena-player .bks-arena-player-title{border-bottom-color:#53674a}
+body[data-bks-arena=ready]:is(.theme-forest,.theme-slate) .bks-arena-player :is(.bks-arena-caption,.bks-arena-count){background:#2a3925;color:#c9d8bf}
+body[data-bks-arena=ready]>.alkkagi-wrap:not([data-arena-compact])>.bks-arena-player{width:calc(var(--arena-player-width,200px) + 16px);left:calc(var(--arena-player-x,16px) - 8px)}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player{padding:8px;gap:3px 7px;grid-template-columns:58px minmax(0,1fr)}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-avatar{width:58px;height:58px;border-radius:10px}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-stone{flex:none;width:13px;height:13px}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-player-title{gap:5px;min-width:0}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-player-title strong{font-size:14px}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-character-switch{font-size:10px;min-height:0;padding:2px 5px;white-space:nowrap}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-status{font-size:11px;padding:2px 8px}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-count{font-size:10px;white-space:nowrap}
