@@ -63,7 +63,6 @@ body[data-bks-arena=ready]:is(.theme-forest,.theme-slate) .bks-arena-player{back
 body[data-bks-arena=ready]:is(.theme-forest,.theme-slate) .bks-arena-player[data-active=true]{border-color:#8fd278}
 body[data-bks-arena=ready]:is(.theme-forest,.theme-slate) .bks-arena-player .bks-arena-player-title{border-bottom-color:#53674a}
 body[data-bks-arena=ready]:is(.theme-forest,.theme-slate) .bks-arena-player :is(.bks-arena-caption,.bks-arena-count){background:#2a3925;color:#c9d8bf}
-body[data-bks-arena=ready]>.alkkagi-wrap:not([data-arena-compact])>.bks-arena-player{width:calc(var(--arena-player-width,200px) + 16px);left:calc(var(--arena-player-x,16px) - 8px)}
 body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player{padding:8px;gap:3px 7px;grid-template-columns:58px minmax(0,1fr)}
 body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-avatar{width:58px;height:58px;border-radius:10px}
 body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-stone{flex:none;width:13px;height:13px}
@@ -72,3 +71,12 @@ body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-pla
 body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-character-switch{font-size:10px;min-height:0;padding:2px 5px;white-space:nowrap}
 body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-status{font-size:11px;padding:2px 8px}
 body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-count{font-size:10px;white-space:nowrap}
+/* 카드 글자도 오목 크기에 맞춰 키움 (알까기) */
+body[data-bks-page=alkkagi][data-bks-arena=ready] .bks-arena-player:not([data-x]) .bks-arena-player-title strong{font-size:22px}
+body[data-bks-page=alkkagi][data-bks-arena=ready] .bks-arena-player .bks-arena-stone{width:22px;height:22px}
+body[data-bks-page=alkkagi][data-bks-arena=ready] .bks-arena-player .bks-character-switch{font-size:13px;min-height:28px;padding:4px 9px}
+body[data-bks-page=alkkagi][data-bks-arena=ready] .bks-arena-player .bks-arena-caption{font-size:13.5px}
+body[data-bks-page=alkkagi][data-bks-arena=ready] .bks-arena-player .bks-arena-status{font-size:15px;padding:6px 16px}
+body[data-bks-page=alkkagi][data-bks-arena=ready] .bks-arena-player .bks-arena-count{font-size:14px}
+body[data-bks-arena=ready] .bks-arena-player .bks-arena-avatar{aspect-ratio:1/1.3}
+body[data-bks-arena=ready] [data-arena-compact]>.bks-arena-player .bks-arena-avatar{aspect-ratio:1/1}
