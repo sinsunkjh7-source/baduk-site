@@ -462,7 +462,7 @@
       opt.value = idx;
       var rawTitle = sec.title || '';
       var cleanTitle = rawTitle.replace(/^\d+[\.\)]\s*/, '');
-      opt.textContent = (idx + 1) + '. ' + cleanTitle + ' (' + (sec.books ? sec.books.length : 0) + '권)';
+      opt.textContent = cleanTitle;
       seriesSelect.appendChild(opt);
     });
 
