@@ -514,13 +514,34 @@
       editBtn.style.flex = '';
       if (editBtn.parentElement !== topBar) topBar.appendChild(editBtn);
     }
+
+    var rootWrap = document.querySelector('.alkkagi-wrap');
+    var boardEl = document.getElementById('alkkagiBoard');
+    var blackPlayer = document.querySelector('.bks-arena-player[data-color="black"]');
+    if (boardEl && blackPlayer && (!rootWrap || !rootWrap.hasAttribute('data-arena-compact'))) {
+      var br = boardEl.getBoundingClientRect();
+      var pr = blackPlayer.getBoundingClientRect();
+      if (br.width > 0 && pr.width > 0) {
+        topBar.style.top = Math.round(br.top) + 'px';
+        topBar.style.left = Math.round(pr.left + pr.width / 2) + 'px';
+        topBar.style.right = 'auto';
+        topBar.style.transform = 'translateX(-50%)';
+        return;
+      }
+    }
+    topBar.style.top = '70px';
+    topBar.style.left = 'auto';
+    topBar.style.right = '22px';
+    topBar.style.transform = '';
   }
 
   placeRestartAtTop();
+  window.addEventListener('resize', placeRestartAtTop);
   var arenaRoot = document.querySelector('.alkkagi-wrap');
   if (arenaRoot && window.MutationObserver) {
     new MutationObserver(function () { placeRestartAtTop(); })
-      .observe(arenaRoot, { childList: true, subtree: true });
+      .observe(arenaRoot, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-arena-compact', 'style'] });
   }
+  setTimeout(placeRestartAtTop, 120);
 
 })();
