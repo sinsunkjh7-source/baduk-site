@@ -19,6 +19,7 @@
   var BOARD_SIZE = 580;
   var TRAY_X = BOARD_X + BOARD_SIZE + 28; // 640
   var SQUARE_SIZE = 800;
+  var RENDER_SCALE = 2; // Render at 2x resolution for crispness on wide/HiDPI monitors
 
   var canvas = document.getElementById('puzzleCanvas');
   var ctx = canvas.getContext('2d');
@@ -129,14 +130,17 @@
 
   function configureCanvasForMode() {
     if (state.mode === 'jigsaw') {
-      canvas.width = JIGSAW_W;
-      canvas.height = JIGSAW_H;
+      canvas.width = JIGSAW_W * RENDER_SCALE;
+      canvas.height = JIGSAW_H * RENDER_SCALE;
       canvas.classList.remove('square-mode');
     } else {
-      canvas.width = SQUARE_SIZE;
-      canvas.height = SQUARE_SIZE;
+      canvas.width = SQUARE_SIZE * RENDER_SCALE;
+      canvas.height = SQUARE_SIZE * RENDER_SCALE;
       canvas.classList.add('square-mode');
     }
+    ctx.setTransform(RENDER_SCALE, 0, 0, RENDER_SCALE, 0, 0);
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
   }
 
   function initJigsawPieces() {
@@ -551,9 +555,11 @@
 
   function getCanvasCoords(e) {
     var r = canvas.getBoundingClientRect();
+    var logicalW = state.mode === 'jigsaw' ? JIGSAW_W : SQUARE_SIZE;
+    var logicalH = state.mode === 'jigsaw' ? JIGSAW_H : SQUARE_SIZE;
     return {
-      x: (e.clientX - r.left) * (canvas.width / r.width),
-      y: (e.clientY - r.top) * (canvas.height / r.height),
+      x: (e.clientX - r.left) * (logicalW / r.width),
+      y: (e.clientY - r.top) * (logicalH / r.height),
     };
   }
 
