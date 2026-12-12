@@ -732,3 +732,8 @@ body {
     margin: 0 auto;
   }
 }
+
+/* 상단 메뉴줄로 이동: 메뉴줄(약 52px)만큼 판 크기를 줄이고, 모바일 중복 버튼은 숨김 */
+:root { --chess-board-size: min(calc(100vh - 226px), calc(100vw - 640px)); }
+.mobile-quick-actions { display: none !important; }
+@media (max-width: 1100px) { .board-wrapper { width: min(94vw, calc(100vh - 250px)); } }

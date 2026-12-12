@@ -1283,3 +1283,6 @@ canvas#yutBoard {
 @media (min-width: 761px) {
   .yut-layout { padding-bottom: 14px; }
 }
+
+/* 상단 메뉴줄(약 60px)만큼 대국장 높이를 줄여 한 화면에 맞춘다 */
+@media (min-width: 761px) { .yut-layout { height: calc(100vh - var(--bks-nav-h, 64px) - 60px); } }

@@ -1,0 +1,28 @@
+/* 체스·장기·윷놀이 공용 상단 메뉴줄 (오목·알까기 메뉴줄과 같은 모양) */
+.bks-topbar{position:relative;z-index:30;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;box-sizing:border-box;width:fit-content;max-width:calc(100% - 16px);margin:6px auto 6px;padding:6px 12px;background:#fff;border:1px solid #cbdcbd;border-radius:12px;box-shadow:0 4px 14px rgba(45,65,30,.07);font-family:'Malgun Gothic','Noto Sans KR',sans-serif;color:#27421e}
+.bks-topbar .bks-tb-group{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px}
+.bks-topbar>*+*{border-left:1px solid #d8e5cd;padding-left:12px}
+.bks-topbar button,.bks-topbar button.side-btn,.bks-topbar button.act-btn,.bks-topbar summary{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex-direction:row;gap:5px;width:auto;min-width:0;flex:0 0 auto;min-height:34px;margin:0;padding:6px 12px;border:2px solid #cfdcc5;border-radius:10px;background:#fff;color:#27421e;box-shadow:none;font:800 13px/1.2 'Malgun Gothic','Noto Sans KR',sans-serif!important;white-space:nowrap;cursor:pointer;transform:none;transition:background .15s,border-color .15s}
+.bks-topbar button b{font-weight:800}
+.bks-topbar .btn-icon{font-size:14px;line-height:1}.bks-topbar .btn-text{font-size:13px}
+.bks-topbar button:hover:not(:disabled),.bks-topbar summary:hover{background:#f1f8ee;border-color:#8db67d;transform:none}
+.bks-topbar button:disabled{opacity:.5;cursor:default}
+.bks-topbar button.bks-tb-main{background:#4a8a3a;border-color:#4a8a3a;color:#fff}
+.bks-topbar button.bks-tb-main:hover:not(:disabled){background:#3f7a31;border-color:#3f7a31}
+.bks-topbar button.active:not(.bks-tb-main){background:#EAF6DC;border-color:#5FA34C;color:#33682a}
+.bks-topbar button.bks-tb-danger{color:#b3453a;border-color:#ecd0cb}
+.bks-topbar button.bks-tb-danger:hover:not(:disabled){background:#fff3f1;border-color:#d9928a}
+.bks-topbar .bks-tb-field{display:inline-flex;align-items:center;gap:6px;margin:0;font-size:12.5px;font-weight:800;color:#4a5a41;white-space:nowrap}
+.bks-topbar .bks-tb-field select{box-sizing:border-box;min-height:34px;max-width:150px;padding:4px 8px;border:2px solid #cfdcc5;border-radius:10px;background:#fff;color:#27421e;font:700 13px 'Malgun Gothic','Noto Sans KR',sans-serif;cursor:pointer}
+.bks-topbar .bks-tb-more{position:relative}
+.bks-topbar .bks-tb-more summary{list-style:none;border-color:#E4EED9;background:#FBFFF6;color:#4a5a41}
+.bks-topbar .bks-tb-more summary::-webkit-details-marker{display:none}
+.bks-topbar .bks-tb-more summary::after{content:'▾'}
+.bks-topbar .bks-tb-more[open] summary{background:#EAF6DC;border-color:#5FA34C;color:#33682a}
+.bks-topbar .bks-tb-pop{position:absolute;top:calc(100% + 6px);right:0;z-index:40;box-sizing:border-box;width:max-content;min-width:200px;max-width:min(340px,calc(100vw - 24px));padding:12px 14px;background:#fff;border:1px solid #cbdcbd;border-radius:12px;box-shadow:0 10px 28px rgba(45,65,30,.18);font:600 13px/1.55 'Malgun Gothic','Noto Sans KR',sans-serif;color:#3d5033;white-space:normal;text-align:left}
+.bks-topbar .bks-tb-pop .bks-tb-field{display:flex;justify-content:space-between;width:100%;margin-bottom:8px}
+.bks-topbar .bks-tb-pop p,.bks-topbar .bks-tb-pop li{margin:0 0 3px;list-style:none}
+.bks-topbar .bks-tb-pop ul{margin:0;padding:0}
+.bks-topbar .bks-tb-pop h3{margin:0 0 6px;font-size:14px;font-weight:800;color:#27421e}
+.bks-topbar .bks-tb-pop hr{border:0;border-top:1px solid #e2ecd9;margin:8px 0}
+@media(max-width:760px){.bks-topbar{gap:6px 8px;padding:6px 8px}.bks-topbar>*+*{border-left:0;padding-left:0}.bks-topbar button,.bks-topbar summary{min-height:32px;padding:4px 9px;font-size:12px!important}.bks-topbar .bks-tb-field select{min-height:32px;font-size:12px}.bks-topbar .bks-tb-pop{right:auto;left:50%;transform:translateX(-50%)}}

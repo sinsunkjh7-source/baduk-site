@@ -8,10 +8,68 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>정통 체스 (Chess) — JH 바둑스쿨 EduFun</title>
   <link rel="stylesheet" href="/unified-nav.css?v=20261103-nav-v11">
-  <link rel="stylesheet" href="style.css?v=20261210-slight3">
+  <link rel="stylesheet" href="style.css?v=20261212-topbar">
+  <link rel="stylesheet" href="/games/top-menu.css?v=20261212-topbar2">
   <script src="/unified-nav.js?v=20261103-nav-v11" defer></script>
 </head>
 <body data-bks-page="chess">
+
+<nav class="bks-topbar" aria-label="대국 메뉴">
+  <div class="bks-tb-group">
+    <button type="button" id="btnNew" class="act-btn bks-tb-main" title="새로운 대국 시작"><span class="btn-icon">🔄</span><span class="btn-text">새 게임</span></button>
+    <button type="button" id="btnUndo" class="act-btn" title="한 수 뒤로 물리기"><span class="btn-icon">↩️</span><span class="btn-text">무르기</span></button>
+    <button type="button" id="btnHint" class="act-btn" title="AI 추천 최선의 수"><span class="btn-icon">💡</span><span class="btn-text">AI 힌트</span></button>
+    <button type="button" id="btnFlip" class="act-btn" title="체스판 180도 회전"><span class="btn-icon">🔃</span><span class="btn-text">판 회전</span></button>
+    <button type="button" id="btnGuide" class="act-btn" title="착수 가능 위치 표시 토글"><span class="btn-icon">👁️</span><span class="btn-text">가이드: ON</span></button>
+    <button type="button" id="btnMode" class="act-btn" title="AI 대전 / 2인 대전 전환"><span class="btn-icon">🤖</span><span class="btn-text">AI 대전</span></button>
+  </div>
+  <div class="bks-tb-group">
+    <label class="bks-tb-field" for="selLevel">AI 난이도
+      <select id="selLevel">
+        <option value="1">1단계: 입문</option>
+        <option value="2">2단계: 초급</option>
+        <option value="3" selected>3단계: 중급</option>
+        <option value="4">4단계: 고급</option>
+        <option value="5">5단계: 마스터</option>
+      </select>
+    </label>
+    <label class="bks-tb-field" for="selSide">내 진영
+      <select id="selSide">
+        <option value="w" selected>백(선공)</option>
+        <option value="b">흑(후공)</option>
+        <option value="random">랜덤</option>
+      </select>
+    </label>
+  </div>
+  <details class="bks-tb-more">
+    <summary>설정·규칙</summary>
+    <div class="bks-tb-pop">
+      <label class="bks-tb-field" for="selSkin">🎨 보드 스킨
+        <select id="selSkin">
+          <option value="green" selected>토너먼트 그린</option>
+          <option value="wood">클래식 우드</option>
+          <option value="blue">모던 네이비</option>
+        </select>
+      </label>
+      <label class="bks-tb-field" for="selSound">🔊 소리 효과
+        <select id="selSound">
+          <option value="on" selected>켜기</option>
+          <option value="off">끄기</option>
+        </select>
+      </label>
+      <hr>
+      <h3>📜 체스 룰 요약</h3>
+      <p>• <b>♔ 킹</b>: 모든 방향 1칸 (체크 피하기)</p>
+      <p>• <b>♕ 퀸</b>: 전 방향 무제한 이동</p>
+      <p>• <b>♖ 룩</b>: 가로·세로 무제한</p>
+      <p>• <b>♗ 비숍</b>: 대각선 무제한</p>
+      <p>• <b>♘ 나이트</b>: L자 점프(말 뛰어넘기)</p>
+      <p>• <b>♙ 폰</b>: 전진 1칸(처음 2칸), 대각선 잡기</p>
+      <p>• <b>특수 룰</b>: 캐슬링, 앙파상, 8선 폰 승급</p>
+    </div>
+  </details>
+  <button type="button" id="btnResign" class="act-btn bks-tb-danger" title="현재 대국 기권 (패배 인정)"><span class="btn-icon">🏳️</span><span class="btn-text">기권</span></button>
+</nav>
 
 <main class="chess-layout">
   <div class="chess-arena-grid">
@@ -97,95 +155,6 @@
           <div class="captured-list" id="p2Captured"></div>
         </div>
       </div>
-
-      <!-- 사이드 전용 대국 조작 메뉴 (우측에 명확히 분리) -->
-      <div class="side-menu-card">
-        <div class="side-menu-header">🎮 대국 메뉴</div>
-        <div class="side-buttons-grid">
-          <button type="button" id="btnNew" class="act-btn primary" title="새로운 대국 시작">
-            <span class="btn-icon">🔄</span>
-            <span class="btn-text">새 게임</span>
-          </button>
-          <button type="button" id="btnUndo" class="act-btn" title="한 수 뒤로 물리기">
-            <span class="btn-icon">↩️</span>
-            <span class="btn-text">무르기</span>
-          </button>
-          <button type="button" id="btnHint" class="act-btn highlight" title="AI 추천 최선의 수">
-            <span class="btn-icon">💡</span>
-            <span class="btn-text">AI 힌트</span>
-          </button>
-          <button type="button" id="btnFlip" class="act-btn" title="체스판 180도 회전">
-            <span class="btn-icon">🔃</span>
-            <span class="btn-text">판 회전</span>
-          </button>
-          <button type="button" id="btnGuide" class="act-btn" title="착수 가능 위치 표시 토글">
-            <span class="btn-icon">👁️</span>
-            <span class="btn-text">가이드: ON</span>
-          </button>
-          <button type="button" id="btnMode" class="act-btn" title="AI 대전 / 2인 대전 전환">
-            <span class="btn-icon">🤖</span>
-            <span class="btn-text">AI 대전</span>
-          </button>
-          <button type="button" id="btnResign" class="act-btn danger full-col" title="현재 대국 기권 (패배 인정)">
-            <span class="btn-icon">🏳️</span>
-            <span class="btn-text">대국 기권 (항복)</span>
-          </button>
-        </div>
-
-        <!-- 대국 세부 설정 (컴팩트 리스트) -->
-        <div class="settings-mini-group">
-          <div class="setting-item">
-            <label for="selLevel">🤖 AI 난이도</label>
-            <select id="selLevel">
-              <option value="1">1단계: 입문</option>
-              <option value="2">2단계: 초급</option>
-              <option value="3" selected>3단계: 중급</option>
-              <option value="4">4단계: 고급</option>
-              <option value="5">5단계: 마스터</option>
-            </select>
-          </div>
-
-          <div class="setting-item">
-            <label for="selSide">⚪ 내 진영</label>
-            <select id="selSide">
-              <option value="w" selected>백(선공)</option>
-              <option value="b">흑(후공)</option>
-              <option value="random">랜덤</option>
-            </select>
-          </div>
-
-          <div class="setting-item">
-            <label for="selSkin">🎨 보드 스킨</label>
-            <select id="selSkin">
-              <option value="green" selected>토너먼트 그린</option>
-              <option value="wood">클래식 우드</option>
-              <option value="blue">모던 네이비</option>
-            </select>
-          </div>
-
-          <div class="setting-item">
-            <label for="selSound">🔊 소리 효과</label>
-            <select id="selSound">
-              <option value="on" selected>켜기</option>
-              <option value="off">끄기</option>
-            </select>
-          </div>
-        </div>
-
-        <!-- 룰 안내 접이식 -->
-        <details class="rules-mini-accordion">
-          <summary class="rules-summary">📜 체스 룰 요약</summary>
-          <div class="rules-content">
-            <p>• <b>♔ 킹</b>: 모든 방향 1칸 (체크 피하기)</p>
-            <p>• <b>♕ 퀸</b>: 전 방향 무제한 이동</p>
-            <p>• <b>♖ 룩</b>: 가로·세로 무제한</p>
-            <p>• <b>♗ 비숍</b>: 대각선 무제한</p>
-            <p>• <b>♘ 나이트</b>: L자 점프(말 뛰어넘기)</p>
-            <p>• <b>♙ 폰</b>: 전진 1칸(처음 2칸), 대각선 잡기</p>
-            <p>• <b>특수 룰</b>: 캐슬링, 앙파상, 8선 폰 승급</p>
-          </div>
-        </details>
-      </div>
     </aside>
 
   </div>
@@ -230,6 +199,7 @@
   </div>
 </div>
 
+<script src="/games/top-menu.js?v=20261212-topbar"></script>
 <script src="audio.js?v=20261111-v5-final"></script>
 <script src="engine.js?v=20261111-v5-final"></script>
 <script src="game.js?v=20261111-v5-final"></script>
