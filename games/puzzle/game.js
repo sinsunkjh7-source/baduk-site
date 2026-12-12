@@ -57,7 +57,7 @@
 
   var state = {
     puzzleIdx: 0,
-    mode: 'jigsaw', // 'jigsaw' | 'swap' | 'slide'
+    mode: 'jigsaw', // 'jigsaw' | 'swap'
     gridSize: 3,
     tiles: [],
     jigsawPieces: [], // { id, r, c, x, y, targetX, targetY, top, right, bottom, left, locked }
@@ -230,41 +230,16 @@
     state.tiles = [];
     for (var i = 0; i < total; i++) state.tiles.push(i);
 
-    if (state.mode === 'slide') {
-      state.tiles[total - 1] = -1;
-      var blank = total - 1;
-      var prev = -1;
-      for (var step = 0; step < n * n * 16; step++) {
-        var bx = blank % n, by = Math.floor(blank / n);
-        var nbrs = [];
-        if (bx > 0) nbrs.push(blank - 1);
-        if (bx < n - 1) nbrs.push(blank + 1);
-        if (by > 0) nbrs.push(blank - n);
-        if (by < n - 1) nbrs.push(blank + n);
-        nbrs = nbrs.filter(function (x) { return x !== prev; });
-        var pick = nbrs[Math.floor(Math.random() * nbrs.length)];
-        state.tiles[blank] = state.tiles[pick];
-        state.tiles[pick] = -1;
-        prev = blank;
-        blank = pick;
-      }
-      if (isAllSolved()) {
-        state.tiles[total - 1] = state.tiles[total - 2];
-        state.tiles[total - 2] = -1;
-      }
-      statusMsg.textContent = '빈칸 옆 조각을 눌러 그림을 완성해 보세요!';
-    } else {
-      for (var k = total - 1; k > 0; k--) {
-        var r = Math.floor(Math.random() * (k + 1));
-        var tmp = state.tiles[k];
-        state.tiles[k] = state.tiles[r];
-        state.tiles[r] = tmp;
-      }
-      if (isAllSolved()) {
-        var t0 = state.tiles[0]; state.tiles[0] = state.tiles[1]; state.tiles[1] = t0;
-      }
-      statusMsg.textContent = '바꿀 두 조각을 차례로 클릭해 제자리에 맞춰 보세요!';
+    for (var k = total - 1; k > 0; k--) {
+      var r = Math.floor(Math.random() * (k + 1));
+      var tmp = state.tiles[k];
+      state.tiles[k] = state.tiles[r];
+      state.tiles[r] = tmp;
     }
+    if (isAllSolved()) {
+      var t0 = state.tiles[0]; state.tiles[0] = state.tiles[1]; state.tiles[1] = t0;
+    }
+    statusMsg.textContent = '바꿀 두 조각을 차례로 클릭해 제자리에 맞춰 보세요!';
 
     startTimer();
     updateProgress();
@@ -277,11 +252,7 @@
     }
     var total = state.gridSize * state.gridSize;
     for (var i = 0; i < total; i++) {
-      if (state.mode === 'slide' && i === total - 1) {
-        if (state.tiles[i] !== -1) return false;
-      } else if (state.tiles[i] !== i) {
-        return false;
-      }
+      if (state.tiles[i] !== i) return false;
     }
     return true;
   }
@@ -289,7 +260,6 @@
   function updateProgress() {
     var total = state.gridSize * state.gridSize;
     var ok = 0;
-    var targetTotal = state.mode === 'slide' ? total - 1 : total;
     if (state.mode === 'jigsaw') {
       ok = state.jigsawPieces.filter(function (p) { return p.locked; }).length;
     } else {
@@ -297,7 +267,7 @@
         if (state.tiles[i] === i) ok++;
       }
     }
-    progressText.textContent = '맞춘 조각: ' + ok + ' / ' + targetTotal;
+    progressText.textContent = '맞춘 조각: ' + ok + ' / ' + total;
   }
 
   function checkWin() {
@@ -598,7 +568,7 @@
   canvas.addEventListener('pointerup', releaseDrag);
   canvas.addEventListener('pointercancel', releaseDrag);
 
-  // Click handler for swap & slide modes
+  // Click handler for swap mode
   canvas.addEventListener('click', function (e) {
     if (state.solved || !state.img || state.mode === 'jigsaw') return;
     var r = canvas.getBoundingClientRect();
@@ -607,22 +577,6 @@
     var gy = Math.floor(((e.clientY - r.top) * (SQUARE_SIZE / r.height)) / (SQUARE_SIZE / n));
     if (gx < 0 || gx >= n || gy < 0 || gy >= n) return;
     var idx = gy * n + gx;
-
-    if (state.mode === 'slide') {
-      var blank = state.tiles.indexOf(-1);
-      var bx = blank % n, by = Math.floor(blank / n);
-      if (Math.abs(gx - bx) + Math.abs(gy - by) === 1) {
-        state.tiles[blank] = state.tiles[idx];
-        state.tiles[idx] = -1;
-        state.moves += 1;
-        moveBadge.textContent = '🎯 ' + state.moves + '회';
-        playTone(460, 0.06, 'triangle');
-        updateProgress();
-        draw();
-        checkWin();
-      }
-      return;
-    }
 
     if (state.selected === -1) {
       state.selected = idx;
