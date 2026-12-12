@@ -8,11 +8,12 @@
     { id: 3, title: '4. 우주선 바둑 모험', src: 'images/puzzle_04.jpg' },
   ];
 
-  var JIGSAW_W = 1040;
-  var JIGSAW_H = 720;
-  var BOARD_X = 36;
-  var BOARD_Y = 48;
-  var BOARD_SIZE = 624;
+  var JIGSAW_W = 1280;
+  var JIGSAW_H = 740;
+  var BOARD_X = 32;
+  var BOARD_Y = 80;
+  var BOARD_SIZE = 580;
+  var TRAY_X = BOARD_X + BOARD_SIZE + 28; // 640
   var SQUARE_SIZE = 800;
 
   var canvas = document.getElementById('puzzleCanvas');
@@ -181,24 +182,25 @@
       order[rnd] = tmp;
     }
 
-    var trayX = BOARD_X + BOARD_SIZE + 34; // ~694
-    var trayW = JIGSAW_W - trayX - 24;     // ~322
-    var trayY = 34;
-    var trayH = JIGSAW_H - 68;
-    var cols = n <= 3 ? 2 : 3;
-    var rows = Math.ceil(order.length / cols);
+    var trayW = JIGSAW_W - TRAY_X - 20;     // 620
+    var trayY = 26;
+    var trayH = JIGSAW_H - 52;            // 688
+    var cols = n;
+    var rows = n;
     var slotW = trayW / cols;
     var slotH = trayH / rows;
+    var trayScale = n <= 3 ? 0.78 : 0.72;
 
     order.forEach(function (p, idx) {
       var sc = idx % cols;
       var sr = Math.floor(idx / cols);
-      var cx = trayX + sc * slotW + (slotW - cell) * 0.5;
-      var cy = trayY + sr * slotH + (slotH - cell) * 0.5;
-      var jitterX = (Math.random() - 0.5) * 18;
-      var jitterY = (Math.random() - 0.5) * 18;
-      p.x = Math.max(trayX - 10, Math.min(JIGSAW_W - cell - 24, cx + jitterX));
-      p.y = Math.max(24, Math.min(JIGSAW_H - cell - 24, cy + jitterY));
+      var drawCell = cell * trayScale;
+      var cx = TRAY_X + sc * slotW + (slotW - drawCell) * 0.5;
+      var cy = trayY + sr * slotH + (slotH - drawCell) * 0.5;
+      p.x = cx;
+      p.y = cy;
+      p.inTray = true;
+      p.trayScale = trayScale;
     });
 
     state.jigsawPieces = order;
@@ -374,12 +376,11 @@
     ctx.fillRect(0, 0, JIGSAW_W, JIGSAW_H);
 
     // Tray area on the right
-    var trayX = BOARD_X + BOARD_SIZE + 22;
     ctx.fillStyle = '#ead5ac';
-    ctx.fillRect(trayX, 16, JIGSAW_W - trayX - 16, JIGSAW_H - 32);
+    ctx.fillRect(TRAY_X - 8, 16, JIGSAW_W - TRAY_X - 8, JIGSAW_H - 32);
     ctx.strokeStyle = 'rgba(154, 107, 53, 0.35)';
     ctx.lineWidth = 2;
-    ctx.strokeRect(trayX, 16, JIGSAW_W - trayX - 16, JIGSAW_H - 32);
+    ctx.strokeRect(TRAY_X - 8, 16, JIGSAW_W - TRAY_X - 8, JIGSAW_H - 32);
 
     // Empty puzzle board recess
     ctx.fillStyle = '#e2c590';
@@ -415,10 +416,12 @@
 
     // Draw pieces (locked pieces first, then loose pieces, then dragged piece on top)
     var srcCell = state.img.width / n;
-    var scale = cell / srcCell;
-    var imgOriginOffset = 0; // piece's image origin relative to piece (x, y)
 
     state.jigsawPieces.forEach(function (p) {
+      var pScale = (p.inTray && p !== state.dragPiece) ? (p.trayScale || 0.74) : 1;
+      var drawCell = cell * pScale;
+      var imgScale = drawCell / srcCell;
+
       ctx.save();
       if (p === state.dragPiece) {
         ctx.shadowColor = 'rgba(0, 0, 0, 0.32)';
@@ -430,18 +433,17 @@
         ctx.shadowOffsetY = 2;
       }
 
-      traceJigsawPiece(ctx, p.x, p.y, cell, p);
+      traceJigsawPiece(ctx, p.x, p.y, drawCell, p);
       ctx.clip();
 
-      // Draw full scaled image offset so (p.c, p.r) aligns at (p.x, p.y)
-      imgOriginOffset = p.x - p.c * cell;
-      var imgOriginY = p.y - p.r * cell;
-      ctx.drawImage(state.img, imgOriginOffset, imgOriginY, state.img.width * scale, state.img.height * scale);
+      var imgOriginX = p.x - p.c * drawCell;
+      var imgOriginY = p.y - p.r * drawCell;
+      ctx.drawImage(state.img, imgOriginX, imgOriginY, state.img.width * imgScale, state.img.height * imgScale);
       ctx.restore();
 
       // Piece outline
       ctx.save();
-      traceJigsawPiece(ctx, p.x, p.y, cell, p);
+      traceJigsawPiece(ctx, p.x, p.y, drawCell, p);
       if (p === state.dragPiece) {
         ctx.strokeStyle = '#fde047';
         ctx.lineWidth = 3.5;
@@ -449,7 +451,7 @@
         ctx.strokeStyle = 'rgba(16, 185, 129, 0.65)';
         ctx.lineWidth = 1.6;
       } else {
-        ctx.strokeStyle = 'rgba(255, 255, 255, 0.88)';
+        ctx.strokeStyle = 'rgba(255, 255, 255, 0.9)';
         ctx.lineWidth = 2.2;
       }
       ctx.stroke();
@@ -532,7 +534,15 @@
     for (var i = state.jigsawPieces.length - 1; i >= 0; i--) {
       var p = state.jigsawPieces[i];
       if (p.locked) continue;
-      if (pt.x >= p.x - pad && pt.x <= p.x + cell + pad && pt.y >= p.y - pad && pt.y <= p.y + cell + pad) {
+      var hitScale = p.inTray ? (p.trayScale || 0.74) : 1;
+      var hitCell = cell * hitScale;
+      if (pt.x >= p.x - pad && pt.x <= p.x + hitCell + pad && pt.y >= p.y - pad && pt.y <= p.y + hitCell + pad) {
+        if (p.inTray) {
+          // Smoothly expand to full size centered around pointer
+          p.x = pt.x - (pt.x - p.x) / hitScale;
+          p.y = pt.y - (pt.y - p.y) / hitScale;
+          p.inTray = false;
+        }
         state.dragPiece = p;
         state.dragOffsetX = pt.x - p.x;
         state.dragOffsetY = pt.y - p.y;

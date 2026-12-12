@@ -74,8 +74,8 @@ body {
 .pz-grid {
   margin-top: 12px;
   display: grid;
-  grid-template-columns: 268px 1fr 240px;
-  gap: 18px;
+  grid-template-columns: 244px 1fr 204px;
+  gap: 14px;
   align-items: start;
 }
 
@@ -166,14 +166,14 @@ body {
 }
 #puzzleCanvas {
   display: block;
-  width: min(calc((100vh - 165px) * 1.44), calc(100vw - 560px), 1040px);
-  max-width: 94vw;
-  aspect-ratio: 1040 / 720;
+  width: min(calc((100vh - 165px) * 1.73), calc(100vw - 500px), 1120px);
+  max-width: 95vw;
+  aspect-ratio: 1280 / 740;
   height: auto;
   cursor: pointer;
 }
 #puzzleCanvas.square-mode {
-  width: min(calc(100vh - 165px), calc(100vw - 560px), 780px);
+  width: min(calc(100vh - 165px), calc(100vw - 500px), 780px);
   aspect-ratio: 1 / 1;
 }
 
