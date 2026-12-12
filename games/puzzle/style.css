@@ -125,7 +125,7 @@ body {
 }
 
 .seg-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; }
-.size-row { grid-template-columns: repeat(3, 1fr); margin-top: 8px; }
+.size-row { grid-template-columns: repeat(2, 1fr); margin-top: 8px; }
 .seg {
   border: 1px solid var(--border);
   background: #f8fafc;

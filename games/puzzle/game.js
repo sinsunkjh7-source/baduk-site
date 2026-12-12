@@ -189,7 +189,7 @@
     var rows = n;
     var slotW = trayW / cols;
     var slotH = trayH / rows;
-    var trayScale = n <= 3 ? 0.78 : 0.72;
+    var trayScale = n <= 3 ? 0.78 : (n <= 5 ? 0.72 : 0.68);
 
     order.forEach(function (p, idx) {
       var sc = idx % cols;
