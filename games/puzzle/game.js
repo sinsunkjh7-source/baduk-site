@@ -198,7 +198,7 @@
     var rows = n;
     var slotW = trayW / cols;
     var slotH = trayH / rows;
-    var trayScale = n === 3 ? 0.70 : (n === 4 ? 0.64 : (n === 5 ? 0.61 : 0.56));
+    var trayScale = n === 3 ? 0.70 : (n === 4 ? 0.64 : (n === 5 ? 0.61 : (n === 6 ? 0.56 : 0.54)));
     var drawCell = cell * trayScale;
     var tabExt = drawCell * 0.22;
     var gapPad = 8;
