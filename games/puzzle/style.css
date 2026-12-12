@@ -19,9 +19,10 @@ body {
 }
 
 .pz-shell {
-  max-width: 1600px;
+  width: 100%;
+  max-width: none;
   margin: 0 auto;
-  padding: 66px 20px 20px;
+  padding: 62px 24px 20px;
 }
 
 .pz-topbar {
@@ -148,13 +149,14 @@ body {
 .guide-card li + li { margin-top: 5px; }
 
 /* Board */
-.board-col { display: flex; justify-content: center; }
+.board-col { display: flex; justify-content: center; min-width: 0; }
 .board-card {
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: 18px;
   padding: 12px;
   box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+  max-width: 100%;
 }
 .puzzle-wrap {
   border-radius: 12px;
@@ -165,14 +167,14 @@ body {
 }
 #puzzleCanvas {
   display: block;
-  width: min(calc((100vh - 165px) * 1.73), calc(100vw - 500px), 1120px);
-  max-width: 95vw;
+  width: min(calc((100vh - 155px) * 1.73), calc(100vw - 525px));
+  max-width: 100%;
   aspect-ratio: 1280 / 740;
   height: auto;
   cursor: pointer;
 }
 #puzzleCanvas.square-mode {
-  width: min(calc(100vh - 165px), calc(100vw - 500px), 780px);
+  width: min(calc(100vh - 155px), calc(100vw - 525px));
   aspect-ratio: 1 / 1;
 }
 
