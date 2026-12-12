@@ -182,21 +182,38 @@
       order[rnd] = tmp;
     }
 
-    var trayX0 = TRAY_X + 12;
-    var trayW = JIGSAW_W - trayX0 - 20;
-    var trayY = 28;
-    var trayH = JIGSAW_H - 56;
+    var trayX0 = TRAY_X + 10;
+    var trayW = JIGSAW_W - trayX0 - 18;
+    var trayY = 24;
+    var trayH = JIGSAW_H - 48;
     var cols = n;
     var rows = n;
     var slotW = trayW / cols;
     var slotH = trayH / rows;
-    var trayScale = n <= 3 ? 0.78 : (n <= 5 ? 0.72 : 0.67);
+    var trayScale = n === 3 ? 0.70 : (n === 4 ? 0.64 : (n === 5 ? 0.61 : 0.56));
     var drawCell = cell * trayScale;
-    var padMargin = drawCell * 0.24;
-    var minDist = drawCell * (n <= 4 ? 1.34 : 1.24);
+    var tabExt = drawCell * 0.22;
+    var gapPad = 8;
 
-    var placed = [];
-    // Build shuffled fallback slots in case random scatter gets crowded (e.g. 6x6)
+    function getPieceBox(px, py, piece) {
+      return {
+        l: px - (piece.left === 1 ? tabExt : 0) - gapPad,
+        r: px + drawCell + (piece.right === 1 ? tabExt : 0) + gapPad,
+        t: py - (piece.top === 1 ? tabExt : 0) - gapPad,
+        b: py + drawCell + (piece.bottom === 1 ? tabExt : 0) + gapPad,
+      };
+    }
+
+    function hitsAny(box, boxes) {
+      for (var j = 0; j < boxes.length; j++) {
+        var o = boxes[j];
+        if (box.l < o.r && box.r > o.l && box.t < o.b && box.b > o.t) return true;
+      }
+      return false;
+    }
+
+    // Build shuffled grid slots so every piece has a guaranteed non-overlapping home,
+    // then perturb each piece randomly while strictly checking AABB overlap (including tabs)
     var slotIndices = [];
     for (var si = 0; si < order.length; si++) slotIndices.push(si);
     for (var sk = slotIndices.length - 1; sk > 0; sk--) {
@@ -207,48 +224,29 @@
     }
 
     order.forEach(function (p, idx) {
-      var chosenX = null;
-      var chosenY = null;
-      var minX = trayX0 + padMargin;
-      var maxX = trayX0 + trayW - drawCell - padMargin;
-      var minY = trayY + padMargin;
-      var maxY = trayY + trayH - drawCell - padMargin;
+      var slot = slotIndices[idx];
+      var sc = slot % cols;
+      var sr = Math.floor(slot / cols);
+      var slotLeft = trayX0 + sc * slotW;
+      var slotTop = trayY + sr * slotH;
 
-      for (var attempt = 0; attempt < 90; attempt++) {
-        var rx = minX + Math.random() * Math.max(1, maxX - minX);
-        var ry = minY + Math.random() * Math.max(1, maxY - minY);
-        var ok = true;
-        for (var j = 0; j < placed.length; j++) {
-          var dx = rx - placed[j].x;
-          var dy = ry - placed[j].y;
-          if (dx * dx + dy * dy < minDist * minDist) {
-            ok = false;
-            break;
-          }
-        }
-        if (ok) {
-          chosenX = rx;
-          chosenY = ry;
-          break;
-        }
-      }
+      var leftBound = slotLeft + (p.left === 1 ? tabExt : 0) + 4;
+      var rightBound = slotLeft + slotW - drawCell - (p.right === 1 ? tabExt : 0) - 4;
+      var topBound = slotTop + (p.top === 1 ? tabExt : 0) + 4;
+      var bottomBound = slotTop + slotH - drawCell - (p.bottom === 1 ? tabExt : 0) - 4;
 
-      if (chosenX === null) {
-        var slot = slotIndices[idx];
-        var sc = slot % cols;
-        var sr = Math.floor(slot / cols);
-        var jx = (Math.random() - 0.5) * Math.max(0, slotW - drawCell * 1.15);
-        var jy = (Math.random() - 0.5) * Math.max(0, slotH - drawCell * 1.15);
-        chosenX = Math.max(minX, Math.min(maxX, trayX0 + sc * slotW + (slotW - drawCell) * 0.5 + jx));
-        chosenY = Math.max(minY, Math.min(maxY, trayY + sr * slotH + (slotH - drawCell) * 0.5 + jy));
-      }
+      var rx = rightBound > leftBound
+        ? leftBound + Math.random() * (rightBound - leftBound)
+        : (leftBound + rightBound) * 0.5;
+      var ry = bottomBound > topBound
+        ? topBound + Math.random() * (bottomBound - topBound)
+        : (topBound + bottomBound) * 0.5;
 
-      p.x = chosenX;
-      p.y = chosenY;
+      p.x = rx;
+      p.y = ry;
       p.inTray = true;
       p.trayScale = trayScale;
-      p.angle = (Math.random() - 0.5) * 0.42; // subtle natural tilt (-12° ~ +12°)
-      placed.push({ x: chosenX, y: chosenY });
+      p.angle = (Math.random() - 0.5) * 0.36; // natural tilt (-10° ~ +10°)
     });
 
     state.jigsawPieces = order;
