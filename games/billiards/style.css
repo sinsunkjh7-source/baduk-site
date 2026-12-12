@@ -262,3 +262,5 @@ canvas{display:block;margin:0 auto;border-radius:10px;touch-action:none;width:au
 #elevRange::-webkit-slider-runnable-track{height:6px;border-radius:4px;background:#dfe9d4;border:1px solid #cfdcc4}
 #elevRange::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid #4a8a3a;margin-top:-5px}
 #elevVal{font-size:11px;font-weight:800;color:#2f4a25;font-variant-numeric:tabular-nums}
+
+.b-head .b-score span{white-space:nowrap}

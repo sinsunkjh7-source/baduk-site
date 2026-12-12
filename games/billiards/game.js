@@ -227,6 +227,8 @@
           b.masse *= 0.985;
         }
       }
+      /* 마세 값이 남아 공이 영영 멈추지 않던 문제: 속도가 느려지면 마세를 끝낸다 */
+      if (b.masse && (Math.abs(b.masse) <= 0.001 || Math.hypot(b.vx, b.vy) <= 0.9)) b.masse = 0;
       if (b.spinF) { b.spinF *= SPIN_DECAY_F_SUB; if (Math.abs(b.spinF) < 0.01) b.spinF = 0; }
       if (b.spinS) { b.spinS *= SPIN_DECAY_S_SUB; if (Math.abs(b.spinS) < 0.01) b.spinS = 0; }
       if (Math.abs(b.vx) < STOP && !b.masse) b.vx = 0;
