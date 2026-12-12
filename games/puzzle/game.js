@@ -6,6 +6,10 @@
     { id: 1, title: '2. 벚꽃 정자 바둑', src: 'images/puzzle_02.jpg' },
     { id: 2, title: '3. 네 친구 교실 대국', src: 'images/puzzle_03.jpg' },
     { id: 3, title: '4. 우주선 바둑 모험', src: 'images/puzzle_04.jpg' },
+    { id: 4, title: '5. 바닷가 모래성 바둑', src: 'images/puzzle_05.jpg' },
+    { id: 5, title: '6. 단풍 숲 캠핑 바둑', src: 'images/puzzle_06.jpg' },
+    { id: 6, title: '7. 눈 내리는 방 바둑', src: 'images/puzzle_07.jpg' },
+    { id: 7, title: '8. 햇살 도서관 바둑', src: 'images/puzzle_08.jpg' },
   ];
 
   var JIGSAW_W = 1280;
