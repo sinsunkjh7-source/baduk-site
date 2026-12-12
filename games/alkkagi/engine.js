@@ -84,6 +84,8 @@ class AlkkagiEngine {
 
   initGame() {
     this.cancelPendingShot();
+    const rc = document.getElementById('alkkagiResultCard');
+    if (rc) rc.hidden = true;
     const cellSize = this.app.cellSize;
     const boardGridSize = this.app.size; // 19줄 바둑판 기본
     const r = cellSize * 0.44; // 바둑돌 반지름
@@ -785,6 +787,18 @@ class AlkkagiEngine {
     return hasMotion;
   }
 
+  showResultCard(icon, title, sub) {
+    const card = document.getElementById('alkkagiResultCard');
+    if (!card) return;
+    const iEl = document.getElementById('alkResultIcon');
+    const tEl = document.getElementById('alkResultTitle');
+    const sEl = document.getElementById('alkResultSub');
+    if (iEl) iEl.textContent = icon || '🏆';
+    if (tEl) tEl.textContent = title || '경기 종료!';
+    if (sEl) sEl.textContent = sub || '';
+    card.hidden = false;
+  }
+
   // 한 턴의 모든 물리 이동 종료 시
   finishTurn() {
     // 살아있는 돌 카운트
@@ -798,7 +812,7 @@ class AlkkagiEngine {
       this.gameOver = true;
       this.winner = 0; // 무승부 (동시 탈락)
       if (window.badukAudio) window.badukAudio.playSuccess();
-      setTimeout(() => alert('🤝 양쪽 돌이 동시에 모두 떨어져 무승부입니다!'), 300);
+      setTimeout(() => this.showResultCard('🤝', '무승부입니다!', `양쪽 돌이 동시에 모두 떨어졌습니다 · 총 ${this.turnCount}턴`), 300);
       this.render();
       return;
     } else if (blackAlive === 0) {
@@ -806,7 +820,7 @@ class AlkkagiEngine {
       this.winner = 2; // 백돌 승리
       if (window.badukAudio) window.badukAudio.playSuccess();
       const winName = (this.mode === 'ai' && this.playerColor === 1) ? '🤖 AI(백돌)' : '⚪ 백돌';
-      setTimeout(() => alert(`🎉 축하합니다! ${winName}이 승리했습니다! 🏆`), 300);
+      setTimeout(() => this.showResultCard('🏆', `${winName} 승리!`, `총 ${this.turnCount}턴 만에 승부가 결정되었습니다`), 300);
       this.render();
       return;
     } else if (whiteAlive === 0) {
@@ -814,7 +828,7 @@ class AlkkagiEngine {
       this.winner = 1; // 흑돌 승리
       if (window.badukAudio) window.badukAudio.playSuccess();
       const winName = (this.mode === 'ai' && this.playerColor === 2) ? '🤖 AI(흑돌)' : '⚫ 흑돌';
-      setTimeout(() => alert(`🎉 축하합니다! ${winName}이 승리했습니다! 🏆`), 300);
+      setTimeout(() => this.showResultCard('🏆', `${winName} 승리!`, `총 ${this.turnCount}턴 만에 승부가 결정되었습니다`), 300);
       this.render();
       return;
     }

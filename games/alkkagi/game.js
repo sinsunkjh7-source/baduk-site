@@ -475,4 +475,52 @@
 
   initAlkkagiSettings();
 
+  /* 결과 카드 버튼 & 새로 시작 버튼 상단 재배치 */
+  var btnAlkRetry = document.getElementById('btnAlkResultRetry');
+  var btnAlkClose = document.getElementById('btnAlkResultClose');
+  if (btnAlkRetry) btnAlkRetry.addEventListener('click', function () { engine.initGame(); });
+  if (btnAlkClose) btnAlkClose.addEventListener('click', function () {
+    var rc = document.getElementById('alkkagiResultCard');
+    if (rc) rc.hidden = true;
+  });
+
+  function placeRestartAtTop() {
+    var restartBtn = document.getElementById('btnAlkkagiRestart');
+    var editBtn = document.getElementById('btnAlkkagiEditPlacement');
+    if (!restartBtn) return;
+
+    var alkMenu = document.querySelector('.bks-alk-menu');
+    if (alkMenu) {
+      var actGroup = alkMenu.querySelector('.bks-arena-actions');
+      if (!actGroup) {
+        actGroup = document.createElement('div');
+        actGroup.className = 'bks-arena-actions';
+        alkMenu.appendChild(actGroup);
+      }
+      if (restartBtn.parentElement !== actGroup) actGroup.appendChild(restartBtn);
+      if (editBtn && editBtn.parentElement !== actGroup) actGroup.appendChild(editBtn);
+      return;
+    }
+
+    var topBar = document.querySelector('.alk-top-actions');
+    if (!topBar) {
+      topBar = document.createElement('div');
+      topBar.className = 'alk-top-actions';
+      document.body.appendChild(topBar);
+    }
+    restartBtn.style.flex = '';
+    if (restartBtn.parentElement !== topBar) topBar.appendChild(restartBtn);
+    if (editBtn) {
+      editBtn.style.flex = '';
+      if (editBtn.parentElement !== topBar) topBar.appendChild(editBtn);
+    }
+  }
+
+  placeRestartAtTop();
+  var arenaRoot = document.querySelector('.alkkagi-wrap');
+  if (arenaRoot && window.MutationObserver) {
+    new MutationObserver(function () { placeRestartAtTop(); })
+      .observe(arenaRoot, { childList: true, subtree: true });
+  }
+
 })();

@@ -104,6 +104,85 @@ body[data-bks-page="alkkagi"][data-bks-arena="ready"] [data-arena-compact] > .bk
   body[data-bks-page="alkkagi"] .bks-alk-menu .omok-diff-btn,
   body[data-bks-page="alkkagi"] .bks-alk-menu summary { min-height:32px; padding:0 8px !important; font-size:12px !important; }
 }
+/* 커스텀 알까기 승패 결과 카드 (브라우저 alert 대체) */
+.alk-result-card[hidden] { display: none !important; }
+.alk-result-card {
+  position: fixed;
+  top: 76px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9500;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+  background: rgba(255, 255, 255, 0.97);
+  border: 2.5px solid #4a8a3a;
+  border-radius: 16px;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.22);
+  font-family: 'Malgun Gothic', sans-serif;
+  animation: alkPopIn 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  max-width: 92vw;
+}
+@keyframes alkPopIn {
+  from { opacity: 0; transform: translate(-50%, -12px) scale(0.95); }
+  to { opacity: 1; transform: translate(-50%, 0) scale(1); }
+}
+.alk-result-icon { font-size: 32px; line-height: 1; }
+.alk-result-body { display: flex; flex-direction: column; gap: 2px; }
+.alk-result-title { font-size: 17px; font-weight: 900; color: #133c2e; margin: 0; }
+.alk-result-sub { font-size: 13px; font-weight: 700; color: #64748b; margin: 0; }
+.alk-result-actions { display: flex; align-items: center; gap: 8px; margin-left: 6px; }
+.alk-result-btn-retry {
+  border: none;
+  border-radius: 10px;
+  padding: 9px 15px;
+  background: #10b981;
+  color: #fff;
+  font: 800 13px/1.2 'Malgun Gothic', sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.alk-result-btn-retry:hover { background: #059669; }
+.alk-result-btn-close {
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 8px 11px;
+  background: #f8fafc;
+  color: #475569;
+  font: 800 13px/1.2 'Malgun Gothic', sans-serif;
+  cursor: pointer;
+}
+.alk-result-btn-close:hover { background: #e2e8f0; }
+
+/* 새로 시작 버튼이 캐릭터 아래나 바둑판 옆을 밀지 않고 우측 상단에 깔끔하게 위치 */
+.alk-top-actions {
+  position: fixed;
+  top: 70px;
+  right: 22px;
+  z-index: 900;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.alk-top-actions #btnAlkkagiRestart,
+.alk-top-actions #btnAlkkagiEditPlacement {
+  flex: 0 0 auto !important;
+  white-space: nowrap;
+}
+.alk-top-actions #btnAlkkagiRestart {
+  background: #4a8a3a !important;
+  border: 2px solid #4a8a3a !important;
+  color: #fff !important;
+  border-radius: 10px !important;
+  padding: 8px 16px !important;
+  font: 800 13px/1.2 'Malgun Gothic', sans-serif !important;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(74, 138, 58, 0.25);
+}
+.alk-top-actions #btnAlkkagiRestart:hover {
+  background: #3b712d !important;
+}
 </style>
 </head>
 <body data-bks-page="alkkagi">
@@ -310,9 +389,21 @@ body[data-bks-page="alkkagi"][data-bks-arena="ready"] [data-arena-compact] > .bk
     </div>
   </div>
 <div class="toast" id="toast" hidden></div>
+<!-- 커스텀 승패 알림 카드 -->
+<div class="alk-result-card" id="alkkagiResultCard" hidden role="dialog" aria-live="polite">
+  <div class="alk-result-icon" id="alkResultIcon">🏆</div>
+  <div class="alk-result-body">
+    <p class="alk-result-title" id="alkResultTitle">승리했습니다!</p>
+    <p class="alk-result-sub" id="alkResultSub">총 1턴 대국</p>
+  </div>
+  <div class="alk-result-actions">
+    <button type="button" class="alk-result-btn-retry" id="btnAlkResultRetry">🔄 다시 한 판</button>
+    <button type="button" class="alk-result-btn-close" id="btnAlkResultClose" aria-label="알림 닫기">✕</button>
+  </div>
+</div>
 <script src="audio.js?v=20261028-solidwood&t=static-68a173ca45abc653"></script>
-<script src="engine.js?v=20261208-power"></script>
+<script src="engine.js?v=20261212-ui"></script>
 <script src="reactions.cat-paw.v1.js?v=20261101-paw"></script>
-<script src="game.js?v=20261208-power"></script>
+<script src="game.js?v=20261212-ui"></script>
 </body>
 </html>
