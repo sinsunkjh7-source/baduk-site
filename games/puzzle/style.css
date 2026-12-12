@@ -167,14 +167,14 @@ body {
 }
 #puzzleCanvas {
   display: block;
-  width: min(calc((100vh - 155px) * 1.73), calc(100vw - 525px));
+  width: min(calc((100vh - 230px) * 1.73), calc(100vw - 525px));
   max-width: 100%;
   aspect-ratio: 1280 / 740;
   height: auto;
   cursor: pointer;
 }
 #puzzleCanvas.square-mode {
-  width: min(calc(100vh - 155px), calc(100vw - 525px));
+  width: min(calc(100vh - 230px), calc(100vw - 525px));
   aspect-ratio: 1 / 1;
 }
 
