@@ -417,3 +417,4 @@
 .fun-menu-card[hidden] {
   display: none !important;
 }
+@media(min-width:1100px){.home-intro{min-height:0}.features{width:min(1500px,94%);padding:0}.feature{flex-direction:row;justify-content:center;gap:12px;padding:0 6px}.feature img{width:clamp(56px,4.8vw,92px);height:clamp(56px,4.8vw,92px)}.feature p{font-size:clamp(14px,1vw,19px)}.learning-cards{padding-top:6px}}
