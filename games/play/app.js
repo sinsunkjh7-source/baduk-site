@@ -78,7 +78,7 @@
 
   var BOTS = {
     /* temperature: 카타고가 가장 좋은 수 말고 다른 수를 고르는 정도 (0 = 항상 가장 좋은 수, 클수록 약해짐) */
-    beginner: { name: '스쿨봇 LV1', title: 'LV1', avatar: '', img: '../../images/characters/char_chick_beginner.png', desc: '가볍게 연습하는 상대', temperature: 1.5 },
+    beginner: { name: '스쿨봇 LV1', title: 'LV1', avatar: '', img: '../../images/characters/char_chick_beginner.png', desc: '가볍게 연습하는 상대', temperature: 1.5, minRatio: 0.03, topN: 8, tactics: true },
     master: { name: '스쿨봇 LV2', title: 'LV2', avatar: '', img: '../../images/characters/char_panda_victory.jpg', desc: '한 단계 높은 도전', temperature: 0.6 },
     kata: { name: '스쿨봇 LV3', title: 'LV3', avatar: '', img: '../../images/characters/char_tiger_cheer.png', desc: '가장 강한 상대', temperature: 0 }
   };
@@ -1215,7 +1215,7 @@
       var aiColor = state.currentTurn;
       var move = null;
       try {
-        move = requestedAiEngine === 'katago-lite' ? await window.KataLiteBridge.findBestMove(engine, aiColor, { temperature: bot.temperature }) : ai.findBestMove(engine, aiColor, state.difficulty === 'kata' ? 'master' : state.difficulty);
+        move = requestedAiEngine === 'katago-lite' ? await window.KataLiteBridge.findBestMove(engine, aiColor, bot) : ai.findBestMove(engine, aiColor, state.difficulty === 'kata' ? 'master' : state.difficulty);
       } catch (aiErr) {
         if (!currentRequest()) return;
         console.error('[AI Move Error]', aiErr);
