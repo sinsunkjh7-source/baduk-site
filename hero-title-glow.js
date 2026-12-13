@@ -21,10 +21,10 @@
     let visible = true, dead = false, timer = 0, t0 = 0, last = 0, clock = 0;
     const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 
-    /* 4초 단일 호흡 (6초 → 4초, 1.5배 빠르게) — 색상 유지 */
+    /* 2초 단일 호흡 (4초 → 2초, 2배 빠르게) — 색상 유지 */
     function breath(t) {
-      const p = t % 4;
-      return 0.5 * (0.5 - 0.5 * Math.cos(2 * Math.PI * p / 4));
+      const p = t % 2;
+      return 0.5 * (0.5 - 0.5 * Math.cos(2 * Math.PI * p / 2));
     }
 
     function tick() {
