@@ -2,3 +2,6 @@
 
 /* Keep the existing left/right slots and bottom alignment; learning comes first. */
 @media(min-width:821px){.hero-actions .hero-learn{left:32.5%;top:87.5%;width:16.7%;height:11.15%}.hero-actions .hero-play{left:51.15%;top:87.57%;width:16.7%;height:11.05%}}
+/* 버튼 아이콘: 학습은 로고 심볼, 대국은 바둑판 */
+.hero-actions .hero-button .hero-icon{width:clamp(22px,2.3vw,46px);height:auto;flex:0 0 auto}
+@media(max-width:600px){.hero-actions .hero-button .hero-icon{width:28px}}
