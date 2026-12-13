@@ -52,8 +52,8 @@ body{background:#f3f7eb}.bks-nav [data-bks-route="#learn"]{background:#ffffff26;
 
 /* 과정 선택: 파스텔 색·입체감·그림 */
 .course-options .course-option.intro{--bg:#fff1e4;--line2:#f5dbc2;--mid:#fbd3ac;--ink2:#85501f}.course-options .course-option.intro::before{content:"🌱"}
-.course-options .course-option.comprehensive{--bg:#e8f5fd;--line2:#c9e3f3;--mid:#b3dbf6;--ink2:#245878}.course-options .course-option.comprehensive::before{content:"🪜"}
-.course-options .course-option.master{--bg:#f5eefd;--line2:#e2d3f2;--mid:#dcc6f5;--ink2:#5d3a80}.course-options .course-option.master::before{content:"🏆"}
+.course-options .course-option.comprehensive{--bg:#e8f5fd;--line2:#c9e3f3;--mid:#b3dbf6;--ink2:#245878}.course-options .course-option.comprehensive::before{content:"🎓"}
+.course-options .course-option.master{--bg:#f5eefd;--line2:#e2d3f2;--mid:#dcc6f5;--ink2:#5d3a80}.course-options .course-option.master::before{content:"🎯"}
 .course-options{gap:30px;padding:0 10px 12px 0}
 .course-options .course-option.intro,.course-options .course-option.comprehensive,.course-options .course-option.master{background:var(--bg);border:1.5px solid var(--line2);box-shadow:8px 9px 0 var(--mid)}
 .course-options .course-option.intro:hover,.course-options .course-option.comprehensive:hover,.course-options .course-option.master:hover{box-shadow:8px 12px 0 var(--mid)}
