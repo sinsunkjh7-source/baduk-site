@@ -126,7 +126,7 @@
 
 /* 과정 선택: 파스텔 색·입체감·그림 */
 #learn-screen .learning-menu-grid .learning-menu-card.learning-intro-card{--bg:#fff1e4;--line2:#f5dbc2;--mid:#fbd3ac;--ink2:#85501f}#learn-screen .learning-menu-grid .learning-menu-card.learning-intro-card::before{content:"🌱"}
-#learn-screen .learning-menu-grid .learning-menu-card.learning-stage-card{--bg:#e8f5fd;--line2:#c9e3f3;--mid:#b3dbf6;--ink2:#245878}#learn-screen .learning-menu-grid .learning-menu-card.learning-stage-card::before{content:"⛰️"}
+#learn-screen .learning-menu-grid .learning-menu-card.learning-stage-card{--bg:#e8f5fd;--line2:#c9e3f3;--mid:#b3dbf6;--ink2:#245878}#learn-screen .learning-menu-grid .learning-menu-card.learning-stage-card::before{content:"🪜"}
 #learn-screen .learning-menu-grid .learning-menu-card.learning-tech-card{--bg:#f5eefd;--line2:#e2d3f2;--mid:#dcc6f5;--ink2:#5d3a80}#learn-screen .learning-menu-grid .learning-menu-card.learning-tech-card::before{content:"🏆"}
 #learn-screen .learning-menu-grid{gap:30px;padding:0 10px 12px 0}
 #learn-screen .learning-menu-grid .learning-menu-card.learning-intro-card,#learn-screen .learning-menu-grid .learning-menu-card.learning-stage-card,#learn-screen .learning-menu-grid .learning-menu-card.learning-tech-card{background:var(--bg) !important;border:1.5px solid var(--line2) !important;box-shadow:8px 9px 0 var(--mid)}
