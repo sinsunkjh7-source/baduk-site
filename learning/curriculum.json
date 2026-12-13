@@ -444,7 +444,7 @@
     {
       "stage": 5,
       "title": "5단계",
-      "ready": false,
+      "ready": true,
       "units": [
         {
           "id": "1",
