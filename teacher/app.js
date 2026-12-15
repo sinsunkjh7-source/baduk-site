@@ -4834,6 +4834,10 @@
         originSpan.className = 'prob-card-origin';
         originSpan.textContent = originBook.replace(/(논리)바둑\s*|(씽크)탱크\s*|(알파)바둑\s*/, '$1$2$3').replace('자체 제작', '자체') + (originNum ? '-' + originNum[1] : '');
         originSpan.title = originParts.filter(Boolean).join(' · ');
+        var originName = document.createElement('span');
+        originName.className = 'prob-card-origin-name';
+        originName.textContent = (originParts[1] || '').replace(/^\d+[.)]\s*/, '');
+        originSpan.appendChild(originName);
         header.appendChild(originSpan);
 
         var moveCount = 0;
