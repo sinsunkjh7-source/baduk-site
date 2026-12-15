@@ -1407,6 +1407,7 @@
   }
 
   function drawBoard() {
+    if (gridEditHook) gridEditHook();
     if (/^label/.test(state.boardEditTool || '')) {
       var labelBanner = document.getElementById('pedModeBannerText');
       if (labelBanner) labelBanner.textContent = labelToolMessage(state.boardEditTool);
@@ -2990,6 +2991,8 @@
     var next = nextFreeLabel(tool);
     return (next ? '다음 글자 「' + next + '」 — 바둑판을 클릭하세요' : '글자를 모두 썼습니다') + ' (놓은 글자를 다시 누르면 삭제)';
   }
+
+  var gridEditHook = null; // 모아보기에서 바로 편집할 때 카드 그림 갱신
 
   function serializeBoardToSgfData() {
     var parts = [];
@@ -4650,6 +4653,7 @@
     }
 
     function closeModal() {
+      exitGridEdit();
       dragAutoScroll.stop();
       if (!modal) return;
       if (modal.classList.contains('is-fullscreen')) {
@@ -4929,8 +4933,7 @@
         card.addEventListener('click', function (e) {
           if (window._isCardDragging) return;
           if (selectionMode) { chooseProblem(p, idx, e.shiftKey, !selectedProblems.has(p)); return; }
-          closeModal();
-          loadProblem(idx);
+          enterGridEdit(idx);
         });
 
         container.appendChild(card);
@@ -4942,6 +4945,7 @@
       });
       applyCardFilter();
       updateBatchUI();
+      gridRendered = state.currentProblems.slice();
       scroller.scrollTop = scrollTop; scroller.scrollLeft = scrollLeft;
     }
 
@@ -4996,6 +5000,116 @@
           document.documentElement.requestFullscreen().catch(function () {});
         }
       }
+    }
+
+    /* ---------- 모아보기: 문제 크기 선택 + 모아보기에서 바로 편집 ---------- */
+    var gridEditing = false, gridRendered = [], gridFrame = 0;
+    var gridDrawerStyle = null, gridDrawerWasHidden = true, gridBackBtn = null;
+
+    (function setupGridExtras() {
+      if (!modal) return;
+      var row = document.querySelector('#gridOrderToolbar > div');
+      if (row) {
+        var label = document.createElement('label');
+        label.textContent = '문제 크기 ';
+        var sel = document.createElement('select');
+        sel.id = 'gridCardSize';
+        sel.style.cssText = 'padding:6px;border:1px solid #cbd5e1;border-radius:6px;';
+        [['large', '크게'], ['medium', '보통'], ['small', '작게']].forEach(function (o) {
+          var opt = document.createElement('option');
+          opt.value = o[0];
+          opt.textContent = o[1];
+          sel.appendChild(opt);
+        });
+        try { sel.value = localStorage.getItem('teacher_grid_size') || 'large'; } catch (e) { }
+        if (!sel.value) sel.value = 'large';
+        modal.dataset.size = sel.value;
+        sel.addEventListener('change', function () {
+          modal.dataset.size = sel.value;
+          try { localStorage.setItem('teacher_grid_size', sel.value); } catch (e) { }
+          renderCards(true);
+        });
+        label.appendChild(sel);
+        row.insertBefore(label, row.firstChild);
+      }
+      var actions = modal.querySelector('.prob-grid-actions');
+      if (actions) {
+        gridBackBtn = document.createElement('button');
+        gridBackBtn.type = 'button';
+        gridBackBtn.id = 'btnGridBack';
+        gridBackBtn.className = 'prob-grid-btn success';
+        gridBackBtn.textContent = '◀ 크게 모아보기';
+        gridBackBtn.hidden = true;
+        gridBackBtn.addEventListener('click', function () {
+          exitGridEdit();
+          renderCards(true);
+          focusCard(state.currentProblemIndex);
+        });
+        actions.insertBefore(gridBackBtn, actions.firstChild);
+      }
+      // 바둑판을 다시 그릴 때마다(편집 직후 포함) 옆의 카드 그림도 맞춘다
+      gridEditHook = function () { if (gridEditing && !gridFrame) gridFrame = requestAnimationFrame(refreshGridEdit); };
+      window.addEventListener('resize', function () { if (gridEditing) placeGridDrawer(); });
+    })();
+
+    function placeGridDrawer() {
+      var drawer = document.getElementById('probEditDrawer'), win = modal.querySelector('.prob-grid-window');
+      if (!drawer || !win) return;
+      drawer.style.left = Math.max(0, win.getBoundingClientRect().left - (drawer.offsetWidth || 300) - 8) + 'px';
+      drawer.style.top = '70px';
+      drawer.style.right = 'auto';
+    }
+
+    function enterGridEdit(idx) {
+      var drawer = document.getElementById('probEditDrawer');
+      if (!gridEditing) {
+        gridEditing = true;
+        document.body.classList.add('grid-editing');
+        if (drawer) {
+          gridDrawerStyle = drawer.getAttribute('style');
+          gridDrawerWasHidden = drawer.hidden || drawer.style.display === 'none';
+          if (gridDrawerWasHidden) document.getElementById('btnToggleProbEdit').click();
+        }
+        if (gridBackBtn) gridBackBtn.hidden = false;
+      }
+      layoutBoard();
+      loadProblem(idx);
+      drawBoard();
+      placeGridDrawer();
+      renderCards(true);
+      focusCard(idx);
+    }
+
+    function exitGridEdit() {
+      if (!gridEditing) return;
+      gridEditing = false;
+      var drawer = document.getElementById('probEditDrawer');
+      if (drawer) {
+        if (gridDrawerWasHidden) document.getElementById('btnPedCloseDrawer').click();
+        else setBoardEditTool(null);
+        if (gridDrawerStyle === null) drawer.removeAttribute('style'); else drawer.setAttribute('style', gridDrawerStyle);
+        if (gridDrawerWasHidden) drawer.style.display = 'none';
+      }
+      document.body.classList.remove('grid-editing');
+      if (gridBackBtn) gridBackBtn.hidden = true;
+      layoutBoard();
+      drawBoard();
+    }
+
+    function refreshGridEdit() {
+      gridFrame = 0;
+      if (!gridEditing || !modal || modal.hidden) return;
+      var list = state.currentProblems;
+      // 순서 변경·삭제·단원 이동이 있었으면 목록을 새로 만들고, 아니면 지금 문제의 그림만 다시 그린다
+      if (list.length !== gridRendered.length || list.some(function (p, i) { return gridRendered[i] !== p; })) {
+        renderCards(true);
+        return;
+      }
+      container.querySelectorAll('.prob-card').forEach(function (card) {
+        var i = Number(card.dataset.index), active = i === state.currentProblemIndex, was = card.classList.contains('active');
+        card.classList.toggle('active', active);
+        if (active || was) drawThumbnailBoard(card.querySelector('canvas'), list[i], active);
+      });
     }
 
     function drawThumbnailBoard(canvas, p, isActive) {

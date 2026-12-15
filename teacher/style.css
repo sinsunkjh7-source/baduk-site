@@ -1930,3 +1930,48 @@ html, body {
 .prob-btn.series-think { border-left: 3px solid #2563eb; }
 .prob-btn.series-logic { border-left: 3px solid #16a34a; }
 .prob-btn.series-alpha { border-left: 3px solid #ea580c; }
+
+/* ---------- 모아보기: 화면 가득, 문제 크게 ---------- */
+.prob-grid-window {
+  width: 98vw;
+  max-width: none;
+  height: 96vh;
+}
+.prob-grid-modal .prob-grid-cards { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.prob-grid-modal[data-size="medium"] .prob-grid-cards { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.prob-grid-modal[data-size="small"] .prob-grid-cards { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.prob-grid-modal[data-size="large"] .prob-card-badge { font-size: 15px; }
+.prob-grid-modal[data-size="large"] .prob-card-meta { font-size: 13px; }
+.prob-grid-modal[data-size="large"] .prob-card-footer { font-size: 12px; }
+.prob-grid-modal[data-size="large"] .prob-card-move-btn,
+.prob-grid-modal[data-size="large"] .prob-card-del { width: 28px; height: 28px; font-size: 13px; line-height: 26px; }
+
+/* ---------- 모아보기에서 바로 편집: 왼쪽 큰 바둑판·편집 도구, 오른쪽 문제 목록 ---------- */
+body.grid-editing { --grid-dock: clamp(360px, 34vw, 760px); }
+body.grid-editing .prob-grid-modal { left: auto; width: var(--grid-dock); padding: 0; background: transparent; backdrop-filter: none; }
+body.grid-editing .prob-grid-window {
+  width: 100% !important;
+  max-width: none !important;
+  height: 100% !important;
+  max-height: none !important;
+  border-radius: 0 !important;
+}
+body.grid-editing .prob-grid-header { flex-direction: column; align-items: stretch; gap: 8px; padding: 10px 12px; }
+body.grid-editing .prob-grid-title p { display: none; }
+body.grid-editing .prob-grid-title h3 { display: block; font-size: 1rem; }
+body.grid-editing .prob-grid-actions { flex-wrap: wrap; }
+body.grid-editing .prob-grid-modal .prob-grid-content { padding: 10px !important; }
+body.grid-editing .prob-grid-modal .prob-grid-cards { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+body.grid-editing .prob-grid-modal .prob-card-badge { font-size: 12px; }
+body.grid-editing .prob-grid-modal .prob-card-footer { display: none; }
+body.grid-editing .prob-grid-modal .prob-card-move-btn,
+body.grid-editing .prob-grid-modal .prob-card-del { width: 20px; height: 20px; font-size: 10px; line-height: 18px; }
+body.grid-editing .sidebar-spacer { display: none !important; }
+body.grid-editing .teacher-sidebar {
+  position: absolute; right: 0; top: 0;
+  flex: none; width: 0; min-width: 0; height: 0; padding: 0; margin: 0; border: 0;
+  box-shadow: none; overflow: visible; visibility: hidden;
+  z-index: 1000000;
+}
+body.grid-editing .prob-edit-drawer:not([hidden]) { visibility: visible; }
+body.grid-editing .teacher-stage { margin-right: calc(var(--grid-dock) + 316px); }
