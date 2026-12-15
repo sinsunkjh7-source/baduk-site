@@ -1632,7 +1632,21 @@ html, body {
   background: #2563eb;
   color: #ffffff;
 }
+.prob-card-origin {
+  flex: 1;
+  min-width: 0;
+  margin: 0 5px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  color: #be185d;
+}
+.prob-grid-modal[data-size="6"] .prob-card-origin { font-size: 13px; }
 .prob-card-meta {
+  margin-right: 5px;
   font-size: 10px;
   font-weight: 700;
   color: #64748b;

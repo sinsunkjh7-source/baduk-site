@@ -4826,6 +4826,16 @@
         badge.textContent = '#' + (idx + 1);
         header.appendChild(badge);
 
+        // 원본 교재·권·단원을 줄여서 표시 (reference "논리바둑 7 | 2. 끊음-단수치고 끊음 | #8667" → 논리7-2)
+        var originParts = String(p.reference || '').split('|').map(function (t) { return t.trim(); });
+        var originBook = originParts[0] || p.source_book || '';
+        var originNum = (originParts[1] || '').match(/^(\d+)[.)]/);
+        var originSpan = document.createElement('span');
+        originSpan.className = 'prob-card-origin';
+        originSpan.textContent = originBook.replace(/(논리)바둑\s*|(씽크)탱크\s*|(알파)바둑\s*/, '$1$2$3').replace('자체 제작', '자체') + (originNum ? '-' + originNum[1] : '');
+        originSpan.title = originParts.filter(Boolean).join(' · ');
+        header.appendChild(originSpan);
+
         var moveCount = 0;
         if (p.answer1) {
           moveCount = (p.answer1.match(/;[BW]\[/gi) || []).length;
