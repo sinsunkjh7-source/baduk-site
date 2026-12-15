@@ -1417,6 +1417,10 @@
   }
 
   function drawBoard() {
+    if (/^label/.test(state.boardEditTool || '')) {
+      var labelBanner = document.getElementById('pedModeBannerText');
+      if (labelBanner) labelBanner.textContent = labelToolMessage(state.boardEditTool);
+    }
     if (!state.board || !state.board.length || !state.board[0]) return;
     var cell = metrics.cellSize;
     var cols = state.boardCols; // 세로선 10개
@@ -2967,9 +2971,23 @@
     return seq ? (label.length === 1 && seq.indexOf(label) >= 0) : /^\d+$/.test(label);
   }
 
+  // 버튼을 누른 뒤(또는 다른 문제로 옮긴 뒤) 처음 놓는 글자는 첫 글자부터 다시 시작한다
+  var labelRun = null;
+
+  function isFreshLabelRun(tool) {
+    var p = state.currentProblems[state.currentProblemIndex];
+    if (!labelRun || labelRun.tool !== tool || labelRun.problem !== p) return true;
+    return !(state.marks || []).some(function (mk) {
+      return mk.type === 'label' && labelRun.placed.indexOf(mk.x + ',' + mk.y + ',' + mk.label) >= 0;
+    });
+  }
+
   function nextFreeLabel(tool) {
     var used = {};
-    (state.marks || []).forEach(function (mk) { if (mk.type === 'label') used[mk.label] = true; });
+    var fresh = isFreshLabelRun(tool);
+    (state.marks || []).forEach(function (mk) {
+      if (mk.type === 'label' && !(fresh && isLabelOfTool(tool, mk.label))) used[mk.label] = true;
+    });
     var seq = LABEL_TOOLS[tool];
     for (var i = 0; !seq || i < seq.length; i++) {
       var label = seq ? seq.charAt(i) : String(i + 1);
@@ -3445,6 +3463,7 @@
     var p = state.currentProblems[state.currentProblemIndex];
     state.boardEditTool = (state.boardEditTool === tool) ? null : tool;
     if (state.boardEditTool === 'alternate') state.altNext = 1;
+    labelRun = null;
     var banner = document.getElementById('pedModeBanner');
     var bannerText = document.getElementById('pedModeBannerText');
     document.querySelectorAll('.ped-tool-btn').forEach(function (btn) {
@@ -3616,17 +3635,22 @@
       // 같은 종류의 글자를 다시 누르면 삭제, 그 밖에는 다음 글자를 놓는다
       var removing = oldLabel !== null && isLabelOfTool(state.boardEditTool, oldLabel);
       var newLabel = removing ? '' : nextFreeLabel(state.boardEditTool);
+      var fresh = !removing && isFreshLabelRun(state.boardEditTool);
       if (!removing && !newLabel) { showToast('글자를 모두 썼습니다.'); return; }
       pushProbEditSnapshot();
+      var tool = state.boardEditTool;
       state.marks = (state.marks || []).filter(function (mk) {
+        if (fresh && mk.type === 'label' && isLabelOfTool(tool, mk.label)) return false; // 예전 글자를 지우고 새로 시작
         return !(mk.x === gx && mk.y === gy && (!removing || mk.type === 'label'));
       });
-      if (!removing) state.marks.push({ x: gx, y: gy, type: 'label', label: newLabel });
+      if (!removing) {
+        state.marks.push({ x: gx, y: gy, type: 'label', label: newLabel });
+        if (fresh) labelRun = { tool: tool, problem: p, placed: [] };
+        labelRun.placed.push(gx + ',' + gy + ',' + newLabel);
+      }
       p.data = serializeBoardToSgfData();
       sfx('playStone');
       saveCustomBookState('숫자·글자 표시 수정됨');
-      var labelBanner = document.getElementById('pedModeBannerText');
-      if (labelBanner) labelBanner.textContent = labelToolMessage(state.boardEditTool);
       drawBoard();
     } else if (state.boardEditTool === 'circle') {
       pushProbEditSnapshot();
