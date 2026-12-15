@@ -5011,22 +5011,22 @@
       var row = document.querySelector('#gridOrderToolbar > div');
       if (row) {
         var label = document.createElement('label');
-        label.textContent = '문제 크기 ';
+        label.textContent = '한 줄에 ';
         var sel = document.createElement('select');
         sel.id = 'gridCardSize';
         sel.style.cssText = 'padding:6px;border:1px solid #cbd5e1;border-radius:6px;';
-        [['large', '크게'], ['medium', '보통'], ['small', '작게']].forEach(function (o) {
+        [['6', '6개'], ['8', '8개'], ['10', '10개']].forEach(function (o) {
           var opt = document.createElement('option');
           opt.value = o[0];
           opt.textContent = o[1];
           sel.appendChild(opt);
         });
-        try { sel.value = localStorage.getItem('teacher_grid_size') || 'large'; } catch (e) { }
-        if (!sel.value) sel.value = 'large';
+        try { sel.value = localStorage.getItem('teacher_grid_cols') || '8'; } catch (e) { }
+        if (!sel.value) sel.value = '8';
         modal.dataset.size = sel.value;
         sel.addEventListener('change', function () {
           modal.dataset.size = sel.value;
-          try { localStorage.setItem('teacher_grid_size', sel.value); } catch (e) { }
+          try { localStorage.setItem('teacher_grid_cols', sel.value); } catch (e) { }
           renderCards(true);
         });
         label.appendChild(sel);

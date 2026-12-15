@@ -1937,14 +1937,24 @@ html, body {
   max-width: none;
   height: 96vh;
 }
-.prob-grid-modal .prob-grid-cards { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-.prob-grid-modal[data-size="medium"] .prob-grid-cards { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
-.prob-grid-modal[data-size="small"] .prob-grid-cards { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
-.prob-grid-modal[data-size="large"] .prob-card-badge { font-size: 15px; }
-.prob-grid-modal[data-size="large"] .prob-card-meta { font-size: 13px; }
-.prob-grid-modal[data-size="large"] .prob-card-footer { font-size: 12px; }
-.prob-grid-modal[data-size="large"] .prob-card-move-btn,
-.prob-grid-modal[data-size="large"] .prob-card-del { width: 28px; height: 28px; font-size: 13px; line-height: 26px; }
+/* 한 줄 8개가 기본. 세 줄(24문제)이 한 화면에 들어오도록 화면이 낮으면 전체 폭을 줄인다 */
+.prob-grid-modal .prob-grid-cards {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 12px;
+  max-width: max(900px, calc((96vh - 190px) * 8 / 3 - 250px));
+  margin: 0 auto;
+}
+.prob-grid-modal[data-size="6"] .prob-grid-cards { grid-template-columns: repeat(6, minmax(0, 1fr)); max-width: none; }
+.prob-grid-modal[data-size="10"] .prob-grid-cards { grid-template-columns: repeat(10, minmax(0, 1fr)); max-width: none; gap: 10px; }
+@media (max-width: 1100px) {
+  .prob-grid-modal .prob-grid-cards,
+  .prob-grid-modal[data-size] .prob-grid-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: none; }
+}
+.prob-grid-modal[data-size="6"] .prob-card-badge { font-size: 15px; }
+.prob-grid-modal[data-size="6"] .prob-card-meta { font-size: 13px; }
+.prob-grid-modal[data-size="6"] .prob-card-footer { font-size: 12px; }
+.prob-grid-modal[data-size="6"] .prob-card-move-btn,
+.prob-grid-modal[data-size="6"] .prob-card-del { width: 28px; height: 28px; font-size: 13px; line-height: 26px; }
 
 /* ---------- 모아보기에서 바로 편집: 왼쪽 큰 바둑판·편집 도구, 오른쪽 문제 목록 ---------- */
 body.grid-editing { --grid-dock: clamp(360px, 34vw, 760px); }
@@ -1961,7 +1971,7 @@ body.grid-editing .prob-grid-title p { display: none; }
 body.grid-editing .prob-grid-title h3 { display: block; font-size: 1rem; }
 body.grid-editing .prob-grid-actions { flex-wrap: wrap; }
 body.grid-editing .prob-grid-modal .prob-grid-content { padding: 10px !important; }
-body.grid-editing .prob-grid-modal .prob-grid-cards { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+body.grid-editing .prob-grid-modal .prob-grid-cards { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); max-width: none; gap: 8px; }
 body.grid-editing .prob-grid-modal .prob-card-badge { font-size: 12px; }
 body.grid-editing .prob-grid-modal .prob-card-footer { display: none; }
 body.grid-editing .prob-grid-modal .prob-card-move-btn,
