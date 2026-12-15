@@ -571,7 +571,7 @@
     {
       "stage": 6,
       "title": "6단계",
-      "ready": false,
+      "ready": true,
       "units": [
         {
           "id": "1",
