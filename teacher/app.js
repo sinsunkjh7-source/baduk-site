@@ -5130,12 +5130,10 @@
       var cols = spec.cols || 10;
       var rows = spec.rows || 10;
 
-      var pad = 8;
-      var availW = w - pad * 2;
-      var availH = h - pad * 2;
-      var cell = Math.min(availW / (cols - 1), availH / (rows - 1));
-      var startX = pad + (availW - cell * (cols - 1)) / 2;
-      var startY = pad + (availH - cell * (rows - 1)) / 2;
+      // 가장자리(1선) 돌이 잘리지 않게 여백을 칸 크기에 비례해 둔다 (돌 반지름은 칸의 0.45)
+      var cell = Math.min(w / (cols - 1 + 1.2), h / (rows - 1 + 1.2));
+      var startX = (w - cell * (cols - 1)) / 2;
+      var startY = (h - cell * (rows - 1)) / 2;
 
       // Lines
       ctx.strokeStyle = 'rgba(70, 35, 15, 0.72)';
