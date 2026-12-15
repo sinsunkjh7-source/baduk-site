@@ -51,7 +51,7 @@
 <title>🎓 Teaching Zone — 바둑스쿨 교재 사령탑</title>
 <link rel="preload" as="image" href="images/board_wood_grain.png">
 
-<link rel="stylesheet" href="style.css?v=grid-dock-20261215">
+<link rel="stylesheet" href="style.css?v=board-size-20261215">
 <link rel="stylesheet" href="/unified-nav.css?v=20261119-settings-sync-v1">
 <script src="/unified-nav.js?v=20261119-settings-sync-v1"></script>
 <style>#gridOrderToolbar button:disabled{opacity:.45;cursor:not-allowed}#gridOrderToolbar label{white-space:nowrap}#gridOrderToolbar input,#gridOrderToolbar select{font:inherit}#gridOrderToolbar button{font-size:13px;padding:7px 10px}</style>
@@ -183,6 +183,11 @@
               <div class="ped-group-header">
                 <span class="ped-label">🪨 돌 위치 · 정답 편집 (바둑판 클릭)</span>
                 <button type="button" id="btnPedToggleTurn" class="ped-btn-mini" title="흑선/백선 전환">흑↔백선</button>
+              </div>
+              <div class="ped-size-row">
+                <span class="ped-label">📐 바둑판</span>
+                <button type="button" data-board-size="part" title="돌이 있는 귀 쪽만 크게 보기">부분판</button>
+                <button type="button" data-board-size="full" title="19줄 바둑판 전체 보기">19줄</button>
               </div>
               <div class="ped-tool-row-stones">
                 <button type="button" class="ped-tool-btn" data-edit-tool="black" title="바둑판 클릭 시 흑돌 추가/제거">⚫ 흑돌</button>
@@ -506,7 +511,7 @@
     <button type="button" id="origPanelApplyBtn" style="flex:1;border:1px solid #0284c7;background:#0284c7;color:#fff;font-size:12px;font-weight:800;border-radius:7px;padding:6px 8px;cursor:pointer;" title="이 원본 문제의 돌 배치와 정답을 현재 메인 바둑판으로 가져와 바로 수정합니다">📥 원본 배치를 메인판에 가져오기</button>
   </div>
 </div>
-<script src="app.js?v=grid-dock-20261215"></script>
+<script src="app.js?v=board-size-20261215"></script>
 
 </body>
 </html>

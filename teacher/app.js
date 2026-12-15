@@ -3858,6 +3858,10 @@
 
   function syncProbEditDrawerUI() {
     var p = state.currentProblems[state.currentProblemIndex];
+    var isFull = !!p && detectBoardSpec(p).isFull19;
+    document.querySelectorAll('[data-board-size]').forEach(function (btn) {
+      btn.classList.toggle('active', !!p && (btn.dataset.boardSize === 'full') === isFull);
+    });
     var choiceGroup = document.getElementById('pedChoiceGroup');
     var curAnsLabel = document.getElementById('pedChoiceCurAns');
     var sampleInput = document.getElementById('pedSampleInput');
@@ -4033,6 +4037,27 @@
       });
     }
 
+    // 바둑판 크기: 부분판 ↔ 19줄 (돌 좌표는 그대로 두고 보이는 범위만 바뀐다)
+    function setProblemBoardSize(full) {
+      var p = state.currentProblems[state.currentProblemIndex];
+      if (!p || detectBoardSpec(p).isFull19 === full) return;
+      if (!full && detectBoardSpec(Object.assign({}, p, { size: '' })).isFull19) {
+        showToast('돌이 넓게 놓여 있어 19줄로만 보일 수 있습니다.');
+        return;
+      }
+      var tool = state.boardEditTool;
+      if (tool) setBoardEditTool(tool); // 켜 둔 도구는 잠깐 껐다가 새 크기에서 다시 켠다
+      pushProbEditSnapshot();
+      if (full) p.size = '1';
+      else delete p.size;
+      saveCustomBookState(full ? '19줄 바둑판으로 바꿈' : '부분판으로 바꿈');
+      loadProblem(state.currentProblemIndex);
+      if (tool) setBoardEditTool(tool);
+    }
+    document.querySelectorAll('[data-board-size]').forEach(function (btn) {
+      btn.addEventListener('click', function () { setProblemBoardSize(btn.dataset.boardSize === 'full'); });
+    });
+
     // 2. 상하좌우 1칸 이동 / 대칭 / 흑백전환 / 흑↔백선 / 정답비움
     document.querySelectorAll('[data-shift-dir]').forEach(function (btn) {
       btn.addEventListener('click', function () {
@@ -4092,6 +4117,7 @@
           if (last.sample !== undefined) p.sample = last.sample;
           if (last.answer !== undefined) p.answer = last.answer;
           if (last.size !== undefined) p.size = last.size;
+          else delete p.size;
           if (last.quadrant !== undefined) p.quadrant = last.quadrant;
           if (last.type !== undefined) p.type = last.type;
           p.question = last.question;

@@ -1985,3 +1985,8 @@ body.grid-editing .teacher-sidebar {
 }
 body.grid-editing .prob-edit-drawer:not([hidden]) { visibility: visible; }
 body.grid-editing .teacher-stage { margin-right: calc(var(--grid-dock) + 316px); }
+
+/* ---------- 편집 도구: 바둑판 크기 ---------- */
+.ped-size-row { display: grid; grid-template-columns: auto 1fr 1fr; gap: 4px; align-items: center; margin-bottom: 2px; }
+.ped-size-row button { padding: 6px 4px; font-size: 12px; font-weight: 800; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; color: #334155; cursor: pointer; }
+.ped-size-row button.active { background: #059669; border-color: #047857; color: #fff; }
