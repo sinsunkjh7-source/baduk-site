@@ -39,7 +39,7 @@
   var POCKET_COLORS = ['#f2c53d', '#2e6fb7', '#c0392b', '#7d3fa8', '#e07b2a', '#2f8f5b', '#8e2418', '#1d1d1d', '#e6d34a'];
 
   var mode = 'three';
-  var balls = [], pockets = [], cue = null;
+  var balls = [], pockets = [], cue = null, whiteBall = null, yellowBall = null;
   var dragging = false, aim = { x: 0, y: 0, power: 0 }, moving = false;
   var touches = {};
   var score = 0, shots = 0;
@@ -102,15 +102,20 @@
     applySpec();
     balls = []; pockets = []; over = false;
     cue = mkBall(230, H / 2, '#f6f5ef', 'cue', 0);
+    cue.skin = 'white';
     balls.push(cue);
+    whiteBall = cue; yellowBall = null;
 
+    /* 3구·4구: 1P는 흰 공, 2P(AI)는 노란 공이 수구. 상대 수구는 kind 'opp' */
     if (mode === 'three') {
+      yellowBall = mkBall(660, 320, '#e8c33a', 'opp');
       balls.push(mkBall(660, 180, '#c0392b', 'red'));
-      balls.push(mkBall(660, 320, '#e8c33a', 'yellow'));
+      balls.push(yellowBall);
     } else if (mode === 'four') {
-      balls.push(mkBall(430, 120, '#e8c33a', 'yellow'));
+      yellowBall = mkBall(430, 120, '#e8c33a', 'opp');
+      balls.push(yellowBall);
       balls.push(mkBall(680, 200, '#c0392b', 'red'));
-      balls.push(mkBall(680, 340, '#262626', 'black'));
+      balls.push(mkBall(680, 340, '#c0392b', 'red2'));
     } else {
       buildPockets();
       var cx = 640, cy = H / 2, gap = R * 2.16, idx = 0;
@@ -123,6 +128,8 @@
       }
     }
 
+    if (yellowBall) yellowBall.skin = 'yellow';
+    setActiveCue();
     touches = {};
     moving = false;
     aim.power = 0;
@@ -130,6 +137,14 @@
     syncText();
     updateStats();
     draw();
+  }
+
+  /* 차례에 맞는 수구를 정한다 */
+  function setActiveCue() {
+    if (!yellowBall) { cue = whiteBall; return; }
+    cue = turnP === 0 ? whiteBall : yellowBall;
+    cue.kind = 'cue';
+    (turnP === 0 ? yellowBall : whiteBall).kind = 'opp';
   }
 
   function newGame() {
@@ -172,9 +187,9 @@
     if (el.title) el.title.textContent = t;
     if (el.desc) {
       el.desc.innerHTML = mode === 'three'
-        ? '<b>3쿠션</b> · 흰 공으로 빨강·노랑을 모두 맞히고, <b>두 번째 공에 닿기 전 쿠션 3회 이상</b>이면 1점. 기울기를 올리면 사이드 회전으로 <b>곡선(마세)</b>이 걸립니다.'
+        ? '<b>3쿠션</b> · 내 공(1P 흰색, 2P 노란색)으로 빨간 공과 상대 공을 모두 맞히고, <b>두 번째 공에 닿기 전 쿠션 3회 이상</b>이면 1점. 기울기를 올리면 사이드 회전으로 <b>곡선(마세)</b>이 걸립니다.'
         : mode === 'four'
-          ? '<b>4구</b> · 흰 공으로 <b>빨강과 검정</b>을 모두 맞히면 1점. 노랑은 상대 공입니다.'
+          ? '<b>4구</b> · 내 공(1P 흰색, 2P 노란색)으로 <b>빨간 공 2개</b>를 모두 맞히면 1점. 상대 공을 맞히거나 아무 공도 못 맞히면 1점 감점입니다.'
           : '<b>포켓</b> · 색공을 넣으면 1점(계속 칩니다). <b>흰 공을 넣으면 –1점</b>이고 차례가 넘어갑니다.';
     }
     if (el.leftWrap) el.leftWrap.hidden = mode !== 'pocket';
@@ -195,7 +210,8 @@
       el.turn.textContent = moving ? '공이 움직이는 중…'
         : over ? '게임 종료'
         : (vsAI ? (turnP === 0 ? '내 차례' : (aiBusy ? 'AI가 생각 중…' : 'AI 차례'))
-                : (turnP === 0 ? '1P 차례' : '2P 차례'));
+                : (turnP === 0 ? '1P 차례' : '2P 차례'))
+          + (mode === 'pocket' ? '' : turnP === 0 ? ' · 흰 공' : ' · 노란 공');
     }
     var l1 = document.querySelector('.b-score.p1 span'), l2 = document.querySelector('.b-score.p2 span');
     if (l1) l1.textContent = vsAI ? '나' : '1P';
@@ -248,7 +264,7 @@
       if (b.x + b.r > MAXX) { b.x = MAXX - b.r; b.vx = -b.vx * CUSHION; if (b.kind === 'cue') { b.vy += b.spinS * SIDE_K * (b.vx > 0 ? 1 : -1); b.spinS *= 0.72; } bounced = true; }
       if (b.y - b.r < MINY) { b.y = MINY + b.r; b.vy = -b.vy * CUSHION; if (b.kind === 'cue') { b.vx -= b.spinS * SIDE_K * (b.vy > 0 ? 1 : -1); b.spinS *= 0.72; } bounced = true; }
       if (b.y + b.r > MAXY) { b.y = MAXY - b.r; b.vy = -b.vy * CUSHION; if (b.kind === 'cue') { b.vx -= b.spinS * SIDE_K * (b.vy > 0 ? 1 : -1); b.spinS *= 0.72; } bounced = true; }
-      if (bounced && b.kind === 'cue' && hitList.length < 2) cushionCount++;
+      if (bounced && b.kind === 'cue' && Object.keys(touches).length < 2) cushionCount++;
 
       if (b.vx || b.vy) active = true;
     }
@@ -344,10 +360,10 @@
   /* 순수 규칙 판정 — 합성 입력으로 검증 가능 */
   function judgeShot(m, touches, cushions) {
     if (m === 'pocket') return { scored: touches.potted > 0 && !touches.foul };
-    var need = (m === 'four') ? ['red', 'black'] : ['red', 'yellow'];
-    var both = need.every(function (k) { return !!touches[k]; });
-    if (m === 'three') return { scored: both && cushions >= 3 };
-    return { scored: both };
+    if (m === 'three') return { scored: !!(touches.red && touches.opp) && cushions >= 3 };
+    /* 4구: 상대 수구를 맞히거나 아무 공도 못 맞히면 감점 */
+    var foul = !!touches.opp || !(touches.red || touches.red2);
+    return { scored: !foul && !!(touches.red && touches.red2), foul: foul };
   }
 
 
@@ -385,18 +401,18 @@
       if (r.foul) return -50;
       return r.potted > 0 ? 100 + r.potted * 10 : (r.touches.object ? 8 : 0);
     }
-    var need = mode === 'four' ? ['red', 'black'] : ['red', 'yellow'];
-    var n = 0; need.forEach(function (k) { if (r.touches[k]) n++; });
-    if (n === 2) {
-      if (mode === 'three') return r.cushions >= 3 ? 100 : 30 + r.cushions * 6;
-      return 100;
+    var t = r.touches;
+    if (mode === 'four') {
+      if (t.opp || !(t.red || t.red2)) return -30;
+      return t.red && t.red2 ? 100 : 10;
     }
-    return n === 1 ? 10 : 0;
+    if (t.red && t.opp) return r.cushions >= 3 ? 100 : 30 + r.cushions * 6;
+    return (t.red || t.opp) ? 10 : 0;
   }
 
   function aiCandidates() {
     var list = [], cx = cue.x, cy = cue.y, DEG = Math.PI / 180;
-    var tg = balls.filter(function (b) { return b !== cue && b.alive; });
+    var tg = balls.filter(function (b) { return b !== cue && b.alive && !(mode === 'four' && b.kind === 'opp'); });
     tg.forEach(function (b) {
       var a = Math.atan2(b.y - cy, b.x - cx);
       for (var d = -6; d <= 6; d += 1.5) { [0.4, 0.65, 0.9].forEach(function (p) { list.push([a + d * DEG, p]); }); }
@@ -521,17 +537,18 @@
       else if (pottedThisShot > 0) note = '득점! (' + pottedThisShot + '개) · 계속 칩니다';
       else note = '실패 — 차례가 넘어갑니다';
     } else {
-      var need = mode === 'four' ? ['red', 'black'] : ['red', 'yellow'];
-      var hitBoth = need.every(function (k) { return touches[k]; });
+      var res = judgeShot(mode, touches, cushionCount);
+      scored = res.scored;
       if (mode === 'three') {
-        scored = judgeShot(mode, touches, cushionCount).scored;
-        note = !hitBoth ? '실패 — 두 공을 모두 맞혀야 합니다'
+        note = !(touches.red && touches.opp) ? '실패 — 빨간 공과 상대 공을 모두 맞혀야 합니다'
           : (scored ? '득점! (3쿠션 성공) · 계속 칩니다'
                     : '쿠션 부족 (' + cushionCount + '/3) — 무득점');
+      } else if (res.foul) {
+        note = touches.opp ? '상대 공을 맞혔습니다 — 1점 감점' : '아무 공도 못 맞혔습니다 — 1점 감점';
+        addPoint(-1);
       } else {
-        scored = hitBoth;
-        note = hitBoth ? '득점! (빨강 + 검정) · 계속 칩니다'
-                       : '실패 — 두 공을 모두 맞혀야 합니다';
+        note = scored ? '득점! (빨간 공 2개) · 계속 칩니다'
+                      : '실패 — 빨간 공 2개를 모두 맞혀야 합니다';
       }
       if (scored) addPoint(1);
     }
@@ -542,6 +559,7 @@
 
     if (!scored) {
       turnP = 1 - turnP;
+      setActiveCue();
       updateStats();
     }
 
@@ -759,16 +777,14 @@
 
       /* 구 본체 */
       var g = ctx.createRadialGradient(b.x - b.r * 0.38, b.y - b.r * 0.45, b.r * 0.06, b.x, b.y, b.r * 1.02);
-      if (b.kind === 'cue') {
+      var skin = b.skin || (b.kind === 'red' || b.kind === 'red2' ? 'red' : b.kind);
+      if (skin === 'white') {
         g.addColorStop(0, '#ffffff'); g.addColorStop(0.45, '#f7f5ec');
         g.addColorStop(0.82, '#ddd9cc'); g.addColorStop(1, '#b9b4a4');
-      } else if (b.kind === 'red') {
+      } else if (skin === 'red') {
         g.addColorStop(0, '#ff8f78'); g.addColorStop(0.42, '#e0452f');
         g.addColorStop(0.82, '#a8271a'); g.addColorStop(1, '#6d150c');
-      } else if (b.kind === 'black') {
-        g.addColorStop(0, '#7d7d7d'); g.addColorStop(0.45, '#2b2b2b');
-        g.addColorStop(0.85, '#111111'); g.addColorStop(1, '#000000');
-      } else if (b.kind === 'yellow') {
+      } else if (skin === 'yellow') {
         g.addColorStop(0, '#fff3b0'); g.addColorStop(0.42, '#f0cd45');
         g.addColorStop(0.82, '#bf9518'); g.addColorStop(1, '#8a6a0c');
       } else {
@@ -782,6 +798,15 @@
       ctx.arc(b.x, b.y, b.r, 0, 6.283);
       ctx.fillStyle = g;
       ctx.fill();
+
+      /* 지금 칠 수구 표시 */
+      if (b === cue && yellowBall && !moving && !over) {
+        ctx.beginPath();
+        ctx.arc(b.x, b.y, b.r + 5, 0, 6.283);
+        ctx.lineWidth = 2;
+        ctx.strokeStyle = 'rgba(255,255,255,.9)';
+        ctx.stroke();
+      }
 
       /* 아래쪽 반사광 */
       var bl = ctx.createRadialGradient(b.x + b.r * 0.22, b.y + b.r * 0.55, b.r * 0.05, b.x + b.r * 0.22, b.y + b.r * 0.55, b.r * 0.85);
@@ -1123,8 +1148,8 @@
         x.classList.toggle('active', x === b);
       });
       newGame();
-      msg(mode === 'three' ? '3구: 빨강과 노랑을 모두 맞히면 득점'
-        : mode === 'four' ? '4구: 빨강과 검정을 모두 맞히면 득점'
+      msg(mode === 'three' ? '3구: 빨간 공과 상대 공을 맞히고 쿠션 3회 이상'
+        : mode === 'four' ? '4구: 빨간 공 2개를 모두 맞히면 득점'
           : '포켓볼: 색공을 넣으세요 (흰 공은 파울)');
     });
   }
@@ -1272,10 +1297,11 @@
 
   if (/[?&]rulecheck=1/.test(location.search)) {
     var cases = [
-      ['three', { red: 1, yellow: 1 }, 3, true],
-      ['three', { red: 1, yellow: 1 }, 2, false],
+      ['three', { red: 1, opp: 1 }, 3, true],
+      ['three', { red: 1, opp: 1 }, 2, false],
       ['three', { red: 1 }, 3, false],
-      ['four', { red: 1, black: 1 }, 0, true],
+      ['four', { red: 1, red2: 1 }, 0, true],
+      ['four', { red: 1, red2: 1, opp: 1 }, 0, false],
       ['four', { red: 1 }, 0, false],
       ['pocket', { potted: 1, foul: false }, 0, true],
       ['pocket', { potted: 1, foul: true }, 0, false],
