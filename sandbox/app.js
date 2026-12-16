@@ -864,9 +864,11 @@
     var rect = drawingCanvas.getBoundingClientRect();
     var clientX = e.clientX;
     var clientY = e.clientY;
-    if (e.touches && e.touches.length > 0) {
-      clientX = e.touches[0].clientX;
-      clientY = e.touches[0].clientY;
+    // 터치 시작·끝은 방금 닿거나 뗀 손가락(changedTouches), 이동은 누르고 있는 손가락
+    var touch = e.type === 'touchmove' ? e.touches[0] : (e.changedTouches && e.changedTouches[0]);
+    if (touch) {
+      clientX = touch.clientX;
+      clientY = touch.clientY;
     }
     return {
       x: clientX - rect.left,
@@ -875,6 +877,8 @@
   }
 
   function onPointerDown(e) {
+    // 터치 뒤에 따라오는 가짜 마우스 클릭 차단 (안 막으면 놓은 돌이 바로 지워짐)
+    if (e.type === 'touchstart') e.preventDefault();
     var pos = getCanvasPos(e);
 
     // 판서 모드 OFF일 때는 바둑돌 착수
