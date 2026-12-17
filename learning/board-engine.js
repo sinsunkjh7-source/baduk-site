@@ -682,6 +682,12 @@
     loadProblem(targetProblemIdx);
   }
 
+  // 푼 문제 표시용 열쇠: 교재·단원·문제 번호별로 따로 기억한다 (다른 단원에 ✓가 번지지 않게)
+  function solvedKey(idx) {
+    var bc = state.currentBook ? (state.currentBook.bookCode || '') : '';
+    return bc + '_' + state.currentChapterIndex + '_' + idx;
+  }
+
   function renderProblemGrid() {
     problemGrid.innerHTML = '';
     var total = state.currentProblems.length;
@@ -691,7 +697,7 @@
     state.currentProblems.forEach(function (p, idx) {
       var btn = document.createElement('button');
       btn.type = 'button';
-      var key = bookCode + '_' + idx;
+      var key = solvedKey(idx);
       var isSolved = Boolean(state.solvedMap[key]);
       var isActive = (idx === state.currentProblemIndex);
 
@@ -938,9 +944,9 @@
         b.classList.add('correct');
       });
 
-      // 문제 네비게이션 그리드 현재 버튼 풀이 완료 표시
-      var currentGridBtn = document.querySelector('.prob-btn.current');
-      if (currentGridBtn) currentGridBtn.classList.add('solved');
+      // 문제 번호 목록에 풀이 완료(✓) 표시 — 예전 코드는 없는 클래스(.current)를 찾아 표시가 안 붙었다
+      state.solvedMap[solvedKey(state.currentProblemIndex)] = true;
+      renderProblemGrid();
 
       if (state.autoNextTimer) clearTimeout(state.autoNextTimer);
       state.autoNextTimer = setTimeout(function () {
@@ -2326,7 +2332,7 @@
     var isFinished = state.playedMoves.length >= currentBranch.length;
     if (isFinished) {
       state.solved = true;
-      var curKey = (state.currentBook ? (state.currentBook.bookCode || '') : '') + '_' + state.currentProblemIndex;
+      var curKey = solvedKey(state.currentProblemIndex);
       state.solvedMap[curKey] = true;
       renderProblemGrid();
       showSideFeedback('correct');
@@ -2383,7 +2389,7 @@
           // 상대방 응수 후 문제 완료 여부 확인
           if (state.playedMoves.length >= currentBranch.length) {
             state.solved = true;
-            var cKey = (state.currentBook ? (state.currentBook.bookCode || '') : '') + '_' + state.currentProblemIndex;
+            var cKey = solvedKey(state.currentProblemIndex);
             state.solvedMap[cKey] = true;
             renderProblemGrid();
             showSideFeedback('correct');
