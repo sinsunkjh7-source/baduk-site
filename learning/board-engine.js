@@ -435,7 +435,7 @@
       .then(function (cat) {
         var releasedBook = null;
         var wanted = new URLSearchParams(location.search).get('stage');
-        var stageNo = (wanted === '2' || wanted === '3' || wanted === '4' || wanted === '5' || wanted === '6') ? wanted : '1';
+        var stageNo = (wanted === '2' || wanted === '3' || wanted === '4' || wanted === '5' || wanted === '6' || wanted === '7') ? wanted : '1';
         cat.forEach(function (series) { (series.books || []).forEach(function (book) {
           if (book.code === 'std30_pure_stage_0' + stageNo) releasedBook = book;
         }); });
