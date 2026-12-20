@@ -143,8 +143,9 @@
 
     R2_STORIES.forEach(item => {
       const [cardCls, b1, b2, catLabel] = catStyle[item.category] || catStyle.badukstory;
-      const card = document.createElement('a');
-      card.href = '#story-' + item.id;
+      const card = document.createElement('div');
+      card.setAttribute('role', 'button');
+      card.tabIndex = 0;
       card.className = 'learn-card fun-menu-card story-menu-card r2-story-card ' + cardCls;
       card.dataset.category = item.category;
       card.innerHTML = `
@@ -168,7 +169,11 @@
       `;
       card.addEventListener('click', (e) => {
         e.preventDefault();
+        e.stopPropagation();
         openStory(item);
+      });
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openStory(item); }
       });
       grid.appendChild(card);
     });
