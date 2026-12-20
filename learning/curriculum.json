@@ -832,7 +832,7 @@
     {
       "stage": 8,
       "title": "8단계",
-      "ready": false,
+      "ready": true,
       "units": [
         {
           "id": "1",
