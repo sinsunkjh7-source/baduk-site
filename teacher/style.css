@@ -278,7 +278,7 @@ html, body {
   box-shadow: 0 0 0 3px rgba(74, 138, 58, 0.18);
 }
 
-.problem-list-section { flex: 1; display: flex; flex-direction: column; min-height: 0; }
+.problem-list-section { flex: 1 0 auto; display: flex; flex-direction: column; min-height: auto; }
 .section-title-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
 .problem-progress { font-size: 13px; font-weight: 800; color: var(--green-deep); }
 .problem-grid {
@@ -287,7 +287,9 @@ html, body {
   gap: 6px;
   overflow-y: auto;
   padding: 2px 4px 6px 2px;
+  min-height: 118px;
   max-height: 202px;
+  flex-shrink: 0;
   box-sizing: border-box;
   scroll-behavior: smooth;
 }
@@ -2005,3 +2007,75 @@ body.grid-editing .teacher-stage { margin-right: calc(var(--grid-dock) + 316px);
 .ped-size-row { display: grid; grid-template-columns: auto 1fr 1fr; gap: 4px; align-items: center; margin-bottom: 2px; }
 .ped-size-row button { padding: 6px 4px; font-size: 12px; font-weight: 800; border: 1px solid #cbd5e1; border-radius: 6px; background: #fff; color: #334155; cursor: pointer; }
 .ped-size-row button.active { background: #059669; border-color: #047857; color: #fff; }
+
+
+/* ============================================================
+   프로젝터 · 노트북 등 화면 높이가 짧은 환경(<= 860px) 대응
+   - 문제 목록(.problem-grid)이 툴바에 덮이거나 0px로 찌그러지지 않게 보장
+   - 선택 상자·툴바 여백을 자동 압축해 F11/축소 없이도 쾌적하게 표시
+   ============================================================ */
+.teacher-sidebar > * {
+  flex-shrink: 0;
+}
+.teacher-sidebar > .problem-list-section {
+  flex: 1 0 auto;
+}
+.teacher-sidebar .teaching-toolbar {
+  position: static !important;
+  flex-shrink: 0;
+}
+
+@media (max-height: 860px) {
+  .teacher-sidebar {
+    padding: 10px 12px 14px 12px;
+    gap: 8px;
+  }
+  .sidebar-pos-bar {
+    padding: 4px 8px;
+    margin-bottom: 0;
+  }
+  .sidebar-section {
+    gap: 4px;
+  }
+  .form-select {
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+  .section-title-row {
+    margin-bottom: 4px;
+  }
+  .problem-grid {
+    min-height: 114px;
+    max-height: 168px;
+    gap: 5px;
+  }
+  .prob-btn {
+    height: 31px;
+    font-size: 12.5px;
+  }
+  .sidebar-nav-controls {
+    margin-top: 6px;
+    padding-top: 6px;
+  }
+  .sidebar-section .question-bar {
+    margin-top: 6px;
+    padding: 8px 10px;
+  }
+  .sidebar-section .question-text {
+    font-size: 15.5px;
+    line-height: 1.45;
+  }
+  .teaching-toolbar {
+    padding: 7px 8px;
+    gap: 5px;
+    margin-top: 4px;
+  }
+  .teaching-toolbar .btn-trial {
+    padding: 7px 10px;
+    font-size: 13.5px;
+  }
+  .teaching-toolbar .tool-btn {
+    padding: 4px 3px;
+    font-size: 11.5px;
+  }
+}
