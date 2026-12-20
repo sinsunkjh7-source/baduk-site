@@ -227,7 +227,7 @@
         desc: '요임금의 바둑 기원, 이순신 장군, 이세돌 vs 알파고, 조훈현과 이창호, 귤중지락, 우주 바둑 등 재미있는 바둑 이야기를 만나요.',
         thumb: PUB + '/story/yo_king/thumb.png',
         cls: 'fun-card-sports', b1: 'badge-sports', b2: 'badge-benefit-sports',
-        badge: '⚫ 바둑이야기', tag: '애니메이션 · 종이극장'
+        badge: '⚫ 바둑이야기', tag: '동화 애니메이션'
       },
       {
         key: 'gosa',
@@ -260,10 +260,10 @@
         key: 'hanja',
         title: '바둑 한자',
         subtitle: '圍(에워쌀 위) · 手(손 수) · 道(길 도)',
-        desc: '바둑에 담긴 핵심 한자의 뜻과 원리를 바둑돌과 선의 교차점 키네틱 모션 그래픽으로 생생하게 익혀요.',
+        desc: '바둑에 담긴 핵심 한자의 뜻과 원리를 바둑돌과 선의 이야기로 생생하게 익혀요.',
         thumb: null, emoji: '圍',
         cls: 'fun-card-puzzle', b1: 'badge-puzzle', b2: 'badge-benefit-puzzle',
-        badge: '🀄 바둑 한자', tag: '키네틱 모션'
+        badge: '🀄 바둑 한자', tag: '한자 이야기'
       }
     ];
 

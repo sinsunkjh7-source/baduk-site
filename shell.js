@@ -13,10 +13,10 @@
  document.addEventListener('keydown',event=>{if(event.key==='Escape'){const active=document.querySelector('.dropdown-toggle[aria-expanded="true"]');closeMenu();if(active)active.focus();}});
  const managed=document.getElementById('management-screen');
  const storyMeta={
-  all:['Story','바둑 한자, 고사성어, 신비로운 바둑이야기와 인성 스토리를 종이 극장과 모션 그래픽으로 만나보세요!','#story'],
-  hanja:['바둑 한자','바둑에 담긴 핵심 한자의 뜻과 원리를 바둑돌과 선의 교차점 모션 그래픽으로 익혀요!','#hanja'],
-  gosa:['고사성어','우공이산 등 지혜가 담긴 고사성어를 다층 한지 종이 극장과 내레이션으로 만나보세요!','#idioms'],
-  badukstory:['바둑이야기','난가대국 등 신비로운 바둑 전설과 이야기를 다층 종이 극장으로 감상해 보세요!','#badukstory'],
+  all:['Story','바둑이야기, 고사성어, 격언과 인성 스토리를 따뜻한 동화 애니메이션으로 만나보세요!','#story'],
+  hanja:['바둑 한자','바둑에 담긴 핵심 한자의 뜻과 원리를 쉽고 재미있게 익혀요!','#hanja'],
+  gosa:['고사성어','우공이산, 새옹지마, 화룡점정 등 지혜가 담긴 고사성어를 따뜻한 동화 이야기로 만나보세요!','#idioms'],
+  badukstory:['바둑이야기','역사와 전설, 우주 바둑까지 신비로운 바둑 이야기를 애니메이션으로 감상해 보세요!','#badukstory'],
   proverb:['격언 한마디','바둑판 위의 지혜로운 짧은 가르침을 만나는 공간입니다.','#proverbs'],
   character:['인성 스토리','상대를 존중하고 배려하는 바둑 인성 이야기 공간입니다.','#character']
  };
