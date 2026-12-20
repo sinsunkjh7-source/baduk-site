@@ -770,7 +770,7 @@
     renderStage();
   }
 
-  document.getElementById('hjPrevBtn').addEventListener('click', function () {
+  function goPrev() {
     if (curItemIdx > 0) {
       curItemIdx--;
     } else if (curVolIdx > 0) {
@@ -778,9 +778,9 @@
       curItemIdx = VOLUMES[curVolIdx].items.length - 1;
     }
     renderAll();
-  });
+  }
 
-  document.getElementById('hjNextBtn').addEventListener('click', function () {
+  function goNext() {
     var vol = VOLUMES[curVolIdx];
     if (curItemIdx < vol.items.length - 1) {
       curItemIdx++;
@@ -789,6 +789,35 @@
       curItemIdx = 0;
     }
     renderAll();
+  }
+
+  document.getElementById('hjPrevBtn').addEventListener('click', goPrev);
+  document.getElementById('hjNextBtn').addEventListener('click', goNext);
+
+  var lectureBtn = document.getElementById('hjLectureBtn');
+  function setLectureMode(on) {
+    document.body.classList.toggle('lecture-mode', on);
+    if (lectureBtn) {
+      lectureBtn.classList.toggle('active', on);
+      lectureBtn.textContent = on ? '✕ 강의 모드 종료 (ESC)' : '📺 강의 모드 (큰 화면)';
+    }
+  }
+  if (lectureBtn) {
+    lectureBtn.addEventListener('click', function () {
+      setLectureMode(!document.body.classList.contains('lecture-mode'));
+    });
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+      e.preventDefault();
+      goPrev();
+    } else if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+      e.preventDefault();
+      goNext();
+    } else if (e.key === 'Escape' && document.body.classList.contains('lecture-mode')) {
+      setLectureMode(false);
+    }
   });
 
   renderAll();
