@@ -2,119 +2,65 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>모션 그래픽 바둑 한자 — JH 바둑스쿨 Story</title>
-  <meta name="description" content="살아 움직이는 글자와 바둑돌 모션 그래픽으로 배우는 바둑 한자 3선 (圍·手·道)">
-  <link rel="stylesheet" href="/unified-nav.css?v=20261103-nav-v11">
-  <link rel="stylesheet" href="style.css?v=20261113-v4">
-  <script src="/unified-nav.js?v=20261113-nav-v14" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>바둑 한자 학습관 — JH 바둑스쿨 Story</title>
+  <meta name="description" content="바둑 기본 한자, 화점·소목·행마·날일자, 핵심 용어, 위기십결(圍棋十訣), 기도오득(棋道五得)까지 62개 바둑 한자를 쉽고 재미있게 배워요.">
+  <link rel="stylesheet" href="/unified-nav.css?v=20261119-settings-sync-v1">
+  <link rel="stylesheet" href="style.css?v=20261220-hanja9">
+  <script src="/unified-nav.js?v=20261119-settings-sync-v1" defer></script>
 </head>
 <body data-bks-page="story-hanja">
-  <main class="mg-wrap">
-    <div class="mg-top-nav-row">
-      <a href="/#hanja" class="mg-back-link">← 바둑 한자 목록으로</a>
-      <a href="/#story" class="mg-back-link">📚 Story 전체 보기</a>
+  <main class="hj-wrap">
+    <div class="hj-top-nav">
+      <a href="/#hanja" class="hj-back-btn">← 바둑 한자 목록으로</a>
+      <a href="/#story" class="hj-back-btn sec">📚 Story 카테고리 전체</a>
+      <span class="hj-progress-pill" id="hjTotalProgress">학습 완료 0 / 62</span>
     </div>
-    <header class="mg-header">
-      <div class="mg-badge-row">
-        <span class="mg-badge">✨ 키네틱 모션 그래픽</span>
-        <span class="mg-pill" id="mgCountPill">1 / 3 한자</span>
-      </div>
-      <h1 class="mg-title">움직이는 바둑 한자</h1>
-      <p class="mg-subtitle">한자의 뜻이 바둑돌의 움직임과 글자 모션으로 한눈에 펼쳐집니다</p>
+
+    <header class="hj-header">
+      <div class="hj-vol-badge" id="hjVolBadge">제1권 · 바둑 기본 한자</div>
+      <h1 class="hj-title" id="hjVolTitle">바둑의 기본 한자</h1>
+      <p class="hj-subtitle" id="hjVolDesc">바둑을 처음 배울 때 꼭 알아두면 좋은 기본 한자 6글자를 만나요.</p>
     </header>
 
-    <!-- Selector Tabs -->
-    <div class="mg-tabs" role="tablist" aria-label="바둑 한자 선택">
-      <button type="button" class="mg-tab active" data-idx="0">圍 에워쌀 위</button>
-      <button type="button" class="mg-tab" data-idx="1">手 손 수</button>
-      <button type="button" class="mg-tab" data-idx="2">道 길 도</button>
-    </div>
+    <!-- 9 Volumes Switcher -->
+    <nav class="hj-vol-bar" id="hjVolBar" aria-label="바둑 한자 권 선택"></nav>
 
-    <!-- Motion Graphic Stage (Clean, High-Contrast Kinetic Typography + Baduk Visual) -->
-    <section class="mg-stage" id="mgStage" aria-live="polite">
-      <div class="mg-bg-grid" aria-hidden="true"></div>
+    <!-- Item Chips inside current Volume -->
+    <div class="hj-item-tabs" id="hjItemTabs" role="tablist" aria-label="한자 선택"></div>
 
-      <!-- Visual Canvas / SVG Graphic -->
-      <div class="mg-visual-side">
-        <div class="mg-kanji-hero" id="kanjiHero">圍</div>
-
-        <!-- Graphic 0: 圍 (Surrounding stones) -->
-        <div class="mg-graphic active" id="gfx0" aria-hidden="true">
-          <div class="gfx-board">
-            <svg viewBox="0 0 180 180" class="board-grid-svg">
-              <path d="M30,30 H150 M30,60 H150 M30,90 H150 M30,120 H150 M30,150 H150 M30,30 V150 M60,30 V150 M90,30 V150 M120,30 V150 M150,30 V150" stroke="rgba(68,40,10,0.55)" stroke-width="1.5" />
-              <circle cx="90" cy="90" r="2.8" fill="rgba(68,40,10,0.75)" />
-            </svg>
-            <span class="g-stone b s1"></span>
-            <span class="g-stone b s2"></span>
-            <span class="g-stone b s3"></span>
-            <span class="g-stone b s4"></span>
-            <span class="g-stone w center-s"></span>
-            <span class="g-ring"></span>
-          </div>
-        </div>
-
-        <!-- Graphic 1: 手 (Crucial single move ripple) -->
-        <div class="mg-graphic" id="gfx1" aria-hidden="true">
-          <div class="gfx-board">
-            <svg viewBox="0 0 180 180" class="board-grid-svg">
-              <path d="M30,30 H150 M30,60 H150 M30,90 H150 M30,120 H150 M30,150 H150 M30,30 V150 M60,30 V150 M90,30 V150 M120,30 V150 M150,30 V150" stroke="rgba(68,40,10,0.55)" stroke-width="1.5" />
-              <circle cx="90" cy="90" r="2.8" fill="rgba(68,40,10,0.75)" />
-            </svg>
-            <span class="g-crosshair"></span>
-            <span class="g-stone b drop-s"></span>
-            <span class="g-ripple r1"></span>
-            <span class="g-ripple r2"></span>
-          </div>
-        </div>
-
-        <!-- Graphic 2: 道 (Connected path of stones) -->
-        <div class="mg-graphic" id="gfx2" aria-hidden="true">
-          <div class="gfx-board">
-            <svg viewBox="0 0 180 180" class="board-grid-svg">
-              <path d="M30,30 H150 M30,60 H150 M30,90 H150 M30,120 H150 M30,150 H150 M30,30 V150 M60,30 V150 M90,30 V150 M120,30 V150 M150,30 V150" stroke="rgba(68,40,10,0.55)" stroke-width="1.5" />
-              <circle cx="90" cy="90" r="2.8" fill="rgba(68,40,10,0.75)" />
-            </svg>
-            <svg viewBox="0 0 180 180" class="path-svg">
-              <path class="path-line" d="M30,150 Q70,126 90,90 T150,30" fill="none" stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round" />
-            </svg>
-            <span class="g-stone b p1"></span>
-            <span class="g-stone w p2"></span>
-            <span class="g-stone b p3"></span>
-          </div>
-        </div>
+    <!-- Main Hanja Learning Stage -->
+    <section class="hj-stage" id="hjStage" aria-live="polite">
+      <div class="hj-hero-col">
+        <div class="hj-stamp" id="hjDoneStamp" hidden>✅ 완료</div>
+        <div class="hj-kanji-box" id="hjKanji">圍</div>
+        <div class="hj-reading" id="hjReading">에워쌀 위</div>
+        <div class="hj-sub-hanja" id="hjSubHanja"></div>
       </div>
 
-      <!-- Kinetic Typography Side -->
-      <div class="mg-typo-side" id="typoSide">
-        <div class="kt-line kt-1" id="kt1">돌로 집을 둘러싸고</div>
-        <div class="kt-line kt-2" id="kt2">상대의 길을 에워싸는 지혜</div>
-        <div class="kt-main" id="ktMain">圍 · 에워쌀 위</div>
-        <div class="kt-words" id="ktWords">
-          <span class="kw-chip">바둑 <b>위</b>(圍)</span>
-          <span class="kw-chip">포<b>위</b>(包圍)</span>
-          <span class="kw-chip"><b>위</b>기(圍棋)</span>
+      <div class="hj-info-col">
+        <div class="hj-counter" id="hjItemCounter">1 / 6</div>
+        <h2 class="hj-catch" id="hjCatch">돌로 집을 둘러싸고 상대의 길을 에워싸는 지혜</h2>
+        <p class="hj-desc" id="hjDesc"></p>
+
+        <div class="hj-words-label">🔍 함께 쓰이는 바둑·생활 어휘</div>
+        <div class="hj-words" id="hjWords"></div>
+
+        <div class="hj-nav-row">
+          <button type="button" class="hj-nav-btn" id="hjPrevBtn">◀ 이전 한자</button>
+          <button type="button" class="hj-nav-btn primary" id="hjNextBtn">다음 한자 ▶</button>
         </div>
       </div>
-
-      <button type="button" id="btnReplayMotion" class="mg-replay-btn" title="모션 다시 재생">🔄 모션 다시 보기</button>
     </section>
 
-    <!-- Explanation & Mini Check -->
-    <section class="mg-info-card">
-      <p class="mg-desc" id="mgDesc">
-        바둑의 한자 이름 ‘위기(圍棋)’의 첫 글자인 <b>圍(에워쌀 위)</b>는 사방을 빙 둘러싼다는 뜻을 가지고 있어요. 내 돌을 연결해 집을 에워싸고, 상대 돌의 숨구멍을 에워싸는 바둑의 핵심 원리가 그대로 담겨 있습니다.
-      </p>
-
-      <div class="mg-quiz-box">
-        <p class="mg-quiz-q" id="mgQuizQ">💡 <b>확인 퀴즈:</b> 바둑을 뜻하는 한자어 ‘위기(圍棋)’에서 ‘圍’의 뜻은 무엇일까요?</p>
-        <div class="mg-quiz-opts" id="mgQuizOpts"></div>
-        <p class="mg-quiz-res" id="mgQuizRes" hidden></p>
-      </div>
+    <!-- Interactive Quiz Card -->
+    <section class="hj-quiz-card">
+      <h3 class="hj-quiz-q" id="hjQuizQ"></h3>
+      <div class="hj-quiz-opts" id="hjQuizOpts"></div>
+      <div class="hj-quiz-res" id="hjQuizRes" hidden></div>
     </section>
   </main>
 
-  <script src="app.js?v=20261113-v4"></script>
+  <script src="app.js?v=20261220-hanja9"></script>
 </body>
 </html>

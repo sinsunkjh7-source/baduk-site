@@ -56,6 +56,23 @@
         background: rgba(15, 23, 42, 0.85); color: #ffd666;
         padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800;
       }
+      .r2-hanja-hero {
+        width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; margin-bottom: 10px;
+        background: linear-gradient(135deg, #fff8e7 0%, #fef3c7 55%, #fde68a 100%);
+        border: 1px solid rgba(217, 119, 6, 0.22);
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 4px; position: relative; overflow: hidden;
+      }
+      .r2-hanja-hero-char {
+        font-size: 46px; font-weight: 900; color: #78350f; line-height: 1.05;
+        font-family: 'Batang', 'Gungsuh', 'Nanum Myeongjo', serif;
+        letter-spacing: 0.04em;
+      }
+      .r2-hanja-hero-char.sm { font-size: 34px; }
+      .r2-hanja-hero-sub {
+        font-size: 12px; font-weight: 800; color: #b45309;
+        background: rgba(255, 255, 255, 0.78); padding: 2px 10px; border-radius: 999px;
+      }
       .bks-r2-modal {
         position: fixed; inset: 0; z-index: 99999;
         background: rgba(10, 14, 24, 0.88); backdrop-filter: blur(4px);
@@ -151,12 +168,98 @@
     grid.dataset.r2Loaded = '1';
     injectStyles();
 
-    // Remove placeholder "준비 중" cards
+    // Remove placeholder "준비 중" cards & old single hanja card (replaced by 9-volume hanja curriculum)
     grid.querySelectorAll('article[aria-disabled="true"]').forEach(el => el.remove());
+    grid.querySelectorAll('a[href*="story/hanja"]').forEach(el => el.remove());
 
-    // Mark existing item cards (hanja, gosa, nanga, gaero) as item cards
+    // Mark existing item cards (gosa, nanga, gaero) as item cards
     grid.querySelectorAll('.story-menu-card').forEach(el => {
       el.dataset.r2Role = 'item';
+    });
+
+    // 0. Build 9-volume Baduk Hanja curriculum cards inside 'hanja' category
+    const HANJA_VOLS = [
+      {
+        vol: 1, hero: '圍棋', tag: '제1권 · 기본 6자',
+        title: '1권 · 바둑의 기본 한자',
+        sub: '圍(위)·棋(기)·黑(흑)·白(백)·石(석)·盤(반)',
+        desc: '바둑을 처음 배울 때 꼭 알아두면 좋은 핵심 기본 한자 6글자를 뜻과 퀴즈로 배워요.'
+      },
+      {
+        vol: 2, hero: '花點', tag: '제2권 · 착점 9어',
+        title: '2권 · 바둑판의 자리와 착점',
+        sub: '천원·화점·소목·고목·외목·삼삼·귀·변·중앙',
+        desc: '화점(花點), 소목(小目), 고목(高目), 외목(外目), 삼삼(三三) 등 바둑판 명당 자리를 한자로 익혀요.'
+      },
+      {
+        vol: 3, hero: '行馬', tag: '제3권 · 행마 8어',
+        title: '3권 · 행마와 돌의 모양 한자',
+        sub: '행마·날일자(日字)·눈목자(目字)·밭전자(田字)·호구·마늘모·대마',
+        desc: '날일자, 눈목자, 밭전자, 한칸뜀, 호구, 마늘모까지 돌이 움직이는 아름다운 모양을 한자로 배워요.'
+      },
+      {
+        vol: 4, hero: '布石', tag: '제4권 · 용어 ① (6어)',
+        title: '4권 · 바둑 핵심 용어 ①',
+        sub: '활로(活路)·사활(死活)·단수(單數)·선(線)·포석(布石)·정석(定石)',
+        desc: '수업 시간에 매일 듣는 바둑 필수 용어들의 한자 뜻을 알기 쉽게 풀어 드려요.'
+      },
+      {
+        vol: 5, hero: '妙手', tag: '제5권 · 용어 ② (6어)',
+        title: '5권 · 바둑 핵심 용어 ②',
+        sub: '묘수(妙手)·악수(惡手)·자충수(自充手)·사석(捨石)·복기(復棋)·기보(棋譜)',
+        desc: '바둑뿐 아니라 일상 뉴스와 책에서도 자주 쓰이는 바둑 유래 한자어를 익혀요.'
+      },
+      {
+        vol: 6, hero: '手談', tag: '제6권 · 대국 6어',
+        title: '6권 · 대국과 승부의 한자',
+        sub: '대국(對局)·국면(局面)·수담(手談)·패(劫)·승패(勝敗)·종국(終局)',
+        desc: '마주 앉아 돌로 대화를 나누는 대국의 흐름과 승부에 담긴 한자를 배워요.'
+      },
+      {
+        vol: 7, hero: '圍棋十訣', sm: true, tag: '제7권 · 10대 비결',
+        title: '7권 · 위기십결 (圍棋十訣)',
+        sub: '부득탐승·입계의완·공피고아·기자쟁선·사소취대 등 10결 완독',
+        desc: '옛 바둑 성현들이 남긴 바둑 10대 황금 비결을 한자 풀이와 퀴즈로 모두 익혀요.'
+      },
+      {
+        vol: 8, hero: '棋道五得', sm: true, tag: '제8권 · 5가지 보물',
+        title: '8권 · 기도오득 (棋道五得)',
+        sub: '득호우(得好友)·득인화(得人和)·득교훈·득심오·득천수',
+        desc: '좋은 친구, 화목, 교훈, 마음의 깨달음, 건강까지 바둑으로 얻는 5가지 보물을 배워요.'
+      },
+      {
+        vol: 9, hero: '棋道', tag: '제9권 · 인성 6자',
+        title: '9권 · 바둑의 마음과 예절',
+        sub: '도(道)·례(禮)·정(靜)·사(思)·인(忍)·신(信)',
+        desc: '예의로 시작해 예의로 끝나는 바둑의 바른 마음가짐과 품격을 한자로 다져요.'
+      }
+    ];
+
+    HANJA_VOLS.forEach(hv => {
+      const card = document.createElement('a');
+      card.href = 'story/hanja/index.html?vol=' + hv.vol;
+      card.className = 'learn-card fun-menu-card story-menu-card r2-story-card fun-card-puzzle';
+      card.dataset.category = 'hanja';
+      card.dataset.r2Role = 'item';
+      card.innerHTML = `
+        <div class="r2-hanja-hero">
+          <div class="r2-hanja-hero-char${hv.sm ? ' sm' : ''}">${hv.hero}</div>
+          <span class="r2-hanja-hero-sub">${hv.tag}</span>
+        </div>
+        <div class="card-badge-row">
+          <span class="badge-hot badge-puzzle">🀄 바둑 한자</span>
+          <span class="badge-tech badge-benefit-puzzle">한자 학습 · 퀴즈</span>
+        </div>
+        <div class="card-icon-title">
+          <div>
+            <h2 class="card-title">${hv.title}</h2>
+            <p class="card-subtitle">${hv.sub}</p>
+          </div>
+        </div>
+        <p class="card-desc">${hv.desc}</p>
+        <div class="card-btn-action"><span>${hv.vol}권 학습하기 ➔</span></div>
+      `;
+      grid.appendChild(card);
     });
 
     const catStyle = {
@@ -260,11 +363,11 @@
       {
         key: 'hanja',
         title: '바둑 한자',
-        subtitle: '圍·手·道, 포석(布石)·자충수(自充手)·수담(手談)',
-        desc: '바둑에 담긴 핵심 한자와 생활 속에서 자주 쓰는 바둑 유래 한자 어휘를 쉽고 재미있게 익혀요.',
+        subtitle: '착점·행마·핵심 용어 · 위기십결(圍棋十訣) · 기도오득(棋道五得)',
+        desc: '화점·소목·행마·날일자 등 바둑 필수 용어부터 위기십결, 기도오득까지 총 9권 62개 바둑 한자를 퀴즈와 함께 배워요.',
         thumb: PUB + '/story/baduk_words/thumb.png',
         cls: 'fun-card-puzzle', b1: 'badge-puzzle', b2: 'badge-benefit-puzzle',
-        badge: '🀄 바둑 한자', tag: '한자 · 어휘 이야기'
+        badge: '🀄 바둑 한자', tag: '9권 한자 · 어휘'
       }
     ];
 
