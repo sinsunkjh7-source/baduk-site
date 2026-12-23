@@ -1,6 +1,7 @@
 (function () {
   'use strict';
 
+  var VER = '4';
   var GRID = 9;
   var tCanvas = document.getElementById('teacherCanvas');
   var tCtx = tCanvas.getContext('2d');
@@ -23,22 +24,41 @@
   var btnVoice = document.getElementById('btnVoice');
   var sceneTabs = document.getElementById('sceneTabs');
 
-  // Preload 7 real 3D studio frames (zero artificial drawn mouth!)
-  var FRAMES = {};
-  [
-    'base', 'talk_mid', 'talk_wide',
-    'blink', 'blink_mid', 'blink_wide',
-    'praise'
-  ].forEach(function (k) {
+  // 4 pixel-locked 3D classroom poses + 3 feathered real-3D face patches
+  var POSES = {};
+  ['greet', 'point', 'keypoint', 'praise'].forEach(function (k) {
     var im = new Image();
-    im.src = 'images/studio_' + k + '.jpg';
-    FRAMES[k] = im;
+    im.src = 'images/pose_' + k + '.jpg?v=' + VER;
+    POSES[k] = im;
   });
+
+  var PATCHES = {};
+  ['mouth_mid', 'mouth_wide', 'eyes_blink'].forEach(function (k) {
+    var im = new Image();
+    im.src = 'images/patch_' + k + '.png?v=' + VER;
+    PATCHES[k] = im;
+  });
+
+  var FACE_RECT = {
+    mouth: { x: 364, y: 186, w: 162, h: 110 },
+    eyes:  { x: 362, y: 113, w: 157, h: 100 },
+  };
+
+  // Precomputed 30fps MP3 amplitude envelopes for 100%-reliable lip-sync on every syllable
+  var envData = null;
+  fetch('audio/envelopes.json?v=' + VER)
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) { if (d && d.clips) envData = d; })
+    .catch(function () {});
 
   var SCENES = [
     {
       label: '1. 인사',
-      pose: 'explain',
+      pose: 'greet',
+      poseCues: [
+        { atSec: 0, pose: 'greet' },
+        { atSec: 3.3, pose: 'point' },
+      ],
       pill: '오늘의 주제 · 양단수',
       conceptLabel: '핵심 원리',
       conceptTitle: '한 수로 두 곳을 단수 = 양단수',
@@ -56,7 +76,7 @@
     },
     {
       label: '2. 활로 확인',
-      pose: 'explain',
+      pose: 'point',
       pill: '백돌 활로 각 2곳 · 공통 급소',
       conceptLabel: '관찰 포인트',
       conceptTitle: '활로가 겹치는 가운데 급소 찾기',
@@ -78,7 +98,11 @@
     },
     {
       label: '3. 양단수 공격!',
-      pose: 'explain',
+      pose: 'point',
+      poseCues: [
+        { atSec: 0, pose: 'point' },
+        { atSec: 6.2, pose: 'keypoint' },
+      ],
       pill: '남은 활로 1곳 × 2 · 양단수!',
       conceptLabel: '핵심 원리',
       conceptTitle: '한 수로 두 곳 동시 단수!',
@@ -104,7 +128,7 @@
     },
     {
       label: '4. 백의 선택과 따내기',
-      pose: 'explain',
+      pose: 'point',
       pill: '한쪽 도망 → 반대쪽 따냄!',
       conceptLabel: '양단수의 위력',
       conceptTitle: '두 돌을 모두 살릴 수는 없어요',
@@ -128,7 +152,7 @@
     },
     {
       label: '5. 핵심 정리',
-      pose: 'praise',
+      pose: 'keypoint',
       pill: '핵심 정리 · 양단수 완성',
       conceptLabel: '오늘 배운 공식',
       conceptTitle: '공유 활로 급소 = 양단수',
@@ -153,7 +177,7 @@
     },
     {
       label: '6. 실전 퀴즈',
-      pose: 'explain',
+      pose: 'point',
       pill: '실전 확인 · 직접 눌러 보기',
       conceptLabel: '미니 퀴즈',
       conceptTitle: '어디에 두면 양단수가 될까요?',
@@ -172,7 +196,7 @@
     },
   ];
 
-  // Audio player + Web Audio analyser for real 3D frame lip-sync
+  // Audio player + optional Web Audio analyser fallback
   var audioEl = new Audio();
   audioEl.crossOrigin = 'anonymous';
   var audioCtx = null;
@@ -245,20 +269,29 @@
     playing: false,
     voiceOn: true,
     isSpeaking: false,
+    currentAudioKey: '',
     timerId: null,
     quizSolved: false,
     wrongMark: null,
     sceneStartMs: performance.now(),
-    poseKey: 'explain',
-    praiseAlpha: 0,
+    poseKey: 'greet',
+    prevPoseKey: 'greet',
+    poseBlend: 1,
     camX: 4,
     camY: 4,
     camZoom: 1,
     mouthLevel: 0,
-    nextBlinkMs: performance.now() + 2800,
+    nextBlinkMs: performance.now() + 2600,
     blinkStartMs: -1,
     particles: [],
   };
+
+  function setPose(nextPose) {
+    if (!POSES[nextPose] || nextPose === state.poseKey) return;
+    state.prevPoseKey = state.poseKey;
+    state.poseKey = nextPose;
+    state.poseBlend = 0;
+  }
 
   function spawnBurst(gx, gy) {
     state.particles = [];
@@ -282,7 +315,9 @@
     clearTimeout(state.timerId);
     audioEl.pause();
     audioEl.onended = null;
+    audioEl.onerror = null;
     state.isSpeaking = false;
+    state.currentAudioKey = '';
     speakBadge.hidden = true;
   }
 
@@ -293,17 +328,20 @@
     }
     ensureAudioGraph();
     audioEl.pause();
-    audioEl.src = url;
+    audioEl.src = url + '?v=' + VER;
     audioEl.currentTime = 0;
+    state.currentAudioKey = url;
     state.isSpeaking = true;
     speakBadge.hidden = false;
     audioEl.onended = function () {
       state.isSpeaking = false;
+      state.currentAudioKey = '';
       speakBadge.hidden = true;
       if (onDone) onDone(true);
     };
     audioEl.onerror = function () {
       state.isSpeaking = false;
+      state.currentAudioKey = '';
       speakBadge.hidden = true;
       if (onDone) onDone(false);
     };
@@ -311,6 +349,7 @@
     if (pr && pr.catch) {
       pr.catch(function () {
         state.isSpeaking = false;
+        state.currentAudioKey = '';
         speakBadge.hidden = true;
         if (onDone) onDone(false);
       });
@@ -339,7 +378,7 @@
     state.sceneStartMs = performance.now();
 
     var sc = SCENES[state.idx];
-    state.poseKey = sc.pose;
+    setPose(sc.pose);
     boardPill.textContent = sc.pill;
     conceptLabel.textContent = sc.conceptLabel;
     conceptTitle.textContent = sc.conceptTitle;
@@ -393,64 +432,112 @@
     }
   }
 
-  // Real 3D sprite-based lip-sync + natural eye blink (ZERO artificial 2D overlay!)
+  function sampleSpeechLevel(now) {
+    if (!state.isSpeaking) return 0;
+
+    // 1. Primary: precomputed 30fps MP3 waveform envelope synced to audioEl.currentTime
+    if (envData && state.currentAudioKey && envData.clips[state.currentAudioKey] && !audioEl.paused && !audioEl.ended) {
+      var arr = envData.clips[state.currentAudioKey];
+      var fpos = audioEl.currentTime * (envData.fps || 30);
+      var i0 = Math.floor(fpos);
+      if (i0 >= 0 && i0 < arr.length) {
+        var i1 = Math.min(arr.length - 1, i0 + 1);
+        var frac = fpos - i0;
+        return arr[i0] * (1 - frac) + arr[i1] * frac;
+      }
+    }
+
+    // 2. Fallback: real-time Web Audio RMS
+    if (analyser && freqBuf && !audioEl.paused && !audioEl.ended) {
+      analyser.getByteTimeDomainData(freqBuf);
+      var sum = 0;
+      for (var i = 0; i < freqBuf.length; i++) {
+        var v = (freqBuf[i] - 128) / 128;
+        sum += v * v;
+      }
+      var rms = Math.sqrt(sum / freqBuf.length);
+      return Math.min(1, Math.max(0, (rms - 0.006) * 11.5));
+    }
+
+    // 3. Fallback when voice is off (simulated speech cadence)
+    var s1 = Math.sin(now * 0.019) * 0.5 + 0.5;
+    var s2 = Math.sin(now * 0.011 + 1.3) * 0.5 + 0.5;
+    return s1 * s2 * 0.92;
+  }
+
+  // Pixel-locked 4-pose crossfade + continuous real-3D lip-sync & blinking on ALL poses
   function renderTeacher(now) {
     tCtx.clearRect(0, 0, TW, TH);
 
-    // 1. Live audio level (0..1)
-    var targetLevel = 0;
-    if (state.isSpeaking) {
-      if (analyser && freqBuf && !audioEl.paused) {
-        analyser.getByteTimeDomainData(freqBuf);
-        var sum = 0;
-        for (var i = 0; i < freqBuf.length; i++) {
-          var v = (freqBuf[i] - 128) / 128;
-          sum += v * v;
+    // 1. Timed mid-scene pose cues (e.g., wave hello -> point at Go board)
+    var sc = SCENES[state.idx];
+    if (sc && sc.poseCues && !state.quizSolved && state.isSpeaking) {
+      var tSec = (!audioEl.paused && state.currentAudioKey)
+        ? audioEl.currentTime
+        : (now - state.sceneStartMs) / 1000;
+      var desiredPose = sc.pose;
+      for (var ci = 0; ci < sc.poseCues.length; ci++) {
+        if (tSec >= sc.poseCues[ci].atSec) {
+          desiredPose = sc.poseCues[ci].pose;
         }
-        var rms = Math.sqrt(sum / freqBuf.length);
-        targetLevel = Math.min(1, Math.max(0, (rms - 0.012) * 8.5));
-      } else {
-        targetLevel = Math.max(0, Math.sin(now * 0.017) * 0.5 + 0.45);
       }
+      setPose(desiredPose);
     }
-    state.mouthLevel += (targetLevel - state.mouthLevel) * 0.42;
 
-    // 2. Periodic blink timing (every 2.8s ~ 5.0s, 140ms)
+    // 2. Smooth hand-pose crossfade (face & background stay 100% locked!)
+    if (state.poseBlend < 1) {
+      state.poseBlend = Math.min(1, state.poseBlend + 0.09);
+    }
+
+    var prevImg = POSES[state.prevPoseKey] || POSES.point;
+    var currImg = POSES[state.poseKey] || POSES.point;
+
+    if (state.poseBlend < 0.99 && prevImg && prevImg.complete) {
+      tCtx.globalAlpha = 1;
+      tCtx.drawImage(prevImg, 0, 0, TW, TH);
+    }
+    if (currImg && currImg.complete) {
+      tCtx.globalAlpha = state.poseBlend < 0.99 ? state.poseBlend : 1;
+      tCtx.drawImage(currImg, 0, 0, TW, TH);
+    }
+    tCtx.globalAlpha = 1;
+
+    // 3. Continuous 3D lip-sync overlay on TOP of whichever pose is active!
+    var targetLevel = sampleSpeechLevel(now);
+    var ease = targetLevel > state.mouthLevel ? 0.52 : 0.36;
+    state.mouthLevel += (targetLevel - state.mouthLevel) * ease;
+    if (state.mouthLevel < 0.01) state.mouthLevel = 0;
+
+    var mr = FACE_RECT.mouth;
+    if (state.mouthLevel > 0.06 && PATCHES.mouth_mid && PATCHES.mouth_mid.complete) {
+      var midAlpha = Math.min(1, (state.mouthLevel - 0.06) / 0.34);
+      tCtx.globalAlpha = midAlpha;
+      tCtx.drawImage(PATCHES.mouth_mid, mr.x, mr.y, mr.w, mr.h);
+    }
+    if (state.mouthLevel > 0.44 && PATCHES.mouth_wide && PATCHES.mouth_wide.complete) {
+      var wideAlpha = Math.min(1, (state.mouthLevel - 0.44) / 0.42);
+      tCtx.globalAlpha = wideAlpha;
+      tCtx.drawImage(PATCHES.mouth_wide, mr.x, mr.y, mr.w, mr.h);
+    }
+    tCtx.globalAlpha = 1;
+
+    // 4. Natural periodic eye blink overlay on TOP of ALL poses
     if (now >= state.nextBlinkMs && state.blinkStartMs < 0) {
       state.blinkStartMs = now;
     }
-    var isBlinking = false;
     if (state.blinkStartMs >= 0) {
-      if (now - state.blinkStartMs >= 145) {
+      var dt = now - state.blinkStartMs;
+      var BLINK_DUR = 165;
+      if (dt >= BLINK_DUR) {
         state.blinkStartMs = -1;
-        state.nextBlinkMs = now + 2800 + Math.random() * 2400;
-      } else {
-        isBlinking = true;
+        state.nextBlinkMs = now + 2600 + Math.random() * 2600;
+      } else if (PATCHES.eyes_blink && PATCHES.eyes_blink.complete) {
+        var blinkAlpha = Math.sin((dt / BLINK_DUR) * Math.PI);
+        var er = FACE_RECT.eyes;
+        tCtx.globalAlpha = Math.min(1, blinkAlpha * 1.25);
+        tCtx.drawImage(PATCHES.eyes_blink, er.x, er.y, er.w, er.h);
+        tCtx.globalAlpha = 1;
       }
-    }
-
-    // 3. Pick exact natural 3D frame
-    var explainKey;
-    if (state.mouthLevel > 0.48) {
-      explainKey = isBlinking ? 'blink_wide' : 'talk_wide';
-    } else if (state.mouthLevel > 0.14) {
-      explainKey = isBlinking ? 'blink_mid' : 'talk_mid';
-    } else {
-      explainKey = isBlinking ? 'blink' : 'base';
-    }
-
-    var targetPraise = state.poseKey === 'praise' ? 1 : 0;
-    state.praiseAlpha += (targetPraise - state.praiseAlpha) * 0.14;
-
-    var baseImg = FRAMES[explainKey] || FRAMES.base;
-    if (baseImg && baseImg.complete) {
-      tCtx.globalAlpha = 1;
-      tCtx.drawImage(baseImg, 0, 0, TW, TH);
-    }
-    if (state.praiseAlpha > 0.01 && FRAMES.praise && FRAMES.praise.complete) {
-      tCtx.globalAlpha = state.praiseAlpha;
-      tCtx.drawImage(FRAMES.praise, 0, 0, TW, TH);
-      tCtx.globalAlpha = 1;
     }
   }
 
@@ -716,7 +803,7 @@
       state.quizSolved = true;
       state.wrongMark = null;
       state.sceneStartMs = performance.now();
-      state.poseKey = 'praise';
+      setPose('praise');
       boardPill.textContent = '정답! 완벽한 양단수!';
       conceptLabel.textContent = '참 잘했어요!';
       conceptTitle.textContent = '양단수 마스터 완료 🎉';
