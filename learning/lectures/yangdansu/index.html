@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3단계 1단원 양단수 — JH 바둑스쿨 모션 그래픽 강의</title>
+  <link rel="stylesheet" href="/unified-nav.css?v=20261119-settings-sync-v1">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="/unified-nav.js?v=20261205-learning-v5" defer></script>
+</head>
+<body data-bks-page="learning">
+  <main class="lec-shell">
+    <div class="lec-header">
+      <div class="lec-title-group">
+        <span class="lec-badge">🎬 모션 그래픽 강의</span>
+        <h1>3단계 1단원 · 양단수 (두 곳을 동시에 단수!)</h1>
+      </div>
+      <a class="lec-back" href="/learning/?course=30">← 바둑학습으로</a>
+    </div>
+
+    <!-- 16:9 강의 플레이어 무대 -->
+    <section class="lec-stage" id="lecStage">
+      <div class="stage-grid">
+        <!-- 왼쪽: 60fps 실시간 눈깜빡임·립싱크·손동작 선생님 캔버스 -->
+        <div class="teacher-pane">
+          <div class="teacher-frame" id="teacherFrame">
+            <canvas id="teacherCanvas" width="960" height="540"></canvas>
+            <div class="speak-badge" id="speakBadge" hidden>
+              <span class="wave"></span><span class="wave"></span><span class="wave"></span>
+              <span>선생님 설명 중</span>
+            </div>
+          </div>
+          <div class="step-pill" id="stepPill">장면 1 / 6 · 인사</div>
+        </div>
+
+        <!-- 오른쪽: 60fps 카메라 줌·착점 탄성·화살표·파티클 바둑판 -->
+        <div class="board-pane">
+          <div class="board-frame">
+            <canvas id="lecBoard" width="760" height="760"></canvas>
+            <div class="quiz-banner" id="quizBanner" hidden>
+              🎯 바둑판에서 <strong>양단수 자리</strong>를 직접 클릭해 보세요!
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 하단 자막 바 -->
+      <div class="subtitle-bar">
+        <p id="subtitleText">▶ 강의 재생을 눌러 성우 음성과 함께 모션 강의를 시작해 보세요!</p>
+      </div>
+    </section>
+
+    <!-- 플레이어 컨트롤 & 장면 타임라인 -->
+    <section class="lec-controls">
+      <div class="ctrl-left">
+        <button type="button" class="ctrl-btn primary" id="btnPlay">▶ 강의 재생</button>
+        <button type="button" class="ctrl-btn" id="btnPrev">⏮ 이전</button>
+        <button type="button" class="ctrl-btn" id="btnNext">⏭ 다음</button>
+        <button type="button" class="ctrl-btn" id="btnVoice">🔊 성우 음성 ON</button>
+      </div>
+      <div class="scene-tabs" id="sceneTabs"></div>
+    </section>
+  </main>
+
+  <script src="lecture.js?v=2"></script>
+</body>
+</html>
