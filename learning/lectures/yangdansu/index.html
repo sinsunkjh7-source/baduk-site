@@ -3,54 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>3단계 1단원 양단수 — JH 바둑스쿨 모션 그래픽 강의</title>
+  <title>3단계 1단원 양단수 — JH 바둑스쿨 모션 강의</title>
   <link rel="stylesheet" href="/unified-nav.css?v=20261119-settings-sync-v1">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script src="/unified-nav.js?v=20261205-learning-v5" defer></script>
 </head>
 <body data-bks-page="learning">
   <main class="lec-shell">
-    <div class="lec-header">
-      <div class="lec-title-group">
-        <span class="lec-badge">🎬 모션 그래픽 강의</span>
-        <h1>3단계 1단원 · 양단수 (두 곳을 동시에 단수!)</h1>
-      </div>
+    <div class="lec-top-row">
       <a class="lec-back" href="/learning/?course=30">← 바둑학습으로</a>
+      <span class="lec-hint">🔊 소리를 켜고 <strong>강의 재생</strong>을 눌러 보세요</span>
     </div>
 
-    <!-- 16:9 강의 플레이어 무대 -->
-    <section class="lec-stage" id="lecStage">
-      <div class="stage-grid">
-        <!-- 왼쪽: 60fps 실시간 눈깜빡임·립싱크·손동작 선생님 캔버스 -->
-        <div class="teacher-pane">
-          <div class="teacher-frame" id="teacherFrame">
-            <canvas id="teacherCanvas" width="960" height="540"></canvas>
-            <div class="speak-badge" id="speakBadge" hidden>
-              <span class="wave"></span><span class="wave"></span><span class="wave"></span>
-              <span>선생님 설명 중</span>
-            </div>
+    <!-- 레퍼런스 가로형 16:9 강의 프레임 -->
+    <section class="lec-frame" id="lecFrame">
+      <!-- 상단 슬림 초록 헤더 바 -->
+      <header class="frame-topbar">
+        <span class="brand-name">JH 바둑스쿨</span>
+        <span class="unit-name">3단계 · 1단원 양단수</span>
+      </header>
+
+      <!-- 좌: 바둑판 / 우: 핵심 원리 카드 + 깔끔한 강의장 3D 강사 -->
+      <div class="frame-body">
+        <div class="left-board-col">
+          <div class="board-wrap">
+            <canvas id="lecBoard" width="760" height="760"></canvas>
+            <div class="board-pill" id="boardPill">활로 확인 · 양단수 준비</div>
+            <div class="quiz-pill" id="quizBanner" hidden>🎯 양단수 자리를 직접 눌러 보세요!</div>
           </div>
-          <div class="step-pill" id="stepPill">장면 1 / 6 · 인사</div>
         </div>
 
-        <!-- 오른쪽: 60fps 카메라 줌·착점 탄성·화살표·파티클 바둑판 -->
-        <div class="board-pane">
-          <div class="board-frame">
-            <canvas id="lecBoard" width="760" height="760"></canvas>
-            <div class="quiz-banner" id="quizBanner" hidden>
-              🎯 바둑판에서 <strong>양단수 자리</strong>를 직접 클릭해 보세요!
+        <div class="right-teacher-col">
+          <div class="concept-card" id="conceptCard">
+            <span class="concept-label" id="conceptLabel">핵심 원리</span>
+            <h2 class="concept-title" id="conceptTitle">한 수로 두 곳을 단수 = 양단수</h2>
+          </div>
+
+          <div class="teacher-stage">
+            <canvas id="teacherCanvas" width="880" height="660"></canvas>
+            <div class="speak-pill" id="speakBadge" hidden>
+              <span class="w"></span><span class="w"></span><span class="w"></span>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- 하단 자막 바 -->
-      <div class="subtitle-bar">
-        <p id="subtitleText">▶ 강의 재생을 눌러 성우 음성과 함께 모션 강의를 시작해 보세요!</p>
+      <!-- 하단 자막 오버레이 -->
+      <div class="subtitle-strip">
+        <p id="subtitleText">▶ 강의 재생 버튼을 눌러 성우 음성과 함께 양단수 강의를 시작해 보세요!</p>
       </div>
     </section>
 
-    <!-- 플레이어 컨트롤 & 장면 타임라인 -->
+    <!-- 플레이어 컨트롤 바 -->
     <section class="lec-controls">
       <div class="ctrl-left">
         <button type="button" class="ctrl-btn primary" id="btnPlay">▶ 강의 재생</button>
@@ -62,6 +66,6 @@
     </section>
   </main>
 
-  <script src="lecture.js?v=2"></script>
+  <script src="lecture.js?v=3"></script>
 </body>
 </html>

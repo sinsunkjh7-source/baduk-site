@@ -13,33 +13,35 @@
   var PAD = 58;
   var CELL = (BSIZE - PAD * 2) / (GRID - 1);
 
+  var boardPill = document.getElementById('boardPill');
+  var conceptLabel = document.getElementById('conceptLabel');
+  var conceptTitle = document.getElementById('conceptTitle');
   var speakBadge = document.getElementById('speakBadge');
-  var stepPill = document.getElementById('stepPill');
   var subtitleText = document.getElementById('subtitleText');
   var quizBanner = document.getElementById('quizBanner');
   var btnPlay = document.getElementById('btnPlay');
   var btnVoice = document.getElementById('btnVoice');
   var sceneTabs = document.getElementById('sceneTabs');
 
-  // Preload teacher pose images
-  var poseImgs = {};
-  ['explain', 'praise'].forEach(function (k) {
+  // Preload 7 real 3D studio frames (zero artificial drawn mouth!)
+  var FRAMES = {};
+  [
+    'base', 'talk_mid', 'talk_wide',
+    'blink', 'blink_mid', 'blink_wide',
+    'praise'
+  ].forEach(function (k) {
     var im = new Image();
-    im.src = 'images/teacher_' + k + '.jpg';
-    poseImgs[k] = im;
+    im.src = 'images/studio_' + k + '.jpg';
+    FRAMES[k] = im;
   });
-
-  // Exact face landmark coordinates (fraction of 16:9 image) measured on teacher_explain.jpg
-  var FACE = {
-    leftEye:  { x: 0.353, y: 0.260, rx: 0.022, ry: 0.024 },
-    rightEye: { x: 0.413, y: 0.256, rx: 0.022, ry: 0.024 },
-    mouth:    { x: 0.384, y: 0.341, rx: 0.021, ry: 0.017 },
-  };
 
   var SCENES = [
     {
       label: '1. 인사',
       pose: 'explain',
+      pill: '오늘의 주제 · 양단수',
+      conceptLabel: '핵심 원리',
+      conceptTitle: '한 수로 두 곳을 단수 = 양단수',
       audio: 'audio/scene_01.mp3',
       text: '안녕하세요! JH 바둑스쿨 선생님이에요. 오늘은 한 수로 두 곳을 동시에 공격하는 멋진 기술, <strong>양단수</strong>를 배워볼 거예요!',
       cam: { x: 4, y: 4, zoom: 1.0 },
@@ -55,9 +57,12 @@
     {
       label: '2. 활로 확인',
       pose: 'explain',
+      pill: '백돌 활로 각 2곳 · 공통 급소',
+      conceptLabel: '관찰 포인트',
+      conceptTitle: '활로가 겹치는 가운데 급소 찾기',
       audio: 'audio/scene_02.mp3',
       text: '바둑판을 가까이 볼까요? 왼쪽 백돌과 오른쪽 백돌 모두 <strong>활로가 딱 두 개씩</strong> 남아 있고, 가운데 자리가 서로 겹쳐 있어요!',
-      cam: { x: 4, y: 3.2, zoom: 1.32 },
+      cam: { x: 4, y: 3.2, zoom: 1.30 },
       stones: [
         { x: 3, y: 3, c: 'W' }, { x: 5, y: 3, c: 'W' },
         { x: 2, y: 3, c: 'B' }, { x: 3, y: 2, c: 'B' },
@@ -74,9 +79,12 @@
     {
       label: '3. 양단수 공격!',
       pose: 'explain',
+      pill: '남은 활로 1곳 × 2 · 양단수!',
+      conceptLabel: '핵심 원리',
+      conceptTitle: '한 수로 두 곳 동시 단수!',
       audio: 'audio/scene_03.mp3',
       text: '이때 흑이 가운데 별표 자리에 딱 두면, <strong>왼쪽 백돌도 단수, 오른쪽 백돌도 단수!</strong> 이게 바로 양단수예요!',
-      cam: { x: 4, y: 3.2, zoom: 1.35 },
+      cam: { x: 4, y: 3.2, zoom: 1.34 },
       stones: [
         { x: 3, y: 3, c: 'W' }, { x: 5, y: 3, c: 'W' },
         { x: 2, y: 3, c: 'B' }, { x: 3, y: 2, c: 'B' },
@@ -97,9 +105,12 @@
     {
       label: '4. 백의 선택과 따내기',
       pose: 'explain',
+      pill: '한쪽 도망 → 반대쪽 따냄!',
+      conceptLabel: '양단수의 위력',
+      conceptTitle: '두 돌을 모두 살릴 수는 없어요',
       audio: 'audio/scene_04.mp3',
       text: '백이 왼쪽 돌을 살리려고 도망치면, 흑은 바로 <strong>오른쪽 백돌을 쏙 따낼 수 있어요!</strong> 둘 다 살릴 수는 없답니다.',
-      cam: { x: 4, y: 3.3, zoom: 1.30 },
+      cam: { x: 4, y: 3.3, zoom: 1.28 },
       stones: [
         { x: 3, y: 3, c: 'W' }, { x: 3, y: 4, c: 'W' },
         { x: 2, y: 3, c: 'B' }, { x: 3, y: 2, c: 'B' },
@@ -118,6 +129,9 @@
     {
       label: '5. 핵심 정리',
       pose: 'praise',
+      pill: '핵심 정리 · 양단수 완성',
+      conceptLabel: '오늘 배운 공식',
+      conceptTitle: '공유 활로 급소 = 양단수',
       audio: 'audio/scene_05.mp3',
       text: '기억하세요! 상대의 두 돌이 <strong>활로를 공유하는 급소</strong>를 찾으면, 한 수로 양쪽을 동시에 단수 치는 양단수가 완성돼요!',
       cam: { x: 4, y: 3.4, zoom: 1.18 },
@@ -140,6 +154,9 @@
     {
       label: '6. 실전 퀴즈',
       pose: 'explain',
+      pill: '실전 확인 · 직접 눌러 보기',
+      conceptLabel: '미니 퀴즈',
+      conceptTitle: '어디에 두면 양단수가 될까요?',
       audio: 'audio/scene_06.mp3',
       text: '자, 이제 직접 해볼까요? 위와 아래 백돌 두 개를 동시에 <strong>양단수 치는 자리</strong>를 바둑판에서 눌러 보세요!',
       cam: { x: 4, y: 3.2, zoom: 1.18 },
@@ -155,7 +172,7 @@
     },
   ];
 
-  // Audio player + Web Audio analyser for real-time lip-sync
+  // Audio player + Web Audio analyser for real 3D frame lip-sync
   var audioEl = new Audio();
   audioEl.crossOrigin = 'anonymous';
   var audioCtx = null;
@@ -233,17 +250,13 @@
     wrongMark: null,
     sceneStartMs: performance.now(),
     poseKey: 'explain',
-    prevPoseKey: 'explain',
-    poseBlend: 1,
-    // Camera smooth state
+    praiseAlpha: 0,
     camX: 4,
     camY: 4,
     camZoom: 1,
-    // Teacher animation state
-    mouthOpen: 0,
-    nextBlinkMs: performance.now() + 2600,
+    mouthLevel: 0,
+    nextBlinkMs: performance.now() + 2800,
     blinkStartMs: -1,
-    // Capture burst particles
     particles: [],
   };
 
@@ -304,14 +317,6 @@
     }
   }
 
-  function setPose(newPose) {
-    if (state.poseKey !== newPose) {
-      state.prevPoseKey = state.poseKey;
-      state.poseKey = newPose;
-      state.poseBlend = 0;
-    }
-  }
-
   function buildTabs() {
     sceneTabs.innerHTML = '';
     SCENES.forEach(function (sc, i) {
@@ -334,8 +339,10 @@
     state.sceneStartMs = performance.now();
 
     var sc = SCENES[state.idx];
-    setPose(sc.pose);
-    stepPill.textContent = '장면 ' + (state.idx + 1) + ' / ' + SCENES.length + ' · ' + sc.label;
+    state.poseKey = sc.pose;
+    boardPill.textContent = sc.pill;
+    conceptLabel.textContent = sc.conceptLabel;
+    conceptTitle.textContent = sc.conceptTitle;
     subtitleText.innerHTML = sc.text;
     quizBanner.hidden = !sc.quiz;
     bCanvas.classList.toggle('quiz-active', !!sc.quiz);
@@ -386,31 +393,12 @@
     }
   }
 
-  // Real-time lip-sync + natural eye-blink rendering on Teacher Canvas (60fps)
+  // Real 3D sprite-based lip-sync + natural eye blink (ZERO artificial 2D overlay!)
   function renderTeacher(now) {
     tCtx.clearRect(0, 0, TW, TH);
 
-    // Pose crossfade
-    if (state.poseBlend < 1) {
-      state.poseBlend = Math.min(1, state.poseBlend + 0.08);
-    }
-    var prevIm = poseImgs[state.prevPoseKey];
-    var currIm = poseImgs[state.poseKey];
-
-    if (prevIm && prevIm.complete && state.poseBlend < 1) {
-      tCtx.globalAlpha = 1;
-      tCtx.drawImage(prevIm, 0, 0, TW, TH);
-      tCtx.globalAlpha = state.poseBlend;
-    } else {
-      tCtx.globalAlpha = 1;
-    }
-    if (currIm && currIm.complete) {
-      tCtx.drawImage(currIm, 0, 0, TW, TH);
-    }
-    tCtx.globalAlpha = 1;
-
-    // 1. Compute live mouth openness from Web Audio analyser (or smooth speech cadence fallback)
-    var targetOpen = 0;
+    // 1. Live audio level (0..1)
+    var targetLevel = 0;
     if (state.isSpeaking) {
       if (analyser && freqBuf && !audioEl.paused) {
         analyser.getByteTimeDomainData(freqBuf);
@@ -420,117 +408,49 @@
           sum += v * v;
         }
         var rms = Math.sqrt(sum / freqBuf.length);
-        targetOpen = Math.min(1, Math.max(0, (rms - 0.015) * 7.5));
+        targetLevel = Math.min(1, Math.max(0, (rms - 0.012) * 8.5));
       } else {
-        targetOpen = Math.max(0, Math.sin(now * 0.018) * 0.5 + 0.45);
+        targetLevel = Math.max(0, Math.sin(now * 0.017) * 0.5 + 0.45);
       }
     }
-    state.mouthOpen += (targetOpen - state.mouthOpen) * 0.38;
+    state.mouthLevel += (targetLevel - state.mouthLevel) * 0.42;
 
-    // Draw animated mouth (only when pose is stable)
-    if (state.poseBlend >= 0.95) {
-      var mx = FACE.mouth.x * TW;
-      var my = FACE.mouth.y * TH;
-      var mrx = FACE.mouth.rx * TW;
-      var mry = FACE.mouth.ry * TH;
-
-      // Soft skin cover over static original mouth
-      var skinGrad = tCtx.createRadialGradient(mx, my, 2, mx, my, mrx * 1.45);
-      skinGrad.addColorStop(0, '#f3c6a7');
-      skinGrad.addColorStop(0.7, '#f1c3a3');
-      skinGrad.addColorStop(1, 'rgba(241, 195, 163, 0)');
-      tCtx.fillStyle = skinGrad;
-      tCtx.beginPath();
-      tCtx.ellipse(mx, my + 1, mrx * 1.45, mry * 1.45, 0, 0, Math.PI * 2);
-      tCtx.fill();
-
-      var openH = mry * (0.12 + state.mouthOpen * 0.95);
-      if (state.mouthOpen < 0.09) {
-        // Gentle closed smiling lips
-        tCtx.strokeStyle = '#c46c5c';
-        tCtx.lineWidth = 2.6;
-        tCtx.lineCap = 'round';
-        tCtx.beginPath();
-        tCtx.moveTo(mx - mrx * 0.82, my - 1);
-        tCtx.quadraticCurveTo(mx, my + 5, mx + mrx * 0.82, my - 1);
-        tCtx.stroke();
-      } else {
-        // Open talking mouth synced to audio volume
-        tCtx.save();
-        tCtx.beginPath();
-        tCtx.moveTo(mx - mrx * 0.85, my - 2);
-        tCtx.quadraticCurveTo(mx, my - 4, mx + mrx * 0.85, my - 2);
-        tCtx.quadraticCurveTo(mx, my + openH * 1.45, mx - mrx * 0.85, my - 2);
-        tCtx.closePath();
-        tCtx.fillStyle = '#5c1e1a';
-        tCtx.fill();
-
-        // Subtle tongue when wider open
-        if (state.mouthOpen > 0.35) {
-          tCtx.clip();
-          tCtx.fillStyle = '#c96256';
-          tCtx.beginPath();
-          tCtx.ellipse(mx, my + openH * 0.85, mrx * 0.55, openH * 0.55, 0, 0, Math.PI * 2);
-          tCtx.fill();
-        }
-        tCtx.restore();
-
-        // Lip outline
-        tCtx.strokeStyle = '#d17868';
-        tCtx.lineWidth = 2.2;
-        tCtx.beginPath();
-        tCtx.moveTo(mx - mrx * 0.85, my - 2);
-        tCtx.quadraticCurveTo(mx, my - 4, mx + mrx * 0.85, my - 2);
-        tCtx.quadraticCurveTo(mx, my + openH * 1.45, mx - mrx * 0.85, my - 2);
-        tCtx.stroke();
-      }
-    }
-
-    // 2. Natural periodic eye blink (every 2.6s ~ 4.8s, 150ms duration)
+    // 2. Periodic blink timing (every 2.8s ~ 5.0s, 140ms)
     if (now >= state.nextBlinkMs && state.blinkStartMs < 0) {
       state.blinkStartMs = now;
     }
-    var blinkAmt = 0;
+    var isBlinking = false;
     if (state.blinkStartMs >= 0) {
-      var bt = (now - state.blinkStartMs) / 150;
-      if (bt >= 1) {
+      if (now - state.blinkStartMs >= 145) {
         state.blinkStartMs = -1;
-        state.nextBlinkMs = now + 2600 + Math.random() * 2400;
+        state.nextBlinkMs = now + 2800 + Math.random() * 2400;
       } else {
-        blinkAmt = Math.sin(bt * Math.PI);
+        isBlinking = true;
       }
     }
 
-    if (blinkAmt > 0.05 && state.poseBlend >= 0.95) {
-      [FACE.leftEye, FACE.rightEye].forEach(function (eye) {
-        var ex = eye.x * TW;
-        var ey = eye.y * TH;
-        var erx = eye.rx * TW;
-        var ery = eye.ry * TH;
-        var lidBottom = (ey - ery) + (ery * 2.05) * blinkAmt;
+    // 3. Pick exact natural 3D frame
+    var explainKey;
+    if (state.mouthLevel > 0.48) {
+      explainKey = isBlinking ? 'blink_wide' : 'talk_wide';
+    } else if (state.mouthLevel > 0.14) {
+      explainKey = isBlinking ? 'blink_mid' : 'talk_mid';
+    } else {
+      explainKey = isBlinking ? 'blink' : 'base';
+    }
 
-        tCtx.save();
-        tCtx.beginPath();
-        tCtx.ellipse(ex, ey, erx * 1.15, ery * 1.08, 0, 0, Math.PI * 2);
-        tCtx.clip();
+    var targetPraise = state.poseKey === 'praise' ? 1 : 0;
+    state.praiseAlpha += (targetPraise - state.praiseAlpha) * 0.14;
 
-        // Upper eyelid descending smoothly in matching skin tone
-        var lidGrad = tCtx.createLinearGradient(ex, ey - ery, ex, lidBottom);
-        lidGrad.addColorStop(0, '#f0c3a4');
-        lidGrad.addColorStop(1, '#e8b493');
-        tCtx.fillStyle = lidGrad;
-        tCtx.fillRect(ex - erx * 1.3, ey - ery * 1.2, erx * 2.6, lidBottom - (ey - ery * 1.2));
-
-        // Eyelash curve along closing lid edge
-        tCtx.strokeStyle = '#3b2016';
-        tCtx.lineWidth = 3;
-        tCtx.lineCap = 'round';
-        tCtx.beginPath();
-        tCtx.moveTo(ex - erx, lidBottom - 2);
-        tCtx.quadraticCurveTo(ex, lidBottom + 3 * blinkAmt, ex + erx, lidBottom - 2);
-        tCtx.stroke();
-        tCtx.restore();
-      });
+    var baseImg = FRAMES[explainKey] || FRAMES.base;
+    if (baseImg && baseImg.complete) {
+      tCtx.globalAlpha = 1;
+      tCtx.drawImage(baseImg, 0, 0, TW, TH);
+    }
+    if (state.praiseAlpha > 0.01 && FRAMES.praise && FRAMES.praise.complete) {
+      tCtx.globalAlpha = state.praiseAlpha;
+      tCtx.drawImage(FRAMES.praise, 0, 0, TW, TH);
+      tCtx.globalAlpha = 1;
     }
   }
 
@@ -566,12 +486,10 @@
     ctx.restore();
   }
 
-  // 60fps Cinematic Go Board Motion Graphics
   function renderBoard(now) {
     var sc = SCENES[state.idx];
     var elapsed = (now - state.sceneStartMs) / 1000;
 
-    // Smooth camera lerp
     var targetCam = sc.cam || { x: 4, y: 4, zoom: 1 };
     state.camX += (targetCam.x - state.camX) * 0.08;
     state.camY += (targetCam.y - state.camY) * 0.08;
@@ -580,16 +498,23 @@
     bCtx.clearRect(0, 0, BSIZE, BSIZE);
     bCtx.save();
 
-    // Apply camera transform
     var focusPx = PAD + state.camX * CELL;
     var focusPy = PAD + state.camY * CELL;
     bCtx.translate(BSIZE / 2, BSIZE / 2);
     bCtx.scale(state.camZoom, state.camZoom);
     bCtx.translate(-focusPx, -focusPy);
 
-    // Warm wood board background
-    bCtx.fillStyle = '#e7bd73';
+    // Subtle wood-grain board background
+    bCtx.fillStyle = '#e8c582';
     bCtx.fillRect(-200, -200, BSIZE + 400, BSIZE + 400);
+    bCtx.strokeStyle = 'rgba(130, 84, 30, 0.07)';
+    bCtx.lineWidth = 2;
+    for (var gx = -180; gx < BSIZE + 200; gx += 12) {
+      bCtx.beginPath();
+      bCtx.moveTo(gx, -200);
+      bCtx.lineTo(gx, BSIZE + 200);
+      bCtx.stroke();
+    }
 
     // Grid lines
     bCtx.strokeStyle = '#5c3c14';
@@ -606,7 +531,6 @@
       bCtx.fill();
     });
 
-    // Stones
     var stones = sc.stones.slice();
     if (sc.quiz && state.quizSolved) {
       stones.push({ x: sc.quiz.answerX, y: sc.quiz.answerY, c: 'B', isNew: true });
@@ -629,7 +553,6 @@
         scale = easeOutBack(t);
         dropY = (1 - t) * -28;
 
-        // Expanding golden ripple wave upon landing
         if (elapsed > 0.32 && elapsed < 1.2) {
           var rt = (elapsed - 0.32) / 0.88;
           bCtx.save();
@@ -642,11 +565,7 @@
         }
       }
 
-      // Subtle warning shake for stones in Atari
-      var shakeX = 0;
-      if (atariSet[s.x + ',' + s.y]) {
-        shakeX = Math.sin(now * 0.025) * 1.8;
-      }
+      var shakeX = atariSet[s.x + ',' + s.y] ? Math.sin(now * 0.025) * 1.8 : 0;
 
       bCtx.save();
       bCtx.translate(cx + shakeX, cy + dropY);
@@ -679,7 +598,6 @@
       bCtx.restore();
     });
 
-    // Animated arrows
     var arrowProg = Math.min(1, Math.max(0, (elapsed - 0.55) / 0.45));
     (sc.arrows || []).forEach(function (ar) {
       if (arrowProg > 0) {
@@ -687,7 +605,6 @@
       }
     });
 
-    // Marks
     var marks = sc.marks.slice();
     if (sc.quiz && state.quizSolved) {
       marks.push({ x: 4, y: 2, kind: 'atari', label: '단수!' });
@@ -733,7 +650,7 @@
         bCtx.moveTo(mx - 15, my - 15); bCtx.lineTo(mx + 15, my + 15);
         bCtx.moveTo(mx + 15, my - 15); bCtx.lineTo(mx - 15, my + 15);
         bCtx.stroke();
-        bCtx.fillStyle = '#133c2e';
+        bCtx.fillStyle = '#134a39';
         bCtx.fillRect(mx - 26, my + 18, 52, 22);
         bCtx.fillStyle = '#fde047';
         bCtx.font = 'bold 13px Malgun Gothic, sans-serif';
@@ -743,7 +660,6 @@
       }
     });
 
-    // Capture burst particles
     for (var pi = state.particles.length - 1; pi >= 0; pi--) {
       var pt = state.particles[pi];
       pt.x += pt.vx;
@@ -782,7 +698,6 @@
     requestAnimationFrame(tick);
   }
 
-  // Interactive Quiz click (accounting for active camera zoom/pan!)
   bCanvas.addEventListener('click', function (e) {
     var sc = SCENES[state.idx];
     if (!sc.quiz || state.quizSolved) return;
@@ -801,7 +716,10 @@
       state.quizSolved = true;
       state.wrongMark = null;
       state.sceneStartMs = performance.now();
-      setPose('praise');
+      state.poseKey = 'praise';
+      boardPill.textContent = '정답! 완벽한 양단수!';
+      conceptLabel.textContent = '참 잘했어요!';
+      conceptTitle.textContent = '양단수 마스터 완료 🎉';
       quizBanner.hidden = true;
       subtitleText.innerHTML = '<strong>정답이에요! 정말 잘했어요!</strong> 위와 아래 백돌이 동시에 단수가 되는 완벽한 양단수예요!';
       playChime();

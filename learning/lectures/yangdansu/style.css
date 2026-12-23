@@ -1,9 +1,10 @@
 :root {
-  --bg: #f3f7ee;
-  --brand: #133c2e;
-  --accent: #10b981;
-  --card: #ffffff;
-  --border: #d7e4ce;
+  --page-bg: #f4f1e8;
+  --brand: #134a39;
+  --brand-dark: #0e382b;
+  --studio-bg: #eae3d2;
+  --border: #d8d1be;
+  --ink: #1e293b;
 }
 
 * { box-sizing: border-box; }
@@ -12,208 +13,239 @@
 body {
   margin: 0;
   font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
-  background: var(--bg);
-  color: #0f172a;
+  background: var(--page-bg);
+  color: var(--ink);
 }
 
 .lec-shell {
-  max-width: 1360px;
+  max-width: 1240px;
   margin: 0 auto;
-  padding: 72px 20px 28px;
+  padding: 68px 20px 26px;
 }
 
-.lec-header {
+.lec-top-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
-  margin-bottom: 14px;
-}
-
-.lec-title-group {
-  display: flex;
-  align-items: center;
+  margin-bottom: 10px;
   gap: 10px;
-  flex-wrap: wrap;
-}
-
-.lec-badge {
-  background: var(--brand);
-  color: #fde047;
-  padding: 5px 12px;
-  border-radius: 999px;
-  font-size: 13px;
-  font-weight: 800;
-}
-
-.lec-header h1 {
-  margin: 0;
-  font-size: 21px;
-  color: var(--brand);
 }
 
 .lec-back {
   text-decoration: none;
   color: var(--brand);
   font-weight: 800;
-  font-size: 14px;
+  font-size: 13.5px;
   background: #fff;
   border: 1.5px solid var(--border);
-  padding: 7px 14px;
+  padding: 6px 13px;
   border-radius: 10px;
 }
 .lec-back:hover { background: #ecfdf5; }
 
-/* Stage */
-.lec-stage {
-  position: relative;
-  background: linear-gradient(135deg, #162920 0%, #233c30 100%);
-  border-radius: 20px;
-  padding: 18px 18px 76px;
-  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.24);
-  overflow: hidden;
-}
-
-.stage-grid {
-  display: grid;
-  grid-template-columns: 1.18fr 1fr;
-  gap: 18px;
-  align-items: center;
-}
-
-/* Teacher Canvas Pane (no shaky CSS!) */
-.teacher-pane {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.teacher-frame {
-  position: relative;
-  border-radius: 16px;
-  overflow: hidden;
-  border: 3px solid rgba(255, 255, 255, 0.18);
-  background: #102019;
-  aspect-ratio: 16 / 9;
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.34);
-}
-
-#teacherCanvas {
-  width: 100%;
-  height: 100%;
-  display: block;
-}
-
-.speak-badge {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  background: rgba(16, 185, 129, 0.92);
-  color: #fff;
-  padding: 5px 12px;
-  border-radius: 999px;
-  font-size: 12px;
-  font-weight: 800;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.24);
-}
-
-.speak-badge .wave {
-  width: 3px;
-  height: 11px;
-  border-radius: 2px;
-  background: #fff;
-  animation: waveBar 0.45s ease-in-out infinite alternate;
-}
-.speak-badge .wave:nth-child(2) { animation-delay: 0.14s; height: 15px; }
-.speak-badge .wave:nth-child(3) { animation-delay: 0.28s; height: 9px; }
-@keyframes waveBar {
-  from { transform: scaleY(0.35); }
-  to { transform: scaleY(1.15); }
-}
-
-.step-pill {
-  align-self: flex-start;
-  background: rgba(255, 255, 255, 0.14);
-  color: #d1fae5;
-  padding: 5px 12px;
-  border-radius: 999px;
+.lec-hint {
   font-size: 13px;
-  font-weight: 700;
+  color: #57534e;
 }
 
-/* Board Pane */
-.board-pane {
+/* 16:9 가로형 강의 프레임 (레퍼런스 구도) */
+.lec-frame {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #ede7d8 0%, #e5ddca 100%);
+  box-shadow: 0 18px 44px rgba(15, 23, 42, 0.16);
+  border: 1px solid #d6cfbd;
+}
+
+.frame-topbar {
+  background: var(--brand);
+  color: #ffffff;
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 24px;
+}
+
+.brand-name {
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: -0.2px;
+}
+
+.unit-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #d1fae5;
+}
+
+.frame-body {
+  display: grid;
+  grid-template-columns: 1.06fr 1fr;
+  gap: 20px;
+  padding: 18px 22px 66px;
+  align-items: stretch;
+}
+
+/* 왼쪽: 바둑판 */
+.left-board-col {
+  display: flex;
+  align-items: center;
   justify-content: center;
 }
 
-.board-frame {
+.board-wrap {
   position: relative;
   width: 100%;
-  max-width: 520px;
-  border-radius: 16px;
-  padding: 10px;
-  background: #c79a56;
-  border: 3px solid #8a5e27;
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.34);
+  max-width: 560px;
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 3px solid #966b38;
+  background: #e9c987;
+  box-shadow: 0 10px 26px rgba(84, 54, 18, 0.22);
 }
 
 #lecBoard {
   display: block;
   width: 100%;
-  aspect-ratio: 1 / 1;
-  height: auto;
-  border-radius: 10px;
+  height: 100%;
   cursor: default;
 }
 #lecBoard.quiz-active { cursor: pointer; }
 
-.quiz-banner {
+.board-pill {
   position: absolute;
-  top: 18px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: rgba(19, 60, 46, 0.94);
-  color: #fde047;
-  padding: 7px 14px;
-  border-radius: 999px;
-  font-size: 13px;
-  font-weight: 800;
-  white-space: nowrap;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+  top: 12px;
+  left: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--brand);
+  font-size: 13.5px;
+  font-weight: 900;
+  padding: 6px 14px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.14);
+  border: 1px solid rgba(19, 74, 57, 0.14);
 }
 
-/* Subtitle Bar */
-.subtitle-bar {
+.quiz-pill {
   position: absolute;
-  left: 18px;
-  right: 18px;
   bottom: 14px;
-  background: rgba(10, 16, 13, 0.86);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  border-radius: 12px;
-  padding: 12px 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(19, 74, 57, 0.95);
+  color: #fde047;
+  font-size: 13.5px;
+  font-weight: 800;
+  padding: 7px 16px;
+  border-radius: 999px;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+}
+
+/* 오른쪽: 상단 핵심 원리 카드 + 하단 단순 강의장 강사 */
+.right-teacher-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.concept-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px 22px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07);
+  border: 1px solid #e5e0d2;
+}
+
+.concept-label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #64748b;
+  margin-bottom: 5px;
+}
+
+.concept-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--brand);
+  letter-spacing: -0.4px;
+  line-height: 1.3;
+}
+
+.teacher-stage {
+  position: relative;
+  flex: 1;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #e9e0ce;
+  border: 1px solid #dbd2be;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#teacherCanvas {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.speak-pill {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(19, 74, 57, 0.88);
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+.speak-pill .w {
+  width: 3px;
+  height: 10px;
+  border-radius: 2px;
+  background: #fde047;
+  animation: waveBar 0.42s ease-in-out infinite alternate;
+}
+.speak-pill .w:nth-child(2) { animation-delay: 0.14s; height: 15px; }
+.speak-pill .w:nth-child(3) { animation-delay: 0.28s; height: 9px; }
+@keyframes waveBar {
+  from { transform: scaleY(0.35); }
+  to { transform: scaleY(1.15); }
+}
+
+/* 하단 자막 바 */
+.subtitle-strip {
+  position: absolute;
+  left: 22px;
+  right: 22px;
+  bottom: 12px;
+  background: rgba(15, 26, 22, 0.86);
+  border-radius: 11px;
+  padding: 10px 18px;
   text-align: center;
 }
 
-.subtitle-bar p {
+.subtitle-strip p {
   margin: 0;
   color: #ffffff;
-  font-size: 18px;
+  font-size: 16.5px;
   font-weight: 700;
-  line-height: 1.45;
-  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+  line-height: 1.4;
 }
-.subtitle-bar strong { color: #fde047; }
+.subtitle-strip strong { color: #fde047; }
 
-/* Controls */
+/* 컨트롤 바 */
 .lec-controls {
   margin-top: 14px;
-  background: var(--card);
+  background: #ffffff;
   border: 1px solid var(--border);
   border-radius: 14px;
   padding: 12px 16px;
@@ -258,6 +290,7 @@ body {
 .scene-tab.active { background: var(--brand); border-color: var(--brand); color: #fff; }
 
 @media (max-width: 900px) {
-  .stage-grid { grid-template-columns: 1fr; }
-  .subtitle-bar p { font-size: 15px; }
+  .frame-body { grid-template-columns: 1fr; padding-bottom: 76px; }
+  .concept-title { font-size: 18px; }
+  .subtitle-strip p { font-size: 14.5px; }
 }
