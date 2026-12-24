@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var VER = '7';
+  var VER = '5';
   var GRID = 9;
   var tCanvas = document.getElementById('teacherCanvas');
   var tCtx = tCanvas.getContext('2d');
@@ -32,14 +32,14 @@
   });
 
   var PATCHES = {};
-  ['mouth_mid', 'mouth_round', 'mouth_wide', 'mouth_big', 'eyes_blink'].forEach(function (k) {
+  ['mouth_mid', 'mouth_round', 'mouth_wide', 'eyes_blink'].forEach(function (k) {
     var im = new Image();
     im.src = 'images/patch_' + k + '.png?v=' + VER;
     PATCHES[k] = im;
   });
 
   var FACE_RECT = {
-    mouth: { x: 392, y: 206, w: 104, h: 47 },
+    mouth: { x: 364, y: 186, w: 162, h: 110 },
     eyes:  { x: 362, y: 113, w: 157, h: 100 },
   };
 
@@ -447,46 +447,32 @@
     }
     tCtx.globalAlpha = 1;
 
-    // 3. Strictly chin-locked mouth-only lip-sync (0px jaw movement; natural size variation by pronunciation)
+    // 3. 4-Viseme 3D lip-sync (closed | mid/이·에 | round/오·우 | wide/아·애)
     var sp = sampleSpeech(now);
-    var ampEase = sp.amp > state.mouthAmp ? 0.62 : 0.40;
+    var ampEase = sp.amp > state.mouthAmp ? 0.55 : 0.38;
     state.mouthAmp += (sp.amp - state.mouthAmp) * ampEase;
-    state.mouthRound += (sp.round - state.mouthRound) * 0.32;
+    state.mouthRound += (sp.round - state.mouthRound) * 0.35;
     if (state.mouthAmp < 0.015) state.mouthAmp = 0;
 
     var mr = FACE_RECT.mouth;
     if (state.mouthAmp > 0.06) {
-      var openLvl = Math.min(1, Math.pow(state.mouthAmp, 0.80) * 1.12);
-      var isRound = state.mouthRound > 0.58 && openLvl < 0.78;
+      var openAlpha = Math.min(1, (state.mouthAmp - 0.06) / 0.30);
+      // Weight between bright mid-open ("이/에") and rounded ("오/우") based on spectral vowel roundness
+      var roundWeight = Math.min(1, Math.max(0, (state.mouthRound - 0.32) / 0.42));
 
-      if (isRound && PATCHES.mouth_round && PATCHES.mouth_round.complete) {
-        tCtx.globalAlpha = Math.min(1, (openLvl - 0.06) / 0.30);
+      if (PATCHES.mouth_mid && PATCHES.mouth_mid.complete) {
+        tCtx.globalAlpha = openAlpha * (1 - roundWeight * 0.65);
+        tCtx.drawImage(PATCHES.mouth_mid, mr.x, mr.y, mr.w, mr.h);
+      }
+      if (roundWeight > 0.05 && PATCHES.mouth_round && PATCHES.mouth_round.complete) {
+        tCtx.globalAlpha = openAlpha * roundWeight;
         tCtx.drawImage(PATCHES.mouth_round, mr.x, mr.y, mr.w, mr.h);
-      } else if (openLvl <= 0.38) {
-        if (PATCHES.mouth_mid && PATCHES.mouth_mid.complete) {
-          tCtx.globalAlpha = Math.min(1, (openLvl - 0.06) / 0.28);
-          tCtx.drawImage(PATCHES.mouth_mid, mr.x, mr.y, mr.w, mr.h);
-        }
-      } else if (openLvl <= 0.70) {
-        var tW = (openLvl - 0.38) / 0.32;
-        if (PATCHES.mouth_mid && PATCHES.mouth_mid.complete) {
-          tCtx.globalAlpha = 1;
-          tCtx.drawImage(PATCHES.mouth_mid, mr.x, mr.y, mr.w, mr.h);
-        }
-        if (PATCHES.mouth_wide && PATCHES.mouth_wide.complete) {
-          tCtx.globalAlpha = tW;
-          tCtx.drawImage(PATCHES.mouth_wide, mr.x, mr.y, mr.w, mr.h);
-        }
-      } else {
-        var tB = Math.min(1, (openLvl - 0.70) / 0.26);
-        if (PATCHES.mouth_wide && PATCHES.mouth_wide.complete) {
-          tCtx.globalAlpha = 1;
-          tCtx.drawImage(PATCHES.mouth_wide, mr.x, mr.y, mr.w, mr.h);
-        }
-        if (PATCHES.mouth_big && PATCHES.mouth_big.complete) {
-          tCtx.globalAlpha = tB;
-          tCtx.drawImage(PATCHES.mouth_big, mr.x, mr.y, mr.w, mr.h);
-        }
+      }
+      // Strong bright vowel peaks ("아/애") open cleanly into mouth_wide
+      if (state.mouthAmp > 0.48 && roundWeight < 0.72 && PATCHES.mouth_wide && PATCHES.mouth_wide.complete) {
+        var wideAlpha = Math.min(1, (state.mouthAmp - 0.48) / 0.42) * (1 - roundWeight * 0.75);
+        tCtx.globalAlpha = wideAlpha;
+        tCtx.drawImage(PATCHES.mouth_wide, mr.x, mr.y, mr.w, mr.h);
       }
       tCtx.globalAlpha = 1;
     }
