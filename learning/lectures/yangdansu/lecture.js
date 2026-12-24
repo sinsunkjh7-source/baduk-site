@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var VER = '4';
+  var VER = '5';
   var GRID = 9;
   var tCanvas = document.getElementById('teacherCanvas');
   var tCtx = tCanvas.getContext('2d');
@@ -19,21 +19,20 @@
   var conceptTitle = document.getElementById('conceptTitle');
   var speakBadge = document.getElementById('speakBadge');
   var subtitleText = document.getElementById('subtitleText');
-  var quizBanner = document.getElementById('quizBanner');
   var btnPlay = document.getElementById('btnPlay');
   var btnVoice = document.getElementById('btnVoice');
   var sceneTabs = document.getElementById('sceneTabs');
 
-  // 4 pixel-locked 3D classroom poses + 3 feathered real-3D face patches
+  // 4 pixel-locked 3D sunlit tree-leaf studio poses + 4 real-3D facial patches (3 mouth visemes + blink)
   var POSES = {};
   ['greet', 'point', 'keypoint', 'praise'].forEach(function (k) {
     var im = new Image();
-    im.src = 'images/pose_' + k + '.jpg?v=' + VER;
+    im.src = 'images/leaf_' + k + '.jpg?v=' + VER;
     POSES[k] = im;
   });
 
   var PATCHES = {};
-  ['mouth_mid', 'mouth_wide', 'eyes_blink'].forEach(function (k) {
+  ['mouth_mid', 'mouth_round', 'mouth_wide', 'eyes_blink'].forEach(function (k) {
     var im = new Image();
     im.src = 'images/patch_' + k + '.png?v=' + VER;
     PATCHES[k] = im;
@@ -44,26 +43,27 @@
     eyes:  { x: 362, y: 113, w: 157, h: 100 },
   };
 
-  // Precomputed 30fps MP3 amplitude envelopes for 100%-reliable lip-sync on every syllable
+  // Precomputed 30fps spectral + amplitude lip-sync envelopes (a: openness, r: rounded vowel 오/우)
   var envData = null;
   fetch('audio/envelopes.json?v=' + VER)
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d && d.clips) envData = d; })
     .catch(function () {});
 
+  // Focused 4-scene short version (1~4장면 집중 구성)
   var SCENES = [
     {
       label: '1. 인사',
       pose: 'greet',
       poseCues: [
         { atSec: 0, pose: 'greet' },
-        { atSec: 3.3, pose: 'point' },
+        { atSec: 3.1, pose: 'point' },
       ],
       pill: '오늘의 주제 · 양단수',
       conceptLabel: '핵심 원리',
       conceptTitle: '한 수로 두 곳을 단수 = 양단수',
       audio: 'audio/scene_01.mp3',
-      text: '안녕하세요! JH 바둑스쿨 선생님이에요. 오늘은 한 수로 두 곳을 동시에 공격하는 멋진 기술, <strong>양단수</strong>를 배워볼 거예요!',
+      text: '안녕하세요! JH 바둑스쿨 선생님이에요. 오늘은 한 수로 두 곳을 동시에 공격하는 <strong>양단수</strong>를 배워볼 거예요!',
       cam: { x: 4, y: 4, zoom: 1.0 },
       stones: [
         { x: 3, y: 3, c: 'W' }, { x: 5, y: 3, c: 'W' },
@@ -77,11 +77,15 @@
     {
       label: '2. 활로 확인',
       pose: 'point',
+      poseCues: [
+        { atSec: 0, pose: 'point' },
+        { atSec: 5.7, pose: 'keypoint' },
+      ],
       pill: '백돌 활로 각 2곳 · 공통 급소',
       conceptLabel: '관찰 포인트',
       conceptTitle: '활로가 겹치는 가운데 급소 찾기',
       audio: 'audio/scene_02.mp3',
-      text: '바둑판을 가까이 볼까요? 왼쪽 백돌과 오른쪽 백돌 모두 <strong>활로가 딱 두 개씩</strong> 남아 있고, 가운데 자리가 서로 겹쳐 있어요!',
+      text: '바둑판을 가까이 볼까요? 양쪽 백돌 모두 <strong>활로가 딱 두 개씩</strong> 남아 있고, 가운데 자리가 겹쳐 있어요!',
       cam: { x: 4, y: 3.2, zoom: 1.30 },
       stones: [
         { x: 3, y: 3, c: 'W' }, { x: 5, y: 3, c: 'W' },
@@ -94,20 +98,20 @@
         { x: 4, y: 3, kind: 'target', label: '★' },
       ],
       arrows: [],
-      duration: 6200,
+      duration: 5800,
     },
     {
       label: '3. 양단수 공격!',
       pose: 'point',
       poseCues: [
         { atSec: 0, pose: 'point' },
-        { atSec: 6.2, pose: 'keypoint' },
+        { atSec: 5.8, pose: 'keypoint' },
       ],
       pill: '남은 활로 1곳 × 2 · 양단수!',
       conceptLabel: '핵심 원리',
       conceptTitle: '한 수로 두 곳 동시 단수!',
       audio: 'audio/scene_03.mp3',
-      text: '이때 흑이 가운데 별표 자리에 딱 두면, <strong>왼쪽 백돌도 단수, 오른쪽 백돌도 단수!</strong> 이게 바로 양단수예요!',
+      text: '이때 흑이 가운데 별표 자리에 두면, <strong>왼쪽도 단수, 오른쪽도 단수!</strong> 이게 바로 양단수예요!',
       cam: { x: 4, y: 3.2, zoom: 1.34 },
       stones: [
         { x: 3, y: 3, c: 'W' }, { x: 5, y: 3, c: 'W' },
@@ -124,16 +128,20 @@
         { from: [4, 3], to: [4.8, 3] },
       ],
       playStoneSfx: true,
-      duration: 6400,
+      duration: 6000,
     },
     {
       label: '4. 백의 선택과 따내기',
       pose: 'point',
+      poseCues: [
+        { atSec: 0, pose: 'point' },
+        { atSec: 6.1, pose: 'keypoint' },
+      ],
       pill: '한쪽 도망 → 반대쪽 따냄!',
       conceptLabel: '양단수의 위력',
       conceptTitle: '두 돌을 모두 살릴 수는 없어요',
       audio: 'audio/scene_04.mp3',
-      text: '백이 왼쪽 돌을 살리려고 도망치면, 흑은 바로 <strong>오른쪽 백돌을 쏙 따낼 수 있어요!</strong> 둘 다 살릴 수는 없답니다.',
+      text: '백이 한쪽을 살려 도망치면, 흑은 바로 <strong>반대쪽 백돌을 쏙 따낼 수 있어요!</strong> 둘 다 살릴 수는 없답니다.',
       cam: { x: 4, y: 3.3, zoom: 1.28 },
       stones: [
         { x: 3, y: 3, c: 'W' }, { x: 3, y: 4, c: 'W' },
@@ -148,55 +156,11 @@
       arrows: [],
       burstAt: { x: 5, y: 3 },
       playStoneSfx: true,
-      duration: 6200,
-    },
-    {
-      label: '5. 핵심 정리',
-      pose: 'keypoint',
-      pill: '핵심 정리 · 양단수 완성',
-      conceptLabel: '오늘 배운 공식',
-      conceptTitle: '공유 활로 급소 = 양단수',
-      audio: 'audio/scene_05.mp3',
-      text: '기억하세요! 상대의 두 돌이 <strong>활로를 공유하는 급소</strong>를 찾으면, 한 수로 양쪽을 동시에 단수 치는 양단수가 완성돼요!',
-      cam: { x: 4, y: 3.4, zoom: 1.18 },
-      stones: [
-        { x: 3, y: 3, c: 'W' }, { x: 5, y: 3, c: 'W' },
-        { x: 2, y: 3, c: 'B' }, { x: 3, y: 2, c: 'B' },
-        { x: 6, y: 3, c: 'B' }, { x: 5, y: 2, c: 'B' },
-        { x: 4, y: 3, c: 'B', isNew: true },
-      ],
-      marks: [
-        { x: 3, y: 3, kind: 'atari', label: '단수' },
-        { x: 5, y: 3, kind: 'atari', label: '단수' },
-      ],
-      arrows: [
-        { from: [4, 3], to: [3.2, 3] },
-        { from: [4, 3], to: [4.8, 3] },
-      ],
       duration: 6000,
-    },
-    {
-      label: '6. 실전 퀴즈',
-      pose: 'point',
-      pill: '실전 확인 · 직접 눌러 보기',
-      conceptLabel: '미니 퀴즈',
-      conceptTitle: '어디에 두면 양단수가 될까요?',
-      audio: 'audio/scene_06.mp3',
-      text: '자, 이제 직접 해볼까요? 위와 아래 백돌 두 개를 동시에 <strong>양단수 치는 자리</strong>를 바둑판에서 눌러 보세요!',
-      cam: { x: 4, y: 3.2, zoom: 1.18 },
-      quiz: { answerX: 4, answerY: 3 },
-      stones: [
-        { x: 4, y: 2, c: 'W' }, { x: 4, y: 4, c: 'W' },
-        { x: 4, y: 1, c: 'B' }, { x: 3, y: 2, c: 'B' },
-        { x: 4, y: 5, c: 'B' }, { x: 3, y: 4, c: 'B' },
-      ],
-      marks: [],
-      arrows: [],
-      duration: 0,
     },
   ];
 
-  // Audio player + optional Web Audio analyser fallback
+  // Audio player + Web Audio analyser fallback
   var audioEl = new Audio();
   audioEl.crossOrigin = 'anonymous';
   var audioCtx = null;
@@ -243,27 +207,6 @@
     osc.stop(now + 0.07);
   }
 
-  function playChime() {
-    if (!audioCtx) {
-      var AC = window.AudioContext || window.webkitAudioContext;
-      if (AC) audioCtx = new AC();
-    }
-    if (!audioCtx) return;
-    [523, 659, 784].forEach(function (f, i) {
-      var now = audioCtx.currentTime + i * 0.1;
-      var osc = audioCtx.createOscillator();
-      var g = audioCtx.createGain();
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(f, now);
-      g.gain.setValueAtTime(0.14, now);
-      g.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
-      osc.connect(g);
-      g.connect(audioCtx.destination);
-      osc.start(now);
-      osc.stop(now + 0.24);
-    });
-  }
-
   var state = {
     idx: 0,
     playing: false,
@@ -271,8 +214,6 @@
     isSpeaking: false,
     currentAudioKey: '',
     timerId: null,
-    quizSolved: false,
-    wrongMark: null,
     sceneStartMs: performance.now(),
     poseKey: 'greet',
     prevPoseKey: 'greet',
@@ -280,7 +221,8 @@
     camX: 4,
     camY: 4,
     camZoom: 1,
-    mouthLevel: 0,
+    mouthAmp: 0,
+    mouthRound: 0,
     nextBlinkMs: performance.now() + 2600,
     blinkStartMs: -1,
     particles: [],
@@ -373,8 +315,6 @@
   function goToScene(index, autoContinue) {
     stopAudio();
     state.idx = Math.max(0, Math.min(SCENES.length - 1, index));
-    state.quizSolved = false;
-    state.wrongMark = null;
     state.sceneStartMs = performance.now();
 
     var sc = SCENES[state.idx];
@@ -383,8 +323,6 @@
     conceptLabel.textContent = sc.conceptLabel;
     conceptTitle.textContent = sc.conceptTitle;
     subtitleText.innerHTML = sc.text;
-    quizBanner.hidden = !sc.quiz;
-    bCanvas.classList.toggle('quiz-active', !!sc.quiz);
 
     if (sc.playStoneSfx) setTimeout(playStoneSound, 220);
     if (sc.burstAt) setTimeout(function () { spawnBurst(sc.burstAt.x, sc.burstAt.y); }, 320);
@@ -399,7 +337,7 @@
         if (state.idx < SCENES.length - 1) {
           state.timerId = setTimeout(function () {
             goToScene(state.idx + 1, true);
-          }, 700);
+          }, 550);
         } else {
           state.playing = false;
           btnPlay.textContent = '▶ 다시 재생';
@@ -409,8 +347,8 @@
       if (state.voiceOn && sc.audio) {
         playVoiceFile(sc.audio, function (ok) {
           if (ok) {
-            if (!sc.quiz) advance();
-          } else if (!sc.quiz && sc.duration > 0) {
+            advance();
+          } else if (sc.duration > 0) {
             state.isSpeaking = true;
             speakBadge.hidden = false;
             state.timerId = setTimeout(function () {
@@ -420,7 +358,7 @@
             }, sc.duration);
           }
         });
-      } else if (!sc.quiz && sc.duration > 0) {
+      } else if (sc.duration > 0) {
         state.isSpeaking = true;
         speakBadge.hidden = false;
         state.timerId = setTimeout(function () {
@@ -432,18 +370,22 @@
     }
   }
 
-  function sampleSpeechLevel(now) {
-    if (!state.isSpeaking) return 0;
+  function sampleSpeech(now) {
+    if (!state.isSpeaking) return { amp: 0, round: 0 };
 
-    // 1. Primary: precomputed 30fps MP3 waveform envelope synced to audioEl.currentTime
+    // 1. Primary: precomputed 30fps spectral + amplitude envelope synced to audioEl.currentTime
     if (envData && state.currentAudioKey && envData.clips[state.currentAudioKey] && !audioEl.paused && !audioEl.ended) {
-      var arr = envData.clips[state.currentAudioKey];
+      var clip = envData.clips[state.currentAudioKey];
+      var aArr = clip.a || clip;
+      var rArr = clip.r || null;
       var fpos = audioEl.currentTime * (envData.fps || 30);
       var i0 = Math.floor(fpos);
-      if (i0 >= 0 && i0 < arr.length) {
-        var i1 = Math.min(arr.length - 1, i0 + 1);
+      if (i0 >= 0 && i0 < aArr.length) {
+        var i1 = Math.min(aArr.length - 1, i0 + 1);
         var frac = fpos - i0;
-        return arr[i0] * (1 - frac) + arr[i1] * frac;
+        var aVal = aArr[i0] * (1 - frac) + aArr[i1] * frac;
+        var rVal = rArr ? (rArr[i0] * (1 - frac) + rArr[i1] * frac) : 0;
+        return { amp: aVal, round: rVal };
       }
     }
 
@@ -456,22 +398,25 @@
         sum += v * v;
       }
       var rms = Math.sqrt(sum / freqBuf.length);
-      return Math.min(1, Math.max(0, (rms - 0.006) * 11.5));
+      return {
+        amp: Math.min(1, Math.max(0, (rms - 0.006) * 11.5)),
+        round: 0.35 + 0.35 * Math.sin(now * 0.009),
+      };
     }
 
-    // 3. Fallback when voice is off (simulated speech cadence)
+    // 3. Fallback when voice is muted
     var s1 = Math.sin(now * 0.019) * 0.5 + 0.5;
     var s2 = Math.sin(now * 0.011 + 1.3) * 0.5 + 0.5;
-    return s1 * s2 * 0.92;
+    return { amp: s1 * s2 * 0.90, round: Math.sin(now * 0.008) * 0.5 + 0.5 };
   }
 
-  // Pixel-locked 4-pose crossfade + continuous real-3D lip-sync & blinking on ALL poses
+  // Crisp zero-ghost pose transitions + 4-viseme 3D Korean lip-sync + natural eye blink
   function renderTeacher(now) {
     tCtx.clearRect(0, 0, TW, TH);
 
-    // 1. Timed mid-scene pose cues (e.g., wave hello -> point at Go board)
+    // 1. Timed hand gesture cues matched to exact spoken clauses
     var sc = SCENES[state.idx];
-    if (sc && sc.poseCues && !state.quizSolved && state.isSpeaking) {
+    if (sc && sc.poseCues && state.isSpeaking) {
       var tSec = (!audioEl.paused && state.currentAudioKey)
         ? audioEl.currentTime
         : (now - state.sceneStartMs) / 1000;
@@ -484,9 +429,9 @@
       setPose(desiredPose);
     }
 
-    // 2. Smooth hand-pose crossfade (face & background stay 100% locked!)
+    // 2. Snappy 60ms ease transition (eliminates slow blurry double-hand ghosting!)
     if (state.poseBlend < 1) {
-      state.poseBlend = Math.min(1, state.poseBlend + 0.09);
+      state.poseBlend = Math.min(1, state.poseBlend + 0.28);
     }
 
     var prevImg = POSES[state.prevPoseKey] || POSES.point;
@@ -502,32 +447,43 @@
     }
     tCtx.globalAlpha = 1;
 
-    // 3. Continuous 3D lip-sync overlay on TOP of whichever pose is active!
-    var targetLevel = sampleSpeechLevel(now);
-    var ease = targetLevel > state.mouthLevel ? 0.52 : 0.36;
-    state.mouthLevel += (targetLevel - state.mouthLevel) * ease;
-    if (state.mouthLevel < 0.01) state.mouthLevel = 0;
+    // 3. 4-Viseme 3D lip-sync (closed | mid/이·에 | round/오·우 | wide/아·애)
+    var sp = sampleSpeech(now);
+    var ampEase = sp.amp > state.mouthAmp ? 0.55 : 0.38;
+    state.mouthAmp += (sp.amp - state.mouthAmp) * ampEase;
+    state.mouthRound += (sp.round - state.mouthRound) * 0.35;
+    if (state.mouthAmp < 0.015) state.mouthAmp = 0;
 
     var mr = FACE_RECT.mouth;
-    if (state.mouthLevel > 0.06 && PATCHES.mouth_mid && PATCHES.mouth_mid.complete) {
-      var midAlpha = Math.min(1, (state.mouthLevel - 0.06) / 0.34);
-      tCtx.globalAlpha = midAlpha;
-      tCtx.drawImage(PATCHES.mouth_mid, mr.x, mr.y, mr.w, mr.h);
-    }
-    if (state.mouthLevel > 0.44 && PATCHES.mouth_wide && PATCHES.mouth_wide.complete) {
-      var wideAlpha = Math.min(1, (state.mouthLevel - 0.44) / 0.42);
-      tCtx.globalAlpha = wideAlpha;
-      tCtx.drawImage(PATCHES.mouth_wide, mr.x, mr.y, mr.w, mr.h);
-    }
-    tCtx.globalAlpha = 1;
+    if (state.mouthAmp > 0.06) {
+      var openAlpha = Math.min(1, (state.mouthAmp - 0.06) / 0.30);
+      // Weight between bright mid-open ("이/에") and rounded ("오/우") based on spectral vowel roundness
+      var roundWeight = Math.min(1, Math.max(0, (state.mouthRound - 0.32) / 0.42));
 
-    // 4. Natural periodic eye blink overlay on TOP of ALL poses
+      if (PATCHES.mouth_mid && PATCHES.mouth_mid.complete) {
+        tCtx.globalAlpha = openAlpha * (1 - roundWeight * 0.65);
+        tCtx.drawImage(PATCHES.mouth_mid, mr.x, mr.y, mr.w, mr.h);
+      }
+      if (roundWeight > 0.05 && PATCHES.mouth_round && PATCHES.mouth_round.complete) {
+        tCtx.globalAlpha = openAlpha * roundWeight;
+        tCtx.drawImage(PATCHES.mouth_round, mr.x, mr.y, mr.w, mr.h);
+      }
+      // Strong bright vowel peaks ("아/애") open cleanly into mouth_wide
+      if (state.mouthAmp > 0.48 && roundWeight < 0.72 && PATCHES.mouth_wide && PATCHES.mouth_wide.complete) {
+        var wideAlpha = Math.min(1, (state.mouthAmp - 0.48) / 0.42) * (1 - roundWeight * 0.75);
+        tCtx.globalAlpha = wideAlpha;
+        tCtx.drawImage(PATCHES.mouth_wide, mr.x, mr.y, mr.w, mr.h);
+      }
+      tCtx.globalAlpha = 1;
+    }
+
+    // 4. Natural periodic eye blink
     if (now >= state.nextBlinkMs && state.blinkStartMs < 0) {
       state.blinkStartMs = now;
     }
     if (state.blinkStartMs >= 0) {
       var dt = now - state.blinkStartMs;
-      var BLINK_DUR = 165;
+      var BLINK_DUR = 160;
       if (dt >= BLINK_DUR) {
         state.blinkStartMs = -1;
         state.nextBlinkMs = now + 2600 + Math.random() * 2600;
@@ -618,17 +574,11 @@
       bCtx.fill();
     });
 
-    var stones = sc.stones.slice();
-    if (sc.quiz && state.quizSolved) {
-      stones.push({ x: sc.quiz.answerX, y: sc.quiz.answerY, c: 'B', isNew: true });
-    }
-
     var r = CELL * 0.44;
     var atariSet = {};
     sc.marks.forEach(function (m) { if (m.kind === 'atari') atariSet[m.x + ',' + m.y] = true; });
-    if (sc.quiz && state.quizSolved) { atariSet['4,2'] = true; atariSet['4,4'] = true; }
 
-    stones.forEach(function (s) {
+    sc.stones.forEach(function (s) {
       var cx = PAD + s.x * CELL;
       var cy = PAD + s.y * CELL;
       var scale = 1;
@@ -692,14 +642,8 @@
       }
     });
 
-    var marks = sc.marks.slice();
-    if (sc.quiz && state.quizSolved) {
-      marks.push({ x: 4, y: 2, kind: 'atari', label: '단수!' });
-      marks.push({ x: 4, y: 4, kind: 'atari', label: '단수!' });
-    }
-
     var pulse = 1 + Math.sin(now * 0.008) * 0.12;
-    marks.forEach(function (m) {
+    sc.marks.forEach(function (m) {
       var mx = PAD + m.x * CELL;
       var my = PAD + m.y * CELL;
       if (m.kind === 'lib') {
@@ -765,17 +709,6 @@
       bCtx.restore();
     }
 
-    if (state.wrongMark) {
-      var wx = PAD + state.wrongMark.x * CELL;
-      var wy = PAD + state.wrongMark.y * CELL;
-      bCtx.strokeStyle = '#f97316';
-      bCtx.lineWidth = 4;
-      bCtx.beginPath();
-      bCtx.moveTo(wx - 12, wy - 12); bCtx.lineTo(wx + 12, wy + 12);
-      bCtx.moveTo(wx + 12, wy - 12); bCtx.lineTo(wx - 12, wy + 12);
-      bCtx.stroke();
-    }
-
     bCtx.restore();
   }
 
@@ -785,46 +718,13 @@
     requestAnimationFrame(tick);
   }
 
-  bCanvas.addEventListener('click', function (e) {
-    var sc = SCENES[state.idx];
-    if (!sc.quiz || state.quizSolved) return;
-    var r = bCanvas.getBoundingClientRect();
-    var sx = (e.clientX - r.left) * (BSIZE / r.width);
-    var sy = (e.clientY - r.top) * (BSIZE / r.height);
-    var focusPx = PAD + state.camX * CELL;
-    var focusPy = PAD + state.camY * CELL;
-    var bx = (sx - BSIZE / 2) / state.camZoom + focusPx;
-    var by = (sy - BSIZE / 2) / state.camZoom + focusPy;
-    var gx = Math.round((bx - PAD) / CELL);
-    var gy = Math.round((by - PAD) / CELL);
-    if (gx < 0 || gx >= GRID || gy < 0 || gy >= GRID) return;
-
-    if (gx === sc.quiz.answerX && gy === sc.quiz.answerY) {
-      state.quizSolved = true;
-      state.wrongMark = null;
-      state.sceneStartMs = performance.now();
-      setPose('praise');
-      boardPill.textContent = '정답! 완벽한 양단수!';
-      conceptLabel.textContent = '참 잘했어요!';
-      conceptTitle.textContent = '양단수 마스터 완료 🎉';
-      quizBanner.hidden = true;
-      subtitleText.innerHTML = '<strong>정답이에요! 정말 잘했어요!</strong> 위와 아래 백돌이 동시에 단수가 되는 완벽한 양단수예요!';
-      playChime();
-      playVoiceFile('audio/quiz_ok.mp3');
-    } else {
-      state.wrongMark = { x: gx, y: gy };
-      subtitleText.innerHTML = '아쉬워요! 위쪽 백돌과 아래쪽 백돌 사이의 <strong>겹치는 활로</strong>를 눌러 보세요!';
-      playStoneSound();
-    }
-  });
-
   btnPlay.addEventListener('click', function () {
     if (state.playing) {
       state.playing = false;
       stopAudio();
       btnPlay.textContent = '▶ 이어서 재생';
     } else {
-      var startIdx = (state.idx === SCENES.length - 1 && state.quizSolved) ? 0 : state.idx;
+      var startIdx = (state.idx === SCENES.length - 1 && !state.isSpeaking) ? 0 : state.idx;
       goToScene(startIdx, true);
     }
   });
