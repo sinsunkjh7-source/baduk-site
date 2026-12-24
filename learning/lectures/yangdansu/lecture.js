@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var VER = '6';
+  var VER = '5';
   var GRID = 9;
   var tCanvas = document.getElementById('teacherCanvas');
   var tCtx = tCanvas.getContext('2d');
@@ -32,7 +32,7 @@
   });
 
   var PATCHES = {};
-  ['mouth_mid', 'mouth_round', 'mouth_wide', 'mouth_cheer', 'eyes_blink'].forEach(function (k) {
+  ['mouth_mid', 'mouth_round', 'mouth_wide', 'eyes_blink'].forEach(function (k) {
     var im = new Image();
     im.src = 'images/patch_' + k + '.png?v=' + VER;
     PATCHES[k] = im;
@@ -447,41 +447,32 @@
     }
     tCtx.globalAlpha = 1;
 
-    // 3. Lively 5-stage 3D lip-sync (closed | mid | round(오·우) | wide(아·애) | cheer(크고 명랑!))
+    // 3. 4-Viseme 3D lip-sync (closed | mid/이·에 | round/오·우 | wide/아·애)
     var sp = sampleSpeech(now);
-    var ampEase = sp.amp > state.mouthAmp ? 0.72 : 0.42;
+    var ampEase = sp.amp > state.mouthAmp ? 0.55 : 0.38;
     state.mouthAmp += (sp.amp - state.mouthAmp) * ampEase;
-    state.mouthRound += (sp.round - state.mouthRound) * 0.36;
+    state.mouthRound += (sp.round - state.mouthRound) * 0.35;
     if (state.mouthAmp < 0.015) state.mouthAmp = 0;
 
     var mr = FACE_RECT.mouth;
-    if (state.mouthAmp > 0.05) {
-      var openLvl = Math.min(1, Math.pow(state.mouthAmp, 0.76) * 1.16);
-      var baseAlpha = Math.min(1, (openLvl - 0.05) / 0.24);
-      var roundWeight = Math.min(1, Math.max(0, (state.mouthRound - 0.42) / 0.38));
+    if (state.mouthAmp > 0.06) {
+      var openAlpha = Math.min(1, (state.mouthAmp - 0.06) / 0.30);
+      // Weight between bright mid-open ("이/에") and rounded ("오/우") based on spectral vowel roundness
+      var roundWeight = Math.min(1, Math.max(0, (state.mouthRound - 0.32) / 0.42));
 
-      // Layer 1: mid / round foundation
       if (PATCHES.mouth_mid && PATCHES.mouth_mid.complete) {
-        tCtx.globalAlpha = baseAlpha * (1 - roundWeight * 0.7);
+        tCtx.globalAlpha = openAlpha * (1 - roundWeight * 0.65);
         tCtx.drawImage(PATCHES.mouth_mid, mr.x, mr.y, mr.w, mr.h);
       }
       if (roundWeight > 0.05 && PATCHES.mouth_round && PATCHES.mouth_round.complete) {
-        tCtx.globalAlpha = baseAlpha * roundWeight;
+        tCtx.globalAlpha = openAlpha * roundWeight;
         tCtx.drawImage(PATCHES.mouth_round, mr.x, mr.y, mr.w, mr.h);
       }
-
-      // Layer 2: bright open mouth ("아/애") kicks in clearly from 0.28+
-      if (openLvl > 0.28 && PATCHES.mouth_wide && PATCHES.mouth_wide.complete) {
-        var wideAlpha = Math.min(1, (openLvl - 0.28) / 0.34) * (1 - roundWeight * 0.48);
+      // Strong bright vowel peaks ("아/애") open cleanly into mouth_wide
+      if (state.mouthAmp > 0.48 && roundWeight < 0.72 && PATCHES.mouth_wide && PATCHES.mouth_wide.complete) {
+        var wideAlpha = Math.min(1, (state.mouthAmp - 0.48) / 0.42) * (1 - roundWeight * 0.75);
         tCtx.globalAlpha = wideAlpha;
         tCtx.drawImage(PATCHES.mouth_wide, mr.x, mr.y, mr.w, mr.h);
-      }
-
-      // Layer 3: lively cheerful big speaking smile on emphasized vocal peaks (0.58+)
-      if (openLvl > 0.58 && PATCHES.mouth_cheer && PATCHES.mouth_cheer.complete) {
-        var cheerAlpha = Math.min(1, (openLvl - 0.58) / 0.32) * (1 - roundWeight * 0.35);
-        tCtx.globalAlpha = cheerAlpha;
-        tCtx.drawImage(PATCHES.mouth_cheer, mr.x, mr.y, mr.w, mr.h);
       }
       tCtx.globalAlpha = 1;
     }
