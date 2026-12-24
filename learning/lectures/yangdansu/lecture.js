@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var VER = '5';
+  var VER = '5d';
   var GRID = 9;
   var tCanvas = document.getElementById('teacherCanvas');
   var tCtx = tCanvas.getContext('2d');
