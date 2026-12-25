@@ -308,3 +308,37 @@ canvas{display:block;margin:0 auto;border-radius:10px;touch-action:none;width:au
 @media (max-width:760px){
   .b-canvas-box .b-msg{top:4px;font-size:11px;padding:4px 8px}
 }
+
+/* Easy controls: aim first, select power, explicitly shoot. */
+#table { cursor: crosshair; }
+#table:focus-visible { outline: 3px solid #4a8a3a; outline-offset: 4px; }
+.b-side .b-how small { font-size: 12px; font-weight: 500; color: #62765b; }
+.b-shot-controls { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px 20px; flex: 1 1 100%; width: 100%; }
+.b-aim-controls { display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; }
+.b-aim-controls > span { font-size: 13px; font-weight: 800; color: #3f5a34; margin-right: 4px; }
+.b-aim-controls button, .b-power-presets button { min-height: 44px; border: 1px solid #b7cda8; border-radius: 10px; background: #f4f9ed; color: #27491d; padding: 8px 11px; font-size: 13px; font-weight: 800; font-family: inherit; cursor: pointer; }
+.b-aim-controls button:hover:not(:disabled), .b-power-presets button:hover:not(:disabled) { background: #e2f0d6; border-color: #4a8a3a; }
+.b-power-presets { display: flex; gap: 5px; }
+.b-power-presets button[aria-pressed="true"] { background: #4a8a3a; border-color: #4a8a3a; color: #fff; }
+.b-side .b-shot-controls .b-power { display: grid; grid-template-columns: auto minmax(90px,180px) 40px 92px; gap: 5px 10px; padding: 0; margin: 0; border: 0; width: auto; min-width: 0; }
+.b-shot-controls .b-power-label { grid-column: 1; grid-row: 1; }
+.b-shot-controls #powerRange { grid-column: 2; grid-row: 1; width: 100%; min-width: 0; max-width: none; height: 36px; }
+.b-shot-controls #powerVal { grid-column: 3; grid-row: 1; }
+.b-shot-controls .b-power-presets { grid-column: 2 / 4; grid-row: 2; }
+.b-side .b-shot-controls #btnShoot { grid-column: 4; grid-row: 1 / 3; min-height: 82px; width: 92px; padding: 10px; font-size: 18px; border-radius: 14px; }
+.b-shot-controls button:disabled { opacity: .55; cursor: not-allowed; }
+.b-shot-controls button:focus-visible { outline: 3px solid #315d24; outline-offset: 3px; }
+@media (min-width:961px) {
+  #table,.b-side { width:min(94vw, calc((100dvh - var(--bks-nav-h,64px) - 400px) * 1.86)); }
+}
+@media (min-width:961px) and (max-height:840px) {
+  #table,.b-side { width:min(94vw, max(540px, calc((100dvh - var(--bks-nav-h,64px) - 330px) * 1.86))); }
+}
+@media (max-width:960px) {
+  .b-shot-controls { flex-direction: column; align-items: stretch; gap: 14px; }
+  .b-side .b-shot-controls .b-power { width: 100%; grid-template-columns: auto minmax(60px,1fr) 36px 78px; gap: 5px 7px; overflow: visible; }
+  .b-side .b-shot-controls #btnShoot { width: 78px; font-size: 17px; }
+  .b-power-presets button { flex: 1; padding: 6px; }
+  .b-aim-controls { gap: 5px; }
+  .b-aim-controls button { flex: 1; padding: 8px 6px; }
+}

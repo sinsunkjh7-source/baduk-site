@@ -50,7 +50,7 @@
   var balls = [], pockets = [], cue = null, whiteBall = null, yellowBall = null;
   var aim = { x: 1, y: 0 }, moving = false;
   var setPower = 0.5;            /* 세기 막대 값 */
-  var pull = null, aimDrag = false;   /* 당겨 치기 / 방향 끌기 */
+  var pull = null, aimDrag = false;   /* 방향 조절만 하고 발사는 치기 버튼으로 분리 */
   var striking = null, shotToken = 0; /* 큐가 앞으로 나가는 순간 */
   var aiAiming = false, aiPower = 0;
   var soundOn = localStorage.getItem('bkBillSound') !== '0';
@@ -144,7 +144,7 @@
     setActiveCue();
     touches = {};
     moving = false;
-    shotToken++; striking = null; pull = null; aimDrag = false; aiAiming = false;
+    shotToken++; striking = null; cancelAim(); aiAiming = false;
     resetSpin();
     aimAtTarget();
     syncPowerUI();
@@ -174,6 +174,9 @@
     if (el.power) el.power.style.width = pct + '%';
     if (el.range && +el.range.value !== pct) el.range.value = String(pct);
     if (el.powerVal) el.powerVal.textContent = pct + '%';
+    document.querySelectorAll('[data-power]').forEach(function (button) {
+      button.setAttribute('aria-pressed', String(Math.abs(+button.dataset.power - setPower) < 0.005));
+    });
   }
 
   function fitCanvas() {
@@ -214,6 +217,7 @@
   }
 
   function updateStats() {
+    syncActionUI();
     score = turnP === 0 ? p1Score : p2Score;
     if (el.p1) el.p1.textContent = p1Score;
     if (el.p2) el.p2.textContent = p2Score;
@@ -945,7 +949,7 @@
         if (Math.hypot(e[0] - f[0], e[1] - f[1]) > 1) arrow(f[0], f[1], e[0], e[1], 'rgba(255,232,140,.95)');
       }
     }
-    cueStick(cue.r + 8 + (pull || aiAiming ? power * 90 : 0));
+    cueStick(cue.r + 8 + power * 60);
     if (pull) {
       var tx = Math.max(60, Math.min(W - 60, cue.x)), ty = cue.y < 80 ? cue.y + 40 : cue.y - 30;
       var label = pull.power > 0.04 ? '세기 ' + Math.round(pull.power * 100) + '%' : '뒤로 당기세요';
@@ -994,6 +998,40 @@
 
   function canAct() { return !moving && !striking && !over && cue && cue.alive && !aiTurnNow(); }
 
+  function syncActionUI() {
+    var disabled = !canAct();
+    document.querySelectorAll('.b-shot-controls button, #powerRange, #elevRange, #spinBtns button').forEach(function (control) {
+      control.disabled = disabled;
+    });
+    var shoot = document.getElementById('btnShoot');
+    if (shoot) shoot.textContent = over ? '게임 종료' : (moving || striking) ? '공 이동 중…' : aiTurnNow() ? '상대 차례' : '치기 ▶';
+    cv.setAttribute('aria-disabled', String(disabled));
+  }
+
+  function turnAim(degrees) {
+    if (!canAct()) return;
+    var angle = Math.atan2(aim.y, aim.x) + degrees * Math.PI / 180;
+    aim.x = Math.cos(angle); aim.y = Math.sin(angle);
+    draw();
+  }
+
+  function cancelAim() {
+    var gesture = aimDrag;
+    aimDrag = false; pull = null;
+    if (gesture && cv.hasPointerCapture && cv.hasPointerCapture(gesture.pointerId)) {
+      cv.releasePointerCapture(gesture.pointerId);
+    }
+  }
+
+  function onCueShaft(p) {
+    var dx = p.x - cue.x, dy = p.y - cue.y;
+    var back = -(dx * aim.x + dy * aim.y);
+    var side = Math.abs(dx * aim.y - dy * aim.x);
+    var gap = cue.r + 8 + setPower * 60;
+    var hitWidth = Math.max(12, 14 * W / cv.getBoundingClientRect().width);
+    return back >= gap - 8 && back <= gap + 250 * Math.cos(elevDeg * Math.PI / 180) + 8 && side <= hitWidth;
+  }
+
   function aimAt(x, y) {
     var dx = x - cue.x, dy = y - cue.y, d = Math.hypot(dx, dy);
     if (d < 2) return;
@@ -1009,9 +1047,10 @@
   function fire(ax, ay, power) {
     if (moving || striking || over || !cue.alive) return;
     var tok = ++shotToken;
-    pull = null; aimDrag = false;
+    cancelAim();
     aim.x = ax; aim.y = ay;
-    striking = { t0: performance.now(), from: cue.r + 8 + power * 90 };
+    striking = { t0: performance.now(), from: cue.r + 8 + power * 60 };
+    syncActionUI();
     setTimeout(function () {
       if (tok !== shotToken) return;
       striking = null;
@@ -1029,40 +1068,64 @@
     fire(aim.x, aim.y, Math.max(0.06, setPower));
   }
 
-  /* 당구대를 누르면 방향, 내 공을 잡고 뒤로 당겼다 놓으면 치기 */
+  /* 탭/드래그는 방향만 조절합니다. 손을 떼어도 발사하지 않습니다. */
   cv.addEventListener('pointerdown', function (e) {
     unlockSound();
-    if (!canAct()) return;
+    if (!canAct() || aimDrag || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    cv.focus({ preventScroll: true });
     var p = toWorld(e);
-    /* 작은 화면에서도 손가락으로 잡히게 화면 기준 30px 이상 */
     var grab = Math.max(cue.r * 3, 36, 30 * W / cv.getBoundingClientRect().width);
     var near = Math.hypot(p.x - cue.x, p.y - cue.y) <= grab;
-    if (near) pull = { x: p.x, y: p.y, power: 0 };
-    else { aimDrag = true; aimAt(p.x, p.y); }
+    var shaft = !near && onCueShaft(p);
+    aimDrag = { pointerId: e.pointerId, mode: shaft ? 'shaft' : near ? 'ball' : 'target',
+      x: p.x, y: p.y, baseAngle: Math.atan2(aim.y, aim.x),
+      pointerAngle: Math.atan2(p.y - cue.y, p.x - cue.x) };
+    if (aimDrag.mode === 'target') aimAt(p.x, p.y);
+    if (cv.setPointerCapture) cv.setPointerCapture(e.pointerId);
+    draw();
     e.preventDefault();
   });
 
   window.addEventListener('pointermove', function (e) {
-    if (!pull && !aimDrag) return;
+    if (!aimDrag || e.pointerId !== aimDrag.pointerId) return;
+    if (!canAct()) { cancelAim(); return; }
     var p = toWorld(e);
-    if (aimDrag) { aimAt(p.x, p.y); draw(); return; }
-    var back = -((p.x - pull.x) * aim.x + (p.y - pull.y) * aim.y);
-    pull.power = Math.max(0, Math.min(1, back / 190));
-    syncPowerUI();
+    if (aimDrag.mode === 'shaft') {
+      var angle = Math.atan2(p.y - cue.y, p.x - cue.x);
+      var delta = Math.atan2(Math.sin(angle - aimDrag.pointerAngle), Math.cos(angle - aimDrag.pointerAngle));
+      aim.x = Math.cos(aimDrag.baseAngle + delta); aim.y = Math.sin(aimDrag.baseAngle + delta);
+    } else if (aimDrag.mode !== 'ball' || Math.hypot(p.x - aimDrag.x, p.y - aimDrag.y) > 5 * W / cv.getBoundingClientRect().width) {
+      aimAt(p.x, p.y);
+    }
     draw();
   });
 
-  window.addEventListener('pointerup', function () {
-    aimDrag = false;
-    if (!pull) return;
-    var pw = pull.power;
-    pull = null;
-    if (pw > 0.04 && canAct()) { setPower = pw; fire(aim.x, aim.y, pw); }
-    syncPowerUI();
-    draw();
+  window.addEventListener('pointerup', function (e) {
+    if (aimDrag && e.pointerId === aimDrag.pointerId) { cancelAim(); draw(); }
   });
 
-  window.addEventListener('pointercancel', function () { pull = null; aimDrag = false; syncPowerUI(); });
+  window.addEventListener('pointercancel', function (e) {
+    if (aimDrag && e.pointerId === aimDrag.pointerId) cancelAim();
+  });
+  cv.addEventListener('lostpointercapture', function (e) {
+    if (aimDrag && e.pointerId === aimDrag.pointerId) cancelAim();
+  });
+  window.addEventListener('blur', cancelAim);
+
+  document.querySelectorAll('[data-aim-step]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      turnAim(+button.dataset.aimStep);
+      cv.focus({ preventScroll: true });
+    });
+  });
+  document.querySelectorAll('[data-power]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      if (!canAct()) return;
+      setPower = +button.dataset.power;
+      syncPowerUI(); draw();
+      cv.focus({ preventScroll: true });
+    });
+  });
 
   /* ---------- 소리 (짧게, 겹치지 않게) ---------- */
   var actx = null, lastSound = {};
@@ -1270,7 +1333,8 @@
 
   /* 키보드: ←→ 방향, ↑↓ 세기, 스페이스 치기 */
   window.addEventListener('keydown', function (e) {
-    if (!canAct() || /^(INPUT|SELECT|BUTTON|SUMMARY|TEXTAREA)$/.test(e.target.tagName)) return;
+    if (!canAct() || e.target.isContentEditable || /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return;
+    if (e.target.tagName === 'BUTTON' && !e.target.closest('.b-wrap')) return;
     var k = e.key;
     if (k === 'ArrowLeft' || k === 'ArrowRight') {
       var a = Math.atan2(aim.y, aim.x) + (k === 'ArrowLeft' ? -1 : 1) * (e.shiftKey ? 5 : 0.5) * Math.PI / 180;
@@ -1279,6 +1343,7 @@
       setPower = Math.max(0.06, Math.min(1, setPower + (k === 'ArrowUp' ? 1 : -1) * (e.shiftKey ? 0.1 : 0.02)));
       syncPowerUI();
     } else if (k === ' ' || k === 'Enter') {
+      if (e.repeat || /^(BUTTON|SUMMARY|A)$/.test(e.target.tagName)) return;
       shootNow();
     } else return;
     e.preventDefault();
