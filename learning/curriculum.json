@@ -952,126 +952,105 @@
     {
       "stage": 9,
       "title": "9단계",
-      "ready": false,
+      "ready": true,
       "units": [
         {
           "id": "1",
-          "title": "01. [연결] 한 수로 두 곳을 지키는 양호구 연결 (24제)",
-          "count": 0,
+          "title": "01. 연결 - 양호구 연결",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "2",
-          "title": "02. [연결] 반대쪽 약점을 보강하여 연결 완성하기 (24제)",
-          "count": 0,
+          "title": "02. 연결 - 끊음에 대응",
+          "count": 22,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "3",
-          "title": "03. [연결] 2·3선 젖힘으로 연결 고리 만들기 (24제)",
-          "count": 0,
+          "title": "03. 연결 - 젖혀서 연결",
+          "count": 22,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "4",
-          "title": "04. [포획] 축머리를 피해 안전한 방향으로 축 몰기 (24제)",
-          "count": 0,
+          "title": "04. 축 - 축머리 피하기",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "5",
-          "title": "05. [포획] 선수 단수 교환 후 양단수 터뜨리기 (23제)",
-          "count": 0,
+          "title": "05. 행마 - 앞서가기",
+          "count": 30,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "6",
-          "title": "06. [행마] 부분에 묶이지 않고 중앙으로 한 발 앞서가기 (21제)",
-          "count": 0,
+          "title": "06. 요석 - 중요한 돌 살리기",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "7",
-          "title": "07. [행마] 버릴 돌과 꼭 살려야 할 요석 구별하기 (24제)",
-          "count": 0,
+          "title": "07. 수상전 - 뻗기",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "8",
-          "title": "08. [수상전] 내 돌을 뻗어 수를 늘리면서 상대 압박하기 (21제)",
-          "count": 0,
+          "title": "08. 사활 - 먹여치기 방어해서 살리기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "9",
-          "title": "09. [사활] 사는 수 — 상대의 먹여치기 노림 방어하기 (24제)",
-          "count": 0,
+          "title": "09. 사활 - 옥집 구별해서 살리기",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "10",
-          "title": "10. [사활] 사는 수 — 따내도 옥집이 되는 함정 피하기 (24제)",
-          "count": 0,
+          "title": "10. 사활 - 먹여쳐서 옥집 만들어 잡기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "11",
-          "title": "11. [사활] 잡는 수 — 호구에 먹여쳐 옥집 만들어 잡기 (24제)",
-          "count": 0,
+          "title": "11. 사활 - 두 점 먹여치기로 잡기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "12",
-          "title": "12. [사활] 잡는 수 — 한 점을 두 점으로 키워 옥집 만들기 (24제)",
-          "count": 0,
+          "title": "12. 포석 - 걸침과 응수",
+          "count": 28,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "13",
-          "title": "13. [포석] 걸침에 대한 침착한 응수와 바른 초반 포석 (24제)",
-          "count": 0,
+          "title": "13. 정석 - 화점정석",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "14",
-          "title": "14. [정석] 화점 기본 정석 1 — 날일자 걸침과 날일자 받기 (18제)",
-          "count": 0,
+          "title": "14. 상대의 집 줄이기",
+          "count": 21,
           "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "15",
-          "title": "15. [정석] 화점 기본 정석 2 — 날일자 걸침과 한 칸 받기 (19제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "16",
-          "title": "16. [끝내기] 상대 끝내기 침투 방어와 맞끝내기 공방 (20제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "17",
-          "title": "17. [판별] 먹여치기·키움 옥집 사활과 3수 포획 종합 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
+          "practiceReady": true
         }
       ],
       "summaryVideo": null
