@@ -48,8 +48,10 @@
           "id": "5",
           "title": "05. 두 점 이상 뭉친 돌 따내기 (24제)",
           "count": 24,
-          "video": null,
-          "practiceReady": true
+          "video": "https://video.badukschool.com/lectures/stage01-unit05-group-capture-v1.mp4",
+          "practiceReady": true,
+          "videoPoster": "media/lectures/stage01-unit05-group-capture-v1.jpg",
+          "videoCaptions": "media/lectures/stage01-unit05-group-capture-v1.vtt"
         },
         {
           "id": "6",
