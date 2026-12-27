@@ -137,8 +137,10 @@
           "id": "3",
           "title": "03. 강한 돌과 약한 돌",
           "count": 20,
-          "video": null,
-          "practiceReady": true
+          "video": "https://video.badukschool.com/lectures/stage02-unit03-strong-weak-v1.mp4",
+          "practiceReady": true,
+          "videoPoster": "media/lectures/stage02-unit03-strong-weak-v1.jpg",
+          "videoCaptions": "media/lectures/stage02-unit03-strong-weak-v1.vtt"
         },
         {
           "id": "4",
