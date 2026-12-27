@@ -128,8 +128,10 @@
           "id": "2",
           "title": "02. 대각선 돌 끊기",
           "count": 14,
-          "video": null,
-          "practiceReady": true
+          "video": "https://video.badukschool.com/lectures/stage02-unit02-diagonal-cut-v1.mp4",
+          "practiceReady": true,
+          "videoPoster": "media/lectures/stage02-unit02-diagonal-cut-v1.jpg",
+          "videoCaptions": "media/lectures/stage02-unit02-diagonal-cut-v1.vtt"
         },
         {
           "id": "3",
