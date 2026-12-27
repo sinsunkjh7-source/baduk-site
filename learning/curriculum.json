@@ -173,8 +173,10 @@
           "id": "7",
           "title": "07. 끊으면서 단수치기",
           "count": 24,
-          "video": null,
-          "practiceReady": true
+          "video": "https://video.badukschool.com/lectures/stage02-unit07-cut-atari-v1.mp4",
+          "practiceReady": true,
+          "videoPoster": "media/lectures/stage02-unit07-cut-atari-v1.jpg",
+          "videoCaptions": "media/lectures/stage02-unit07-cut-atari-v1.vtt"
         },
         {
           "id": "8",
