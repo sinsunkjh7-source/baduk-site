@@ -218,8 +218,10 @@
           "id": "12",
           "title": "12. 행마 - 뻗기(뻗음)",
           "count": 18,
-          "video": null,
-          "practiceReady": true
+          "video": "https://video.badukschool.com/lectures/stage02-unit12-extension-v1.mp4",
+          "practiceReady": true,
+          "videoPoster": "media/lectures/stage02-unit12-extension-v1.jpg",
+          "videoCaptions": "media/lectures/stage02-unit12-extension-v1.vtt"
         },
         {
           "id": "13",
