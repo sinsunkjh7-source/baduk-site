@@ -182,8 +182,10 @@
           "id": "8",
           "title": "08. 우리 편 방향으로 단수치기",
           "count": 24,
-          "video": null,
-          "practiceReady": true
+          "video": "https://video.badukschool.com/lectures/stage02-unit08-friendly-atari-v1.mp4",
+          "practiceReady": true,
+          "videoPoster": "media/lectures/stage02-unit08-friendly-atari-v1.jpg",
+          "videoCaptions": "media/lectures/stage02-unit08-friendly-atari-v1.vtt"
         },
         {
           "id": "9",
