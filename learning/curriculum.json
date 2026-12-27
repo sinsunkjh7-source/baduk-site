@@ -155,8 +155,10 @@
           "id": "5",
           "title": "05. 뚫어서 끊기",
           "count": 24,
-          "video": null,
-          "practiceReady": true
+          "video": "https://video.badukschool.com/lectures/stage02-unit05-wedge-cut-v1.mp4",
+          "practiceReady": true,
+          "videoPoster": "media/lectures/stage02-unit05-wedge-cut-v1.jpg",
+          "videoCaptions": "media/lectures/stage02-unit05-wedge-cut-v1.vtt"
         },
         {
           "id": "6",
