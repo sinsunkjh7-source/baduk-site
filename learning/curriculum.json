@@ -164,8 +164,10 @@
           "id": "6",
           "title": "06. 바둑판 끝(1선) 방향으로 단수치기",
           "count": 24,
-          "video": null,
-          "practiceReady": true
+          "video": "https://video.badukschool.com/lectures/stage02-unit06-edge-atari-v1.mp4",
+          "practiceReady": true,
+          "videoPoster": "media/lectures/stage02-unit06-edge-atari-v1.jpg",
+          "videoCaptions": "media/lectures/stage02-unit06-edge-atari-v1.vtt"
         },
         {
           "id": "7",
