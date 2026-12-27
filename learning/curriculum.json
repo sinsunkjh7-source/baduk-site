@@ -1090,126 +1090,112 @@
     {
       "stage": 10,
       "title": "10단계",
-      "ready": false,
+      "ready": true,
       "units": [
         {
           "id": "1",
-          "title": "01. [연결] 벌어진 틈새에 끼워 이어 연결하기 (24제)",
-          "count": 0,
+          "title": "01. 연결 - 끼워 잇기",
+          "count": 18,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "2",
-          "title": "02. [끊음] 선수 단수를 교환한 뒤 연결 고리 끊기 (24제)",
-          "count": 0,
+          "title": "02. 끊음 - 단수쳐서 끊기",
+          "count": 22,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "3",
-          "title": "03. [포획] 상대를 끊으면서 축 그물에 태워 잡기 (24제)",
-          "count": 0,
+          "title": "03. 축 - 단수친 후 축",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "4",
-          "title": "04. [포획] 선수 단수로 무겁게 만든 뒤 축으로 잡기 (24제)",
-          "count": 0,
+          "title": "04. 장문 - 단수친 후 장문",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "5",
-          "title": "05. [포획] 선수 단수로 활로를 줄인 뒤 장문 씌우기 (24제)",
-          "count": 0,
+          "title": "05. 축과 장문",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "6",
-          "title": "06. [판별] 축과 장문 중 성립하는 포획법 선택하기 (24제)",
-          "count": 0,
+          "title": "06. 맥 - 쌍립 급소",
+          "count": 16,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "7",
-          "title": "07. [형태] 피아간에 호구·쌍립이 되는 모양의 급소 선점 (21제)",
-          "count": 0,
+          "title": "07. 수상전 - 1선 입구자",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "8",
-          "title": "08. [수상전] 1선 입구자(마늘모) 맥점으로 수 줄이기 (22제)",
-          "count": 0,
+          "title": "08. 수상전 - 붙임",
+          "count": 22,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "9",
-          "title": "09. [수상전] 상대 돌에 바짝 붙여 활로 확장 차단하기 (24제)",
-          "count": 0,
+          "title": "09. 사활 - 궁도 사활",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "10",
-          "title": "10. [사활] 돌을 따내고도 죽는 3점·4점 치중 원리 (24제)",
-          "count": 0,
+          "title": "10. 사활 - 집 줄이고 급소",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "11",
-          "title": "11. [사활] 바깥 궁도부터 먼저 좁히고 급소 치중하기 (24제)",
-          "count": 0,
+          "title": "11. 패 - 살려는 패",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "12",
-          "title": "12. [사활] 그냥 살 수 없을 때 패를 만들어 버티기 (24제)",
-          "count": 0,
+          "title": "12. 패 - 잡으려는 패",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "13",
-          "title": "13. [사활] 그냥 잡을 수 없을 때 패를 걸어 추궁하기 (24제)",
-          "count": 0,
+          "title": "13. 접근전 - 적절한 대응",
+          "count": 29,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "14",
-          "title": "14. [포석] 초반 접촉전의 호흡 — 붙이면 젖히고 젖히면 뻗기 (24제)",
-          "count": 0,
+          "title": "14. 화점 정석",
+          "count": 28,
           "video": null,
-          "practiceReady": false
+          "practiceReady": true
         },
         {
           "id": "15",
-          "title": "15. [정석] 화점 기본 정석 3 — 날일자 걸침과 붙여 뻗기 (20제)",
-          "count": 0,
+          "title": "15. 끝내기 - 1선 막은 후 잇기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "16",
-          "title": "16. [끝내기] 1선 젖혀 잇기 이후의 후속 마무리 완결 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "17",
-          "title": "17. [판별] 초급 과정(6~10단계) 패 사활·복합 포획·수상전 총괄 평가 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
+          "practiceReady": true
         }
       ],
       "summaryVideo": null

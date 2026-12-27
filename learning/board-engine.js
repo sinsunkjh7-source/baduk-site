@@ -435,9 +435,10 @@
       .then(function (cat) {
         var releasedBook = null;
         var wanted = new URLSearchParams(location.search).get('stage');
-        var stageNo = (wanted === '2' || wanted === '3' || wanted === '4' || wanted === '5' || wanted === '6' || wanted === '7' || wanted === '8' || wanted === '9') ? wanted : '1';
+        var stageNo = (wanted === '2' || wanted === '3' || wanted === '4' || wanted === '5' || wanted === '6' || wanted === '7' || wanted === '8' || wanted === '9' || wanted === '10') ? wanted : '1';
+        var stageBookCode = 'std30_pure_stage_' + String(stageNo).padStart(2, '0');
         cat.forEach(function (series) { (series.books || []).forEach(function (book) {
-          if (book.code === 'std30_pure_stage_0' + stageNo) releasedBook = book;
+          if (book.code === stageBookCode) releasedBook = book;
         }); });
         if (!releasedBook) throw new Error('공개된 ' + stageNo + '단계 자료를 찾지 못했습니다.');
         state.catalog = [{title:'바둑스쿨 30단계 학습',books:[releasedBook]}];
