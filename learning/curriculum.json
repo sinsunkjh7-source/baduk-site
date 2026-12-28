@@ -424,8 +424,10 @@
           "id": "5",
           "title": "05. [포획] 장문의 원리 — 활로 2개인 돌 그물 씌우기 (24제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage04-unit05-net3-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage04-unit05-net3-v1.jpg",
+          "videoCaptions": "media/lectures/stage04-unit05-net3-v1.vtt"
         },
         {
           "id": "6",
