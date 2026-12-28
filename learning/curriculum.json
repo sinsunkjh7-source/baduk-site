@@ -227,8 +227,10 @@
           "id": "13",
           "title": "13. 포석 - 귀, 변, 중앙",
           "count": 22,
-          "video": null,
-          "practiceReady": true
+          "video": "https://video.badukschool.com/lectures/stage02-unit13-opening-order-v1.mp4",
+          "practiceReady": true,
+          "videoPoster": "media/lectures/stage02-unit13-opening-order-v1.jpg",
+          "videoCaptions": "media/lectures/stage02-unit13-opening-order-v1.vtt"
         },
         {
           "id": "14",
