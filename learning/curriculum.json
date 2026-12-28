@@ -236,8 +236,10 @@
           "id": "14",
           "title": "14. 포석 - 줄바둑과 띄어두기",
           "count": 21,
-          "video": null,
-          "practiceReady": true
+          "video": "https://video.badukschool.com/lectures/stage02-unit14-opening-spacing-v1.mp4",
+          "practiceReady": true,
+          "videoPoster": "media/lectures/stage02-unit14-opening-spacing-v1.jpg",
+          "videoCaptions": "media/lectures/stage02-unit14-opening-spacing-v1.vtt"
         },
         {
           "id": "15",
