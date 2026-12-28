@@ -271,8 +271,10 @@
           "id": "2",
           "title": "02. [포획] 복잡한 실전 배치에서 양단수 발견하기 (24제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage03-unit02-find-double-atari-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage03-unit02-find-double-atari-v1.jpg",
+          "videoCaptions": "media/lectures/stage03-unit02-find-double-atari-v1.vtt"
         },
         {
           "id": "3",
