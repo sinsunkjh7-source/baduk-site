@@ -406,8 +406,10 @@
           "id": "3",
           "title": "03. [포획] 축머리의 유무 미리 확인하기 (23제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage04-unit03-careful-ladder-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage04-unit03-careful-ladder-v1.jpg",
+          "videoCaptions": "media/lectures/stage04-unit03-careful-ladder-v1.vtt"
         },
         {
           "id": "4",
