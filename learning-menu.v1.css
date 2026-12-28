@@ -136,3 +136,44 @@
 #learn-screen .learning-menu-grid .learning-menu-card.learning-intro-card .card-btn-action,#learn-screen .learning-menu-grid .learning-menu-card.learning-stage-card .card-btn-action,#learn-screen .learning-menu-grid .learning-menu-card.learning-tech-card .card-btn-action{margin-top:14px;padding:12px 10px;border-radius:12px;background:var(--mid);color:var(--ink2);font-weight:800;text-align:center}
 @media (max-width:760px){#learn-screen .learning-menu-grid{gap:24px}#learn-screen .learning-menu-grid .learning-menu-card.learning-intro-card::before,#learn-screen .learning-menu-grid .learning-menu-card.learning-stage-card::before,#learn-screen .learning-menu-grid .learning-menu-card.learning-tech-card::before{width:62px;height:62px;font-size:31px}}
 #learn-screen .learning-menu-grid .card-course-tags span,#learn-screen .learning-menu-grid .badge-tech{background:#fff;border-color:var(--line2);color:var(--ink2)}
+
+/* Larger Hansu guide beside the three-course learning introduction. */
+#learn-screen .learning-hansu-heading {
+  gap: 30px;
+  min-height: 192px;
+  margin-bottom: 36px;
+}
+#learn-screen .learning-hansu-heading #learn-icon {
+  display: block;
+  width: 192px;
+  height: 192px;
+  flex: 0 0 192px;
+  object-fit: contain;
+  border-radius: 26px;
+}
+#learn-screen .learning-hansu-heading > div { min-width: 0; }
+#learn-screen .learning-hansu-heading h1 {
+  font-size: clamp(30px, 3vw, 38px);
+  line-height: 1.35;
+  margin: 0 0 10px;
+  word-break: keep-all;
+}
+#learn-screen .learning-hansu-heading p {
+  margin: 0;
+  max-width: 58ch;
+  font-size: 18px;
+  line-height: 1.8;
+  word-break: keep-all;
+}
+@media (max-width: 700px) {
+  #learn-screen .learning-hansu-heading { gap: 20px; min-height: 144px; margin-bottom: 28px; }
+  #learn-screen .learning-hansu-heading #learn-icon { width: 144px; height: 144px; flex-basis: 144px; border-radius: 20px; }
+  #learn-screen .learning-hansu-heading h1 { font-size: 28px; }
+  #learn-screen .learning-hansu-heading p { font-size: 15px; line-height: 1.7; }
+}
+@media (max-width: 440px) {
+  #learn-screen .learning-hansu-heading { gap: 16px; align-items: flex-start; }
+  #learn-screen .learning-hansu-heading #learn-icon { width: 112px; height: 112px; flex-basis: 112px; border-radius: 16px; }
+  #learn-screen .learning-hansu-heading h1 { font-size: 25px; }
+  #learn-screen .learning-hansu-heading p { font-size: 14px; }
+}
