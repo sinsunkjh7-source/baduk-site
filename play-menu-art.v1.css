@@ -24,3 +24,60 @@
   #play-screen .play-menu-card { padding: 20px; }
   #play-screen .play-menu-art { width: calc(100% + 40px); margin: -20px -20px 20px; }
 }
+
+/* Larger dimensional stone mascots beside the play menu introduction. */
+#play-screen .play-welcome-heading {
+  gap: 30px;
+  min-height: 192px;
+  margin-bottom: 36px;
+}
+#play-screen .play-welcome-heading #play-icon {
+  display: block;
+  width: 192px;
+  height: 192px;
+  flex: 0 0 192px;
+  object-fit: contain;
+  border-radius: 26px;
+}
+#play-screen .play-welcome-heading > div { min-width: 0; }
+#play-screen .play-welcome-heading h1 {
+  font-size: clamp(30px, 3vw, 38px);
+  line-height: 1.35;
+  margin: 0 0 10px;
+  word-break: keep-all;
+}
+#play-screen .play-welcome-heading p {
+  margin: 0;
+  max-width: 58ch;
+  font-size: 18px;
+  line-height: 1.8;
+  word-break: keep-all;
+}
+@media (max-width: 700px) {
+  #play-screen .play-welcome-heading { gap: 20px; min-height: 144px; margin-bottom: 28px; }
+  #play-screen .play-welcome-heading #play-icon { width: 144px; height: 144px; flex-basis: 144px; border-radius: 20px; }
+  #play-screen .play-welcome-heading h1 { font-size: 28px; }
+  #play-screen .play-welcome-heading p { font-size: 15px; line-height: 1.7; }
+}
+@media (max-width: 440px) {
+  #play-screen .play-welcome-heading { gap: 16px; align-items: flex-start; }
+  #play-screen .play-welcome-heading #play-icon { width: 112px; height: 112px; flex-basis: 112px; border-radius: 16px; }
+  #play-screen .play-welcome-heading h1 { font-size: 25px; }
+  #play-screen .play-welcome-heading p { font-size: 14px; }
+}
+
+/* Place the play introduction label above its title. */
+#play-screen .play-welcome-heading .play-heading-label {
+  margin: 0 0 12px;
+  color: #63805b;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: .035em;
+}
+@media (max-width: 700px) {
+  #play-screen .play-welcome-heading .play-heading-label { font-size: 15px; margin-bottom: 8px; }
+}
+@media (max-width: 440px) {
+  #play-screen .play-welcome-heading .play-heading-label { font-size: 14px; letter-spacing: 0; }
+}
