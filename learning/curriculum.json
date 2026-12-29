@@ -561,8 +561,10 @@
           "id": "4",
           "title": "04. [끊음] 들여다본 곳에 손 뺐을 때 정확히 절단하기 (24제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage05-unit04-peep-cut-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage05-unit04-peep-cut-v1.jpg",
+          "videoCaptions": "media/lectures/stage05-unit04-peep-cut-v1.vtt"
         },
         {
           "id": "5",
