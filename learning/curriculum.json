@@ -460,8 +460,10 @@
           "id": "9",
           "title": "09. [사활] 사는 수 1 — 열린 입구를 막아 두 집 확보하기 (20제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage04-unit09-break-one-eye-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage04-unit09-break-one-eye-v1.jpg",
+          "videoCaptions": "media/lectures/stage04-unit09-break-one-eye-v1.vtt"
         },
         {
           "id": "10",
