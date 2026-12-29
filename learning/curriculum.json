@@ -298,8 +298,10 @@
           "id": "5",
           "title": "05. [포획] 변과 귀의 2선에서 끊어 잡기 (22제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage03-unit05-edge-continuous-atari-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage03-unit05-edge-continuous-atari-v1.jpg",
+          "videoCaptions": "media/lectures/stage03-unit05-edge-continuous-atari-v1.vtt"
         },
         {
           "id": "6",
