@@ -711,8 +711,10 @@
           "id": "3",
           "title": "03. [끊음] 1·2선 내려막기(빠짐)로 연결 차단하기 (24제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage06-unit03-1st-2nd-cut-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage06-unit03-1st-2nd-cut-v1.jpg",
+          "videoCaptions": "media/lectures/stage06-unit03-1st-2nd-cut-v1.vtt"
         },
         {
           "id": "4",
