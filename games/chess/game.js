@@ -299,8 +299,6 @@
     drawLastMovedPieceMarker();
 
     // 7. Draw Chess Pieces
-    var pad = sq * 0.08;
-    var pSize = sq - pad * 2;
 
     for (var r2 = 0; r2 < 8; r2++) {
       for (var c2 = 0; c2 < 8; c2++) {
@@ -309,7 +307,9 @@
           var pt3 = boardToCanvasCoord(r2, c2);
           var img = pieceImages[piece];
           if (imagesLoaded && img) {
-            ctx.drawImage(img, pt3.x + pad, pt3.y + pad, pSize, pSize);
+            var placement = piecePlacement(piece, img, pt3, sq);
+            ctx.drawImage(img, placement.sx, placement.sy, placement.sw, placement.sh,
+              placement.x, placement.y, placement.width, placement.height);
           } else {
             // High-contrast unicode fallback
             ctx.fillStyle = (piece[0] === 'w') ? '#ffffff' : '#0f172a';
@@ -323,16 +323,31 @@
     }
   }
 
+  // Visible sprite bounds exclude transparent padding so each piece is centered.
+  var pieceSpriteBounds = {"bb":[72,32,112,214],"bk":[72,16,111,230],"bn":[64,37,128,209],"bp":[74,75,108,171],"bq":[75,20,105,226],"br":[64,50,127,196],"wb":[72,32,112,214],"wk":[72,16,111,230],"wn":[64,38,128,208],"wp":[74,75,107,171],"wq":[75,20,105,226],"wr":[64,50,127,196]};
+  function piecePlacement(piece, img, point, sq) {
+    var bounds = img && img.src.indexOf('assets/pieces-3d/') !== -1 ? pieceSpriteBounds[piece] : null;
+    bounds = bounds || [0, 0, (img && img.naturalWidth) || 45, (img && img.naturalHeight) || 45];
+    var heights = { k: 0.92, q: 0.89, b: 0.76, n: 0.74, r: 0.70, p: 0.62 };
+    var scale = Math.min(sq * heights[piece[1]] / bounds[3], sq * 0.86 / bounds[2]);
+    var width = bounds[2] * scale, height = bounds[3] * scale;
+    return { sx: bounds[0], sy: bounds[1], sw: bounds[2], sh: bounds[3],
+      x: point.x + (sq - width) / 2, y: point.y + (sq - height) / 2, width: width, height: height };
+  }
+
   function drawLastMovedPieceMarker() {
     if (!state.lastMove) return;
     var move = state.lastMove;
     if (!engine.board[move.toR][move.toC]) return;
     var point = boardToCanvasCoord(move.toR, move.toC);
     var sq = metrics.squareSize;
+    var piece = engine.board[move.toR][move.toC];
+    var placement = piecePlacement(piece, pieceImages[piece], point, sq);
     ctx.save();
-    // A contrasting base ring stays clear of the character's face.
+    // Keep the base marker aligned with the centered piece at every size.
     ctx.beginPath();
-    ctx.ellipse(point.x + sq * 0.5, point.y + sq * 0.85, sq * 0.39, sq * 0.09, 0, 0, Math.PI * 2);
+    ctx.ellipse(point.x + sq * 0.5, placement.y + placement.height - sq * 0.035,
+      Math.min(sq * 0.44, placement.width / 2 + sq * 0.035), sq * 0.055, 0, 0, Math.PI * 2);
     ctx.strokeStyle = '#fffbea';
     ctx.lineWidth = Math.max(4, sq * 0.07);
     ctx.stroke();
