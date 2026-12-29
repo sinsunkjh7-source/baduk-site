@@ -543,8 +543,10 @@
           "id": "2",
           "title": "02. [포획] 중앙 환격 — 안쪽 빈틈에 먹여쳐 되잡기 (24제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage05-unit02-snapback-center-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage05-unit02-snapback-center-v1.jpg",
+          "videoCaptions": "media/lectures/stage05-unit02-snapback-center-v1.vtt"
         },
         {
           "id": "3",
