@@ -11,14 +11,30 @@
   --garden-gutter: max(0px, calc((100% - var(--garden-content-width)) / 2 - 18px));
   display: flow-root;
 }
-.bks-learning-garden::before,
-.bks-learning-garden::after {
+/* The full-height layer bounds the sticky scene, so it releases at the footer. */
+.bks-garden-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+.bks-garden-scene {
+  position: sticky;
+  top: var(--bks-nav-h, 64px);
+  width: 100%;
+  /* Overscan keeps the cut trunk bases below the viewport while scrolling. */
+  height: calc(100svh - var(--bks-nav-h, 64px) + 110px);
+  max-height: 100%;
+  pointer-events: none;
+}
+.bks-garden-scene::before,
+.bks-garden-scene::after {
   content: "";
   display: none;
   position: absolute;
   top: 0;
   width: var(--garden-gutter);
-  height: min(100%, clamp(680px, calc(100svh - 64px), 1100px));
+  height: 100%;
   z-index: 0;
   pointer-events: none;
   background-repeat: no-repeat;
@@ -31,15 +47,15 @@
   z-index: 1;
 }
 @media (min-width: 1500px) {
-  .bks-learning-garden::before,
-  .bks-learning-garden::after { display: block; }
-  .bks-learning-garden::before {
+  .bks-garden-scene::before,
+  .bks-garden-scene::after { display: block; }
+  .bks-garden-scene::before {
     left: 0;
     background-image: url('/assets/learning-garden/birch-left-v1.webp');
     background-position: 32% bottom;
     mask-image: linear-gradient(to right, #000 0%, #000 92%, transparent 100%);
   }
-  .bks-learning-garden::after {
+  .bks-garden-scene::after {
     right: 0;
     background-image: url('/assets/learning-garden/birch-right-v1.webp');
     background-position: 65% bottom;
@@ -48,11 +64,10 @@
 }
 /* The three wide home cards need more side room than the course menu. */
 @media (max-width: 1759px) {
-  #learn-screen.bks-learning-garden::before,
-  #learn-screen.bks-learning-garden::after { display: none; }
+  #learn-screen .bks-garden-scene::before,
+  #learn-screen .bks-garden-scene::after { display: none; }
 }
 /* Lectures, problem frames and summary players retain their original canvas. */
-.bks-learning-garden--courses:has(.lesson-layout, .summary-grid)::before,
-.bks-learning-garden--courses:has(.lesson-layout, .summary-grid)::after {
+.bks-learning-garden--courses:has(.lesson-layout, .summary-grid) > .bks-garden-layer {
   display: none;
 }
