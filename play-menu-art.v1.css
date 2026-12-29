@@ -1,0 +1,26 @@
+/* Matching scene illustrations for the three Go playing modes. */
+#play-screen .play-menu-card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  overflow: hidden;
+}
+#play-screen .play-menu-art {
+  display: block;
+  flex: 0 0 auto;
+  width: calc(100% + 48px);
+  max-width: none;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin: -24px -24px 24px;
+  border-bottom: 1px solid rgba(90, 110, 130, .10);
+}
+#play-screen .play-menu-card .card-btn-action {
+  margin-top: auto;
+  padding-top: 22px;
+}
+@media (max-width: 600px) {
+  #play-screen .play-menu-card { padding: 20px; }
+  #play-screen .play-menu-art { width: calc(100% + 40px); margin: -20px -20px 20px; }
+}
