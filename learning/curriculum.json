@@ -442,8 +442,10 @@
           "id": "7",
           "title": "07. [형태] 바른 모양(한 칸 뜀)과 나쁜 모양(빈삼각) 비교 (23제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage04-unit07-make-one-eye-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage04-unit07-make-one-eye-v1.jpg",
+          "videoCaptions": "media/lectures/stage04-unit07-make-one-eye-v1.vtt"
         },
         {
           "id": "8",
