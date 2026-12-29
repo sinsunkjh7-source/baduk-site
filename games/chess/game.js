@@ -77,7 +77,8 @@
   // High-DPI display metrics
   var metrics = {
     size: 640,
-    squareSize: 80,
+    inset: 19,
+    squareSize: (640 - 38) / 8,
     dpr: window.devicePixelRatio || 1
   };
 
@@ -153,12 +154,14 @@
 
   // Handle Board Resize & High-DPI
   function resizeBoard() {
-    var rect = boardWrapper.getBoundingClientRect();
-    var size = Math.floor(rect.width);
+    // Use the canvas content box, excluding the wrapper's border.
+    var rect = canvas.getBoundingClientRect();
+    var size = Math.max(1, Math.floor(rect.width));
     var dpr = window.devicePixelRatio || 1;
 
     metrics.size = size;
-    metrics.squareSize = size / 8;
+    metrics.inset = Math.max(14, Math.min(24, Math.round(size * 0.03)));
+    metrics.squareSize = (size - metrics.inset * 2) / 8;
     metrics.dpr = dpr;
 
     canvas.width = Math.round(size * dpr);
@@ -172,14 +175,14 @@
     var renderR = state.isFlipped ? (7 - r) : r;
     var renderC = state.isFlipped ? (7 - c) : c;
     return {
-      x: renderC * metrics.squareSize,
-      y: renderR * metrics.squareSize
+      x: metrics.inset + renderC * metrics.squareSize,
+      y: metrics.inset + renderR * metrics.squareSize
     };
   }
 
   function canvasToBoardCoord(pixelX, pixelY) {
-    var c = Math.floor(pixelX / metrics.squareSize);
-    var r = Math.floor(pixelY / metrics.squareSize);
+    var c = Math.floor((pixelX - metrics.inset) / metrics.squareSize);
+    var r = Math.floor((pixelY - metrics.inset) / metrics.squareSize);
     if (r < 0 || r >= 8 || c < 0 || c >= 8) return null;
     return {
       r: state.isFlipped ? (7 - r) : r,
@@ -197,6 +200,8 @@
 
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, metrics.size, metrics.size);
+    ctx.fillStyle = state.skin === 'green' ? '#edf3e2' : (state.skin === 'blue' ? '#e8eef3' : '#f7ecda');
+    ctx.fillRect(0, 0, metrics.size, metrics.size);
 
     // 1. Draw 8x8 alternating squares
     for (var r = 0; r < 8; r++) {
@@ -206,31 +211,10 @@
 
         ctx.fillStyle = isLight ? theme.light : theme.dark;
         ctx.fillRect(pt.x, pt.y, sq, sq);
-
-        // Coordinates text (files a-h on bottom, ranks 1-8 on left)
-        var fileChar = String.fromCharCode(97 + c);
-        var rankNum = 8 - r;
-        var renderR = state.isFlipped ? (7 - r) : r;
-        var renderC = state.isFlipped ? (7 - c) : c;
-
-        ctx.font = 'bold 11px sans-serif';
-        ctx.fillStyle = isLight ? theme.dark : theme.light;
-
-        // Rank numbers (only on left column)
-        if (renderC === 0) {
-          ctx.textAlign = 'left';
-          ctx.textBaseline = 'top';
-          ctx.fillText(rankNum.toString(), pt.x + 4, pt.y + 4);
-        }
-
-        // File letters (only on bottom row)
-        if (renderR === 7) {
-          ctx.textAlign = 'right';
-          ctx.textBaseline = 'bottom';
-          ctx.fillText(fileChar, pt.x + sq - 4, pt.y + sq - 4);
-        }
       }
     }
+
+    drawCoordinates();
 
     // 2. Highlight Last Move
     if (state.lastMove) {
@@ -312,6 +296,24 @@
           }
         }
       }
+    }
+  }
+
+  function drawCoordinates() {
+    var inset = metrics.inset;
+    var sq = metrics.squareSize;
+    ctx.font = 'bold ' + Math.max(11, Math.min(14, Math.round(inset * 0.6))) + 'px sans-serif';
+    ctx.fillStyle = state.skin === 'green' ? '#4c6537' : (state.skin === 'blue' ? '#485a6b' : '#6e4c2d');
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    for (var i = 0; i < 8; i++) {
+      var center = inset + (i + 0.5) * sq;
+      var file = String.fromCharCode(97 + (state.isFlipped ? 7 - i : i));
+      var rank = String(state.isFlipped ? i + 1 : 8 - i);
+      ctx.fillText(file, center, inset / 2);
+      ctx.fillText(file, center, metrics.size - inset / 2);
+      ctx.fillText(rank, inset / 2, center);
+      ctx.fillText(rank, metrics.size - inset / 2, center);
     }
   }
 
@@ -763,8 +765,8 @@
      ======================================================== */
   canvas.addEventListener('click', function(e) {
     var rect = canvas.getBoundingClientRect();
-    var x = e.clientX - rect.left;
-    var y = e.clientY - rect.top;
+    var x = (e.clientX - rect.left) * metrics.size / rect.width;
+    var y = (e.clientY - rect.top) * metrics.size / rect.height;
     var coord = canvasToBoardCoord(x, y);
     if (coord) {
       onSquareClick(coord.r, coord.c);
