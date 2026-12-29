@@ -60,6 +60,7 @@
   var goSub = document.getElementById('goSub');
   var btnRestartModal = document.getElementById('btnRestartModal');
   var btnCloseModal = document.getElementById('btnCloseModal');
+  var btnShowResult = document.getElementById('btnShowResult');
 
   // Game Settings State
   var state = {
@@ -630,9 +631,18 @@
       }
     }
 
-    gameOverModal.hidden = false;
-    document.getElementById('btnCloseModal').focus();
+    // Keep the final position visible; only open the mate dialog on request.
+    if (status.reason === 'checkmate') gameOverModal.hidden = true;
+    else showGameResult();
   }
+
+  function showGameResult() {
+    if (!state.finalResult) return;
+    gameOverModal.hidden = false;
+    btnCloseModal.focus();
+  }
+
+  btnShowResult.addEventListener('click', showGameResult);
 
   function handleResign() {
     if (state.gameOver) {
@@ -712,6 +722,7 @@
 
     // Eval Bar
     updatePlayerEvaluation();
+    btnShowResult.hidden = !state.finalResult;
     if (state.finalResult) renderFinishedGame(state.finalResult);
   }
 
@@ -744,11 +755,16 @@
     var p1Total = (cardSide === 'w') ? whiteScore : blackScore;
     var p2Total = (cardSide === 'w') ? blackScore : whiteScore;
 
-    p1Captured.innerHTML = p1CapList.map(function(p) { return pieceIcon(p, 'captured-piece-image'); }).join('');
-    p2Captured.innerHTML = p2CapList.map(function(p) { return pieceIcon(p, 'captured-piece-image'); }).join('');
+    var capturedTile = function(p) {
+      return '<span class="captured-piece">' + pieceIcon(p, 'captured-piece-image') +
+        '<small class="captured-piece-points">' + (PIECE_VALS[p[1]] || 0) + '점</small></span>';
+    };
+    var emptyTray = '<span class="captured-empty">잡은 기물이 여기에 표시됩니다.</span>';
+    p1Captured.innerHTML = p1CapList.length ? p1CapList.map(capturedTile).join('') : emptyTray;
+    p2Captured.innerHTML = p2CapList.length ? p2CapList.map(capturedTile).join('') : emptyTray;
 
-    p1Score.textContent = '획득 ' + p1Total + '점';
-    p2Score.textContent = '획득 ' + p2Total + '점';
+    p1Score.textContent = p1Total + '점';
+    p2Score.textContent = p2Total + '점';
 
     var diff = p1Total - p2Total;
     if (diff > 0) {
@@ -803,6 +819,7 @@
     engine.reset();
     state.gameOver = false;
     state.finalResult = null;
+    gameOverModal.hidden = true;
     state.isAIThinking = false;
     state.selectedSquare = null;
     state.legalMovesForSelected = [];

@@ -8,7 +8,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>체스학교 — JH 바둑스쿨</title>
   <link rel="stylesheet" href="/unified-nav.css?v=chess-school-v1">
-  <link rel="stylesheet" href="style.css?v=checkmate-result-v1">
+  <link rel="stylesheet" href="style.css?v=capture-cards-review-v1">
   <link rel="stylesheet" href="/games/top-menu.css?v=20261212-topbar2">
   <script src="/unified-nav.js?v=chess-landing-v1" defer></script>
 </head>
@@ -79,7 +79,6 @@
       <div class="player-card white-card active" id="p1Card">
         <div class="player-header">
           <span class="player-badge white" id="p1Badge">⚪ 백(White)</span>
-          <span class="player-score" id="p1Score">획득 0점</span>
         </div>
         <div class="player-avatar-box">
           <div class="player-avatar-icon white-icon" id="p1Avatar"><img src="assets/pieces-3d/wk.webp?v=3d-v1" alt="백 킹"></div>
@@ -98,6 +97,7 @@
             <span class="material-diff-badge" id="p1Diff"></span>
           </div>
           <div class="captured-list" id="p1Captured"></div>
+          <div class="captured-total"><span>획득 점수 합계</span><strong class="player-score" id="p1Score">0점</strong></div>
         </div>
       </div>
     </aside>
@@ -114,6 +114,7 @@
         <div id="checkAlarmBadge" hidden class="check-badge-pulse">
           ⚠️ 체크 (CHECK)!
         </div>
+        <button type="button" id="btnShowResult" class="result-review-btn" hidden>🏆 결과 보기</button>
       </div>
 
       <!-- 🌟 초대형 체스판 캔버스 🌟 -->
@@ -137,7 +138,6 @@
       <div class="player-card black-card" id="p2Card">
         <div class="player-header">
           <span class="player-badge black" id="p2Badge">⚫ 흑(Black)</span>
-          <span class="player-score" id="p2Score">획득 0점</span>
         </div>
         <div class="player-avatar-box">
           <div class="player-avatar-icon black-icon" id="p2Avatar"><img src="assets/pieces-3d/bk.webp?v=3d-v1" alt="흑 킹"></div>
@@ -156,6 +156,7 @@
             <span class="material-diff-badge" id="p2Diff"></span>
           </div>
           <div class="captured-list" id="p2Captured"></div>
+          <div class="captured-total"><span>획득 점수 합계</span><strong class="player-score" id="p2Score">0점</strong></div>
         </div>
       </div>
     </aside>
@@ -205,6 +206,6 @@
 <script src="/games/top-menu.js?v=20261212-topbar"></script>
 <script src="audio.js?v=20261111-v5-final"></script>
 <script src="engine.js?v=20261111-v5-final"></script>
-<script src="game.js?v=centered-pawn-size-v3"></script>
+<script src="game.js?v=capture-cards-review-v1"></script>
 </body>
 </html>
