@@ -722,8 +722,10 @@
           "id": "4",
           "title": "04. [포획] 1선 특수 지형을 이용한 촉촉수 포획 (24제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage06-unit04-squeeze-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage06-unit04-squeeze-v1.jpg",
+          "videoCaptions": "media/lectures/stage06-unit04-squeeze-v1.vtt"
         },
         {
           "id": "5",
