@@ -731,8 +731,10 @@
           "id": "5",
           "title": "05. [포획] 1선 모서리와 변에서 환격으로 잡기 (24제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage06-unit05-snapback-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage06-unit05-snapback-v1.jpg",
+          "videoCaptions": "media/lectures/stage06-unit05-snapback-v1.vtt"
         },
         {
           "id": "6",
