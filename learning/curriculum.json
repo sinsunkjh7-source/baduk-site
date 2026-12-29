@@ -487,8 +487,10 @@
           "id": "12",
           "title": "12. [사활] 잡는 수 2 — 급소 치중으로 두 집 분리 막기 (24제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage04-unit12-complete-territory-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage04-unit12-complete-territory-v1.jpg",
+          "videoCaptions": "media/lectures/stage04-unit12-complete-territory-v1.vtt"
         },
         {
           "id": "13",
