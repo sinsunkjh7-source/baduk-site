@@ -303,6 +303,9 @@
       drawHintArrow(state.hintMove, theme.hint);
     }
 
+    // Mark the base of the piece that made the most recent move.
+    drawLastMovedPieceMarker();
+
     // 7. Draw Chess Pieces
     var pad = sq * 0.08;
     var pSize = sq - pad * 2;
@@ -326,6 +329,25 @@
         }
       }
     }
+  }
+
+  function drawLastMovedPieceMarker() {
+    if (!state.lastMove) return;
+    var move = state.lastMove;
+    if (!engine.board[move.toR][move.toC]) return;
+    var point = boardToCanvasCoord(move.toR, move.toC);
+    var sq = metrics.squareSize;
+    ctx.save();
+    // A contrasting base ring stays clear of the character's face.
+    ctx.beginPath();
+    ctx.ellipse(point.x + sq * 0.5, point.y + sq * 0.85, sq * 0.39, sq * 0.09, 0, 0, Math.PI * 2);
+    ctx.strokeStyle = '#fffbea';
+    ctx.lineWidth = Math.max(4, sq * 0.07);
+    ctx.stroke();
+    ctx.strokeStyle = '#00856a';
+    ctx.lineWidth = Math.max(2, sq * 0.035);
+    ctx.stroke();
+    ctx.restore();
   }
 
   var woodGrainPattern = null;
