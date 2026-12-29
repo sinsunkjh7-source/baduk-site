@@ -75,7 +75,8 @@
     hintMove: null, // { fromR, fromC, toR, toC }
     pendingPromoMove: null,
     isAIThinking: false,
-    gameOver: false
+    gameOver: false,
+    finalResult: null
   };
 
   // High-DPI display metrics
@@ -567,6 +568,8 @@
   function handleGameOver(status) {
     cancelAIMove();
     state.gameOver = true;
+    state.finalResult = status;
+    updateUI();
 
     if (status.reason === 'resignation') {
       var resignedName = (status.resignedBy === 'w') ? '백(White)' : '흑(Black)';
@@ -613,6 +616,7 @@
     }
 
     gameOverModal.hidden = false;
+    document.getElementById('btnCloseModal').focus();
   }
 
   function handleResign() {
@@ -693,6 +697,22 @@
 
     // Eval Bar
     updatePlayerEvaluation();
+    if (state.finalResult) renderFinishedGame(state.finalResult);
+  }
+
+  function renderFinishedGame(status) {
+    var winner = status.winner === 'w' ? '백' : '흑';
+    var label = status.reason === 'checkmate' ? '체크메이트' : (status.reason === 'resignation' ? '기권' : '무승부');
+    turnBanner.className = 'board-top-status-bar game-finished-banner';
+    turnTitle.textContent = label + (status.winner ? ' · ' + winner + ' 승리' : ' · 대국 종료');
+    turnSub.textContent = status.reason === 'checkmate' ? '킹이 체크를 피할 수 없어 대국이 끝났습니다.' : '대국이 종료되었습니다.';
+    checkAlarmBadge.hidden = true;
+    var firstSide = state.gameMode === 'pvp' ? 'w' : state.playerSide;
+    p1Status.textContent = status.winner ? (status.winner === firstSide ? '🏆 승리' : '대국 종료 · 패배') : '무승부';
+    p2Status.textContent = status.winner ? (status.winner !== firstSide ? '🏆 승리' : '대국 종료 · 패배') : '무승부';
+    [p1Card, p2Card].forEach(function(card) {
+      card.classList.remove('active', 'check-warning');
+    });
   }
 
   function renderCapturedTrays() {
@@ -767,6 +787,7 @@
     cancelAIMove();
     engine.reset();
     state.gameOver = false;
+    state.finalResult = null;
     state.isAIThinking = false;
     state.selectedSquare = null;
     state.legalMovesForSelected = [];

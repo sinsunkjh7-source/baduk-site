@@ -749,3 +749,10 @@ body {
 .player-evaluation[data-tone=equal]{background:#f1f5f8;border-color:#d4dee6}.player-evaluation[data-tone=equal] .evaluation-result strong{color:#536a7c}
 .player-score{font-size:12px;white-space:nowrap}.player-header{gap:6px}.player-avatar-icon img{display:block;width:64px;height:64px;object-fit:contain}
 .captured-piece-image{display:inline-block;width:27px;height:30px;object-fit:contain;vertical-align:middle}.promo-piece-image{width:68px;height:68px;object-fit:contain;display:block;margin:auto}
+
+/* Persistent result remains visible after closing the result dialog. */
+.game-finished-banner{background:#e5f2d9;border:2px solid #76a856;border-radius:14px;padding:14px 18px;color:#28451c;flex-wrap:wrap}
+.game-finished-banner .turn-title{font-size:clamp(18px,2vw,26px);font-weight:900;color:#28451c}
+.game-finished-banner .turn-sub{color:#49623b}
+#gameOverModal{z-index:10000}
+#gameOverModal .gameover-title{font-size:26px;color:#244c2c}

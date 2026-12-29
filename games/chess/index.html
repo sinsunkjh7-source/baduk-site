@@ -8,7 +8,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>체스학교 — JH 바둑스쿨</title>
   <link rel="stylesheet" href="/unified-nav.css?v=chess-school-v1">
-  <link rel="stylesheet" href="style.css?v=3d-pieces-score-v1">
+  <link rel="stylesheet" href="style.css?v=checkmate-result-v1">
   <link rel="stylesheet" href="/games/top-menu.css?v=20261212-topbar2">
   <script src="/unified-nav.js?v=chess-landing-v1" defer></script>
 </head>
@@ -105,7 +105,7 @@
     <!-- 🌟 [중앙 컬럼] 초대형 정중앙 체스판 (최대 화면 확장) 🌟 -->
     <section class="arena-col center-col">
       <!-- 턴 알림 & 체크 배지 미니 바 -->
-      <div class="board-top-status-bar" id="turnBanner">
+      <div class="board-top-status-bar" id="turnBanner" role="status" aria-live="polite">
         <div class="turn-title-group">
           <span class="turn-badge-icon white" id="turnBadgeIcon"></span>
           <span class="turn-title" id="turnTitle">백(White) 차례</span>
@@ -190,7 +190,7 @@
 </div>
 
 <!-- 게임 종료 결과 모달 -->
-<div class="modal-overlay" id="gameOverModal" hidden>
+<div class="modal-overlay" id="gameOverModal" role="dialog" aria-modal="true" aria-labelledby="goTitle" aria-describedby="goSub" hidden>
   <div class="gameover-modal-card">
     <div class="gameover-icon" id="goIcon">🏆</div>
     <h3 class="gameover-title" id="goTitle">체크메이트! 승리</h3>
@@ -205,6 +205,6 @@
 <script src="/games/top-menu.js?v=20261212-topbar"></script>
 <script src="audio.js?v=20261111-v5-final"></script>
 <script src="engine.js?v=20261111-v5-final"></script>
-<script src="game.js?v=last-moved-ring-only-v2"></script>
+<script src="game.js?v=checkmate-result-v1"></script>
 </body>
 </html>
