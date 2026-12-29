@@ -28,3 +28,10 @@ body{margin:0;background:#eff7e4;color:#283e24;font-family:"Malgun Gothic","Appl
 .chess-school a:focus-visible{outline:3px solid #3e843b;outline-offset:5px}
 @media(max-width:700px){.chess-school{padding:24px 18px 40px}.school-grid{grid-template-columns:1fr;gap:24px}.school-lead{font-size:16px}.school-eyebrow{font-size:13px}.school-card-copy{padding:22px}.school-card h2{font-size:27px}.school-plan-grid{grid-template-columns:1fr}.school-preparation{padding:22px}.school-preparation h2{font-size:23px}.school-card-description{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.school-card{transition:none}.school-card:hover{transform:none}}
+
+/* Six chess friends welcome students beside the school title. */
+.school-intro-with-art{display:flex;align-items:center;gap:30px;min-height:192px}
+.school-intro-art{display:block;width:192px;height:192px;flex:0 0 192px;object-fit:contain;border-radius:26px}
+.school-intro-copy{min-width:0}
+@media(max-width:700px){.school-intro-with-art{gap:20px;min-height:144px}.school-intro-art{width:144px;height:144px;flex-basis:144px;border-radius:20px}}
+@media(max-width:440px){.school-intro-with-art{align-items:flex-start;gap:16px}.school-intro-art{width:112px;height:112px;flex-basis:112px;border-radius:16px}}
