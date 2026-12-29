@@ -245,15 +245,6 @@
 
     drawCoordinates();
 
-    // 2. Highlight Last Move
-    if (state.lastMove) {
-      ctx.fillStyle = theme.lastMove;
-      var pFrom = boardToCanvasCoord(state.lastMove.fromR, state.lastMove.fromC);
-      var pTo = boardToCanvasCoord(state.lastMove.toR, state.lastMove.toC);
-      ctx.fillRect(pFrom.x, pFrom.y, sq, sq);
-      ctx.fillRect(pTo.x, pTo.y, sq, sq);
-    }
-
     // 3. Highlight In-Check King
     if (engine.isInCheck(engine.turn)) {
       var kingPos = engine.findKing(engine.turn);
