@@ -6,7 +6,7 @@
   var info = { status: 'idle', backend: null, model: 'g170e-b10c128-s1141046784-d204142634', lastMoveMs: 0, error: null };
   function notify(status, error) { info.status = status; info.error = error || null; window.dispatchEvent(new CustomEvent('baduk-kata-status', { detail: Object.assign({}, info) })); }
   function failAll(error) { pending.forEach(function (p) { clearTimeout(p.timer); p.reject(error); }); pending.clear(); readyPromise = null; if (worker) worker.terminate(); worker = null; notify('error', error.message); }
-  function request(message, key, timeout) { return new Promise(function (resolve, reject) { var timer = setTimeout(function () { failAll(new Error('스쿨봇 응답이 지연되어 중단했습니다. 다시 시도해 주세요.')); }, timeout); pending.set(key, { resolve: resolve, reject: reject, timer: timer }); worker.postMessage(message); }); }
+  function request(message, key, timeout) { return new Promise(function (resolve, reject) { var timer = setTimeout(function () { failAll(new Error('학교봇 응답이 지연되어 중단했습니다. 다시 시도해 주세요.')); }, timeout); pending.set(key, { resolve: resolve, reject: reject, timer: timer }); worker.postMessage(message); }); }
   function load() {
     if (readyPromise) return readyPromise;
     notify('loading');

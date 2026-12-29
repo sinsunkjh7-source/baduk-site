@@ -41,7 +41,7 @@
     el.className = 'bk-game-overlay' + (SIMPLE ? ' -simple' : '');
     el.innerHTML =
       '<div class="bk-game-bar">' +
-        '<img class="bk-game-logo" src="images/baduk_logo_final.png" alt="바둑스쿨">' +
+        '<img class="bk-game-logo" src="images/baduk-school-logo-v1.png" alt="바둑학교">' +
         '<button class="bk-game-back" type="button">🏠 홈</button>' +
         '<span class="bk-game-spacer"></span>' +
         '<button class="bk-game-sound" type="button">⚙ 설정</button>' +

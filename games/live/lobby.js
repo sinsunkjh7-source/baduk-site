@@ -1,6 +1,6 @@
 /**
- * JH 바둑스쿨 — 실시간 대국 라운지 (대기실) 시스템
- * 조이스쿨(바둑Study) 대기실 & 원격 1:1 대국 신청 매칭 엔진
+ * JH 바둑학교 — 실시간 대국 라운지 (대기실) 시스템
+ * 조이학교(바둑Study) 대기실 & 원격 1:1 대국 신청 매칭 엔진
  */
 
 (function () {
@@ -249,7 +249,7 @@
     if (changed) renderUsers();
   }
 
-  // --- 1:1 대국 신청 메시지 처리 (조이스쿨 핵심 방식) ---
+  // --- 1:1 대국 신청 메시지 처리 (조이학교 핵심 방식) ---
   function handleChallengeMessage(data) {
     if (!data || !data.type) return;
 
@@ -572,7 +572,7 @@
     selectedTargetUser = null;
   }
 
-  // --- 대국 신청 발송 (조이스쿨 1:1 신청 매칭) ---
+  // --- 대국 신청 발송 (조이학교 1:1 신청 매칭) ---
   function sendChallenge() {
     if (!selectedTargetUser) return;
     var target = findUserById(selectedTargetUser.id);

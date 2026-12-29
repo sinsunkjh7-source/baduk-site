@@ -33,7 +33,7 @@
     el.className = 'bk-lock';
     el.innerHTML =
       '<div class="bk-lock__box">' +
-        '<div class="bk-lock__logo">바둑스쿨</div>' +
+        '<div class="bk-lock__logo">바둑학교</div>' +
         '<h2>선생님 인증</h2>' +
         '<p>비밀번호 4자리를 입력해 주세요.</p>' +
         '<div class="bk-lock__input-wrap">' +

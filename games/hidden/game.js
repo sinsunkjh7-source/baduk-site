@@ -1,6 +1,6 @@
 /**
  * 숨은 그림 찾기 대모험 (Hidden Object Adventure)
- * 바둑스쿨 Fun — Modern Stage Engine
+ * 바둑학교 Fun — Modern Stage Engine
  */
 (function () {
   'use strict';

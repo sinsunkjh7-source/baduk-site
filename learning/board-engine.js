@@ -1,6 +1,6 @@
 // Teaching Zone 엔진의 학생 학습용 스냅샷. 원본은 변경하지 않는다.
 /* ============================================================
-   바둑스쿨 강사 모드 전용 수업 사령탑 엔진 (Teacher Command Center)
+   바둑학교 강사 모드 전용 수업 사령탑 엔진 (Teacher Command Center)
    - 12개 시리즈 / 166권 교재 데이터 로더 & 인터랙티브 수업 바둑판
    ============================================================ */
 
@@ -441,7 +441,7 @@
           if (book.code === stageBookCode) releasedBook = book;
         }); });
         if (!releasedBook) throw new Error('공개된 ' + stageNo + '단계 자료를 찾지 못했습니다.');
-        state.catalog = [{title:'바둑스쿨 30단계 학습',books:[releasedBook]}];
+        state.catalog = [{title:'바둑학교 30단계 학습',books:[releasedBook]}];
         populateSeries();
       })
       .catch(function (err) {

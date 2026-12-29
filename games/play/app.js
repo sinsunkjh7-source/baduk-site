@@ -1,5 +1,5 @@
 /* =========================================================
-   JH 바둑스쿨 — AI 바둑 대국실 어플리케이션
+   JH 바둑학교 — AI 바둑 대국실 어플리케이션
    (놓아보기 프리미엄 바둑판 + 스마트 BadukAI 엔진 연동)
    ========================================================= */
 
@@ -78,9 +78,9 @@
 
   var BOTS = {
     /* temperature: 카타고가 가장 좋은 수 말고 다른 수를 고르는 정도 (0 = 항상 가장 좋은 수, 클수록 약해짐) */
-    beginner: { name: '스쿨봇 LV1', title: 'LV1', avatar: '', img: '../../images/characters/char_chick_beginner.png', desc: '가볍게 연습하는 상대', temperature: 1.5, minRatio: 0.03, topN: 8, tactics: true },
-    master: { name: '스쿨봇 LV2', title: 'LV2', avatar: '', img: '../../images/characters/char_panda_victory.jpg', desc: '한 단계 높은 도전', temperature: 0.6 },
-    kata: { name: '스쿨봇 LV3', title: 'LV3', avatar: '', img: '../../images/characters/char_tiger_cheer.png', desc: '가장 강한 상대', temperature: 0 }
+    beginner: { name: '학교봇 LV1', title: 'LV1', avatar: '', img: '../../images/characters/char_chick_beginner.png', desc: '가볍게 연습하는 상대', temperature: 1.5, minRatio: 0.03, topN: 8, tactics: true },
+    master: { name: '학교봇 LV2', title: 'LV2', avatar: '', img: '../../images/characters/char_panda_victory.jpg', desc: '한 단계 높은 도전', temperature: 0.6 },
+    kata: { name: '학교봇 LV3', title: 'LV3', avatar: '', img: '../../images/characters/char_tiger_cheer.png', desc: '가장 강한 상대', temperature: 0 }
   };
 
   /* 엔진 & 오디오 */
@@ -752,7 +752,7 @@
       engineCard.style.display = (state.mode === 'ai' && state.isGameStarted) ? 'flex' : 'none';
       var engineTitle = engineCard.querySelector('.engine-badge-title'), engineSub = engineCard.querySelector('.engine-badge-sub');
       if (engineTitle) engineTitle.textContent = getAiBotName();
-      if (engineSub) engineSub.textContent = '바둑스쿨 AI 대국 상대';
+      if (engineSub) engineSub.textContent = '바둑학교 AI 대국 상대';
 
     }
 
@@ -1221,9 +1221,9 @@
         console.error('[AI Move Error]', aiErr);
         if (requestedAiEngine === 'katago-lite') {
           state.isThinking = false; if (aiThinkingBadge) aiThinkingBadge.hidden = true; pauseTimerInterval(); updateStatus();
-          toast('스쿨봇 실행 실패: 상대를 자동 변경하지 않았습니다. 다시 시도해 주세요.');
+          toast('학교봇 실행 실패: 상대를 자동 변경하지 않았습니다. 다시 시도해 주세요.');
           openMatchModal();
-          setKataLoadUI(false, '스쿨봇 실행에 실패했습니다. 다시 시도해 주세요.', true); return;
+          setKataLoadUI(false, '학교봇 실행에 실패했습니다. 다시 시도해 주세요.', true); return;
         }
       }
 
@@ -1231,7 +1231,7 @@
       state.isThinking = false;
       if (aiThinkingBadge) aiThinkingBadge.hidden = true;
       if (move && move.isPass) { handleAiPass(aiColor); return; }
-      if (requestedAiEngine === 'katago-lite' && !move) { pauseTimerInterval(); toast('스쿨봇 응답이 없어 대국을 멈췄습니다. 새 대국 설정에서 다시 시도해 주세요.'); return; }
+      if (requestedAiEngine === 'katago-lite' && !move) { pauseTimerInterval(); toast('학교봇 응답이 없어 대국을 멈췄습니다. 새 대국 설정에서 다시 시도해 주세요.'); return; }
 
       if (!move) {
         var legal = [];
@@ -1705,15 +1705,15 @@
     if (nextMode === 'ai') {
       state.isThinking = false; if (aiThinkingBadge) aiThinkingBadge.hidden = true;
       var hasGpu = !!(window.navigator && navigator.gpu);
-      setKataLoadUI(true, '스쿨봇을 준비하고 있습니다. 처음에는 약 11MB를 내려받습니다.' + (hasGpu ? '' : ' 이 기기에서는 조금 느릴 수 있어요.'));
+      setKataLoadUI(true, '학교봇을 준비하고 있습니다. 처음에는 약 11MB를 내려받습니다.' + (hasGpu ? '' : ' 이 기기에서는 조금 느릴 수 있어요.'));
       try { await window.KataLiteBridge.load(); }
       catch (error) {
         if (launchId !== kataLoadGeneration) return;
         nextEngine = 'rules';
-        toast('스쿨봇을 불러오지 못해 이번 판은 간단한 상대로 진행합니다. 인터넷 연결을 확인해 주세요.');
+        toast('학교봇을 불러오지 못해 이번 판은 간단한 상대로 진행합니다. 인터넷 연결을 확인해 주세요.');
       }
       if (launchId !== kataLoadGeneration) return;
-      setKataLoadUI(false, nextEngine === 'rules' ? '' : '스쿨봇 준비 완료');
+      setKataLoadUI(false, nextEngine === 'rules' ? '' : '학교봇 준비 완료');
     }
     if (launchId !== kataLoadGeneration) return;
     var matchModal = document.getElementById('matchModal');

@@ -17,12 +17,12 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <title>🤖 AI 바둑 대국 — 바둑스쿨</title>
+  <title>🤖 AI 바둑 대국 — 바둑학교</title>
   <link rel="preload" as="image" href="images/board_wood_grain.png">
 
-  <link rel="stylesheet" href="style.css?v=count1796917000">
+  <link rel="stylesheet" href="style.css?v=school-name-v1">
   <link rel="stylesheet" href="/unified-nav.css?v=20261119-settings-sync-v1">
-  <script src="/unified-nav.js?v=20261119-settings-sync-v1"></script>
+  <script src="/unified-nav.js?v=school-name-v1"></script>
   <link rel="stylesheet" href="kata-engine.v1.css?v=engine-select-v1">
 </head>
 <body data-bks-page="play">
@@ -40,7 +40,7 @@
         <div class="player-card-identity">
           <div class="player-card-name-wrap">
             <span class="timer-stone" id="arenaWhiteStone">⚪</span>
-            <span class="player-name" id="timerWhiteName">스쿨봇 LV2</span>
+            <span class="player-name" id="timerWhiteName">학교봇 LV2</span>
           </div>
           <span class="arena-player-badge" id="arenaWhiteRankBadge">LV2</span>
         </div>
@@ -76,8 +76,8 @@
 
     <!-- 하단 엔진 배지 -->
     <div class="arena-engine-card" id="arenaEngineCard" style="display:none">
-      <div class="engine-badge-title">스쿨봇</div>
-      <div class="engine-badge-sub">바둑스쿨 AI 대국 상대</div>
+      <div class="engine-badge-title">학교봇</div>
+      <div class="engine-badge-sub">바둑학교 AI 대국 상대</div>
     </div>
   </aside>
 
@@ -202,11 +202,11 @@
         </div>
 
         <div class="match-section" id="matchAiDifficultySection">
-          <label class="match-section-label">🤖 스쿨봇 선택</label>
-          <div class="match-bot-grid" id="matchBotGrid" role="group" aria-label="스쿨봇 선택">
-            <button type="button" class="match-bot-card" data-bot="beginner" aria-pressed="false"><span class="bot-card-avatar"><img src="../../images/characters/bot_lv1.webp" alt="" loading="lazy"></span><div class="bot-card-info"><strong>스쿨봇 LV1</strong><small>가볍게 연습</small></div></button>
-            <button type="button" class="match-bot-card active" data-bot="master" aria-pressed="true"><span class="bot-card-avatar"><img src="../../images/characters/bot_lv2.webp" alt="" loading="lazy"></span><div class="bot-card-info"><strong>스쿨봇 LV2</strong><small>한 단계 높은 도전</small></div></button>
-            <button type="button" class="match-bot-card" data-bot="kata" aria-pressed="false"><span class="bot-card-avatar"><img src="../../images/characters/bot_lv3.webp" alt="" loading="lazy"></span><div class="bot-card-info"><strong>스쿨봇 LV3</strong><small>가장 강한 상대</small></div></button>
+          <label class="match-section-label">🤖 학교봇 선택</label>
+          <div class="match-bot-grid" id="matchBotGrid" role="group" aria-label="학교봇 선택">
+            <button type="button" class="match-bot-card" data-bot="beginner" aria-pressed="false"><span class="bot-card-avatar"><img src="../../images/characters/bot_lv1.webp" alt="" loading="lazy"></span><div class="bot-card-info"><strong>학교봇 LV1</strong><small>가볍게 연습</small></div></button>
+            <button type="button" class="match-bot-card active" data-bot="master" aria-pressed="true"><span class="bot-card-avatar"><img src="../../images/characters/bot_lv2.webp" alt="" loading="lazy"></span><div class="bot-card-info"><strong>학교봇 LV2</strong><small>한 단계 높은 도전</small></div></button>
+            <button type="button" class="match-bot-card" data-bot="kata" aria-pressed="false"><span class="bot-card-avatar"><img src="../../images/characters/bot_lv3.webp" alt="" loading="lazy"></span><div class="bot-card-info"><strong>학교봇 LV3</strong><small>가장 강한 상대</small></div></button>
           </div>
           <p id="matchEngineStatus" class="kata-engine-status" role="status" aria-live="polite"></p>
         </div>
@@ -328,7 +328,7 @@
             <img src="../../images/characters/char_chick_beginner.png" alt="상대 캐릭터" id="nigiriOppImg" class="nigiri-avatar-img">
             <span class="nigiri-stone-badge" id="nigiriOppStoneBadge">⚪ 백돌</span>
           </div>
-          <strong class="nigiri-player-name" id="nigiriOppName">스쿨봇 LV1</strong>
+          <strong class="nigiri-player-name" id="nigiriOppName">학교봇 LV1</strong>
           <span class="nigiri-player-role" id="nigiriOppRole">후공 (덤 6.5집)</span>
         </div>
       </div>
@@ -431,11 +431,11 @@
 
 <!-- 엔진 & AI & 오디오 & 앱 스크립트 -->
 <script src="engine.js?v=count1796980000"></script>
-<script src="ai.js?v=sb1795648046"></script>
+<script src="ai.js?v=school-name-v1"></script>
 <script src="audio.js?v=20261029-play-ai-v6"></script>
-<script src="kata-lite-bridge.v1.js?v=20261213-lv1"></script>
-<script src="app.js?v=20261213-lv1"></script>
+<script src="kata-lite-bridge.v1.js?v=school-name-v1"></script>
+<script src="app.js?v=school-name-v1"></script>
 <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
-<script src="live-p2p.js?v=20261105-live-v1"></script>
+<script src="live-p2p.js?v=school-name-v1"></script>
 </body>
 </html>

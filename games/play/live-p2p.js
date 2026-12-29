@@ -1,5 +1,5 @@
 /**
- * JH 바둑스쿨 — 실시간 1:1 P2P 대국 동기화 엔진 (PeerJS WebRTC 기반)
+ * JH 바둑학교 — 실시간 1:1 P2P 대국 동기화 엔진 (PeerJS WebRTC 기반)
  * Serverless Real-time Peer-to-Peer Go Engine
  */
 

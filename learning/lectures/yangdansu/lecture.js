@@ -63,7 +63,7 @@
       conceptLabel: '핵심 원리',
       conceptTitle: '한 수로 두 곳을 단수 = 양단수',
       audio: 'audio/scene_01.mp3',
-      text: '안녕하세요! JH 바둑스쿨 선생님이에요. 오늘은 한 수로 두 곳을 동시에 공격하는 <strong>양단수</strong>를 배워볼 거예요!',
+      text: '안녕하세요! JH 바둑학교 선생님이에요. 오늘은 한 수로 두 곳을 동시에 공격하는 <strong>양단수</strong>를 배워볼 거예요!',
       cam: { x: 4, y: 4, zoom: 1.0 },
       stones: [
         { x: 3, y: 3, c: 'W' }, { x: 5, y: 3, c: 'W' },

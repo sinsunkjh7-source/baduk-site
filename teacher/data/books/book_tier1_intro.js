@@ -1,13 +1,13 @@
 window.BOOK_DATA_tier1_intro = {
-  "series": "JH 바둑스쿨 코스",
-  "book": "JH 바둑스쿨 1단계",
+  "series": "JH 바둑학교 코스",
+  "book": "JH 바둑학교 1단계",
   "bookCode": "tier1_intro",
   "chapterCount": 21,
   "totalProblems": 819,
   "chapters": [
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제1단원: 돌의 활로 1",
       "chapterCode": "t1_ch01",
@@ -193,8 +193,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제2단원: 돌의 활로 2",
       "chapterCode": "t1_ch02",
@@ -6423,8 +6423,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제10단원: 돌의 연결 1",
       "chapterCode": "t1_ch10",
@@ -7189,8 +7189,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제11단원: 돌의 연결 2",
       "chapterCode": "t1_ch11",
@@ -7951,8 +7951,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제12단원: 돌의 끊음 1",
       "chapterCode": "t1_ch12",
@@ -8700,8 +8700,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제13단원: 돌의 끊음 2",
       "chapterCode": "t1_ch13",
@@ -9430,8 +9430,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제14단원: 1선 방향으로 단수치기 1",
       "chapterCode": "t1_ch14",
@@ -10236,8 +10236,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제15단원: 1선 방향으로 단수치기 2",
       "chapterCode": "t1_ch15",
@@ -11032,8 +11032,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제16단원: 자기 돌 쪽으로 단수치기 1",
       "chapterCode": "t1_ch16",
@@ -11753,8 +11753,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제17단원: 자기 돌 쪽으로 단수치기 2",
       "chapterCode": "t1_ch17",
@@ -12436,8 +12436,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제18단원: 끊으면서 단수치기 1",
       "chapterCode": "t1_ch18",
@@ -13351,8 +13351,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제19단원: 끊으면서 단수치기 2",
       "chapterCode": "t1_ch19",
@@ -14240,8 +14240,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제20단원: 바둑의 승패 - 집 1",
       "chapterCode": "t1_ch20",
@@ -14710,8 +14710,8 @@ window.BOOK_DATA_tier1_intro = {
       ]
     },
     {
-      "series": "JH 바둑스쿨 코스",
-      "book": "JH 바둑스쿨 1단계",
+      "series": "JH 바둑학교 코스",
+      "book": "JH 바둑학교 1단계",
       "bookCode": "tier1_intro",
       "chapter": "제21단원: 바둑의 승패 - 집 2",
       "chapterCode": "t1_ch21",

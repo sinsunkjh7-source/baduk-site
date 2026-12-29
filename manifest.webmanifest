@@ -2,13 +2,13 @@
   "id": "/",
   "start_url": "/",
   "scope": "/",
-  "name": "바둑스쿨",
-  "short_name": "바둑스쿨",
+  "name": "바둑학교",
+  "short_name": "바둑학교",
   "lang": "ko",
   "display": "standalone",
   "background_color": "#fff9ee",
   "theme_color": "#fff9ee",
-  "description": "아이들의 성장 놀이터, 바둑스쿨.",
+  "description": "아이들의 성장 놀이터, 바둑학교.",
   "icons": [
     {
       "src": "brand-icon-192.png?v=brand-book-green-1793179962732",

@@ -146,7 +146,7 @@
     }
 
     init() {
-      console.log('[바둑스쿨] 🏰 Initializing authentic BadukSchool replica application...');
+      console.log('[바둑학교] 🏰 Initializing authentic BadukSchool replica application...');
       this.initNavbarDropdowns();
       this.initSidebar();
       this.initMasterCoach();

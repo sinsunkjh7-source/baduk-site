@@ -1,4 +1,4 @@
-/* 바둑돌 메모리 — 바둑스쿨 Fun */
+/* 바둑돌 메모리 — 바둑학교 Fun */
 (function () {
   'use strict';
 

@@ -7,7 +7,7 @@
 (function () {
   var MAP = {
     /* 인트로 */
-    "Why Kids Love BadukSchool": "아이들이 바둑스쿨을 좋아하는 이유",
+    "Why Kids Love BadukSchool": "아이들이 바둑학교을 좋아하는 이유",
     "Join our inspiring community": "함께 성장하는 우리 커뮤니티",
 
     /* 4개 특징 */
@@ -31,7 +31,7 @@
     "Translated into 30+ languages": "30개 이상 언어 지원",
     "Option for personal instruction from certified coaches": "공인 지도자 1:1 지도 가능",
 
-    "Featured in...": "언론에 소개된 바둑스쿨",
+    "Featured in...": "언론에 소개된 바둑학교",
 
     /* 후기·새소식 섹션은 삭제됨 */
 
@@ -74,11 +74,11 @@
     "About Us": "회사 소개",
     "Contact Us": "문의하기",
     "Downloadable Materials": "내려받기 자료",
-    "BadukSchool Shop": "바둑스쿨 스토어",
+    "BadukSchool Shop": "바둑학교 스토어",
     "Privacy & Legal": "개인정보 · 약관",
     "Privacy & Safety": "개인정보 · 안전",
-    "2026 © All rights reserved": "2026 © 바둑스쿨. All rights reserved",
-    "BadukSchool is part of": "바둑스쿨 운영",
+    "2026 © All rights reserved": "2026 © 바둑학교. All rights reserved",
+    "BadukSchool is part of": "바둑학교 운영",
     "Guest": "게스트",
     "⏱️ 느린 대국": "⏱️ 느린 대국",
     "⚡ 빠른 대국": "⚡ 빠른 대국",

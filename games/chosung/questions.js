@@ -1,5 +1,5 @@
 /**
- * 초성 퀴즈 문제 은행 (JH 바둑스쿨 에듀펀) — 총 320문제 (7개 주제)
+ * 초성 퀴즈 문제 은행 (JH 바둑학교 에듀펀) — 총 320문제 (7개 주제)
  * 카테고리: baduk(바둑), animal(동물), science(자연·과학·우주), food(음식·간식), korea(한국·역사), life(학교·생활), proverb(속담·사자성어)
  */
 window.CHOSUNG_QUESTIONS = [

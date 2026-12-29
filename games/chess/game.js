@@ -1,5 +1,5 @@
 /**
- * JH 바둑스쿨 EduFun - 정통 체스 (Chess) Controller
+ * JH 바둑학교 EduFun - 정통 체스 (Chess) Controller
  * Interactive UI, Canvas Rendering & Multi-Level AI Integration
  */
 (function(window, document) {

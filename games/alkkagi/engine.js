@@ -1,5 +1,5 @@
 // =========================================================================
-// JH 바둑스쿨 - 🥏 알까기 배틀 물리 엔진 (Alkkagi Physics & AI Engine)
+// JH 바둑학교 - 🥏 알까기 배틀 물리 엔진 (Alkkagi Physics & AI Engine)
 // 1. 2D 탄성 충돌 & 운동량 보존 법칙 (Elastic Collision)
 // 2. 바둑판 마찰력 감속 시뮬레이션 (Friction & Rolling)
 // 3. 외곽 낙하 탈락(Ring Out) 판정 & 다중 연쇄 충돌 효과음

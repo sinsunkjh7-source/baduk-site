@@ -6,7 +6,7 @@
 (function () {
   var MAP = {
     /* 브랜드 · 사용자 */
-    "BadukSchool": "바둑스쿨",
+    "BadukSchool": "바둑학교",
     "👑CK": "JH",
     "CK": "JH",
     "Guest": "게스트",
@@ -68,7 +68,7 @@
     "💾 Save Theme": "💾 테마 저장",
     "👑 Choose Your Royal Coach": "👑 나의 바둑 스승",
     "바둑 선생님": "도원 스승",
-    "Head Royal Coach of BadukSchool": "바둑스쿨 대표 스승",
+    "Head Royal Coach of BadukSchool": "바둑학교 대표 스승",
     "FunMaster Mike": "바둑 명인",
     "FIDE Master & Lead Instructor": "프로기사 · 수석 지도자",
     "💾 Select Coach": "💾 스승 선택",
@@ -99,9 +99,9 @@
 
 
     "Rating 1600 (Champion)": "급수 1600 (챔피언)",
-    "The royal champion of BadukSchool! Can you checkmate the King?": "바둑스쿨 최강 챔피언! 스승을 이길 수 있을까요?",
+    "The royal champion of BadukSchool! Can you checkmate the King?": "바둑학교 최강 챔피언! 스승을 이길 수 있을까요?",
     "도전하기 ➔": "도전하기 ➔",
-    "BadukSchool Curriculum": "바둑스쿨 커리큘럼",
+    "BadukSchool Curriculum": "바둑학교 커리큘럼",
     "입문부터 고급까지 단계별로 배워요!": "입문부터 고수까지 단계별로 배워요!",
     "Completed ✓": "완료 ✓",
     "Current Lesson ▶": "진행 중 ▶",
@@ -116,7 +116,7 @@
     "Save Settings": "설정 저장",
 
     /* AI 봇 화면 */
-    "Official BadukSchool Master": "공식 바둑스쿨 마스터",
+    "Official BadukSchool Master": "공식 바둑학교 마스터",
     "FunBot": "즐거운 봇",
     "Rating 500 (Beginner)": "급수 500 (입문)",
     "Just hatched! Still learning how 돌의 활로.": "이제 막 시작했어요! 아직 돌 놓는 법을 배우는 중입니다.",
@@ -128,7 +128,7 @@
     var el = document.querySelector(".ck-sb-logo");
     if (!el || el.dataset.bkLogo === "1") return;
     el.dataset.bkLogo = "1";
-    el.innerHTML = '<img src="images/baduk_logo_final.png" alt="JH 바둑스쿨" class="bk-sb-logo__img">';
+    el.innerHTML = '<img src="images/baduk-school-logo-v1.png" alt="JH 바둑학교" class="bk-sb-logo__img">';
   }
 
   /* 사이드바 아바타 버튼 글자도 '아바타'로 */

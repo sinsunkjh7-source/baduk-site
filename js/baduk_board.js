@@ -1,5 +1,5 @@
 // ==============================================================================
-// 바둑스쿨 바둑판 (19줄 기본, 9·13줄 지원)
+// 바둑학교 바둑판 (19줄 기본, 9·13줄 지원)
 // 기존 보드와 같은 인터페이스를 제공해서 앱 코드를 거의 건드리지 않는다.
 //   - boardState, currentTurn, selectedSquare, validMoves
 //   - reset(), render(), setTheme(), handleSquareClick(r,c), makeMove(...)

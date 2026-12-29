@@ -1,7 +1,7 @@
 /* 30-stage curriculum adapter. The board and controls are Teaching Zone's shared engine. */
 (function () {
   'use strict';
-  var courseTitle='단계별 학습관 | 바둑스쿨';
+  var courseTitle='단계별 학습관 | 바둑학교';
   function keepCourseTitle(){if(document.title!==courseTitle)document.title=courseTitle;}
   keepCourseTitle();
   new MutationObserver(keepCourseTitle).observe(document.querySelector('title'),{childList:true,subtree:true,characterData:true});
