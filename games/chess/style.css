@@ -737,3 +737,15 @@ body {
 :root { --chess-board-size: min(calc(100vh - 226px), calc(100vw - 640px)); }
 .mobile-quick-actions { display: none !important; }
 @media (max-width: 1100px) { .board-wrapper { width: min(94vw, calc(100vh - 250px)); } }
+
+/* Dimensional wooden frame; keep the playable 8x8 grid and exterior coordinates flat and exact. */
+.board-wrapper.wood-theme{border-color:#704222;box-shadow:0 5px 0 #60371f,0 18px 35px -10px #33201466,inset 0 1px 0 #f2d2a4}
+.player-evaluation{margin:10px 0;padding:11px 12px;border:1px solid #d4dfcd;border-radius:13px;background:#f2f7ec;text-align:left}
+.evaluation-heading{display:flex;justify-content:space-between;gap:8px;color:#61735a;font-size:11px;font-weight:700}
+.evaluation-result{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:2px 0}
+.evaluation-result strong{font-size:29px;line-height:1.25;color:#345d32;font-variant-numeric:tabular-nums}
+.evaluation-result>span{font-size:13px;font-weight:800;color:#58754c}.player-evaluation small{font-size:10px;color:#78866f}
+.player-evaluation[data-tone=behind]{background:#fff7e9;border-color:#ecd7b6}.player-evaluation[data-tone=behind] .evaluation-result strong,.player-evaluation[data-tone=behind] .evaluation-result>span{color:#946c2b}
+.player-evaluation[data-tone=equal]{background:#f1f5f8;border-color:#d4dee6}.player-evaluation[data-tone=equal] .evaluation-result strong{color:#536a7c}
+.player-score{font-size:12px;white-space:nowrap}.player-header{gap:6px}.player-avatar-icon img{display:block;width:64px;height:64px;object-fit:contain}
+.captured-piece-image{display:inline-block;width:27px;height:30px;object-fit:contain;vertical-align:middle}.promo-piece-image{width:68px;height:68px;object-fit:contain;display:block;margin:auto}

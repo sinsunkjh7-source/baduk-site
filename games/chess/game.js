@@ -32,8 +32,12 @@
   var turnSub = document.getElementById('turnSub');
   var checkAlarmBadge = document.getElementById('checkAlarmBadge');
 
-  var evalBarWhite = document.getElementById('evalBarWhite');
-  var evalText = document.getElementById('evalText');
+  var playerEvalElements = [1, 2].map(function(n) { return {
+    score: document.getElementById('p' + n + 'EvalScore'),
+    status: document.getElementById('p' + n + 'EvalStatus'),
+    side: document.getElementById('p' + n + 'EvalSide'),
+    panel: document.getElementById('p' + n + 'Evaluation')
+  }; });
 
   var btnNew = document.getElementById('btnNew');
   var btnMode = document.getElementById('btnMode');
@@ -62,7 +66,7 @@
     gameMode: 'ai', // 'ai' or 'pvp'
     playerSide: 'w', // 'w' (player is white), 'b' (player is black)
     aiLevel: 3,
-    skin: 'green', // 'wood', 'green', 'blue'
+    skin: 'wood', // 'wood', 'green', 'blue'
     showGuide: true,
     isFlipped: false, // if true, board is rendered with Black at bottom (row 0 bottom)
     selectedSquare: null, // { r, c }
@@ -85,8 +89,8 @@
   // Theme Color Palettes
   var THEMES = {
     wood: {
-      light: '#f0d9b5',
-      dark: '#b58863',
+      light: '#f1d8b0',
+      dark: '#b98a59',
       selected: 'rgba(246, 224, 94, 0.65)',
       lastMove: 'rgba(205, 210, 106, 0.55)',
       hint: 'rgba(34, 197, 94, 0.75)'
@@ -113,7 +117,7 @@
     bk: '♚', bq: '♛', br: '♜', bb: '♝', bn: '♞', bp: '♟'
   };
 
-  // Piece Images Cache (Clean Vector SVGs)
+  // Dimensional piece sprites with vector fallback
   var pieceImages = {};
   var imagesLoaded = false;
 
@@ -140,14 +144,25 @@
 
     keys.forEach(function(key) {
       var img = new Image();
-      img.onload = function() {
+      var fallbackUsed = false;
+      var loaded = function() {
         loadedCount++;
         if (loadedCount === keys.length) {
           imagesLoaded = true;
           drawBoard();
         }
       };
-      img.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(svgData[key]);
+      img.onload = loaded;
+      img.onerror = function() {
+        if (!fallbackUsed) {
+          fallbackUsed = true;
+          img.src = 'data:image/svg+xml;utf8,' + encodeURIComponent(svgData[key]);
+        } else {
+          pieceImages[key] = null;
+          loaded();
+        }
+      };
+      img.src = 'assets/pieces-3d/' + key + '.webp?v=3d-v1';
       pieceImages[key] = img;
     });
   }
@@ -200,7 +215,15 @@
 
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, metrics.size, metrics.size);
-    ctx.fillStyle = state.skin === 'green' ? '#edf3e2' : (state.skin === 'blue' ? '#e8eef3' : '#f7ecda');
+    if (state.skin === 'wood') {
+      var frame = ctx.createLinearGradient(0, 0, metrics.size, metrics.size);
+      frame.addColorStop(0, '#a26b3b');
+      frame.addColorStop(0.5, '#86502b');
+      frame.addColorStop(1, '#60351b');
+      ctx.fillStyle = frame;
+    } else {
+      ctx.fillStyle = state.skin === 'green' ? '#edf3e2' : '#e8eef3';
+    }
     ctx.fillRect(0, 0, metrics.size, metrics.size);
 
     // 1. Draw 8x8 alternating squares
@@ -211,8 +234,14 @@
 
         ctx.fillStyle = isLight ? theme.light : theme.dark;
         ctx.fillRect(pt.x, pt.y, sq, sq);
+        if (state.skin === 'wood') {
+          drawWoodGrain(pt.x, pt.y, sq, sq);
+        }
       }
     }
+    ctx.strokeStyle = state.skin === 'wood' ? 'rgba(255,239,203,0.6)' : 'rgba(30,41,59,0.15)';
+    ctx.lineWidth = 1;
+    ctx.strokeRect(metrics.inset + 0.5, metrics.inset + 0.5, sq * 8 - 1, sq * 8 - 1);
 
     drawCoordinates();
 
@@ -299,11 +328,34 @@
     }
   }
 
+  var woodGrainPattern = null;
+  function drawWoodGrain(x, y, width, height) {
+    if (!woodGrainPattern) {
+      var grain = document.createElement('canvas');
+      grain.width = 256;
+      grain.height = 128;
+      var g = grain.getContext('2d');
+      g.strokeStyle = 'rgba(87,44,17,0.055)';
+      g.lineWidth = 0.8;
+      for (var row = 2; row < 128; row += 4) {
+        g.beginPath();
+        for (var col = 0; col <= 256; col += 8) {
+          var gy = row + Math.sin(col * 0.025 + row * 0.17) * 1.6;
+          if (col === 0) g.moveTo(col, gy); else g.lineTo(col, gy);
+        }
+        g.stroke();
+      }
+      woodGrainPattern = ctx.createPattern(grain, 'repeat');
+    }
+    ctx.fillStyle = woodGrainPattern;
+    ctx.fillRect(x, y, width, height);
+  }
+
   function drawCoordinates() {
     var inset = metrics.inset;
     var sq = metrics.squareSize;
     ctx.font = 'bold ' + Math.max(11, Math.min(14, Math.round(inset * 0.6))) + 'px sans-serif';
-    ctx.fillStyle = state.skin === 'green' ? '#4c6537' : (state.skin === 'blue' ? '#485a6b' : '#6e4c2d');
+    ctx.fillStyle = state.skin === 'green' ? '#4c6537' : (state.skin === 'blue' ? '#485a6b' : '#fff0d4');
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     for (var i = 0; i < 8; i++) {
@@ -477,10 +529,10 @@
      👑 Pawn Promotion Modal
      ======================================================== */
   function showPromotionModal(color) {
-    document.getElementById('promoIconQ').textContent = (color === 'w') ? '♕' : '♛';
-    document.getElementById('promoIconR').textContent = (color === 'w') ? '♖' : '♜';
-    document.getElementById('promoIconB').textContent = (color === 'w') ? '♗' : '♝';
-    document.getElementById('promoIconN').textContent = (color === 'w') ? '♘' : '♞';
+    document.getElementById('promoIconQ').innerHTML = pieceIcon(color + 'q', 'promo-piece-image');
+    document.getElementById('promoIconR').innerHTML = pieceIcon(color + 'r', 'promo-piece-image');
+    document.getElementById('promoIconB').innerHTML = pieceIcon(color + 'b', 'promo-piece-image');
+    document.getElementById('promoIconN').innerHTML = pieceIcon(color + 'n', 'promo-piece-image');
     promoModal.hidden = false;
   }
 
@@ -627,7 +679,7 @@
     renderCapturedTrays();
 
     // Eval Bar
-    updateEvalBar();
+    updatePlayerEvaluation();
   }
 
   function renderCapturedTrays() {
@@ -638,16 +690,17 @@
     var whiteScore = whiteCap.reduce(function(acc, p) { return acc + (PIECE_VALS[p[1]] || 0); }, 0);
     var blackScore = blackCap.reduce(function(acc, p) { return acc + (PIECE_VALS[p[1]] || 0); }, 0);
 
-    var p1CapList = (state.playerSide === 'w') ? whiteCap : blackCap;
-    var p2CapList = (state.playerSide === 'w') ? blackCap : whiteCap;
-    var p1Total = (state.playerSide === 'w') ? whiteScore : blackScore;
-    var p2Total = (state.playerSide === 'w') ? blackScore : whiteScore;
+    var cardSide = state.gameMode === 'pvp' ? 'w' : state.playerSide;
+    var p1CapList = (cardSide === 'w') ? whiteCap : blackCap;
+    var p2CapList = (cardSide === 'w') ? blackCap : whiteCap;
+    var p1Total = (cardSide === 'w') ? whiteScore : blackScore;
+    var p2Total = (cardSide === 'w') ? blackScore : whiteScore;
 
-    p1Captured.innerHTML = p1CapList.map(function(p) { return GLYPHS[p] || ''; }).join('');
-    p2Captured.innerHTML = p2CapList.map(function(p) { return GLYPHS[p] || ''; }).join('');
+    p1Captured.innerHTML = p1CapList.map(function(p) { return pieceIcon(p, 'captured-piece-image'); }).join('');
+    p2Captured.innerHTML = p2CapList.map(function(p) { return pieceIcon(p, 'captured-piece-image'); }).join('');
 
-    p1Score.textContent = '+' + p1Total;
-    p2Score.textContent = '+' + p2Total;
+    p1Score.textContent = '획득 ' + p1Total + '점';
+    p2Score.textContent = '획득 ' + p2Total + '점';
 
     var diff = p1Total - p2Total;
     if (diff > 0) {
@@ -662,24 +715,36 @@
     }
   }
 
-  function updateEvalBar() {
-    var evalScore = engine.evaluatePosition(); // + for white advantage, - for black
-    // Normalize into percentage (0 to 100)
-    // 0 = completely black winning (-1000cp), 50 = equal (0cp), 100 = completely white winning (+1000cp)
-    var clamped = Math.max(-1200, Math.min(1200, evalScore));
-    var whitePct = Math.round(50 + (clamped / 1200) * 45);
+  function pieceIcon(piece, className) {
+    return '<img class="' + className + '" src="assets/pieces-3d/' + piece + '.webp?v=3d-v1" alt="' + (GLYPHS[piece] || '') + '">';
+  }
 
-    evalBarWhite.style.width = whitePct + '%';
+  function evaluationForSide(whiteScore, color) {
+    var value = (color === 'w' ? whiteScore : -whiteScore);
+    var points = Math.abs(value / 100) < 0.05 ? 0 : value / 100;
+    var status = Math.abs(value) < 50 ? '균형' : (value > 0 ? (value < 150 ? '약간 유리' : '유리') : (value > -150 ? '약간 불리' : '불리'));
+    return { text: (points > 0 ? '+' : '') + points.toFixed(1), status: status, tone: Math.abs(value) < 50 ? 'equal' : (value > 0 ? 'ahead' : 'behind') };
+  }
 
-    if (Math.abs(evalScore) < 50) {
-      evalText.textContent = '균형 (50:50)';
-    } else if (evalScore > 0) {
-      var pawnsW = (evalScore / 100).toFixed(1);
-      evalText.textContent = '백 유리 (+' + pawnsW + ')';
-    } else {
-      var pawnsB = (Math.abs(evalScore) / 100).toFixed(1);
-      evalText.textContent = '흑 유리 (+' + pawnsB + ')';
-    }
+  function updatePlayerEvaluation() {
+    var whiteScore = engine.evaluatePosition();
+    var cardSide = state.gameMode === 'pvp' ? 'w' : state.playerSide;
+    var colors = [cardSide, cardSide === 'w' ? 'b' : 'w'];
+    playerEvalElements.forEach(function(elements, i) {
+      var result = evaluationForSide(whiteScore, colors[i]);
+      elements.score.textContent = result.text;
+      elements.status.textContent = result.status;
+      elements.side.textContent = colors[i] === 'w' ? '백 기준' : '흑 기준';
+      elements.panel.dataset.tone = result.tone;
+      elements.panel.setAttribute('aria-label', (colors[i] === 'w' ? '백' : '흑') + ' 형세 ' + result.text + '점, ' + result.status);
+      var avatar = document.getElementById('p' + (i + 1) + 'Avatar');
+      var image = avatar.querySelector('img');
+      var src = 'assets/pieces-3d/' + colors[i] + 'k.webp?v=3d-v1';
+      if (image.getAttribute('src') !== src) image.setAttribute('src', src);
+      image.alt = colors[i] === 'w' ? '백 킹' : '흑 킹';
+      avatar.classList.toggle('white-icon', colors[i] === 'w');
+      avatar.classList.toggle('black-icon', colors[i] === 'b');
+    });
   }
 
   /* ========================================================

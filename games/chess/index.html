@@ -8,7 +8,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>체스학교 — JH 바둑스쿨</title>
   <link rel="stylesheet" href="/unified-nav.css?v=chess-school-v1">
-  <link rel="stylesheet" href="style.css?v=20261212-topbar">
+  <link rel="stylesheet" href="style.css?v=3d-pieces-score-v1">
   <link rel="stylesheet" href="/games/top-menu.css?v=20261212-topbar2">
   <script src="/unified-nav.js?v=chess-landing-v1" defer></script>
 </head>
@@ -46,8 +46,8 @@
     <div class="bks-tb-pop">
       <label class="bks-tb-field" for="selSkin">🎨 보드 스킨
         <select id="selSkin">
-          <option value="green" selected>토너먼트 그린</option>
-          <option value="wood">클래식 우드</option>
+          <option value="green">토너먼트 그린</option>
+          <option value="wood" selected>클래식 우드</option>
           <option value="blue">모던 네이비</option>
         </select>
       </label>
@@ -79,13 +79,18 @@
       <div class="player-card white-card active" id="p1Card">
         <div class="player-header">
           <span class="player-badge white" id="p1Badge">⚪ 백(White)</span>
-          <span class="player-score" id="p1Score">+0</span>
+          <span class="player-score" id="p1Score">획득 0점</span>
         </div>
         <div class="player-avatar-box">
-          <div class="player-avatar-icon white-icon" id="p1Avatar">♔</div>
+          <div class="player-avatar-icon white-icon" id="p1Avatar"><img src="assets/pieces-3d/wk.webp?v=3d-v1" alt="백 킹"></div>
         </div>
         <div class="player-name" id="p1Name">나 (플레이어)</div>
         <div class="turn-indicator-pill" id="p1Status">내 차례</div>
+        <div class="player-evaluation" id="p1Evaluation" data-tone="equal" title="기물과 위치에 따른 참고 형세입니다. +는 유리, −는 불리를 뜻하며 폰 1개를 1점으로 봅니다.">
+          <div class="evaluation-heading"><span>형세 평가</span><span id="p1EvalSide">백 기준</span></div>
+          <div class="evaluation-result"><strong id="p1EvalScore">0.0</strong><span id="p1EvalStatus">균형</span></div>
+          <small>폰 1점 기준 · 참고 형세</small>
+        </div>
 
         <div class="captured-box">
           <div class="captured-title">
@@ -111,15 +116,8 @@
         </div>
       </div>
 
-      <!-- 실시간 형세 바 (Eval Bar) -->
-      <div class="eval-bar-wrapper" title="실시간 형세 평가 (흰색: 백 유리 / 검정: 흑 유리)">
-        <div class="eval-bar-fill-white" id="evalBarWhite"></div>
-        <div class="eval-bar-fill-black" id="evalBarBlack"></div>
-        <div class="eval-text-overlay" id="evalText">균형 (50:50)</div>
-      </div>
-
       <!-- 🌟 초대형 체스판 캔버스 🌟 -->
-      <div class="board-wrapper green-theme" id="boardWrapper">
+      <div class="board-wrapper wood-theme" id="boardWrapper">
         <canvas id="chessBoard" width="840" height="840"></canvas>
       </div>
 
@@ -139,13 +137,18 @@
       <div class="player-card black-card" id="p2Card">
         <div class="player-header">
           <span class="player-badge black" id="p2Badge">⚫ 흑(Black)</span>
-          <span class="player-score" id="p2Score">+0</span>
+          <span class="player-score" id="p2Score">획득 0점</span>
         </div>
         <div class="player-avatar-box">
-          <div class="player-avatar-icon black-icon" id="p2Avatar">♚</div>
+          <div class="player-avatar-icon black-icon" id="p2Avatar"><img src="assets/pieces-3d/bk.webp?v=3d-v1" alt="흑 킹"></div>
         </div>
         <div class="player-name" id="p2Name">상대 (AI 3단계)</div>
         <div class="turn-indicator-pill" id="p2Status">대기 중</div>
+        <div class="player-evaluation" id="p2Evaluation" data-tone="equal" title="기물과 위치에 따른 참고 형세입니다. +는 유리, −는 불리를 뜻하며 폰 1개를 1점으로 봅니다.">
+          <div class="evaluation-heading"><span>형세 평가</span><span id="p2EvalSide">흑 기준</span></div>
+          <div class="evaluation-result"><strong id="p2EvalScore">0.0</strong><span id="p2EvalStatus">균형</span></div>
+          <small>폰 1점 기준 · 참고 형세</small>
+        </div>
 
         <div class="captured-box">
           <div class="captured-title">
@@ -202,6 +205,6 @@
 <script src="/games/top-menu.js?v=20261212-topbar"></script>
 <script src="audio.js?v=20261111-v5-final"></script>
 <script src="engine.js?v=20261111-v5-final"></script>
-<script src="game.js?v=outside-coordinates-v1"></script>
+<script src="game.js?v=3d-pieces-score-v1"></script>
 </body>
 </html>
