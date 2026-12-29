@@ -496,8 +496,10 @@
           "id": "13",
           "title": "13. [수상전] 2궁·3궁 작은 집 모양의 활로 메우기 (24제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage04-unit13-dame-and-territory-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage04-unit13-dame-and-territory-v1.jpg",
+          "videoCaptions": "media/lectures/stage04-unit13-dame-and-territory-v1.vtt"
         },
         {
           "id": "14",
