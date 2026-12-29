@@ -328,7 +328,7 @@
   function piecePlacement(piece, img, point, sq) {
     var bounds = img && img.src.indexOf('assets/pieces-3d/') !== -1 ? pieceSpriteBounds[piece] : null;
     bounds = bounds || [0, 0, (img && img.naturalWidth) || 45, (img && img.naturalHeight) || 45];
-    var heights = { k: 0.92, q: 0.89, b: 0.76, n: 0.74, r: 0.70, p: 0.56 };
+    var heights = { k: 0.92, q: 0.89, b: 0.76, n: 0.74, r: 0.70, p: 0.54 };
     var scale = Math.min(sq * heights[piece[1]] / bounds[3], sq * 0.86 / bounds[2]);
     var width = bounds[2] * scale, height = bounds[3] * scale;
     return { sx: bounds[0], sy: bounds[1], sw: bounds[2], sh: bounds[3],
