@@ -22,8 +22,8 @@
   position: sticky;
   top: var(--bks-nav-h, 64px);
   width: 100%;
-  /* Overscan keeps the cut trunk bases below the viewport while scrolling. */
-  height: calc(100svh - var(--bks-nav-h, 64px) + 110px);
+  /* Grounded birch bases with watercolor grass and pebbles sit cleanly at the bottom. */
+  height: calc(100svh - var(--bks-nav-h, 64px));
   max-height: 100%;
   pointer-events: none;
 }
@@ -51,14 +51,14 @@
   .bks-garden-scene::after { display: block; }
   .bks-garden-scene::before {
     left: 0;
-    background-image: url('/assets/learning-garden/birch-left-v1.webp');
-    background-position: 32% bottom;
+    background-image: url('/assets/learning-garden/birch-left-v2.webp');
+    background-position: 24% bottom;
     mask-image: linear-gradient(to right, #000 0%, #000 92%, transparent 100%);
   }
   .bks-garden-scene::after {
     right: 0;
-    background-image: url('/assets/learning-garden/birch-right-v1.webp');
-    background-position: 65% bottom;
+    background-image: url('/assets/learning-garden/birch-right-v2.webp');
+    background-position: 76% bottom;
     mask-image: linear-gradient(to left, #000 0%, #000 92%, transparent 100%);
   }
 }
