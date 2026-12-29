@@ -333,8 +333,8 @@ body {
 }
 
 .player-avatar-icon.black-icon {
-  background: linear-gradient(135deg, #334155 0%, #0f172a 100%);
-  border: 1px solid #475569;
+  background: linear-gradient(135deg, #edf1f6 0%, #cbd5e1 100%);
+  border: 1px solid #b7c3d1;
   color: #ffffff;
   text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
 }
