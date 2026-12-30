@@ -1,233 +1,230 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-  <meta http-equiv="Pragma" content="no-cache">
-  <meta http-equiv="Expires" content="0">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>정통 장기 — JH 바둑학교 EduFun</title>
-<link rel="stylesheet" href="/unified-nav.css?v=nav-v12d">
-<link rel="stylesheet" href="style.css?v=20261101-janggi-v6">
-<link rel="stylesheet" href="/games/top-menu.css?v=20261212-topbar2">
-<script src="/unified-nav.js?v=school-name-v1" defer></script>
-<script src="/games/top-menu.js?v=20261212-topbar" defer></script>
-<script src="rules.js?v=20261101-janggi-v1" defer></script>
-<script src="ai.js?v=20261101-janggi-v1" defer></script>
-<script src="audio.js?v=20261101-janggi-v1" defer></script>
-<script src="game.js?v=20261207-gamefix" defer></script>
-</head>
-<body data-bks-page="janggi">
-
-<nav class="bks-topbar" aria-label="대국 메뉴">
-  <div class="bks-tb-group">
-    <button type="button" class="side-btn bks-tb-main" id="btnNewGame">🔄 새 대국</button>
-    <button type="button" class="side-btn" id="btnUndo">🔙 무르기</button>
-    <button type="button" class="side-btn bks-tb-danger" id="btnPass">🏳️ 한수 쉼</button>
-  </div>
-  <div class="bks-tb-group">
-    <button type="button" class="side-btn primary active" id="btnGuideToggle" title="이동 가능한 위치를 보드에 표시합니다">💡 이동 길잡이: <b>켜짐</b></button>
-    <button type="button" class="side-btn" id="btnToggleMode">🤖 AI 대전</button>
-    <button type="button" class="side-btn" id="btnDifficulty">🎯 난이도: 보통</button>
-    <button type="button" class="side-btn" id="btnToggleSound">🔊 소리 켜짐</button>
-  </div>
-</nav>
-
-<main class="janggi-layout">
-  <!-- 3단 대국장: 좌측 사용자(초) | 중앙 정통 장기판 | 우측 상대(한) -->
-  <div class="janggi-arena-container">
-
-    <!-- 좌측 컬럼: 플레이어 1 (나, 초 楚) 카드 전용 -->
-    <aside class="arena-player-col left">
-      <div class="player-card p1-card active" id="p1Card">
-        <div class="player-header">
-          <span class="player-badge blue">초(楚) · 청팀</span>
-          <span class="player-score" id="p1Score">72점</span>
-        </div>
-        <div class="avatar-wrapper">
-          <img src="/games/omok/capybara-go/01-meditation.png" alt="카피바라">
-        </div>
-        <div class="player-name">나 (카피바라)</div>
-        
-        <div class="captured-box">
-          <span class="captured-label">잡은 한(漢) 기물</span>
-          <div class="captured-tray" id="p1CapturedTray">
-            <span class="empty-tray">잡은 기물 없음</span>
-          </div>
-        </div>
-      </div>
-    </aside>
-
-    <!-- 중앙 메인 컬럼: 턴 배너 & 정통 9x10 장기판 -->
-    <section class="arena-center-col">
-      <div class="turn-center-banner cho" id="turnBanner">
-        <div class="turn-title" id="turnTitle">초(楚) 차례 — 청팀</div>
-        <div class="turn-sub" id="turnSub">기물을 클릭하여 이동하세요</div>
-      </div>
-
-      <div class="board-wrapper">
-        <canvas id="janggiBoard" width="680" height="760"></canvas>
-      </div>
-    </section>
-
-    <!-- 우측 컬럼: 플레이어 2 (AI/상대, 한 漢) & 메뉴 통합 패널 -->
-    <aside class="arena-player-col right">
-      <div class="player-card p2-card" id="p2Card">
-        <div class="player-header">
-          <span class="player-badge red">한(漢) · 홍팀</span>
-          <span class="player-score" id="p2Score">73.5점</span>
-        </div>
-        <div class="avatar-wrapper">
-          <img src="/games/alkkagi/robot/01-idle.png" alt="AI 로봇">
-        </div>
-        <div class="player-name" id="p2Name">상대 (AI 로봇)</div>
-
-        <div class="captured-box">
-          <span class="captured-label">잡은 초(楚) 기물</span>
-          <div class="captured-tray" id="p2CapturedTray">
-            <span class="empty-tray">잡은 기물 없음</span>
-          </div>
-        </div>
-      </div>
-    </aside>
-
-  </div>
-</main>
-
-<!-- 대국 설정 모달 -->
-<div class="bks-modal-overlay" id="setupModal" hidden>
-  <div class="bks-modal-card">
-    <button type="button" class="modal-close" id="btnCloseSetup" aria-label="설정 닫기">✕</button>
-    <h2>🎯 정통 장기 대국 설정</h2>
-    <p>대전 방식과 상차림을 선택하고 대국을 시작하세요.</p>
-
-    <div class="formation-box">
-      <!-- 1. 대전 상대 선택 -->
-      <div class="formation-group">
-        <span class="formation-group-title">대전 상대</span>
-        <div class="mode-select-grid">
-          <label class="mode-select-card">
-            <input type="radio" name="matchMode" value="ai" checked>
-            <div class="mode-card-content">
-              <span class="mode-card-icon">🤖</span>
-              <div class="mode-card-info">
-                <strong>AI 대전</strong>
-                <small>인공지능과 대결</small>
-              </div>
-            </div>
-          </label>
-          <label class="mode-select-card">
-            <input type="radio" name="matchMode" value="pvp">
-            <div class="mode-card-content">
-              <span class="mode-card-icon">👥</span>
-              <div class="mode-card-info">
-                <strong>2인 대전</strong>
-                <small>친구·가족과 번갈아 대국</small>
-              </div>
-            </div>
-          </label>
-        </div>
-      </div>
-
-      <!-- 2. AI 대전 옵션 -->
-      <div class="formation-group" id="aiOptionsGroup">
-        <span class="formation-group-title">내 진영 및 AI 난이도</span>
-        <div class="ai-config-grid">
-          <div class="config-subcol">
-            <span class="config-subtitle">내 진영 선택</span>
-            <div class="pill-options">
-              <label class="pill-label">
-                <input type="radio" name="playerColor" value="1" checked>
-                <span>초(楚) · 선공</span>
-              </label>
-              <label class="pill-label">
-                <input type="radio" name="playerColor" value="2">
-                <span>한(漢) · 덤 1.5점</span>
-              </label>
-            </div>
-          </div>
-          <div class="config-subcol">
-            <span class="config-subtitle">AI 난이도</span>
-            <div class="pill-options">
-              <label class="pill-label">
-                <input type="radio" name="modalDifficulty" value="easy">
-                <span>초급 (쉬움)</span>
-              </label>
-              <label class="pill-label">
-                <input type="radio" name="modalDifficulty" value="medium" checked>
-                <span>중급 (보통)</span>
-              </label>
-              <label class="pill-label">
-                <input type="radio" name="modalDifficulty" value="hard">
-                <span>고급 (정밀)</span>
-              </label>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- 3. 상차림 선택 -->
-      <div class="formation-group">
-        <span class="formation-group-title">초(楚, 청팀) 상차림</span>
-        <div class="formation-options">
-          <label class="formation-label">
-            <input type="radio" name="choFormation" value="SMMS" checked>
-            <span>상마마상 (귀마)</span>
-          </label>
-          <label class="formation-label">
-            <input type="radio" name="choFormation" value="MSMS">
-            <span>마상마상 (왼마)</span>
-          </label>
-          <label class="formation-label">
-            <input type="radio" name="choFormation" value="SMSM">
-            <span>상마상마 (오른마)</span>
-          </label>
-          <label class="formation-label">
-            <input type="radio" name="choFormation" value="MSSM">
-            <span>마상상마 (안상)</span>
-          </label>
-        </div>
-      </div>
-
-      <div class="formation-group">
-        <span class="formation-group-title">한(漢, 홍팀) 상차림</span>
-        <div class="formation-options">
-          <label class="formation-label">
-            <input type="radio" name="hanFormation" value="SMMS" checked>
-            <span>상마마상 (귀마)</span>
-          </label>
-          <label class="formation-label">
-            <input type="radio" name="hanFormation" value="MSMS">
-            <span>마상마상 (왼마)</span>
-          </label>
-          <label class="formation-label">
-            <input type="radio" name="hanFormation" value="SMSM">
-            <span>상마상마 (오른마)</span>
-          </label>
-          <label class="formation-label">
-            <input type="radio" name="hanFormation" value="MSSM">
-            <span>마상상마 (안상)</span>
-          </label>
-        </div>
-      </div>
-    </div>
-
-    <div class="modal-actions">
-      <button type="button" class="btn-modal-action" id="btnStartMatch">대국 시작하기</button>
-      <button type="button" class="btn-modal-cancel" id="btnCancelSetup">닫기</button>
-    </div>
-  </div>
-</div>
-
-<!-- 게임 종료 모달 -->
-<div class="bks-modal-overlay" id="gameOverModal" hidden>
-  <div class="bks-modal-card">
-    <h2 id="gameOverTitle">대국 종료</h2>
-    <p id="gameOverDesc">승부가 결정되었습니다.</p>
-    <p id="gameOverScore" style="font-weight: 800; color: #1b5e20; font-size: 15.5px;"></p>
-    <button type="button" class="btn-modal-action" id="btnPlayAgain">새 대국 시작하기</button>
-  </div>
-</div>
-
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>정통 장기 — JH 바둑학교 EduFun</title>
+<link rel="stylesheet" href="/unified-nav.css?v=nav-v12d">
+<link rel="stylesheet" href="style.css?v=20261101-janggi-v6">
+<link rel="stylesheet" href="/games/top-menu.css?v=20261212-topbar2">
+<script src="/unified-nav.js?v=fast-nav-v1" defer></script>
+<script src="/games/top-menu.js?v=20261212-topbar" defer></script>
+<script src="rules.js?v=20261101-janggi-v1" defer></script>
+<script src="ai.js?v=20261101-janggi-v1" defer></script>
+<script src="audio.js?v=20261101-janggi-v1" defer></script>
+<script src="game.js?v=20261207-gamefix" defer></script>
+</head>
+<body data-bks-page="janggi">
+
+<nav class="bks-topbar" aria-label="대국 메뉴">
+  <div class="bks-tb-group">
+    <button type="button" class="side-btn bks-tb-main" id="btnNewGame">🔄 새 대국</button>
+    <button type="button" class="side-btn" id="btnUndo">🔙 무르기</button>
+    <button type="button" class="side-btn bks-tb-danger" id="btnPass">🏳️ 한수 쉼</button>
+  </div>
+  <div class="bks-tb-group">
+    <button type="button" class="side-btn primary active" id="btnGuideToggle" title="이동 가능한 위치를 보드에 표시합니다">💡 이동 길잡이: <b>켜짐</b></button>
+    <button type="button" class="side-btn" id="btnToggleMode">🤖 AI 대전</button>
+    <button type="button" class="side-btn" id="btnDifficulty">🎯 난이도: 보통</button>
+    <button type="button" class="side-btn" id="btnToggleSound">🔊 소리 켜짐</button>
+  </div>
+</nav>
+
+<main class="janggi-layout">
+  <!-- 3단 대국장: 좌측 사용자(초) | 중앙 정통 장기판 | 우측 상대(한) -->
+  <div class="janggi-arena-container">
+
+    <!-- 좌측 컬럼: 플레이어 1 (나, 초 楚) 카드 전용 -->
+    <aside class="arena-player-col left">
+      <div class="player-card p1-card active" id="p1Card">
+        <div class="player-header">
+          <span class="player-badge blue">초(楚) · 청팀</span>
+          <span class="player-score" id="p1Score">72점</span>
+        </div>
+        <div class="avatar-wrapper">
+          <img src="/games/omok/capybara-go/01-meditation.png" alt="카피바라">
+        </div>
+        <div class="player-name">나 (카피바라)</div>
+        
+        <div class="captured-box">
+          <span class="captured-label">잡은 한(漢) 기물</span>
+          <div class="captured-tray" id="p1CapturedTray">
+            <span class="empty-tray">잡은 기물 없음</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 중앙 메인 컬럼: 턴 배너 & 정통 9x10 장기판 -->
+    <section class="arena-center-col">
+      <div class="turn-center-banner cho" id="turnBanner">
+        <div class="turn-title" id="turnTitle">초(楚) 차례 — 청팀</div>
+        <div class="turn-sub" id="turnSub">기물을 클릭하여 이동하세요</div>
+      </div>
+
+      <div class="board-wrapper">
+        <canvas id="janggiBoard" width="680" height="760"></canvas>
+      </div>
+    </section>
+
+    <!-- 우측 컬럼: 플레이어 2 (AI/상대, 한 漢) & 메뉴 통합 패널 -->
+    <aside class="arena-player-col right">
+      <div class="player-card p2-card" id="p2Card">
+        <div class="player-header">
+          <span class="player-badge red">한(漢) · 홍팀</span>
+          <span class="player-score" id="p2Score">73.5점</span>
+        </div>
+        <div class="avatar-wrapper">
+          <img src="/games/alkkagi/robot/01-idle.png" alt="AI 로봇">
+        </div>
+        <div class="player-name" id="p2Name">상대 (AI 로봇)</div>
+
+        <div class="captured-box">
+          <span class="captured-label">잡은 초(楚) 기물</span>
+          <div class="captured-tray" id="p2CapturedTray">
+            <span class="empty-tray">잡은 기물 없음</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<!-- 대국 설정 모달 -->
+<div class="bks-modal-overlay" id="setupModal" hidden>
+  <div class="bks-modal-card">
+    <button type="button" class="modal-close" id="btnCloseSetup" aria-label="설정 닫기">✕</button>
+    <h2>🎯 정통 장기 대국 설정</h2>
+    <p>대전 방식과 상차림을 선택하고 대국을 시작하세요.</p>
+
+    <div class="formation-box">
+      <!-- 1. 대전 상대 선택 -->
+      <div class="formation-group">
+        <span class="formation-group-title">대전 상대</span>
+        <div class="mode-select-grid">
+          <label class="mode-select-card">
+            <input type="radio" name="matchMode" value="ai" checked>
+            <div class="mode-card-content">
+              <span class="mode-card-icon">🤖</span>
+              <div class="mode-card-info">
+                <strong>AI 대전</strong>
+                <small>인공지능과 대결</small>
+              </div>
+            </div>
+          </label>
+          <label class="mode-select-card">
+            <input type="radio" name="matchMode" value="pvp">
+            <div class="mode-card-content">
+              <span class="mode-card-icon">👥</span>
+              <div class="mode-card-info">
+                <strong>2인 대전</strong>
+                <small>친구·가족과 번갈아 대국</small>
+              </div>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- 2. AI 대전 옵션 -->
+      <div class="formation-group" id="aiOptionsGroup">
+        <span class="formation-group-title">내 진영 및 AI 난이도</span>
+        <div class="ai-config-grid">
+          <div class="config-subcol">
+            <span class="config-subtitle">내 진영 선택</span>
+            <div class="pill-options">
+              <label class="pill-label">
+                <input type="radio" name="playerColor" value="1" checked>
+                <span>초(楚) · 선공</span>
+              </label>
+              <label class="pill-label">
+                <input type="radio" name="playerColor" value="2">
+                <span>한(漢) · 덤 1.5점</span>
+              </label>
+            </div>
+          </div>
+          <div class="config-subcol">
+            <span class="config-subtitle">AI 난이도</span>
+            <div class="pill-options">
+              <label class="pill-label">
+                <input type="radio" name="modalDifficulty" value="easy">
+                <span>초급 (쉬움)</span>
+              </label>
+              <label class="pill-label">
+                <input type="radio" name="modalDifficulty" value="medium" checked>
+                <span>중급 (보통)</span>
+              </label>
+              <label class="pill-label">
+                <input type="radio" name="modalDifficulty" value="hard">
+                <span>고급 (정밀)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. 상차림 선택 -->
+      <div class="formation-group">
+        <span class="formation-group-title">초(楚, 청팀) 상차림</span>
+        <div class="formation-options">
+          <label class="formation-label">
+            <input type="radio" name="choFormation" value="SMMS" checked>
+            <span>상마마상 (귀마)</span>
+          </label>
+          <label class="formation-label">
+            <input type="radio" name="choFormation" value="MSMS">
+            <span>마상마상 (왼마)</span>
+          </label>
+          <label class="formation-label">
+            <input type="radio" name="choFormation" value="SMSM">
+            <span>상마상마 (오른마)</span>
+          </label>
+          <label class="formation-label">
+            <input type="radio" name="choFormation" value="MSSM">
+            <span>마상상마 (안상)</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="formation-group">
+        <span class="formation-group-title">한(漢, 홍팀) 상차림</span>
+        <div class="formation-options">
+          <label class="formation-label">
+            <input type="radio" name="hanFormation" value="SMMS" checked>
+            <span>상마마상 (귀마)</span>
+          </label>
+          <label class="formation-label">
+            <input type="radio" name="hanFormation" value="MSMS">
+            <span>마상마상 (왼마)</span>
+          </label>
+          <label class="formation-label">
+            <input type="radio" name="hanFormation" value="SMSM">
+            <span>상마상마 (오른마)</span>
+          </label>
+          <label class="formation-label">
+            <input type="radio" name="hanFormation" value="MSSM">
+            <span>마상상마 (안상)</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-actions">
+      <button type="button" class="btn-modal-action" id="btnStartMatch">대국 시작하기</button>
+      <button type="button" class="btn-modal-cancel" id="btnCancelSetup">닫기</button>
+    </div>
+  </div>
+</div>
+
+<!-- 게임 종료 모달 -->
+<div class="bks-modal-overlay" id="gameOverModal" hidden>
+  <div class="bks-modal-card">
+    <h2 id="gameOverTitle">대국 종료</h2>
+    <p id="gameOverDesc">승부가 결정되었습니다.</p>
+    <p id="gameOverScore" style="font-weight: 800; color: #1b5e20; font-size: 15.5px;"></p>
+    <button type="button" class="btn-modal-action" id="btnPlayAgain">새 대국 시작하기</button>
+  </div>
+</div>
+
+</body>
+</html>

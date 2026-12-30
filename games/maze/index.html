@@ -1,131 +1,131 @@
-<!DOCTYPE html>
-<html lang="ko">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>미로 탐험대 — 바둑학교 Fun</title>
-<link rel="stylesheet" href="/unified-nav.css?v=nav-v12d">
-<link rel="stylesheet" href="style.css?v=maze-9">
-<script src="/unified-nav.js?v=school-name-v1" defer></script>
-</head>
-<body data-bks-page="maze" data-theme="dungeon">
-
-<main class="m-wrap">
-  <!-- Top Navigation & Control HUD -->
-  <header class="m-head">
-    <!-- Mode Selection: Stage vs Free Play -->
-    <div class="m-seg" id="modeSeg">
-      <button type="button" class="m-modebtn active" data-mode="stage">🏆 스테이지 (10단계)</button>
-      <button type="button" class="m-modebtn" data-mode="free">🎲 자유 연습</button>
-    </div>
-
-    <!-- Stage Pill (visible in stage mode) -->
-    <div class="m-score stage-pill" id="stagePill">
-      <span>스테이지</span>
-      <b id="stageNum">1</b>
-      <span class="m-stage-total">/ 10</span>
-      <span class="m-stage-size" id="stageSizeLabel">(9×9)</span>
-    </div>
-
-    <!-- Difficulty Levels (visible in free play mode) -->
-    <div class="m-seg" id="sizeSeg" title="미로 크기 선택" hidden>
-      <button type="button" class="m-segbtn" data-n="15">쉬움 (15×15)</button>
-      <button type="button" class="m-segbtn active" data-n="21">보통 (21×21)</button>
-      <button type="button" class="m-segbtn" data-n="29">어려움 (29×29)</button>
-      <button type="button" class="m-segbtn master-btn" data-n="39">🔥 마스터 (39×39)</button>
-    </div>
-
-    <!-- Player Record HUD -->
-    <div class="m-score-group">
-      <div class="m-score p1">
-        <span class="p-dot p1-dot"></span>
-        <span>시간</span>
-        <b id="t1">0.0s</b>
-      </div>
-      <div class="m-score p1">
-        <span>걸음</span>
-        <b id="m1">0걸음</b>
-      </div>
-    </div>
-
-    <!-- Fog of War / Exploration Mode -->
-    <button type="button" class="m-btn toggle-btn" id="btnFog" title="손전등 시야 탐험 모드">
-      🔦 안개: OFF
-    </button>
-
-    <!-- Theme Switcher -->
-    <div class="m-seg theme-seg" id="themeSeg">
-      <button type="button" class="m-theme-btn active" data-theme="dungeon">🏰 던전</button>
-      <button type="button" class="m-theme-btn" data-theme="forest">🌲 숲</button>
-      <button type="button" class="m-theme-btn" data-theme="neon">🌌 네온</button>
-    </div>
-
-    <div class="m-action-group">
-      <button type="button" class="m-btn primary" id="btnNew">🎲 새 미로</button>
-      <button type="button" class="m-btn hint-btn" id="btnHint" title="최단 경로 힌트 (단축키: H)">💡 힌트</button>
-      <button type="button" class="m-btn" id="btnRules">규칙</button>
-    </div>
-  </header>
-
-  <!-- Stage: Main Game Arena -->
-  <div class="m-stage" id="stage">
-    <div class="m-board-wrap" id="wrap1">
-      <span class="m-tag p1">바둑 탐험대</span>
-      <canvas id="maze1" width="640" height="640"></canvas>
-    </div>
-  </div>
-
-  <!-- Bottom Guide & Mobile Controls -->
-  <footer class="m-bottom-bar">
-    <p class="m-msg" id="msg">출발점(좌상단)에서 목표 지점(우하단)까지 최단 시간과 걸음 수로 탈출하세요!</p>
-    
-    <!-- Virtual Mobile D-Pad -->
-    <div class="mobile-dpad" id="mobileDpad">
-      <button type="button" class="dpad-btn up" data-dir="0" aria-label="위">▲</button>
-      <div class="dpad-mid">
-        <button type="button" class="dpad-btn left" data-dir="3" aria-label="왼쪽">◀</button>
-        <button type="button" class="dpad-btn right" data-dir="1" aria-label="오른쪽">▶</button>
-      </div>
-      <button type="button" class="dpad-btn down" data-dir="2" aria-label="아래">▼</button>
-    </div>
-  </footer>
-</main>
-
-<!-- Result Modal -->
-<div class="m-panel" id="resultPanel" hidden>
-  <div class="m-card victory-card">
-    <div class="victory-badge" id="resultBadge">🏆</div>
-    <h2 id="resultTitle">미로 탈출 성공!</h2>
-    <p id="resultDesc">기록: 0.0초 · 0걸음</p>
-    <div class="m-best-record" id="resultBest"></div>
-    <div class="m-card-actions">
-      <button type="button" class="m-btn primary large-btn" id="btnNextStage">🚀 다음 스테이지</button>
-      <button type="button" class="m-btn large-btn" id="btnAgain">🔄 다시 하기</button>
-      <button type="button" class="m-btn" id="btnCloseResult">닫기</button>
-    </div>
-  </div>
-</div>
-
-<!-- Rules Modal -->
-<div class="m-panel" id="rulesPanel" hidden>
-  <div class="m-card">
-    <h2>🎮 미로 탐험대 규칙</h2>
-    <ul class="m-rules">
-      <li>좌측 상단 <b>출발점</b>에서 우측 하단 <b>목표 지점</b>까지 벽을 피해 미로를 통과하세요.</li>
-      <li><b>게임 모드</b>:
-        <br>· <b>🏆 스테이지 모드</b>: 1단계(9×9)부터 최종 10단계(39×39)까지 점점 커지는 미로를 순차 정복하는 모드 (단계별 최고 기록 저장)
-        <br>· <b>🎲 자유 연습 모드</b>: 원하는 미로 크기(15×15 ~ 39×39)를 골라 무제한으로 새로운 미로를 즐기는 모드
-      </li>
-      <li><b>기록 대결</b>: 걸린 <b>시간(초)</b>과 <b>걸음 수</b>가 실시간 측정되어 친구들과 시간 기록으로 경쟁할 수 있습니다.</li>
-      <li><b>🔦 안개 모드</b>: 캐릭터 주변만 보이는 손전등 모드로 스릴 넘치는 탐험을 즐길 수 있습니다.</li>
-      <li><b>조작법</b>: 키보드: <b>방향키 또는 WASD</b>, 모바일: <b>화면 스와이프 또는 하단 가상 방향키</b>.</li>
-    </ul>
-    <div class="m-card-actions">
-      <button type="button" class="m-btn primary" id="btnCloseRules">확인</button>
-    </div>
-  </div>
-</div>
-
-<script src="game.js?v=school-name-v1"></script>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>미로 탐험대 — 바둑학교 Fun</title>
+<link rel="stylesheet" href="/unified-nav.css?v=nav-v12d">
+<link rel="stylesheet" href="style.css?v=maze-9">
+<script src="/unified-nav.js?v=fast-nav-v1" defer></script>
+</head>
+<body data-bks-page="maze" data-theme="dungeon">
+
+<main class="m-wrap">
+  <!-- Top Navigation & Control HUD -->
+  <header class="m-head">
+    <!-- Mode Selection: Stage vs Free Play -->
+    <div class="m-seg" id="modeSeg">
+      <button type="button" class="m-modebtn active" data-mode="stage">🏆 스테이지 (10단계)</button>
+      <button type="button" class="m-modebtn" data-mode="free">🎲 자유 연습</button>
+    </div>
+
+    <!-- Stage Pill (visible in stage mode) -->
+    <div class="m-score stage-pill" id="stagePill">
+      <span>스테이지</span>
+      <b id="stageNum">1</b>
+      <span class="m-stage-total">/ 10</span>
+      <span class="m-stage-size" id="stageSizeLabel">(9×9)</span>
+    </div>
+
+    <!-- Difficulty Levels (visible in free play mode) -->
+    <div class="m-seg" id="sizeSeg" title="미로 크기 선택" hidden>
+      <button type="button" class="m-segbtn" data-n="15">쉬움 (15×15)</button>
+      <button type="button" class="m-segbtn active" data-n="21">보통 (21×21)</button>
+      <button type="button" class="m-segbtn" data-n="29">어려움 (29×29)</button>
+      <button type="button" class="m-segbtn master-btn" data-n="39">🔥 마스터 (39×39)</button>
+    </div>
+
+    <!-- Player Record HUD -->
+    <div class="m-score-group">
+      <div class="m-score p1">
+        <span class="p-dot p1-dot"></span>
+        <span>시간</span>
+        <b id="t1">0.0s</b>
+      </div>
+      <div class="m-score p1">
+        <span>걸음</span>
+        <b id="m1">0걸음</b>
+      </div>
+    </div>
+
+    <!-- Fog of War / Exploration Mode -->
+    <button type="button" class="m-btn toggle-btn" id="btnFog" title="손전등 시야 탐험 모드">
+      🔦 안개: OFF
+    </button>
+
+    <!-- Theme Switcher -->
+    <div class="m-seg theme-seg" id="themeSeg">
+      <button type="button" class="m-theme-btn active" data-theme="dungeon">🏰 던전</button>
+      <button type="button" class="m-theme-btn" data-theme="forest">🌲 숲</button>
+      <button type="button" class="m-theme-btn" data-theme="neon">🌌 네온</button>
+    </div>
+
+    <div class="m-action-group">
+      <button type="button" class="m-btn primary" id="btnNew">🎲 새 미로</button>
+      <button type="button" class="m-btn hint-btn" id="btnHint" title="최단 경로 힌트 (단축키: H)">💡 힌트</button>
+      <button type="button" class="m-btn" id="btnRules">규칙</button>
+    </div>
+  </header>
+
+  <!-- Stage: Main Game Arena -->
+  <div class="m-stage" id="stage">
+    <div class="m-board-wrap" id="wrap1">
+      <span class="m-tag p1">바둑 탐험대</span>
+      <canvas id="maze1" width="640" height="640"></canvas>
+    </div>
+  </div>
+
+  <!-- Bottom Guide & Mobile Controls -->
+  <footer class="m-bottom-bar">
+    <p class="m-msg" id="msg">출발점(좌상단)에서 목표 지점(우하단)까지 최단 시간과 걸음 수로 탈출하세요!</p>
+    
+    <!-- Virtual Mobile D-Pad -->
+    <div class="mobile-dpad" id="mobileDpad">
+      <button type="button" class="dpad-btn up" data-dir="0" aria-label="위">▲</button>
+      <div class="dpad-mid">
+        <button type="button" class="dpad-btn left" data-dir="3" aria-label="왼쪽">◀</button>
+        <button type="button" class="dpad-btn right" data-dir="1" aria-label="오른쪽">▶</button>
+      </div>
+      <button type="button" class="dpad-btn down" data-dir="2" aria-label="아래">▼</button>
+    </div>
+  </footer>
+</main>
+
+<!-- Result Modal -->
+<div class="m-panel" id="resultPanel" hidden>
+  <div class="m-card victory-card">
+    <div class="victory-badge" id="resultBadge">🏆</div>
+    <h2 id="resultTitle">미로 탈출 성공!</h2>
+    <p id="resultDesc">기록: 0.0초 · 0걸음</p>
+    <div class="m-best-record" id="resultBest"></div>
+    <div class="m-card-actions">
+      <button type="button" class="m-btn primary large-btn" id="btnNextStage">🚀 다음 스테이지</button>
+      <button type="button" class="m-btn large-btn" id="btnAgain">🔄 다시 하기</button>
+      <button type="button" class="m-btn" id="btnCloseResult">닫기</button>
+    </div>
+  </div>
+</div>
+
+<!-- Rules Modal -->
+<div class="m-panel" id="rulesPanel" hidden>
+  <div class="m-card">
+    <h2>🎮 미로 탐험대 규칙</h2>
+    <ul class="m-rules">
+      <li>좌측 상단 <b>출발점</b>에서 우측 하단 <b>목표 지점</b>까지 벽을 피해 미로를 통과하세요.</li>
+      <li><b>게임 모드</b>:
+        <br>· <b>🏆 스테이지 모드</b>: 1단계(9×9)부터 최종 10단계(39×39)까지 점점 커지는 미로를 순차 정복하는 모드 (단계별 최고 기록 저장)
+        <br>· <b>🎲 자유 연습 모드</b>: 원하는 미로 크기(15×15 ~ 39×39)를 골라 무제한으로 새로운 미로를 즐기는 모드
+      </li>
+      <li><b>기록 대결</b>: 걸린 <b>시간(초)</b>과 <b>걸음 수</b>가 실시간 측정되어 친구들과 시간 기록으로 경쟁할 수 있습니다.</li>
+      <li><b>🔦 안개 모드</b>: 캐릭터 주변만 보이는 손전등 모드로 스릴 넘치는 탐험을 즐길 수 있습니다.</li>
+      <li><b>조작법</b>: 키보드: <b>방향키 또는 WASD</b>, 모바일: <b>화면 스와이프 또는 하단 가상 방향키</b>.</li>
+    </ul>
+    <div class="m-card-actions">
+      <button type="button" class="m-btn primary" id="btnCloseRules">확인</button>
+    </div>
+  </div>
+</div>
+
+<script src="game.js?v=school-name-v1"></script>
+</body>
+</html>
