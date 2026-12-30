@@ -5,8 +5,6 @@
     const image=document.querySelector('.hero-art');
     if(!image)return;
     const specs=[
-      {name:'stone',rect:[815,1050,215,145],ellipses:[[105,88,103,55]]},
-      {name:'gap',rect:[1060,920,200,180],ellipses:[[48,98,48,58]]},
       {name:'forest',rect:[850,560,220,190],ellipses:[[120,66,40,46],[152,3,22,19]]}
     ];
     const textures=await Promise.all(specs.map(async s=>{const a=new Image();a.src=new URL('assets/hero-clean-'+s.name+(s.name==='forest'?'-v2.webp':'-v1.webp'),root);await a.decode();return a;}));
