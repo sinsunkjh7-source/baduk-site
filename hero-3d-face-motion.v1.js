@@ -6,11 +6,9 @@
   function masterState(t) {
     const q = t % 6.8;
     if (q < 2.4) return 0;
-    if (q < 2.75) return .45 * smooth((q - 2.4) / .35);
-    if (q < 3.05) return .45;
-    if (q < 3.4) return .45 + .55 * smooth((q - 3.05) / .35);
-    if (q < 4.55) return 1;
-    if (q < 4.9) return 1 - smooth((q - 4.55) / .35);
+    if (q < 2.46) return smooth((q - 2.4) / .06);
+    if (q < 4.83) return 1;
+    if (q < 4.9) return 1 - smooth((q - 4.83) / .07);
     return 0;
   }
   function laughState(t) {
@@ -59,6 +57,8 @@
       function draw() {
         for (const l of layers) {
           const alpha = l.kind==='master' ? masterState(elapsed) : 1-laughState(elapsed);
+          if(l.lastAlpha===alpha)continue;
+          l.lastAlpha=alpha;
           l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height);
           l.ctx.globalAlpha=alpha;l.ctx.drawImage(l.sprite,0,0,l.canvas.width,l.canvas.height);
           l.canvas.dataset.expression=alpha.toFixed(4);
@@ -67,9 +67,9 @@
       }
       function allowed() {return !disposed&&!manual&&!document.hidden&&visible&&!home?.hidden&&!reduce.matches;}
       function tick(now) {
-        raf=0;if(!allowed()){for(const l of layers)l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height);last=0;return;}
-        if(last)elapsed+=Math.min(.1,(now-last)/1000);last=now;
-        if(now-lastDraw>=33){draw();lastDraw=now;}
+        raf=0;if(!allowed()){for(const l of layers){l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height);l.lastAlpha=undefined;}last=0;return;}
+        if(last)elapsed+=(now-last)/1000;last=now;
+        if(now-lastDraw>=16){draw();lastDraw=now;}
         raf=requestAnimationFrame(tick);
       }
       function sync() {
@@ -79,9 +79,9 @@
           const [x,y,w,ht]=l.rect,cw=r.width*w/SW,ch=r.height*ht/SH;
           Object.assign(l.canvas.style,{left:r.left-h.left+r.width*x/SW+'px',top:r.top-h.top+r.height*y/SH+'px',width:cw+'px',height:ch+'px'});
           const pw=Math.max(1,Math.round(cw*d)),ph=Math.max(1,Math.round(ch*d));
-          if(l.canvas.width!==pw||l.canvas.height!==ph){l.canvas.width=pw;l.canvas.height=ph;}
+          if(l.canvas.width!==pw||l.canvas.height!==ph){l.canvas.width=pw;l.canvas.height=ph;l.lastAlpha=undefined;}
         }
-        if(reduce.matches||home?.hidden||!visible||document.hidden){for(const l of layers)l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height);}
+        if(reduce.matches||home?.hidden||!visible||document.hidden){for(const l of layers){l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height);l.lastAlpha=undefined;}}
         else draw();
         if(allowed()){if(!raf){last=0;raf=requestAnimationFrame(tick);}}
         else{cancelAnimationFrame(raf);raf=0;last=0;}

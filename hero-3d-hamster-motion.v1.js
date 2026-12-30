@@ -6,9 +6,9 @@
   function hamsterState(t) {
     const q = (t + 1.1) % 5.4;
     if (q < 1.5) return 0;
-    if (q < 1.85) return smooth((q - 1.5) / .35);
-    if (q < 2.6) return 1;
-    if (q < 2.95) return 1 - smooth((q - 2.6) / .35);
+    if (q < 1.56) return smooth((q - 1.5) / .06);
+    if (q < 2.88) return 1;
+    if (q < 2.95) return 1 - smooth((q - 2.88) / .07);
     return 0;
   }
   async function boot() {
@@ -50,6 +50,8 @@
       function draw() {
         for (const l of layers) {
           const alpha = hamsterState(expressionTime());
+          if(l.lastAlpha===alpha)continue;
+          l.lastAlpha=alpha;
           l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height);
           l.ctx.globalAlpha=alpha;l.ctx.drawImage(l.sprite,0,0,l.canvas.width,l.canvas.height);
           l.canvas.dataset.expression=alpha.toFixed(4);
@@ -58,9 +60,9 @@
       }
       function allowed() {return !disposed&&!manual&&!document.hidden&&visible&&!home?.hidden&&!reduce.matches;}
       function tick(now) {
-        raf=0;if(!allowed()){for(const l of layers)l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height);last=0;return;}
-        if(last)elapsed+=Math.min(.1,(now-last)/1000);last=now;
-        if(now-lastDraw>=33){draw();lastDraw=now;}
+        raf=0;if(!allowed()){for(const l of layers){l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height);l.lastAlpha=undefined;}last=0;return;}
+        if(last)elapsed+=(now-last)/1000;last=now;
+        if(now-lastDraw>=16){draw();lastDraw=now;}
         raf=requestAnimationFrame(tick);
       }
       function sync() {
@@ -70,9 +72,9 @@
           const [x,y,w,ht]=l.rect,cw=r.width*w/SW,ch=r.height*ht/SH;
           Object.assign(l.canvas.style,{left:r.left-h.left+r.width*x/SW+'px',top:r.top-h.top+r.height*y/SH+'px',width:cw+'px',height:ch+'px'});
           const pw=Math.max(1,Math.round(cw*d)),ph=Math.max(1,Math.round(ch*d));
-          if(l.canvas.width!==pw||l.canvas.height!==ph){l.canvas.width=pw;l.canvas.height=ph;}
+          if(l.canvas.width!==pw||l.canvas.height!==ph){l.canvas.width=pw;l.canvas.height=ph;l.lastAlpha=undefined;}
         }
-        if(reduce.matches||home?.hidden||!visible||document.hidden){for(const l of layers)l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height);}
+        if(reduce.matches||home?.hidden||!visible||document.hidden){for(const l of layers){l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height);l.lastAlpha=undefined;}}
         else draw();
         if(allowed()){if(!raf){last=0;raf=requestAnimationFrame(tick);}}
         else{cancelAnimationFrame(raf);raf=0;last=0;}
