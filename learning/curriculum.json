@@ -749,8 +749,10 @@
           "id": "7",
           "title": "07. [행마] 상대의 뻗음에 단단히 연결해 자세 정비하기 (20제)",
           "count": 0,
-          "video": null,
-          "practiceReady": false
+          "video": "https://video.badukschool.com/lectures/stage06-unit07-stretch-v1.mp4",
+          "practiceReady": false,
+          "videoPoster": "media/lectures/stage06-unit07-stretch-v1.jpg",
+          "videoCaptions": "media/lectures/stage06-unit07-stretch-v1.vtt"
         },
         {
           "id": "8",
