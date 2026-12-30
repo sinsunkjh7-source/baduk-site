@@ -4,7 +4,7 @@
   const scriptURL=document.currentScript?.src||location.href;
   async function boot(){
     const image=document.querySelector('.hero-art'),hero=image?.parentElement;
-    if(!image||!hero||image.dataset.hamsterMouth!=='small-front-v2')return;
+    if(!image||!hero||image.dataset.hamsterMouth!=='balanced-front-v3')return;
     window.BKSHamsterMouthFix?.destroy?.();
     let canvas,observer;
     try{
@@ -13,7 +13,7 @@
       await Promise.all([image.decode(),selected.decode()]);
       if(image.naturalWidth!==SW||image.naturalHeight!==SH)throw Error('Unexpected hero dimensions');
       // The approved close-up is registered to this original hero crop.
-      const reference=[2250,790,420,400],rect=[2368,912,80,63];
+      const reference=[2250,790,420,400],rect=[2330,883,140,98];
       const [x,y,w,h]=rect,sprite=document.createElement('canvas');
       sprite.width=w;sprite.height=h;
       const sx=sprite.getContext('2d');
@@ -21,10 +21,17 @@
         (y-reference[1])/reference[3]*selected.naturalHeight,
         w/reference[2]*selected.naturalWidth,h/reference[3]*selected.naturalHeight,0,0,w,h);
       sx.globalCompositeOperation='destination-in';
-      sx.save();sx.translate(40,31.5);sx.scale(39,30.5);
-      const mask=sx.createRadialGradient(0,0,0,0,0,1);
-      mask.addColorStop(0,'#fff');mask.addColorStop(.86,'#fff');mask.addColorStop(1,'#fff0');
-      sx.fillStyle=mask;sx.fillRect(-1,-1,2,2);sx.restore();
+      // Follow the muzzle outline so the approved closed eyes never bleed
+      // into the independent blinking eye layers.
+      sx.filter='blur(2px)';
+      sx.fillStyle='#fff';
+      sx.beginPath();sx.moveTo(55,8);
+      sx.quadraticCurveTo(70,1,85,8);sx.lineTo(88,20);
+      sx.quadraticCurveTo(118,22,130,44);
+      sx.quadraticCurveTo(135,72,100,90);
+      sx.quadraticCurveTo(70,103,40,90);
+      sx.quadraticCurveTo(5,72,10,44);
+      sx.quadraticCurveTo(22,22,52,20);sx.closePath();sx.fill();
       canvas=document.createElement('canvas');canvas.id='bks-hamster-mouth-fix';
       canvas.setAttribute('aria-hidden','true');
       canvas.style.cssText='position:absolute;pointer-events:none;z-index:6';
@@ -40,7 +47,7 @@
       }
       observer=new ResizeObserver(sync);observer.observe(image);sync();
       window.BKSHamsterMouthFix={
-        status:()=>({ready:true,rect,reference,static:true,selected:'smaller-front-teeth',baseImageUnchanged:true}),
+        status:()=>({ready:true,rect,reference,static:true,selected:'approved-small-teeth-whole-muzzle',baseImageUnchanged:true}),
         destroy(){observer.disconnect();canvas.remove();}
       };
     }catch(e){observer?.disconnect();canvas?.remove();window.BKSHamsterMouthFix={status:()=>({ready:false,error:String(e.message)})};console.warn('[Hamster mouth]',e.message);}
