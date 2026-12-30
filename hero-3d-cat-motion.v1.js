@@ -5,10 +5,10 @@
   const smooth = x => .5 - .5 * Math.cos(Math.PI * Math.max(0, Math.min(1, x)));
   function blinkState(t) {
     const q = t % 5.6 - 1.35;
-    if (q < 0 || q > .66) return 0;
-    if (q < .18) return smooth(q / .18);
-    if (q < .44) return 1;
-    return 1 - smooth((q - .44) / .22);
+    if (q < 0 || q > .18) return 0;
+    if (q < .045) return smooth(q / .045);
+    if (q < .09) return 1;
+    return 1 - smooth((q - .09) / .09);
   }
   async function boot() {
     const image = document.querySelector('.hero-art'), hero = image?.parentElement;
@@ -60,7 +60,7 @@
       function tick(now) {
         raf=0;if(!allowed()){for(const l of layers){l.ctx.clearRect(0,0,l.canvas.width,l.canvas.height);l.lastAlpha=undefined;}last=0;return;}
         if(last)elapsed+=(now-last)/1000;last=now;
-        if(now-lastDraw>=33){draw();lastDraw=now;}
+        if(now-lastDraw>=16){draw();lastDraw=now;}
         raf=requestAnimationFrame(tick);
       }
       function sync() {
