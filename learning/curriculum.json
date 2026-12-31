@@ -307,9 +307,9 @@
           "id": "6",
           "title": "06. 중앙 촉촉수(연단수)",
           "count": 24,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage03-unit06-center-continuous-atari-v1.mp4",
+          "videoPoster": "media/lectures/stage03-unit06-center-continuous-atari-v1.jpg",
+          "videoCaptions": "media/lectures/stage03-unit06-center-continuous-atari-v1.vtt",
           "practiceReady": true
         },
         {
