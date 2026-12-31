@@ -316,9 +316,9 @@
           "id": "7",
           "title": "07. 호구로 연결",
           "count": 24,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage03-unit07-hogu-connect-v1.mp4",
+          "videoPoster": "media/lectures/stage03-unit07-hogu-connect-v1.jpg",
+          "videoCaptions": "media/lectures/stage03-unit07-hogu-connect-v1.vtt",
           "practiceReady": true
         },
         {
