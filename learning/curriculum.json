@@ -763,9 +763,9 @@
           "id": "13",
           "title": "13. 사활 - 내 돌 키워 죽여서 잡기",
           "count": 24,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage06-unit13-sacrifice-kill-v1.mp4",
+          "videoPoster": "media/lectures/stage06-unit13-sacrifice-kill-v1.jpg",
+          "videoCaptions": "media/lectures/stage06-unit13-sacrifice-kill-v1.vtt",
           "practiceReady": true
         },
         {
