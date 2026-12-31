@@ -33,7 +33,7 @@
       else{const row=document.createElement('nav');row.className='learning-back-row';row.setAttribute('aria-label','이전 메뉴 이동');const caption=document.createElement('span');caption.id='learningBackDestination';row.append(link,caption);host.prepend(row);}
     }
     const target=destination();link.href=target.href;link.setAttribute('aria-label','이전 메뉴로: '+target.label);link.title=target.label;
-    const caption=document.getElementById('learningBackDestination');if(caption)caption.textContent=target.label;
+    const caption=document.getElementById('learningBackDestination');if(caption)caption.textContent=document.querySelector('.road-page-title')?'바둑학습 › 30단계 종합 과정':target.label;
   }
   // Keep the return target for the dedicated board without relying on
   // browser history, which can contain problem changes or external sites.
