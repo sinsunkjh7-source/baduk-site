@@ -772,9 +772,9 @@
           "id": "14",
           "title": "14. 수상전 - 중요한 돌부터 수 줄이기",
           "count": 20,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage06-unit14-key-stones-race-v1.mp4",
+          "videoPoster": "media/lectures/stage06-unit14-key-stones-race-v1.jpg",
+          "videoCaptions": "media/lectures/stage06-unit14-key-stones-race-v1.vtt",
           "practiceReady": true
         },
         {
