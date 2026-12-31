@@ -754,9 +754,9 @@
           "id": "12",
           "title": "12. 사활 - 잡는 수",
           "count": 24,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage06-unit12-kill-v1.mp4",
+          "videoPoster": "media/lectures/stage06-unit12-kill-v1.jpg",
+          "videoCaptions": "media/lectures/stage06-unit12-kill-v1.vtt",
           "practiceReady": true
         },
         {
