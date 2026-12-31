@@ -13,99 +13,99 @@
           "title": "01. 돌의 활로 막기 (24제)",
           "count": 24,
           "video": "https://video.badukschool.com/lectures/stage01-unit01-liberties-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage01-unit01-liberties-v1.jpg",
-          "videoCaptions": "media/lectures/stage01-unit01-liberties-v1.vtt"
+          "videoCaptions": "media/lectures/stage01-unit01-liberties-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "2",
           "title": "02. 단수 만들기",
           "count": 16,
           "video": "https://video.badukschool.com/lectures/stage01-unit02-atari-v2.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage01-unit02-atari-v2.jpg",
-          "videoCaptions": "media/lectures/stage01-unit02-atari-v2.vtt"
+          "videoCaptions": "media/lectures/stage01-unit02-atari-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "3",
           "title": "03. 단수된 돌 한 점 따내기",
           "count": 16,
           "video": "https://video.badukschool.com/lectures/stage01-unit03-capture-v2.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage01-unit03-capture-v2.jpg",
-          "videoCaptions": "media/lectures/stage01-unit03-capture-v2.vtt"
+          "videoCaptions": "media/lectures/stage01-unit03-capture-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "4",
           "title": "04. 단수 맞은 돌 한 점 살리기",
           "count": 20,
           "video": "https://video.badukschool.com/lectures/stage01-unit04-rescue-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage01-unit04-rescue-v1.jpg",
-          "videoCaptions": "media/lectures/stage01-unit04-rescue-v1.vtt"
+          "videoCaptions": "media/lectures/stage01-unit04-rescue-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "5",
           "title": "05. 두 점 이상 뭉친 돌 따내기 (24제)",
           "count": 24,
           "video": "https://video.badukschool.com/lectures/stage01-unit05-group-capture-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage01-unit05-group-capture-v1.jpg",
-          "videoCaptions": "media/lectures/stage01-unit05-group-capture-v1.vtt"
+          "videoCaptions": "media/lectures/stage01-unit05-group-capture-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "6",
           "title": "06. 두 점 이상 단수맞은 돌 살리기",
           "count": 22,
           "video": "https://video.badukschool.com/lectures/stage01-unit06-group-rescue-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage01-unit06-group-rescue-v1.jpg",
-          "videoCaptions": "media/lectures/stage01-unit06-group-rescue-v1.vtt"
+          "videoCaptions": "media/lectures/stage01-unit06-group-rescue-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "7",
           "title": "07. 서로 단수에서 먼저 따내기",
           "count": 24,
           "video": "https://video.badukschool.com/lectures/stage01-unit07-mutual-atari-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage01-unit07-mutual-atari-v1.jpg",
-          "videoCaptions": "media/lectures/stage01-unit07-mutual-atari-v1.vtt"
+          "videoCaptions": "media/lectures/stage01-unit07-mutual-atari-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "8",
           "title": "08. 착수금지 자리 판별",
           "count": 24,
           "video": "https://video.badukschool.com/lectures/stage01-unit08-suicide-rule-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage01-unit08-suicide-rule-v1.jpg",
-          "videoCaptions": "media/lectures/stage01-unit08-suicide-rule-v1.vtt"
+          "videoCaptions": "media/lectures/stage01-unit08-suicide-rule-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "9",
           "title": "09. 패의 규칙",
           "count": 22,
           "video": "https://video.badukschool.com/lectures/stage01-unit09-ko-rule-v2.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage01-unit09-ko-rule-v2.jpg",
-          "videoCaptions": "media/lectures/stage01-unit09-ko-rule-v2.vtt"
+          "videoCaptions": "media/lectures/stage01-unit09-ko-rule-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "10",
           "title": "10. 집 완성하기",
           "count": 27,
           "video": "https://video.badukschool.com/lectures/stage01-unit10-territory-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage01-unit10-territory-v1.jpg",
-          "videoCaptions": "media/lectures/stage01-unit10-territory-v1.vtt"
+          "videoCaptions": "media/lectures/stage01-unit10-territory-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "11",
           "title": "11. 집의 크기",
           "count": 22,
           "video": "https://video.badukschool.com/lectures/stage01-unit11-territory-count-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage01-unit11-territory-count-v1.jpg",
-          "videoCaptions": "media/lectures/stage01-unit11-territory-count-v1.vtt"
+          "videoCaptions": "media/lectures/stage01-unit11-territory-count-v1.vtt",
+          "practiceReady": true
         }
       ],
       "summaryVideo": null
@@ -120,135 +120,135 @@
           "title": "01. 대각선 돌 연결하기",
           "count": 16,
           "video": "https://video.badukschool.com/lectures/stage02-unit01-diagonal-connect-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit01-diagonal-connect-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit01-diagonal-connect-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit01-diagonal-connect-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "2",
           "title": "02. 대각선 돌 끊기",
           "count": 14,
           "video": "https://video.badukschool.com/lectures/stage02-unit02-diagonal-cut-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit02-diagonal-cut-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit02-diagonal-cut-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit02-diagonal-cut-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "3",
           "title": "03. 강한 돌과 약한 돌",
           "count": 20,
           "video": "https://video.badukschool.com/lectures/stage02-unit03-strong-weak-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit03-strong-weak-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit03-strong-weak-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit03-strong-weak-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "4",
           "title": "04. 돌을 따내면서 연결하기",
           "count": 24,
           "video": "https://video.badukschool.com/lectures/stage02-unit04-capture-connect-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit04-capture-connect-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit04-capture-connect-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit04-capture-connect-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "5",
           "title": "05. 뚫어서 끊기",
           "count": 24,
           "video": "https://video.badukschool.com/lectures/stage02-unit05-wedge-cut-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit05-wedge-cut-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit05-wedge-cut-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit05-wedge-cut-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "6",
           "title": "06. 바둑판 끝(1선) 방향으로 단수치기",
           "count": 24,
           "video": "https://video.badukschool.com/lectures/stage02-unit06-edge-atari-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit06-edge-atari-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit06-edge-atari-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit06-edge-atari-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "7",
           "title": "07. 끊으면서 단수치기",
           "count": 24,
           "video": "https://video.badukschool.com/lectures/stage02-unit07-cut-atari-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit07-cut-atari-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit07-cut-atari-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit07-cut-atari-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "8",
           "title": "08. 우리 편 방향으로 단수치기",
           "count": 24,
           "video": "https://video.badukschool.com/lectures/stage02-unit08-friendly-atari-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit08-friendly-atari-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit08-friendly-atari-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit08-friendly-atari-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "9",
           "title": "09. 자충 피해서 단수치기",
           "count": 24,
           "video": "https://video.badukschool.com/lectures/stage02-unit09-avoid-self-atari-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit09-avoid-self-atari-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit09-avoid-self-atari-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit09-avoid-self-atari-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "10",
           "title": "10. 활로와 수상전",
           "count": 24,
           "video": "https://video.badukschool.com/lectures/stage02-unit10-liberties-race-corner-v3.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit10-liberties-race-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit10-liberties-race-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit10-liberties-race-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "11",
           "title": "11. 행마 - 젖히기(젖힘)",
           "count": 32,
           "video": "https://video.badukschool.com/lectures/stage02-unit11-hane-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit11-hane-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit11-hane-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit11-hane-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "12",
           "title": "12. 행마 - 뻗기(뻗음)",
           "count": 18,
           "video": "https://video.badukschool.com/lectures/stage02-unit12-extension-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit12-extension-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit12-extension-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit12-extension-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "13",
           "title": "13. 포석 - 귀, 변, 중앙",
           "count": 22,
           "video": "https://video.badukschool.com/lectures/stage02-unit13-opening-order-v1.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit13-opening-order-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit13-opening-order-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit13-opening-order-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "14",
           "title": "14. 포석 - 줄바둑과 띄어두기",
           "count": 21,
           "video": "https://video.badukschool.com/lectures/stage02-unit14-opening-spacing-cat-v2.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit14-opening-spacing-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit14-opening-spacing-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit14-opening-spacing-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "15",
           "title": "15. 끝내기 - 집 완성하기",
           "count": 22,
           "video": "https://video.badukschool.com/lectures/stage02-unit15-endgame-boundary-hamster-v3.mp4",
-          "practiceReady": true,
           "videoPoster": "media/lectures/stage02-unit15-endgame-boundary-v1.jpg",
-          "videoCaptions": "media/lectures/stage02-unit15-endgame-boundary-v1.vtt"
+          "videoCaptions": "media/lectures/stage02-unit15-endgame-boundary-v1.vtt",
+          "practiceReady": true
         }
       ],
       "summaryVideo": null
@@ -260,125 +260,120 @@
       "units": [
         {
           "id": "1",
-          "title": "01. [포획] 양단수의 원리와 급소 찾기 (24제)",
-          "count": 0,
+          "title": "01. 양단수의 원리와 급소",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage03-unit01-double-atari-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage03-unit01-double-atari-v1.jpg",
-          "videoCaptions": "media/lectures/stage03-unit01-double-atari-v1.vtt"
+          "videoCaptions": "media/lectures/stage03-unit01-double-atari-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "2",
-          "title": "02. [포획] 복잡한 실전 배치에서 양단수 발견하기 (24제)",
-          "count": 0,
+          "title": "02. 양단수 자리 찾기",
+          "count": 25,
           "video": "https://video.badukschool.com/lectures/stage03-unit02-find-double-atari-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage03-unit02-find-double-atari-v1.jpg",
-          "videoCaptions": "media/lectures/stage03-unit02-find-double-atari-v1.vtt"
+          "videoCaptions": "media/lectures/stage03-unit02-find-double-atari-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "3",
-          "title": "03. [수비] 양단수 노림을 미리 읽고 약점 지키기 (24제)",
-          "count": 0,
+          "title": "03. 양단수 약점 지키기",
+          "count": 23,
           "video": "https://video.badukschool.com/lectures/stage03-unit03-defend-double-atari-v2.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage03-unit03-defend-double-atari-v2.jpg",
-          "videoCaptions": "media/lectures/stage03-unit03-defend-double-atari-v2.vtt"
+          "videoCaptions": "media/lectures/stage03-unit03-defend-double-atari-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "4",
-          "title": "04. [포획] 약점을 끊은 뒤 단수쳐 제압하기 (24제)",
-          "count": 0,
+          "title": "04. 끊어서 잡기",
+          "count": 21,
           "video": "https://video.badukschool.com/lectures/stage03-unit04-cut-capture-v5.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage03-unit04-cut-capture-v5.jpg",
-          "videoCaptions": "media/lectures/stage03-unit04-cut-capture-v5.vtt"
+          "videoCaptions": "media/lectures/stage03-unit04-cut-capture-v5.vtt",
+          "practiceReady": true
         },
         {
           "id": "5",
-          "title": "05. [포획] 변과 귀의 2선에서 끊어 잡기 (22제)",
-          "count": 0,
+          "title": "05. 1선 촉촉수(연단수)",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage03-unit05-edge-continuous-atari-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage03-unit05-edge-continuous-atari-v1.jpg",
-          "videoCaptions": "media/lectures/stage03-unit05-edge-continuous-atari-v1.vtt"
+          "videoCaptions": "media/lectures/stage03-unit05-edge-continuous-atari-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "6",
-          "title": "06. [기법] 1선 촉촉수의 원리 체득하기 (24제)",
-          "count": 0,
+          "title": "06. 중앙 촉촉수(연단수)",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "7",
-          "title": "07. [기법] 중앙 촉촉수로 뭉친 돌 포획하기 (24제)",
-          "count": 0,
+          "title": "07. 호구로 연결",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "8",
-          "title": "08. [연결] 호구 모양으로 탄력 있게 연결하기 (24제)",
-          "count": 0,
+          "title": "08. 호구 젖힘",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "9",
-          "title": "09. [행마] 호구 젖히기로 공방을 겸해 자세 잡기 (24제)",
-          "count": 0,
+          "title": "09. 행마 - 두 점 머리 두드리기",
+          "count": 18,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "10",
-          "title": "10. [행마] 접촉전 기본 원리 — 붙여 오면 젖혀 응수하기 (24제)",
-          "count": 0,
+          "title": "10. 수상전 - 활로 줄이기",
+          "count": 22,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "11",
-          "title": "11. [행마] 접촉전 기본 원리 — 나란히 선 두 점 머리 막기 (21제)",
-          "count": 0,
+          "title": "11. 수상전 - 바깥 활로 줄이기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "12",
-          "title": "12. [수상전] 같은 활로 수일 때 선수로 수 줄여 이기기 (22제)",
-          "count": 0,
+          "title": "12. 사활 - 독립된 두 집",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "13",
-          "title": "13. [수상전] 바깥 활로부터 안전하게 메우는 순서 (24제)",
-          "count": 0,
+          "title": "13. 포석 - 바둑판의 선과 집 모양",
+          "count": 20,
           "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "14",
-          "title": "14. [사활] 절대 잡히지 않는 ‘나누어진 두 집’의 원리 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "15",
-          "title": "15. [포석] 3선(실리선)과 4선(세력선)의 역할 이해하기 (22제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "16",
-          "title": "16. [판별] 양단수·촉촉수와 기초 접촉 행마 실전 판별 (22제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         }
       ],
       "summaryVideo": null
@@ -390,141 +385,120 @@
       "units": [
         {
           "id": "1",
-          "title": "01. [포획] 축의 원리와 지그재그 추격 수순 (24제)",
-          "count": 0,
+          "title": "01. 축의 원리",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage04-unit01-ladder-v2.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit01-ladder-v2.jpg",
-          "videoCaptions": "media/lectures/stage04-unit01-ladder-v2.vtt"
+          "videoCaptions": "media/lectures/stage04-unit01-ladder-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "2",
-          "title": "02. [포획] 축이 성립하는 첫 단수 방향 고르기 (24제)",
-          "count": 0,
+          "title": "02. 축머리와 방향",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage04-unit02-ladder-breaker-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit02-ladder-breaker-v1.jpg",
-          "videoCaptions": "media/lectures/stage04-unit02-ladder-breaker-v1.vtt"
+          "videoCaptions": "media/lectures/stage04-unit02-ladder-breaker-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "3",
-          "title": "03. [포획] 축머리의 유무 미리 확인하기 (23제)",
-          "count": 0,
+          "title": "03. 주의해야 할 축",
+          "count": 33,
           "video": "https://video.badukschool.com/lectures/stage04-unit03-careful-ladder-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit03-careful-ladder-v1.jpg",
-          "videoCaptions": "media/lectures/stage04-unit03-careful-ladder-v1.vtt"
+          "videoCaptions": "media/lectures/stage04-unit03-careful-ladder-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "4",
-          "title": "04. [포획] 아군 돌을 축머리 삼아 안전하게 몰기 (24제)",
-          "count": 0,
+          "title": "04. 장문 - 활로 두 개인 돌",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage04-unit04-net-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit04-net-v1.jpg",
-          "videoCaptions": "media/lectures/stage04-unit04-net-v1.vtt"
+          "videoCaptions": "media/lectures/stage04-unit04-net-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "5",
-          "title": "05. [포획] 장문의 원리 — 활로 2개인 돌 그물 씌우기 (24제)",
-          "count": 0,
+          "title": "05. 장문 - 활로 세 개인 돌",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage04-unit05-net3-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit05-net3-v1.jpg",
-          "videoCaptions": "media/lectures/stage04-unit05-net3-v1.vtt"
+          "videoCaptions": "media/lectures/stage04-unit05-net3-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "6",
-          "title": "06. [포획] 활로가 3개인 돌을 가두는 응용 장문 (24제)",
-          "count": 0,
+          "title": "06. 좋은 모양과 나쁜 모양",
+          "count": 17,
           "video": "https://video.badukschool.com/lectures/stage04-unit06-good-bad-shape-v3.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit06-good-bad-shape-v3.jpg",
-          "videoCaptions": "media/lectures/stage04-unit06-good-bad-shape-v3.vtt"
+          "videoCaptions": "media/lectures/stage04-unit06-good-bad-shape-v3.vtt",
+          "practiceReady": true
         },
         {
           "id": "7",
-          "title": "07. [형태] 바른 모양(한 칸 뜀)과 나쁜 모양(빈삼각) 비교 (23제)",
-          "count": 0,
+          "title": "07. 사활 - 한 집 더 만들기",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage04-unit07-make-one-eye-v2.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit07-make-one-eye-v2.jpg",
-          "videoCaptions": "media/lectures/stage04-unit07-make-one-eye-v2.vtt"
+          "videoCaptions": "media/lectures/stage04-unit07-make-one-eye-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "8",
-          "title": "08. [행마] 접촉전 기본 원리 — 상대가 젖히면 곧게 뻗기 (24제)",
-          "count": 0,
+          "title": "08. 사활 - 한 집 더 만드는 급소",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage04-unit08-vital-eye-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit08-vital-eye-v1.jpg",
-          "videoCaptions": "media/lectures/stage04-unit08-vital-eye-v1.vtt"
+          "videoCaptions": "media/lectures/stage04-unit08-vital-eye-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "9",
-          "title": "09. [사활] 사는 수 1 — 열린 입구를 막아 두 집 확보하기 (20제)",
-          "count": 0,
+          "title": "09. 사활 - 한 집 없애기",
+          "count": 23,
           "video": "https://video.badukschool.com/lectures/stage04-unit09-break-one-eye-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit09-break-one-eye-v1.jpg",
-          "videoCaptions": "media/lectures/stage04-unit09-break-one-eye-v1.vtt"
+          "videoCaptions": "media/lectures/stage04-unit09-break-one-eye-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "10",
-          "title": "10. [사활] 사는 수 2 — 궁도 급소를 지켜 두 집 나누기 (24제)",
-          "count": 0,
+          "title": "10. 사활 - 한 집 없애는 급소",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage04-unit10-vital-kill-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit10-vital-kill-v1.jpg",
-          "videoCaptions": "media/lectures/stage04-unit10-vital-kill-v1.vtt"
+          "videoCaptions": "media/lectures/stage04-unit10-vital-kill-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "11",
-          "title": "11. [사활] 잡는 수 1 — 경계를 밀고 들어가 궁도 좁히기 (23제)",
-          "count": 0,
+          "title": "11. 수상전 - 2궁, 3궁 수상전",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage04-unit11-eye-race-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit11-eye-race-v1.jpg",
-          "videoCaptions": "media/lectures/stage04-unit11-eye-race-v1.vtt"
+          "videoCaptions": "media/lectures/stage04-unit11-eye-race-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "12",
-          "title": "12. [사활] 잡는 수 2 — 급소 치중으로 두 집 분리 막기 (24제)",
-          "count": 0,
+          "title": "12. 끝내기 - 집 완성하기",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage04-unit12-complete-territory-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit12-complete-territory-v1.jpg",
-          "videoCaptions": "media/lectures/stage04-unit12-complete-territory-v1.vtt"
+          "videoCaptions": "media/lectures/stage04-unit12-complete-territory-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "13",
-          "title": "13. [수상전] 2궁·3궁 작은 집 모양의 활로 메우기 (24제)",
-          "count": 0,
+          "title": "13. 공배와 집",
+          "count": 21,
           "video": "https://video.badukschool.com/lectures/stage04-unit13-dame-and-territory-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage04-unit13-dame-and-territory-v1.jpg",
-          "videoCaptions": "media/lectures/stage04-unit13-dame-and-territory-v1.vtt"
-        },
-        {
-          "id": "14",
-          "title": "14. [끝내기] 틈새 없는 완전한 집으로 경계 마무리하기 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "15",
-          "title": "15. [끝내기] 집과 공배를 정확히 구분하여 메우기 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "16",
-          "title": "16. [판별] 축·장문 포획과 기초 두 집 사활 실전 판별 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
+          "videoCaptions": "media/lectures/stage04-unit13-dame-and-territory-v1.vtt",
+          "practiceReady": true
         }
       ],
       "summaryVideo": null
@@ -536,152 +510,138 @@
       "units": [
         {
           "id": "1",
-          "title": "01. [포획] 1선 환격의 원리 — 먹여치고 되따내기 (24제)",
-          "count": 0,
+          "title": "01. 환격의 원리 - 1선의 환격",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage05-unit01-snapback-1st-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit01-snapback-1st-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit01-snapback-1st-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit01-snapback-1st-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "2",
-          "title": "02. [포획] 중앙 환격 — 안쪽 빈틈에 먹여쳐 되잡기 (24제)",
-          "count": 0,
+          "title": "02. 환격의 원리 - 중앙 환격",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage05-unit02-snapback-center-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit02-snapback-center-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit02-snapback-center-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit02-snapback-center-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "3",
-          "title": "03. [연결] 상대가 들여다본 급소 놓치지 않고 잇기 (24제)",
-          "count": 0,
+          "title": "03. 연결 - 들여다 본 곳 연결",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage05-unit03-peep-connect-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit03-peep-connect-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit03-peep-connect-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit03-peep-connect-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "4",
-          "title": "04. [끊음] 들여다본 곳에 손 뺐을 때 정확히 절단하기 (24제)",
-          "count": 0,
+          "title": "04. 끊음 - 들여다 본 곳 끊기",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage05-unit04-peep-cut-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit04-peep-cut-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit04-peep-cut-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit04-peep-cut-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "5",
-          "title": "05. [연결] 입구자(마늘모) 연결로 두 길 확보하기 (24제)",
-          "count": 0,
+          "title": "05. 입구자 연결",
+          "count": 21,
           "video": "https://video.badukschool.com/lectures/stage05-unit05-kosumi-connect-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit05-kosumi-connect-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit05-kosumi-connect-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit05-kosumi-connect-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "6",
-          "title": "06. [끊음] 성립하는 끊음과 무리한 끊음 구별하기 (22제)",
-          "count": 0,
+          "title": "06. 끊음 - 좋은 끊음과 나쁜 끊음",
+          "count": 22,
           "video": "https://video.badukschool.com/lectures/stage05-unit06-good-bad-cut-v3.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit06-good-bad-cut-v3.jpg",
-          "videoCaptions": "media/lectures/stage05-unit06-good-bad-cut-v3.vtt"
+          "videoCaptions": "media/lectures/stage05-unit06-good-bad-cut-v3.vtt",
+          "practiceReady": true
         },
         {
           "id": "7",
-          "title": "07. [행마] 도망가는 길목을 선점해 포위망 완성하기 (24제)",
-          "count": 0,
+          "title": "07. 행마 - 돌을 봉쇄하기(막기)",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage05-unit07-seal-block-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit07-seal-block-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit07-seal-block-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit07-seal-block-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "8",
-          "title": "08. [행마] 포위망의 약점을 단수치며 가볍게 탈출하기 (24제)",
-          "count": 0,
+          "title": "08. 수상전 - 안쪽에서 수 줄이기",
+          "count": 16,
           "video": "https://video.badukschool.com/lectures/stage05-unit08-inside-liberties-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit08-inside-liberties-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit08-inside-liberties-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit08-inside-liberties-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "9",
-          "title": "09. [수상전] 안쪽에서부터 수를 줄여야 이기는 수상전 (24제)",
-          "count": 0,
+          "title": "09. 수상전 - 자충 조심하기",
+          "count": 18,
           "video": "https://video.badukschool.com/lectures/stage05-unit09-avoid-self-atari-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit09-avoid-self-atari-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit09-avoid-self-atari-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit09-avoid-self-atari-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "10",
-          "title": "10. [수상전] 자충 함정을 피하며 침착하게 수 줄이기 (24제)",
-          "count": 0,
+          "title": "10. 사활 - 따내면서 살리기",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage05-unit10-capture-to-live-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit10-capture-to-live-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit10-capture-to-live-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit10-capture-to-live-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "11",
-          "title": "11. [사활] 사는 수 응용 1 — 상대 돌을 따내며 두 집 내기 (24제)",
-          "count": 0,
+          "title": "11. 사활 - 이으면서 살리기",
+          "count": 22,
           "video": "https://video.badukschool.com/lectures/stage05-unit11-connect-to-live-v2.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit11-connect-to-live-v2.jpg",
-          "videoCaptions": "media/lectures/stage05-unit11-connect-to-live-v2.vtt"
+          "videoCaptions": "media/lectures/stage05-unit11-connect-to-live-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "12",
-          "title": "12. [사활] 사는 수 응용 2 — 내 요석을 살리며 두 집 내기 (24제)",
-          "count": 0,
+          "title": "12. 사활 - 따내면서 잡기",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage05-unit12-capture-to-kill-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit12-capture-to-kill-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit12-capture-to-kill-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit12-capture-to-kill-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "13",
-          "title": "13. [사활] 잡는 수 응용 1 — 상대 돌을 따내며 두 집 없애기 (24제)",
-          "count": 0,
+          "title": "13. 사활 - 이으면서 잡기",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage05-unit13-connect-to-kill-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit13-connect-to-kill-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit13-connect-to-kill-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit13-connect-to-kill-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "14",
-          "title": "14. [사활] 잡는 수 응용 2 — 약한 내 돌을 살리며 잡기 (24제)",
-          "count": 0,
+          "title": "14. 끝내기 - 집 넓히기와 줄이기",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage05-unit14-endgame-expand-reduce-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit14-endgame-expand-reduce-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit14-endgame-expand-reduce-v1.vtt"
+          "videoCaptions": "media/lectures/stage05-unit14-endgame-expand-reduce-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "15",
-          "title": "15. [끝내기] 내 집은 넓히고 상대 집은 깎는 끝내기 기초 (24제)",
-          "count": 0,
+          "title": "15. 집과 승패",
+          "count": 10,
           "video": "https://video.badukschool.com/lectures/stage05-unit15-territory-winner-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage05-unit15-territory-winner-v1.jpg",
-          "videoCaptions": "media/lectures/stage05-unit15-territory-winner-v1.vtt"
-        },
-        {
-          "id": "16",
-          "title": "16. [끝내기] 공배를 모두 메운 뒤 정식 계가 실습하기 (22제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "17",
-          "title": "17. [판별] 입문 과정(1~5단계) 전술·사활 종합 승급 평가 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
+          "videoCaptions": "media/lectures/stage05-unit15-territory-winner-v1.vtt",
+          "practiceReady": true
         }
       ],
       "summaryVideo": null
@@ -693,144 +653,147 @@
       "units": [
         {
           "id": "1",
-          "title": "01. [연결] 1선 밑길로 넘어가 연결하기 (24제)",
-          "count": 0,
+          "title": "01. 연결 - 1선 연결",
+          "count": 22,
           "video": "https://video.badukschool.com/lectures/stage06-unit01-1st-line-connect-v2.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage06-unit01-1st-line-connect-v2.jpg",
-          "videoCaptions": "media/lectures/stage06-unit01-1st-line-connect-v2.vtt"
+          "videoCaptions": "media/lectures/stage06-unit01-1st-line-connect-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "2",
-          "title": "02. [연결] 2선 다리를 놓아 안정적으로 연결하기 (24제)",
-          "count": 0,
+          "title": "02. 연결 - 2선 연결",
+          "count": 22,
           "video": "https://video.badukschool.com/lectures/stage06-unit02-2nd-line-connect-v3.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage06-unit02-2nd-line-connect-v3.jpg",
-          "videoCaptions": "media/lectures/stage06-unit02-2nd-line-connect-v3.vtt"
+          "videoCaptions": "media/lectures/stage06-unit02-2nd-line-connect-v3.vtt",
+          "practiceReady": true
         },
         {
           "id": "3",
-          "title": "03. [끊음] 1·2선 내려막기(빠짐)로 연결 차단하기 (24제)",
-          "count": 0,
+          "title": "03. 끊음 - 1선, 2선 차단",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage06-unit03-1st-2nd-cut-v2.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage06-unit03-1st-2nd-cut-v2.jpg",
-          "videoCaptions": "media/lectures/stage06-unit03-1st-2nd-cut-v2.vtt"
+          "videoCaptions": "media/lectures/stage06-unit03-1st-2nd-cut-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "4",
-          "title": "04. [포획] 1선 특수 지형을 이용한 촉촉수 포획 (24제)",
-          "count": 0,
+          "title": "04. 촉촉수",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage06-unit04-squeeze-v2.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage06-unit04-squeeze-v2.jpg",
-          "videoCaptions": "media/lectures/stage06-unit04-squeeze-v2.vtt"
+          "videoCaptions": "media/lectures/stage06-unit04-squeeze-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "5",
-          "title": "05. [포획] 1선 모서리와 변에서 환격으로 잡기 (24제)",
-          "count": 0,
+          "title": "05. 환격",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage06-unit05-snapback-v2.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage06-unit05-snapback-v2.jpg",
-          "videoCaptions": "media/lectures/stage06-unit05-snapback-v2.vtt"
+          "videoCaptions": "media/lectures/stage06-unit05-snapback-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "6",
-          "title": "06. [행마] 상황에 맞는 붙여가기와 한 칸 뛰어가기 (21제)",
-          "count": 0,
+          "title": "06. 행마 - 한 칸 행마",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage06-unit06-one-space-jump-v3.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage06-unit06-one-space-jump-v3.jpg",
-          "videoCaptions": "media/lectures/stage06-unit06-one-space-jump-v3.vtt"
+          "videoCaptions": "media/lectures/stage06-unit06-one-space-jump-v3.vtt",
+          "practiceReady": true
         },
         {
           "id": "7",
-          "title": "07. [행마] 상대의 뻗음에 단단히 연결해 자세 정비하기 (20제)",
-          "count": 0,
+          "title": "07. 행마 - 뻗기",
+          "count": 17,
           "video": "https://video.badukschool.com/lectures/stage06-unit07-stretch-v3.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage06-unit07-stretch-v3.jpg",
-          "videoCaptions": "media/lectures/stage06-unit07-stretch-v3.vtt"
+          "videoCaptions": "media/lectures/stage06-unit07-stretch-v3.vtt",
+          "practiceReady": true
         },
         {
           "id": "8",
-          "title": "08. [형태] 빈삼각 나쁜 모양의 급소 찌르기 (24제)",
-          "count": 0,
+          "title": "08. 나쁜(뭉친) 모양 만들기",
+          "count": 24,
           "video": "https://video.badukschool.com/lectures/stage06-unit08-clumped-shape-v2.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage06-unit08-clumped-shape-v2.jpg",
-          "videoCaptions": "media/lectures/stage06-unit08-clumped-shape-v2.vtt"
+          "videoCaptions": "media/lectures/stage06-unit08-clumped-shape-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "9",
-          "title": "09. [사활] 단수를 이용해 진짜 집을 옥집으로 바꾸기 (24제)",
-          "count": 0,
+          "title": "09. 옥집 - 단수쳐서 옥집 만들기",
+          "count": 16,
           "video": "https://video.badukschool.com/lectures/stage06-unit09-atari-false-eye-v2.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage06-unit09-atari-false-eye-v2.jpg",
-          "videoCaptions": "media/lectures/stage06-unit09-atari-false-eye-v2.vtt"
+          "videoCaptions": "media/lectures/stage06-unit09-atari-false-eye-v2.vtt",
+          "practiceReady": true
         },
         {
           "id": "10",
-          "title": "10. [사활] 대각선 약점을 찝어서 옥집 만들기 (24제)",
-          "count": 0,
+          "title": "10. 옥집 - 찝어서 옥집 만들기",
+          "count": 16,
           "video": "https://video.badukschool.com/lectures/stage06-unit10-clamp-false-eye-v3.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage06-unit10-clamp-false-eye-v3.jpg",
-          "videoCaptions": "media/lectures/stage06-unit10-clamp-false-eye-v3.vtt"
+          "videoCaptions": "media/lectures/stage06-unit10-clamp-false-eye-v3.vtt",
+          "practiceReady": true
         },
         {
           "id": "11",
-          "title": "11. [사활] 사는 수 — 3궁(직삼궁·곡삼궁) 급소 지켜 살기 (24제)",
-          "count": 0,
+          "title": "11. 사활 - 사는 수",
+          "count": 20,
           "video": "https://video.badukschool.com/lectures/stage06-unit11-life-v1.mp4",
-          "practiceReady": false,
           "videoPoster": "media/lectures/stage06-unit11-life-v1.jpg",
-          "videoCaptions": "media/lectures/stage06-unit11-life-v1.vtt"
+          "videoCaptions": "media/lectures/stage06-unit11-life-v1.vtt",
+          "practiceReady": true
         },
         {
           "id": "12",
-          "title": "12. [사활] 잡는 수 — 3궁 급소에 치중하여 잡기 (24제)",
-          "count": 0,
+          "title": "12. 사활 - 잡는 수",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "13",
-          "title": "13. [사활] 잡는 수 — 따낸 자리에 다시 치중해 잡기 (24제)",
-          "count": 0,
+          "title": "13. 사활 - 내 돌 키워 죽여서 잡기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "14",
-          "title": "14. [수상전] 핵심 요석부터 겨냥해 먼저 수 줄이기 (24제)",
-          "count": 0,
+          "title": "14. 수상전 - 중요한 돌부터 수 줄이기",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "15",
-          "title": "15. [포석] 벌림의 기본 자 — 일립이전과 이립삼전 (24제)",
-          "count": 0,
+          "title": "15. 포석 - 일립이전과 이립삼전",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "16",
-          "title": "16. [끝내기] 1선 젖혀 잇기로 선수 실리 챙기기 (24제)",
-          "count": 0,
+          "title": "16. 끝내기 - 1선 젖혀 잇기",
+          "count": 20,
           "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "17",
-          "title": "17. [판별] 옥집 판별과 3궁 사활·1·2선 공방 종합 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         }
       ],
       "summaryVideo": null
@@ -842,129 +805,138 @@
       "units": [
         {
           "id": "1",
-          "title": "01. [기법] 단수치고 연달아 단수치는 연속 촉촉수 (24제)",
-          "count": 0,
+          "title": "01. 촉촉수",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "2",
-          "title": "02. [기법] 선수 단수 후 연결 고리를 끊어 잡기 (24제)",
-          "count": 0,
+          "title": "02. 촉촉수 - 단수치고 끊기",
+          "count": 18,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "3",
-          "title": "03. [기법] 호구 안쪽에 먹여쳐 활로 줄이기 (24제)",
-          "count": 0,
+          "title": "03. 먹여치기 - 중앙 먹여치기",
+          "count": 18,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "4",
-          "title": "04. [기법] 1선에 먹여쳐 촉촉수 모양 만들기 (24제)",
-          "count": 0,
+          "title": "04. 먹여치기 - 1선 먹여치기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "5",
-          "title": "05. [포획] 되단수(맞단수)로 위기를 역전하기 (24제)",
-          "count": 0,
+          "title": "05. 수상전 - 촉촉수 활용법",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "6",
-          "title": "06. [포획] 먹여치고 몰아서 상대 돌 포획하기 (24제)",
-          "count": 0,
+          "title": "06. 수상전 - 연결과 끊음",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "7",
-          "title": "07. [수상전] 촉촉수 맥점을 활용해 부족한 수 뒤집기 (24제)",
-          "count": 0,
+          "title": "07. 사활 - 산 돌과 죽은 돌 판별하기",
+          "count": 21,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "8",
-          "title": "08. [수상전] 끊어진 내 돌을 연결하며 수상전 이기기 (24제)",
-          "count": 0,
+          "title": "08. 사활 - 옥집 조심해서 살리기",
+          "count": 22,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "9",
-          "title": "09. [수상전] 상대의 연결을 끊어 활로를 줄이는 수상전 (24제)",
-          "count": 0,
+          "title": "09. 사활 - 옥집 만들어서 잡기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "10",
-          "title": "10. [사활] 사는 수 — 손대지 않아도 살아있는 돌 판별하기 (21제)",
-          "count": 0,
+          "title": "10. 사활 - 찝어서 잡기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "11",
-          "title": "11. [사활] 사는 수 — 옥집 함정을 피해 진짜 집 만들기 (24제)",
-          "count": 0,
+          "title": "11. 행마 - 우형(빈삼각) 피하기",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "12",
-          "title": "12. [사활] 잡는 수 — 단수로 옥집을 만들어 대마 잡기 (24제)",
-          "count": 0,
+          "title": "12. 행마 - 되단수",
+          "count": 16,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "13",
-          "title": "13. [사활] 잡는 수 — 찝는 맥점으로 옥집 만들어 잡기 (24제)",
-          "count": 0,
+          "title": "13. 포석 - 귀의 5대 착점",
+          "count": 13,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "14",
-          "title": "14. [행마] 빈삼각 우형을 피하며 바르게 젖혀 가기 (24제)",
-          "count": 0,
+          "title": "14. 끝내기 - 2선 젖혀잇기",
+          "count": 22,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "15",
-          "title": "15. [포석] 귀의 5대 착점(화점·소목·고목·외목·삼삼) 이해 (19제)",
-          "count": 0,
+          "title": "15. 단점 - 공격하기와 지키기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "16",
-          "title": "16. [끝내기] 2선 젖혀 잇기로 굵직한 끝내기 득점하기 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "17",
-          "title": "17. [끝내기] 종반 내 집 주변의 숨은 약점 점검하기 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "18",
-          "title": "18. [판별] 먹여치기·촉촉수와 옥집 파호 사활 종합 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         }
       ],
       "summaryVideo": null
@@ -976,115 +948,120 @@
       "units": [
         {
           "id": "1",
-          "title": "01. [연결] 배석에 맞는 쌍립 연결과 입구자 연결 고르기 (24제)",
-          "count": 0,
+          "title": "01. 연결 - 호구 연결과 쌍립 연결",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "2",
-          "title": "02. [끊음] 넘어가는 길목을 정면으로 가로막아 끊기 (24제)",
-          "count": 0,
+          "title": "02. 끊기",
+          "count": 16,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "3",
-          "title": "03. [포획] 한 칸 간격으로 씌우는 응용 장문 (24제)",
-          "count": 0,
+          "title": "03. 장문 - 한 칸 응용 장문",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "4",
-          "title": "04. [포획] 젖힘 한 수로 퇴로를 닫는 응용 장문 (24제)",
-          "count": 0,
+          "title": "04. 장문 - 젖히는 장문",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "5",
-          "title": "05. [수상전] 내 뒷문 약점부터 먼저 잇고 수 줄이기 (23제)",
-          "count": 0,
+          "title": "05. 수상전 - 약점 없애고 수 줄이기",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "6",
-          "title": "06. [수상전] 1선 내림(빠짐)으로 내 활로 수 늘리기 (24제)",
-          "count": 0,
+          "title": "06. 사활 - 4궁 살리기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "7",
-          "title": "07. [사활] 4궁 사활(삶) — 직사궁·곡사궁 완생과 정사궁 수비 (24제)",
-          "count": 0,
+          "title": "07. 사활 - 4궁 잡기",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "8",
-          "title": "08. [사활] 4궁 사활(잡기) — 정사궁·모자사궁 급소 치중 (24제)",
-          "count": 0,
+          "title": "08. 사활 - 5궁 살리기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "9",
-          "title": "09. [사활] 5궁 사활(삶) — 매화오궁·칼오궁 급소 지키기 (24제)",
-          "count": 0,
+          "title": "09. 사활 - 5궁 잡기",
+          "count": 20,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "10",
-          "title": "10. [사활] 5궁 사활(잡기) — 매화오궁·칼오궁 급소 치중 (24제)",
-          "count": 0,
+          "title": "10. 빅(공생) - 바깥 수 메우기",
+          "count": 16,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "11",
-          "title": "11. [사활] 빅(공생)의 원리와 공배 유지해 함께 살기 (24제)",
-          "count": 0,
+          "title": "11. 빅(공생) - 끊어서 빅 만들기",
+          "count": 16,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "12",
-          "title": "12. [사활] 상대 돌을 끊으면서 빅 만들어 타개하기 (24제)",
-          "count": 0,
+          "title": "12. 포석 - 굳힘과 걸침",
+          "count": 40,
           "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         },
         {
           "id": "13",
-          "title": "13. [포석] 귀를 지키는 굳힘과 상대 귀를 두드리는 걸침 (24제)",
-          "count": 0,
+          "title": "13. 끝내기 - 수의 크기",
+          "count": 24,
           "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "14",
-          "title": "14. [끝내기] 사석 1점의 가치(2집)와 덤·반집의 원리 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "15",
-          "title": "15. [끝내기] 19줄 실전 계가와 정확한 승패 판정 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
-        },
-        {
-          "id": "16",
-          "title": "16. [판별] 4·5궁 기본 사활과 빅·응용 장문 실전 판별 (24제)",
-          "count": 0,
-          "video": null,
-          "practiceReady": false
+          "videoPoster": null,
+          "videoCaptions": null,
+          "practiceReady": true
         }
       ],
       "summaryVideo": null
@@ -1099,6 +1076,8 @@
           "title": "01. 연결 - 양호구 연결",
           "count": 24,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1106,6 +1085,8 @@
           "title": "02. 연결 - 끊음에 대응",
           "count": 22,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1113,6 +1094,8 @@
           "title": "03. 연결 - 젖혀서 연결",
           "count": 22,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1120,6 +1103,8 @@
           "title": "04. 축 - 축머리 피하기",
           "count": 20,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1127,6 +1112,8 @@
           "title": "05. 행마 - 앞서가기",
           "count": 30,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1134,6 +1121,8 @@
           "title": "06. 요석 - 중요한 돌 살리기",
           "count": 20,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1141,6 +1130,8 @@
           "title": "07. 수상전 - 뻗기",
           "count": 20,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1148,6 +1139,8 @@
           "title": "08. 사활 - 먹여치기 방어해서 살리기",
           "count": 24,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1155,6 +1148,8 @@
           "title": "09. 사활 - 옥집 구별해서 살리기",
           "count": 20,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1162,6 +1157,8 @@
           "title": "10. 사활 - 먹여쳐서 옥집 만들어 잡기",
           "count": 24,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1169,6 +1166,8 @@
           "title": "11. 사활 - 두 점 먹여치기로 잡기",
           "count": 24,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1176,6 +1175,8 @@
           "title": "12. 포석 - 걸침과 응수",
           "count": 28,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1183,6 +1184,8 @@
           "title": "13. 정석 - 화점정석",
           "count": 20,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1190,6 +1193,8 @@
           "title": "14. 상대의 집 줄이기",
           "count": 21,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         }
       ],
@@ -1205,6 +1210,8 @@
           "title": "01. 연결 - 끼워 잇기",
           "count": 18,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1212,6 +1219,8 @@
           "title": "02. 끊음 - 단수쳐서 끊기",
           "count": 22,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1219,6 +1228,8 @@
           "title": "03. 축 - 단수친 후 축",
           "count": 24,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1226,6 +1237,8 @@
           "title": "04. 장문 - 단수친 후 장문",
           "count": 24,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1233,6 +1246,8 @@
           "title": "05. 축과 장문",
           "count": 24,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1240,6 +1255,8 @@
           "title": "06. 맥 - 쌍립 급소",
           "count": 16,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1247,6 +1264,8 @@
           "title": "07. 수상전 - 1선 입구자",
           "count": 20,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1254,6 +1273,8 @@
           "title": "08. 수상전 - 붙임",
           "count": 22,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1261,6 +1282,8 @@
           "title": "09. 사활 - 궁도 사활",
           "count": 24,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1268,6 +1291,8 @@
           "title": "10. 사활 - 집 줄이고 급소",
           "count": 20,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1275,6 +1300,8 @@
           "title": "11. 패 - 살려는 패",
           "count": 24,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1282,6 +1309,8 @@
           "title": "12. 패 - 잡으려는 패",
           "count": 24,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1289,6 +1318,8 @@
           "title": "13. 접근전 - 적절한 대응",
           "count": 29,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1296,6 +1327,8 @@
           "title": "14. 화점 정석",
           "count": 28,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         },
         {
@@ -1303,6 +1336,8 @@
           "title": "15. 끝내기 - 1선 막은 후 잇기",
           "count": 24,
           "video": null,
+          "videoPoster": null,
+          "videoCaptions": null,
           "practiceReady": true
         }
       ],

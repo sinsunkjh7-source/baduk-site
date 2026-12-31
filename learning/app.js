@@ -12,7 +12,7 @@ const roadPath=roadSpots.map(([x,y],i)=>(i?'L':'M')+x*10+' '+y).join(' ');
 const roadMascot='hamster.webp',lastStageKey='bks_learning_stage';
 const lastStage=()=>{try{const n=Number(localStorage.getItem(lastStageKey));return n>=1&&n<=30?n:1;}catch(e){return 1;}};
 const rememberStage=n=>{try{localStorage.setItem(lastStageKey,String(n));}catch(e){}};
-let hopTimer;app.addEventListener('click',e=>{const stone=e.target.closest('.road-stone');if(!stone||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;const n=Number(stone.dataset.stage),pet=app.querySelector('.road-mascot'),from=lastStage();rememberStage(n);if(!pet||n===from||matchMedia('(prefers-reduced-motion:reduce)').matches)return;e.preventDefault();const road=stone.closest('.road'),spot='spot'+(n-1)%10;if(pet.parentElement===road)pet.className='road-mascot '+spot;else{pet.className='road-mascot arrive '+spot;road.append(pet);}clearTimeout(hopTimer);hopTimer=setTimeout(()=>{location.hash=new URL(stone.href).hash;},650);});
+let hopTimer;app.addEventListener('click',e=>{const stone=e.target.closest('.road-stone');if(!stone||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;const n=Number(stone.dataset.stage),pet=app.querySelector('.road-mascot'),from=lastStage();rememberStage(n);if(!pet||n===from||matchMedia('(prefers-reduced-motion:reduce)').matches)return;e.preventDefault();const road=stone.closest('.road'),spot='spot'+(n-1)%10;if(pet.parentElement===road)pet.className='road-mascot '+spot;else{pet.className='road-mascot arrive '+spot;road.append(pet);}clearTimeout(hopTimer);hopTimer=setTimeout(()=>{location.hash=new URL(stone.href).hash;},140);});
 const roadStone=s=>{const info=s.ready?s.units.reduce((n,u)=>n+u.count,0)+'문제':'준비 중';return `<a data-stage="${s.stage}" class="road-stone spot${(s.stage-1)%10} ${s.ready?'is-open':''}" href="${href(s.stage,1,'overview')}" aria-label="${s.stage}단계, ${info}"><b>${s.stage}<i>단계</i></b><small>${info}</small></a>`;};
 const roadLand=(icon,list,i)=>`<section class="road-land land${i}"><h2>${icon} ${list[0].stage} ~ ${list[list.length-1].stage}단계</h2><div class="road"><svg viewBox="0 0 1000 376" preserveAspectRatio="none" aria-hidden="true"><path d="${roadPath}"/></svg>${list.map(roadStone).join('')}${Math.floor((lastStage()-1)/10)===i?`<img class="road-mascot spot${(lastStage()-1)%10}" src="${roadMascot}" alt="">`:''}</div></section>`;
 function home(){app.innerHTML=`<div class="crumb"><a href="?">바둑학습</a><span>›</span><span>30단계 종합 과정</span></div><header class="road-head"><span class="eyebrow">JH바둑학교 30단계 종합 과정</span><h1>공부할 단계를 골라요</h1><p>처음이라면 1단계부터 시작해요</p></header><div aria-label="30단계 선택">${['🌱','⛅','🌅'].map((icon,i)=>roadLand(icon,data.stages.slice(i*10,i*10+10),i)).join('')}</div><p class="note">현재 ${openStages()}단계 문제를 학습할 수 있습니다. 준비된 단원의 강의 영상을 볼 수 있습니다. 단계 총정리 코스터와 나머지 학습 자료는 준비 중입니다.</p>`;}
@@ -46,7 +46,21 @@ function setupBoard(r,u){frame=document.getElementById('board');let initialized=
   }
  },180);
 }
-function render(){clearInterval(poll);if(frame?.contentWindow?.teacherState?.autoNextTimer)frame.contentWindow.clearTimeout(frame.contentWindow.teacherState.autoNextTimer);frame=null;const r=route();const course=new URLSearchParams(location.search).get('course')||(!r.home?'30':'');if(window.BKSLearningCourses.render(course))return;if(r.home)return home();const s=data.stages.find(x=>x.stage===r.stage);if(r.view==='practice'&&s.ready){location.replace('board.html?stage='+s.stage+'&unit='+Math.min(Math.max(1,r.unit),s.units.length));return;}r.unit=Math.min(Math.max(1,r.unit),Math.max(1,s.units.length));if(r.view==='overview'||r.view==='choose')overview(s);else if(r.view==='summary')summary(s,r);else lesson(s,r);window.scrollTo({top:0,behavior:'instant'});}
-// 공개한 단계의 단원 이름·문제 수는 교재 파일에서 읽어 교재를 고쳐 배포해도 어긋나지 않게 한다.
-const syncStage=s=>fetch('/teacher/data/books/book_std30_pure_stage_'+String(s.stage).padStart(2,'0')+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(b=>{s.units=b.chapters.map((c,i)=>({id:String(i+1),title:c.title,count:c.problems.length,video:s.units[i]?.video||null,videoPoster:s.units[i]?.videoPoster||null,videoCaptions:s.units[i]?.videoCaptions||null,practiceReady:c.problems.length>0}));});
-fetch('curriculum.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>Promise.all(d.stages.filter(s=>s.ready).map(syncStage)).then(()=>{data=d;window.addEventListener('hashchange',render);render();})).catch(()=>{app.innerHTML='<h1>자료를 불러오지 못했습니다.</h1><p>잠시 후 새로고침해 주세요.</p>';});
+function render(){clearInterval(poll);if(frame?.contentWindow?.teacherState?.autoNextTimer)frame.contentWindow.clearTimeout(frame.contentWindow.teacherState.autoNextTimer);frame=null;const r=route();const course=new URLSearchParams(location.search).get('course')||(!r.home?'30':'');if(window.BKSLearningCourses.render(course))return;if(r.home)return home();const s=data.stages.find(x=>x.stage===r.stage);refreshStage(s);if(r.view==='practice'&&s.ready){location.replace('board.html?stage='+s.stage+'&unit='+Math.min(Math.max(1,r.unit),s.units.length));return;}r.unit=Math.min(Math.max(1,r.unit),Math.max(1,s.units.length));if(r.view==='overview'||r.view==='choose')overview(s);else if(r.view==='summary')summary(s,r);else lesson(s,r);window.scrollTo({top:0,behavior:'instant'});}
+// Render menus from the small curriculum summary first. Validate only the selected
+// stage in the background, preserving live book corrections without waiting for
+// every problem in all ten published stages before showing any menu.
+const stageRequests=new Map();
+const syncStage=s=>fetch('/teacher/data/books/book_std30_pure_stage_'+String(s.stage).padStart(2,'0')+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(b=>{
+ const units=b.chapters.map((c,i)=>({id:String(i+1),title:c.title,count:c.problems.length,video:s.units[i]?.video||null,videoPoster:s.units[i]?.videoPoster||null,videoCaptions:s.units[i]?.videoCaptions||null,practiceReady:c.problems.length>0}));
+ const changed=JSON.stringify(units)!==JSON.stringify(s.units);s.units=units;return changed;
+});
+function refreshStage(s){
+ if(!s.ready||stageRequests.has(s.stage))return;
+ const request=syncStage(s).then(changed=>{
+  const current=route();
+  if(changed&&!current.home&&current.stage===s.stage&&['overview','choose'].includes(current.view))render();
+ }).catch(error=>{stageRequests.delete(s.stage);console.warn('[Learning stage summary]',error.message);});
+ stageRequests.set(s.stage,request);
+}
+fetch('curriculum.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(d=>{data=d;window.addEventListener('hashchange',render);render();}).catch(()=>{app.innerHTML='<h1>자료를 불러오지 못했습니다.</h1><p>잠시 후 새로고침해 주세요.</p>';});
