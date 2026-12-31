@@ -6,7 +6,7 @@ function route(){const p=new URLSearchParams(location.hash.slice(1));return {sta
 const badge=(ready,yes='문제 완성')=>'<span class="pill '+(ready?'ready':'')+'">'+(ready?yes:'준비 중')+'</span>';
 const openStages=()=>data.stages.filter(s=>s.ready).map(s=>s.stage).join('·');
 // 30단계 선택 화면: 10단계씩 세 구간의 '바둑돌 길'. 문제가 있는 단계는 흑돌, 준비 중인 단계는 백돌.
-const roadSpots=[[8,104],[29,126],[50,104],[71,126],[92,104],[92,296],[71,318],[50,296],[29,318],[8,296]];
+const roadSpots=[[8,85],[29,107],[50,85],[71,107],[92,85],[92,296],[71,318],[50,296],[29,318],[8,296]];
 const roadPath=roadSpots.map(([x,y],i)=>(i?'L':'M')+x*10+' '+y).join(' ');
 // 햄스터는 마지막으로 고른 단계에 앉아 있고, 단계를 누르면 그 돌로 뛰어간 뒤 화면을 연다.
 const roadMascot='hamster.webp',lastStageKey='bks_learning_stage';

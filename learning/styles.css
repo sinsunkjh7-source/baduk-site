@@ -27,13 +27,13 @@ body{background:#f3f7eb}.bks-nav [data-bks-route="#learn"]{background:#ffffff26;
 .road-stone:hover,.road-stone:focus-visible{transform:translateY(-6px) scale(1.05)}
 .road-stone b{font-size:28px;line-height:1.1;white-space:nowrap}.road-stone b i{font-style:normal;font-size:17px;margin-left:1px}.road-stone small{font-size:11.5px;margin-top:3px;font-weight:800}
 .road-stone.is-open{background:radial-gradient(circle at 34% 28%,#6b6b6b,#171717 58%,#000);color:#fff;box-shadow:0 9px 0 #00000026,0 0 0 6px #ffe066}
-.road .spot0{left:8%;top:104px}.road .spot1{left:29%;top:126px}.road .spot2{left:50%;top:104px}.road .spot3{left:71%;top:126px}.road .spot4{left:92%;top:104px}.road .spot5{left:92%;top:296px}.road .spot6{left:71%;top:318px}.road .spot7{left:50%;top:296px}.road .spot8{left:29%;top:318px}.road .spot9{left:8%;top:296px}
+.road .spot0{left:8%;top:85px}.road .spot1{left:29%;top:107px}.road .spot2{left:50%;top:85px}.road .spot3{left:71%;top:107px}.road .spot4{left:92%;top:85px}.road .spot5{left:92%;top:296px}.road .spot6{left:71%;top:318px}.road .spot7{left:50%;top:296px}.road .spot8{left:29%;top:318px}.road .spot9{left:8%;top:296px}
 .road-mascot{position:absolute;z-index:2;width:80px;height:auto;margin:-128px 0 0 -40px;pointer-events:none;transition:left .14s ease,top .14s ease;animation:road-hop 1.4s ease-in-out infinite}
 .road-mascot.arrive{animation:road-arrive .14s ease}
 @keyframes road-hop{50%{transform:translateY(-9px)}}
 @keyframes road-arrive{from{opacity:0;transform:translateY(-50px)}}
 @media (prefers-reduced-motion:reduce){.road-mascot{animation:none;transition:none}}
-@media (max-width:760px){.road-land{padding:16px 10px 20px}.road{height:290px}.road .spot0{left:8%;top:80px}.road .spot1{left:29%;top:97px}.road .spot2{left:50%;top:80px}.road .spot3{left:71%;top:97px}.road .spot4{left:92%;top:80px}.road .spot5{left:92%;top:228px}.road .spot6{left:71%;top:245px}.road .spot7{left:50%;top:228px}.road .spot8{left:29%;top:245px}.road .spot9{left:8%;top:228px}.road-stone{width:60px;height:60px;margin:-30px 0 0 -30px}.road-stone b{font-size:18px}.road-stone b i{font-size:11px}.road-stone small{display:none}.road-stone.is-open{box-shadow:0 6px 0 #00000026,0 0 0 4px #ffe066}.road-stone.is-open small{display:block;font-size:9.5px;margin-top:1px}.road-mascot{width:52px;margin:-82px 0 0 -26px}}
+@media (max-width:760px){.road-land{padding:16px 10px 20px}.road{height:290px}.road .spot0{left:8%;top:66px}.road .spot1{left:29%;top:83px}.road .spot2{left:50%;top:66px}.road .spot3{left:71%;top:83px}.road .spot4{left:92%;top:66px}.road .spot5{left:92%;top:228px}.road .spot6{left:71%;top:245px}.road .spot7{left:50%;top:228px}.road .spot8{left:29%;top:245px}.road .spot9{left:8%;top:228px}.road-stone{width:60px;height:60px;margin:-30px 0 0 -30px}.road-stone b{font-size:18px}.road-stone b i{font-size:11px}.road-stone small{display:none}.road-stone.is-open{box-shadow:0 6px 0 #00000026,0 0 0 4px #ffe066}.road-stone.is-open small{display:block;font-size:9.5px;margin-top:1px}.road-mascot{width:52px;margin:-82px 0 0 -26px}}
 
 /* 단원 카드: 연한 무지개 파스텔 */
 .unit-pick-grid .unit-pick:nth-child(7n+1){--bg:#ffeeee;--line2:#f6d5d5;--mid:#f9caca;--ink2:#8a3d3d}
@@ -65,3 +65,5 @@ body{background:#f3f7eb}.bks-nav [data-bks-route="#learn"]{background:#ffffff26;
 .course-shortcuts a:nth-child(1){background:#fff1e4;border-color:#fbd3ac;color:#85501f;font-weight:800}
 .course-shortcuts a:nth-child(2){background:#e8f5fd;border-color:#b3dbf6;color:#245878;font-weight:800}
 .course-shortcuts a:nth-child(3){background:#f5eefd;border-color:#dcc6f5;color:#5d3a80;font-weight:800}
+
+@media(min-width:681px){.road-mascot:is(.spot0,.spot1,.spot2,.spot3,.spot4){margin-top:-109px}}
