@@ -2,6 +2,16 @@
   'use strict';
   const card = document.querySelector('.school-card-play');
   if (!card) return;
+  // Native prerender activates only for this card after clear navigation intent.
+  // Existing file hints below remain the fallback when prerender is unavailable.
+  if (HTMLScriptElement.supports?.('speculationrules')) {
+    const rules = document.createElement('script');
+    rules.type = 'speculationrules';
+    rules.textContent = JSON.stringify({ prerender: [{
+      where: { selector_matches: '.school-card-play' }, eagerness: 'moderate'
+    }] });
+    document.head.append(rules);
+  }
   let prepared = false;
   function prepare() {
     if (prepared) return;
