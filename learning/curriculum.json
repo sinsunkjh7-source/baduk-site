@@ -325,9 +325,9 @@
           "id": "8",
           "title": "08. 호구 젖힘",
           "count": 24,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage03-unit08-open-hogu-v1.mp4",
+          "videoPoster": "media/lectures/stage03-unit08-open-hogu-v1.jpg",
+          "videoCaptions": "media/lectures/stage03-unit08-open-hogu-v1.vtt",
           "practiceReady": true
         },
         {
