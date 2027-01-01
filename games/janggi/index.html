@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>정통 장기 — JH 바둑학교 EduFun</title>
 <link rel="stylesheet" href="/unified-nav.css?v=nav-v12d">
-<link rel="stylesheet" href="style.css?v=20261101-janggi-v6">
+<link rel="stylesheet" href="style.css?v=20261113-avatar-v1">
 <link rel="stylesheet" href="/games/top-menu.css?v=20261212-topbar2">
 <script src="/unified-nav.js?v=fast-nav-v1" defer></script>
 <script src="/games/top-menu.js?v=20261212-topbar" defer></script>
 <script src="rules.js?v=20261101-janggi-v1" defer></script>
 <script src="ai.js?v=20261101-janggi-v1" defer></script>
 <script src="audio.js?v=20261101-janggi-v1" defer></script>
-<script src="game.js?v=20261207-gamefix" defer></script>
+<script src="game.js?v=20261113-avatar-v1" defer></script>
 </head>
 <body data-bks-page="janggi">
 
@@ -45,6 +45,7 @@
           <img src="/games/omok/capybara-go/01-meditation.png" alt="카피바라">
         </div>
         <div class="player-name">나 (카피바라)</div>
+        <button type="button" class="character-switch" data-side="1" aria-label="초 진영 캐릭터 교체">캐릭터 교체</button>
         
         <div class="captured-box">
           <span class="captured-label">잡은 한(漢) 기물</span>
@@ -78,6 +79,7 @@
           <img src="/games/alkkagi/robot/01-idle.png" alt="AI 로봇">
         </div>
         <div class="player-name" id="p2Name">상대 (AI 로봇)</div>
+        <button type="button" class="character-switch" data-side="2" aria-label="한 진영 캐릭터 교체">캐릭터 교체</button>
 
         <div class="captured-box">
           <span class="captured-label">잡은 초(楚) 기물</span>

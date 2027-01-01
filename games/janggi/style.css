@@ -126,6 +126,21 @@ html, body {
   margin-bottom: 8px;
 }
 
+.character-switch {
+  border: 1px solid #b9d7ac;
+  border-radius: 9px;
+  background: #f2faee;
+  color: #315c2a;
+  font: 700 13px "Malgun Gothic", sans-serif;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+.character-switch:hover, .character-switch:focus-visible {
+  background: #e1f2d8;
+  outline: 2px solid #80b66b;
+  outline-offset: 2px;
+}
+
 /* 잡은 기물 보관함 */
 .captured-box {
   width: 100%;

@@ -37,6 +37,21 @@
   let isAiThinking = false;
   let aiToken = 0; // 새 게임·모드 변경 때 올려서, 진행 중이던 AI 착수를 버림
   let gameOver = false;
+  const characters = [
+    { name: '카피바라', src: '/games/omok/capybara-go/01-meditation.png' },
+    { name: '불테리어', src: '/games/alkkagi/bullterrier/01-idle.png' },
+    { name: '햄스터', src: '/games/alkkagi/hamster/01-idle.png' },
+    { name: '고양이', src: '/games/alkkagi/exotic/01-idle.png' },
+    { name: '바둑로봇', src: '/games/alkkagi/robot/01-idle.png' }
+  ];
+  const avatarIndex = [0, 4];
+  try {
+    [CHO, HAN].forEach((side, i) => {
+      const stored = localStorage.getItem('bks_janggi_character_' + side);
+      const saved = Number(stored);
+      if (stored !== null && Number.isInteger(saved) && saved >= 0 && saved < characters.length) avatarIndex[i] = saved;
+    });
+  } catch (e) {}
 
   // DOM Elements
   let canvas, ctx;
@@ -84,6 +99,15 @@
 
     // Bind event listeners
     bindEvents();
+    document.querySelectorAll('.character-switch').forEach(button => {
+      button.addEventListener('click', () => {
+        const i = Number(button.dataset.side) - 1;
+        avatarIndex[i] = (avatarIndex[i] + 1) % characters.length;
+        try { localStorage.setItem('bks_janggi_character_' + (i + 1), String(avatarIndex[i])); } catch (e) {}
+        updatePlayerCards();
+      });
+    });
+    updatePlayerCards();
 
     // 바로 대국 화면을 보여주고, 대전 설정은 '새 대국' 버튼에서 연다
     startNewGame();
@@ -98,35 +122,33 @@
     const p2Name = document.getElementById('p2Name');
     const p1Img = p1Card?.querySelector('.avatar-wrapper img');
     const p2Img = p2Card?.querySelector('.avatar-wrapper img');
+    const first = characters[avatarIndex[0]];
+    const second = characters[avatarIndex[1]];
 
     if (mode === 'ai') {
       if (playerSide === CHO) {
         if (p1Badge) { p1Badge.className = 'player-badge blue'; p1Badge.textContent = '초(楚) · 청팀'; }
-        if (p1Name) p1Name.textContent = '나 (카피바라)';
-        if (p1Img) p1Img.src = '/games/omok/capybara-go/01-meditation.png';
+        if (p1Name) p1Name.textContent = '나 (' + first.name + ')';
 
         if (p2Badge) { p2Badge.className = 'player-badge red'; p2Badge.textContent = '한(漢) · 홍팀'; }
-        if (p2Name) p2Name.textContent = '상대 (AI 로봇)';
-        if (p2Img) p2Img.src = '/games/alkkagi/robot/01-idle.png';
+        if (p2Name) p2Name.textContent = '상대 (' + second.name + ')';
       } else {
         if (p1Badge) { p1Badge.className = 'player-badge blue'; p1Badge.textContent = '초(楚) · AI 로봇'; }
-        if (p1Name) p1Name.textContent = '상대 (AI 로봇)';
-        if (p1Img) p1Img.src = '/games/alkkagi/robot/01-idle.png';
+        if (p1Name) p1Name.textContent = '상대 (' + first.name + ')';
 
         if (p2Badge) { p2Badge.className = 'player-badge red'; p2Badge.textContent = '한(漢) · 나'; }
-        if (p2Name) p2Name.textContent = '나 (카피바라)';
-        if (p2Img) p2Img.src = '/games/omok/capybara-go/01-meditation.png';
+        if (p2Name) p2Name.textContent = '나 (' + second.name + ')';
       }
     } else {
       // 2-player mode
       if (p1Badge) { p1Badge.className = 'player-badge blue'; p1Badge.textContent = '초(楚) · 선공'; }
       if (p1Name) p1Name.textContent = '플레이어 1';
-      if (p1Img) p1Img.src = '/games/omok/capybara-go/01-meditation.png';
 
       if (p2Badge) { p2Badge.className = 'player-badge red'; p2Badge.textContent = '한(漢) · 후공'; }
       if (p2Name) p2Name.textContent = '플레이어 2';
-      if (p2Img) p2Img.src = '/games/omok/capybara-go/05-think-1.png';
     }
+    if (p1Img && p1Img.getAttribute('src') !== first.src) { p1Img.src = first.src; p1Img.alt = first.name; }
+    if (p2Img && p2Img.getAttribute('src') !== second.src) { p2Img.src = second.src; p2Img.alt = second.name; }
 
     if (btnToggleMode) {
       btnToggleMode.textContent = mode === 'ai' ? '🤖 모드: AI 대전' : '👥 모드: 2인 대전';
