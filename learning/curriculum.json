@@ -334,9 +334,9 @@
           "id": "9",
           "title": "09. 행마 - 두 점 머리 두드리기",
           "count": 18,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage03-unit09-two-stone-head-v1.mp4",
+          "videoPoster": "media/lectures/stage03-unit09-two-stone-head-v1.jpg",
+          "videoCaptions": "media/lectures/stage03-unit09-two-stone-head-v1.vtt",
           "practiceReady": true
         },
         {
