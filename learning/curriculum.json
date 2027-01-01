@@ -825,9 +825,9 @@
           "id": "3",
           "title": "03. 먹여치기 - 중앙 먹여치기",
           "count": 18,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage07-unit03-center-throw-in-v1.mp4",
+          "videoPoster": "media/lectures/stage07-unit03-center-throw-in-v1.jpg",
+          "videoCaptions": "media/lectures/stage07-unit03-center-throw-in-v1.vtt",
           "practiceReady": true
         },
         {
