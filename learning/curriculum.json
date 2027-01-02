@@ -370,9 +370,9 @@
           "id": "13",
           "title": "13. 포석 - 바둑판의 선과 집 모양",
           "count": 20,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage03-unit13-board-lines-v1.mp4",
+          "videoPoster": "media/lectures/stage03-unit13-board-lines-v1.jpg",
+          "videoCaptions": "media/lectures/stage03-unit13-board-lines-v1.vtt",
           "practiceReady": true
         }
       ],
