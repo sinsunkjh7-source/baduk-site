@@ -834,9 +834,9 @@
           "id": "4",
           "title": "04. 먹여치기 - 1선 먹여치기",
           "count": 24,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage07-unit04-1st-line-throw-in-v1.mp4",
+          "videoPoster": "media/lectures/stage07-unit04-1st-line-throw-in-v1.jpg",
+          "videoCaptions": "media/lectures/stage07-unit04-1st-line-throw-in-v1.vtt",
           "practiceReady": true
         },
         {
