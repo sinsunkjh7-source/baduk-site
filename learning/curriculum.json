@@ -861,9 +861,9 @@
           "id": "7",
           "title": "07. 사활 - 산 돌과 죽은 돌 판별하기",
           "count": 21,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage07-unit07-alive-dead-v1.mp4",
+          "videoPoster": "media/lectures/stage07-unit07-alive-dead-v1.jpg",
+          "videoCaptions": "media/lectures/stage07-unit07-alive-dead-v1.vtt",
           "practiceReady": true
         },
         {
