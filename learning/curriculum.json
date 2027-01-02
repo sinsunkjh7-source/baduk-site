@@ -852,9 +852,9 @@
           "id": "6",
           "title": "06. 수상전 - 연결과 끊음",
           "count": 24,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage07-unit06-race-connect-cut-v1.mp4",
+          "videoPoster": "media/lectures/stage07-unit06-race-connect-cut-v1.jpg",
+          "videoCaptions": "media/lectures/stage07-unit06-race-connect-cut-v1.vtt",
           "practiceReady": true
         },
         {
