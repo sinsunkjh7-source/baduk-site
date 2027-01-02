@@ -361,9 +361,9 @@
           "id": "12",
           "title": "12. 사활 - 독립된 두 집",
           "count": 24,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage03-unit12-two-eyes-v1.mp4",
+          "videoPoster": "media/lectures/stage03-unit12-two-eyes-v1.jpg",
+          "videoCaptions": "media/lectures/stage03-unit12-two-eyes-v1.vtt",
           "practiceReady": true
         },
         {
