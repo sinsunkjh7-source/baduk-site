@@ -843,9 +843,9 @@
           "id": "5",
           "title": "05. 수상전 - 촉촉수 활용법",
           "count": 24,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage07-unit05-race-squeeze-v1.mp4",
+          "videoPoster": "media/lectures/stage07-unit05-race-squeeze-v1.jpg",
+          "videoCaptions": "media/lectures/stage07-unit05-race-squeeze-v1.vtt",
           "practiceReady": true
         },
         {
