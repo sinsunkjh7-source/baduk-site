@@ -352,9 +352,9 @@
           "id": "11",
           "title": "11. 수상전 - 바깥 활로 줄이기",
           "count": 24,
-          "video": null,
-          "videoPoster": null,
-          "videoCaptions": null,
+          "video": "https://video.badukschool.com/lectures/stage03-unit11-outer-liberties-v1.mp4",
+          "videoPoster": "media/lectures/stage03-unit11-outer-liberties-v1.jpg",
+          "videoCaptions": "media/lectures/stage03-unit11-outer-liberties-v1.vtt",
           "practiceReady": true
         },
         {
